@@ -9,24 +9,26 @@
 const PRICING = {
     // KÁRPITTISZTÍTÁS (mélytisztítás)
     karpit: {
-        "szofa": { name: "Szófa, heverő", price: 18000, duration: 40, atkaPrice: 6000, agyazhatoPrice: 6000 },
-        "l_kanape": { name: "L-kanapé", price: 20000, duration: 50, atkaPrice: 6000, agyazhatoPrice: 6000 },
-        "u_kanape": { name: "U-kanapé", price: 26000, duration: 60, atkaPrice: 6000, agyazhatoPrice: 6000 },
-        "fotel": { name: "Fotel", price: 7500, duration: 20, atkaPrice: 0 },
-        "ebedlo_szek": { name: "Ebédlő szék", price: 4000, duration: 10, atkaPrice: 0 },
+        "szofa": { name: "Szófa (2 személyes)", price: 10500, duration: 40, atkaPrice: 3500, agyazhatoPrice: 2500 },
+        "szofa_agy": { name: "Szófa-ágy", price: 15000, duration: 50, atkaPrice: 3500 },
+        "l_kanape": { name: "L-kanapé", price: 15000, duration: 50, atkaPrice: 3500, agyazhatoPrice: 2500 },
+        "u_kanape": { name: "U-kanapé", price: 17500, duration: 60, atkaPrice: 3500, agyazhatoPrice: 2500 },
+        "garnitura": { name: "3+2+1 garnitúra", price: 25000, duration: 90, atkaPrice: 7000 },
+        "fotel": { name: "Fotel", price: 5000, duration: 20, atkaPrice: 0 },
+        "ebedlo_szek": { name: "Ebédlő szék", price: 2500, duration: 10, atkaPrice: 0 },
         "irodai_szek": { name: "Irodai szék", price: 4500, duration: 15, atkaPrice: 0 }
     },
 
     // MATRACTISZTÍTÁS (atkairtás)
     matrac: {
-        "egyagyas_a": { name: "Egyágyas matrac 90×200 cm (A oldal)", price: 9000, duration: 25, sides: 1, wetPrice: 6000, framePrice: 6000 },
-        "egyagyas_ab": { name: "Egyágyas matrac 90×200 cm (A+B oldal)", price: 14000, duration: 40, sides: 2, wetPrice: 6000, framePrice: 6000 },
-        "francia_a": { name: "Franciaágy matrac 140/160/180×200 cm (A oldal)", price: 14000, duration: 35, sides: 1, wetPrice: 8500, framePrice: 9000 },
-        "francia_ab": { name: "Franciaágy matrac 140/160/180×200 cm (A+B oldal)", price: 19500, duration: 55, sides: 2, wetPrice: 8500, framePrice: 9000 },
-        "gyerek_a": { name: "Gyerekmatrac 70×140 cm (A oldal)", price: 6000, duration: 15, sides: 1, wetPrice: 3500, framePrice: 4500 },
-        "gyerek_ab": { name: "Gyerekmatrac 70×140 cm (A+B oldal)", price: 8000, duration: 25, sides: 2, wetPrice: 3500, framePrice: 4500 },
-        "kisagy_a": { name: "Kiságy matrac (A oldal)", price: 4500, duration: 10, sides: 1, wetPrice: 3500, framePrice: 4500 },
-        "kisagy_ab": { name: "Kiságy matrac (A+B oldal)", price: 7000, duration: 20, sides: 2, wetPrice: 3500, framePrice: 4500 }
+        "egyagyas_a": { name: "Egyágyas matrac 90×200 cm (A oldal)", price: 6000, duration: 25, sides: 1, wetPrice: 4500, framePrice: 6000 },
+        "egyagyas_ab": { name: "Egyágyas matrac 90×200 cm (A+B oldal)", price: 9000, duration: 40, sides: 2, wetPrice: 4500, framePrice: 6000 },
+        "francia_a": { name: "Franciaágy matrac 140/160/180×200 cm (A oldal)", price: 9000, duration: 35, sides: 1, wetPrice: 4500, framePrice: 6000 },
+        "francia_ab": { name: "Franciaágy matrac 140/160/180×200 cm (A+B oldal)", price: 15000, duration: 55, sides: 2, wetPrice: 4500, framePrice: 6000 },
+        "gyerek_a": { name: "Gyerekmatrac 70×140 cm (A oldal)", price: 6000, duration: 15, sides: 1, wetPrice: 3500, framePrice: 6000 },
+        "gyerek_ab": { name: "Gyerekmatrac 70×140 cm (A+B oldal)", price: 8000, duration: 25, sides: 2, wetPrice: 3500, framePrice: 6000 },
+        "kisagy_a": { name: "Kiságy matrac (A oldal)", price: 4500, duration: 10, sides: 1, wetPrice: 3500, framePrice: 6000 },
+        "kisagy_ab": { name: "Kiságy matrac (A+B oldal)", price: 7000, duration: 20, sides: 2, wetPrice: 3500, framePrice: 6000 }
     },
 
     // KISZÁLLÁSI DÍJAK (egységes minden városra)
@@ -104,7 +106,7 @@ const PILLOW_CLEANING = {
     description: 'Mosógépben nem mosható méretű párnák tisztítása',
     price: 1200,
     duration: 5, // Becsült többletidő párnánként.
-    itemIds: ['szofa', 'l_kanape', 'u_kanape']
+    itemIds: ['szofa', 'szofa_agy', 'l_kanape', 'u_kanape', 'garnitura']
 };
 
 // ═══════════════════════════════════════════════════════════════════════════════
@@ -297,7 +299,7 @@ function createItemHTML(category, id, item) {
 
     return `
         <div class="config-item" data-item-id="${fullId}">
-            ${category === 'karpit' ? `<img class="item-photo" src="assets/${({szofa:'sofa',l_kanape:'living-room',u_kanape:'living-room',fotel:'armchair',ebedlo_szek:'dining',irodai_szek:'office'})[id]}-card.webp" alt="Generált enteriőrkép: ${item.name}" width="600" height="400" loading="lazy">` : ''}
+            ${category === 'karpit' ? `<img class="item-photo" src="assets/${({szofa:'sofa',l_kanape:'living-room',u_kanape:'living-room',szofa_agy:'sofa-bed',garnitura:'suite',fotel:'armchair',ebedlo_szek:'dining',irodai_szek:'office'})[id]}-card.webp" alt="Generált enteriőrkép: ${item.name}" width="600" height="400" loading="lazy">` : ''}
             <div class="item-main">
                 <div class="item-info">
                     <span class="item-name">${item.name}</span>
@@ -618,7 +620,7 @@ function updateSummary() {
         if (category === 'karpit') {
             hasKarpit = true;
             // Estimate seats: szófa=3, l_kanape=4, u_kanape=6, fotel=1, szék=1
-            const seatMap = { szofa: 3, l_kanape: 4, u_kanape: 6, fotel: 1, ebedlo_szek: 1, irodai_szek: 1 };
+            const seatMap = { szofa: 3, szofa_agy: 3, l_kanape: 4, u_kanape: 6, garnitura: 6, fotel: 1, ebedlo_szek: 1, irodai_szek: 1 };
             totalSeats += (seatMap[id] || 1) * item.count;
         }
         if (category === 'matrac') {

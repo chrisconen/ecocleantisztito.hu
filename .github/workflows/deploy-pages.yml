@@ -49,6 +49,8 @@ jobs:
       - uses: actions/checkout@v6
       - name: Verify the exact release package
         run: python3 release-support/verify-package.py
+      - name: Tariff self-check (calculators agree with the booking catalog)
+        run: node release-support/site-fixes/tariff-check.mjs release
       - name: Behaviour smoke test (0 JS errors, slider, legal links)
         run: |
           python3 -m pip install --quiet playwright==1.60.0

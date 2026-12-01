@@ -6,42 +6,60 @@
   const allowedCities = ['badacsony','balatonalmadi','balatonboglar','balatonfoldvar','balatonfured','balatonfuzfo','balatonkenese','balatonlelle','balatonszemes','fonyod','gyor','heviz','keszthely','komarom','mosonmagyarovar','papa','revfulop','siofok','sopron','szombathely','tapolca','tata','tatabanya','tihany','veszprem','zamardi'];
   Object.keys(cityNames).forEach(id=>{if(!allowedCities.includes(id))delete cityNames[id];});
   const excluded = ['kalocsa','baja','kiskoros','szekszard','paks','solt','dunafoldvar'];
-  const images = {sofa:'szofa-lenkarpit-varosi-nappali.webp','l-sofa':'l-alaku-kanape-vilagos-nappali.webp','u-sofa':'l-alaku-kanape-vilagos-nappali.webp',armchair:'fotel-bukle-olvasosarok.webp',dining:'karpitozott-ebedloszek-tolgy-etkezo.webp',office:'karpitozott-irodai-szek-dolgozoszoba.webp',mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp'};
+  const images = {sofa:'szofa-lenkarpit-varosi-nappali.webp','l-sofa':'l-alaku-kanape-vilagos-nappali.webp','u-sofa':'l-alaku-kanape-vilagos-nappali.webp',armchair:'fotel-bukle-olvasosarok.webp',dining:'karpitozott-ebedloszek-tolgy-etkezo.webp','sofa-bed':'szofa-agy-nyitott-vilagos-nappali.webp',suite:'garnitura-3-2-1-vilagos-nappali.webp',office:'karpitozott-irodai-szek-dolgozoszoba.webp',mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp'};
   const catalog = [
   {
     "id": "karpit_szofa",
-    "label": "Szófa, heverő",
-    "price": 18000,
+    "label": "Szófa (2 személyes)",
+    "price": 10500,
     "duration": 40,
     "seats": 3,
     "image": "sofa",
-    "atkaPrice": 6000,
-    "agyazhatoPrice": 6000
+    "atkaPrice": 3500,
+    "agyazhatoPrice": 2500
+  },
+  {
+    "id": "karpit_szofa_agy",
+    "label": "Szófa-ágy",
+    "price": 15000,
+    "duration": 50,
+    "seats": 3,
+    "image": "sofa-bed",
+    "atkaPrice": 3500
+  },
+  {
+    "id": "karpit_garnitura",
+    "label": "3+2+1 garnitúra",
+    "price": 25000,
+    "duration": 90,
+    "seats": 6,
+    "image": "suite",
+    "atkaPrice": 7000
   },
   {
     "id": "karpit_l_kanape",
     "label": "L alakú kanapé",
-    "price": 20000,
+    "price": 15000,
     "duration": 50,
     "seats": 4,
     "image": "l-sofa",
-    "atkaPrice": 6000,
-    "agyazhatoPrice": 6000
+    "atkaPrice": 3500,
+    "agyazhatoPrice": 2500
   },
   {
     "id": "karpit_u_kanape",
     "label": "U alakú kanapé",
-    "price": 26000,
+    "price": 17500,
     "duration": 60,
     "seats": 6,
     "image": "u-sofa",
-    "atkaPrice": 6000,
-    "agyazhatoPrice": 6000
+    "atkaPrice": 3500,
+    "agyazhatoPrice": 2500
   },
   {
     "id": "karpit_fotel",
     "label": "Kárpitozott fotel",
-    "price": 7500,
+    "price": 5000,
     "duration": 20,
     "seats": 1,
     "image": "armchair",
@@ -50,7 +68,7 @@
   {
     "id": "karpit_ebedlo_szek",
     "label": "Kárpitozott ebédlőszék",
-    "price": 4000,
+    "price": 2500,
     "duration": 10,
     "seats": 1,
     "image": "dining",
@@ -68,42 +86,42 @@
   {
     "id": "matrac_egyagyas_a",
     "label": "Egyágyas matrac · egy oldal",
-    "price": 9000,
+    "price": 6000,
     "duration": 25,
     "sides": 1,
     "image": "mattress",
-    "wetPrice": 6000,
+    "wetPrice": 4500,
     "framePrice": 6000
   },
   {
     "id": "matrac_egyagyas_ab",
     "label": "Egyágyas matrac · két oldal",
-    "price": 14000,
+    "price": 9000,
     "duration": 40,
     "sides": 2,
     "image": "mattress",
-    "wetPrice": 6000,
+    "wetPrice": 4500,
     "framePrice": 6000
   },
   {
     "id": "matrac_francia_a",
     "label": "Franciaágy matrac · egy oldal",
-    "price": 14000,
+    "price": 9000,
     "duration": 35,
     "sides": 1,
     "image": "mattress",
-    "wetPrice": 8500,
-    "framePrice": 9000
+    "wetPrice": 4500,
+    "framePrice": 6000
   },
   {
     "id": "matrac_francia_ab",
     "label": "Franciaágy matrac · két oldal",
-    "price": 19500,
+    "price": 15000,
     "duration": 55,
     "sides": 2,
     "image": "mattress",
-    "wetPrice": 8500,
-    "framePrice": 9000
+    "wetPrice": 4500,
+    "framePrice": 6000
   },
   {
     "id": "matrac_gyerek_a",
@@ -113,7 +131,7 @@
     "sides": 1,
     "image": "mattress",
     "wetPrice": 3500,
-    "framePrice": 4500
+    "framePrice": 6000
   },
   {
     "id": "matrac_gyerek_ab",
@@ -123,7 +141,7 @@
     "sides": 2,
     "image": "mattress",
     "wetPrice": 3500,
-    "framePrice": 4500
+    "framePrice": 6000
   },
   {
     "id": "matrac_kisagy_a",
@@ -133,7 +151,7 @@
     "sides": 1,
     "image": "mattress",
     "wetPrice": 3500,
-    "framePrice": 4500
+    "framePrice": 6000
   },
   {
     "id": "matrac_kisagy_ab",
@@ -143,12 +161,12 @@
     "sides": 2,
     "image": "mattress",
     "wetPrice": 3500,
-    "framePrice": 4500
+    "framePrice": 6000
   }
 ];
   const groups = [
     {id:'sectional',label:'Sarokkanapé',ids:['karpit_l_kanape','karpit_u_kanape']},
-    {id:'sofa',label:'Szófa és heverő',ids:['karpit_szofa']},
+    {id:'sofa',label:'Szófa, szófa-ágy, garnitúra',ids:['karpit_szofa','karpit_szofa_agy','karpit_garnitura']},
     {id:'armchair',label:'Fotel',ids:['karpit_fotel']},
     {id:'dining',label:'Ebédlőszék',ids:['karpit_ebedlo_szek']},
     {id:'office',label:'Irodai szék',ids:['karpit_irodai_szek']},
@@ -186,7 +204,7 @@
   },
   "matrac_agykeret": {
     "label": "Ágykeret, fejtámla tisztítása",
-    "price": 4500,
+    "price": 6000,
     "basis": "mattresses",
     "duration": 15,
     "unit": "matrac",
@@ -195,7 +213,8 @@
 };
   const zones = {belvaros:{label:'Belváros',fee:3500},kulso:{label:'Külváros',fee:4000},'20km':{label:'A város 10 km-es körzetében',fee:4500},'40km':{label:'A város 20 km-es körzetében',fee:5500}};
   const byId=Object.fromEntries(catalog.map(p=>[p.id,p]));
-  const sofa = id=>['karpit_szofa','karpit_l_kanape','karpit_u_kanape'].includes(id);
+  const sofa = id=>['karpit_szofa','karpit_szofa_agy','karpit_l_kanape','karpit_u_kanape','karpit_garnitura'].includes(id);
+  const offers = (id,x)=>sofa(id)&&byId[id][x==='atkairtas'?'atkaPrice':'agyazhatoPrice']>0;
   const money=n=>new Intl.NumberFormat('hu-HU').format(n)+' Ft';
   const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function assert(ok,message){if(!ok)throw new TypeError(message);}
@@ -212,7 +231,7 @@
       keys(item,['id','count','upsells']);
       assert(Object.hasOwn(byId,item.id)&&!seen.has(item.id),'Ismeretlen vagy ismétlődő bútortípus.');seen.add(item.id);
       assert(Number.isSafeInteger(item.count)&&item.count>=1&&item.count<=99,'A darabszám 1 és 99 közötti egész szám lehet.');
-      assert(Array.isArray(item.upsells)&&item.upsells.length<=2&&new Set(item.upsells).size===item.upsells.length&&item.upsells.every(x=>sofa(item.id)&&['atkairtas','agyazhato'].includes(x)),'Ehhez a bútorhoz nem választható ez a kiegészítés.');
+      assert(Array.isArray(item.upsells)&&item.upsells.length<=2&&new Set(item.upsells).size===item.upsells.length&&item.upsells.every(x=>offers(item.id,x)&&['atkairtas','agyazhato'].includes(x)),'Ehhez a bútorhoz nem választható ez a kiegészítés.');
       return {id:item.id,count:item.count,upsells:[...item.upsells]};
     });
     assert(Array.isArray(input.extras)&&input.extras.length<=5&&new Set(input.extras).size===input.extras.length&&input.extras.every(x=>Object.hasOwn(extras,x)),'Ismeretlen vagy ismétlődő kiegészítés.');
@@ -255,7 +274,7 @@
     const state=validate({version:1,sourcePage:root.dataset.sourcePage||location.pathname.split('/').pop(),city,travelZone:city==='gyor'?'belvaros':'',items:[],extras:[]},true);
     const choices=Object.fromEntries(groups.map(g=>[g.id,g.ids[0]]));
     root.classList.add('med-config');
-    root.innerHTML=`<div class="med-config-layout"><div class="med-config-main"><div class="med-config-products">${groups.map(g=>{const p=itemAt(g.ids[0],state),im=imageFor(root,p);return `<article class="med-product" data-group="${g.id}"><img class="med-product-image" src="${escape(im.src)}" alt="${escape(im.alt)}" width="${im.width}" height="${im.height}" loading="lazy"><div class="med-product-body"><h3>${g.label}</h3><p class="med-product-price" data-unit-price>${money(p.price)} / db</p>${g.id==='mattress'?`<div class="studio-mattress-note"><strong>Az alapár atka- és allergénkezelést tartalmaz</strong><p>Poratkák, bőrhulladék, atkatojások és atkaürülék eltávolítása száraz kezeléssel.</p><a href="#${prefix}-matrac_nedves_tisztitas" data-extra-guide>Folteltávolítást és higiénikus nedves tisztítást is kérsz? A matrac hozzáadása után válaszd lent, a kiegészítőknél. <span aria-hidden="true">↓</span></a></div>`:''}${g.ids.length>1?`<label class="med-config-field" for="${prefix}-${g.id}"><span>Típus és tisztítandó felület</span><select id="${prefix}-${g.id}" data-variant>${g.ids.map(id=>`<option value="${id}">${byId[id].label}</option>`).join('')}</select></label>`:`<p class="med-product-type">${p.label}</p>`}<div class="med-config-quantity"><button type="button" data-delta="-1" aria-label="${g.label}: darabszám csökkentése" disabled>−</button><output data-count aria-label="${g.label}: kiválasztott darabszám">0 db</output><button type="button" data-delta="1" aria-label="${g.label}: darabszám növelése">+</button></div>${sofa(p.id)?`<div class="med-product-options"><label class="med-config-check"><input type="checkbox" data-item-extra="atkairtas"><span>Atka- és allergénkezelés<small>+ ${money(p.atkaPrice)} / db</small></span></label><label class="med-config-check"><input type="checkbox" data-item-extra="agyazhato"><span>Ágyazható felület tisztítása<small>+ ${money(p.agyazhatoPrice)} / db</small></span></label></div>`:''}</div></article>`;}).join('')}</div><p class="med-config-note">Többféle kanapé vagy matrac? A típusváltás után a korábban hozzáadott tételek megmaradnak az összesítőben.</p><fieldset class="med-config-extras"><legend>Kiegészítő gondoskodás</legend>${Object.entries(extras).map(([id,e])=>`<label class="med-config-check" id="${prefix}-${id}" tabindex="-1"><input type="checkbox" data-extra="${id}" disabled><span>${e.label}<small>+ ${money(e.price)}${e.priceKey?(english?' and up':'-tól'):''} / ${e.unit}</small></span></label>`).join('')}<p class="med-config-note">A kiegészítést minden érintett bútorra számoljuk. A foltkezelés ülőhelyszámai: szófa 3, L kanapé 4, U kanapé 6, fotel és szék 1. ${english?'Wet cleaning usually needs 6–12 hours to dry. Use furniture only when fully dry. Mattress extras depend on the type and treated sides; the summary shows the exact amount.':'Nedves tisztítás után a száradás általában 6–12 óra. Csak teljes száradás után használd a bútort. A matrac kiegészítőinek pontos díja a típustól és a kezelt oldalak számától függ; az összesítőben látod.'} Az atkairtás nem jelent garantált teljes atka- vagy allergénmentességet.</p></fieldset><label class="med-config-field" for="${prefix}-zone"><span>Kiszállás · ${cityNames[city]} és környéke</span><select id="${prefix}-zone" data-zone><option value="">Válassz körzetet</option>${Object.entries(zones).map(([id,z])=>`<option value="${id}">${z.label} · ${money(travelAt(city,id))}</option>`).join('')}</select></label></div><aside class="med-config-summary" aria-label="Árkalkuláció összesítő"><span class="med-config-eyebrow">Az összeállításod</span><output class="med-config-total" aria-live="polite" aria-atomic="true">0 Ft</output><p class="med-config-summary-status"></p><ul class="med-config-breakdown"></ul><p class="studio-removal-status" role="status"></p><p class="med-config-note">Tájékoztató kalkuláció. Az anyagot, a méretet és az állapotot a munka előtt egyeztetjük. A következő oldalon átnézheted és átveheted az összeállítást, majd megadhatod az adataidat és kiválaszthatod az időpontot.</p><div class="med-config-actions"><a class="med-config-button" data-booking-handoff aria-disabled="true" tabindex="-1">Tovább a megrendelőhöz</a><a class="med-config-button med-config-button-secondary" href="tel:+36702408141">Egyeztetek telefonon</a></div><p class="med-config-note" data-handoff-status role="status"></p><details class="med-email-fallback"><summary>Másolható összeállítás</summary><textarea readonly rows="6" aria-label="Az összeállítás szövege" data-summary-text></textarea></details><button class="med-config-reset" type="button" data-reset>Összeállítás törlése</button></aside></div>`;
+    root.innerHTML=`<div class="med-config-layout"><div class="med-config-main"><div class="med-config-products">${groups.map(g=>{const p=itemAt(g.ids[0],state),im=imageFor(root,p);return `<article class="med-product" data-group="${g.id}"><img class="med-product-image" src="${escape(im.src)}" alt="${escape(im.alt)}" width="${im.width}" height="${im.height}" loading="lazy"><div class="med-product-body"><h3>${g.label}</h3><p class="med-product-price" data-unit-price>${money(p.price)} / db</p>${g.id==='mattress'?`<div class="studio-mattress-note"><strong>Az alapár atka- és allergénkezelést tartalmaz</strong><p>Poratkák, bőrhulladék, atkatojások és atkaürülék eltávolítása száraz kezeléssel.</p><a href="#${prefix}-matrac_nedves_tisztitas" data-extra-guide>Folteltávolítást és higiénikus nedves tisztítást is kérsz? A matrac hozzáadása után válaszd lent, a kiegészítőknél. <span aria-hidden="true">↓</span></a></div>`:''}${g.ids.length>1?`<label class="med-config-field" for="${prefix}-${g.id}"><span>Típus és tisztítandó felület</span><select id="${prefix}-${g.id}" data-variant>${g.ids.map(id=>`<option value="${id}">${byId[id].label}</option>`).join('')}</select></label>`:`<p class="med-product-type">${p.label}</p>`}<div class="med-config-quantity"><button type="button" data-delta="-1" aria-label="${g.label}: darabszám csökkentése" disabled>−</button><output data-count aria-label="${g.label}: kiválasztott darabszám">0 db</output><button type="button" data-delta="1" aria-label="${g.label}: darabszám növelése">+</button></div>${sofa(p.id)?`<div class="med-product-options"><label class="med-config-check"><input type="checkbox" data-item-extra="atkairtas"><span>Atka- és allergénkezelés<small>+ ${money(p.atkaPrice)} / db</small></span></label><label class="med-config-check"><input type="checkbox" data-item-extra="agyazhato"><span>Ágyazható felület tisztítása<small>+ ${money(p.agyazhatoPrice)} / db</small></span></label></div>`:''}</div></article>`;}).join('')}</div><p class="med-config-note">Többféle kanapé vagy matrac? A típusváltás után a korábban hozzáadott tételek megmaradnak az összesítőben.</p><fieldset class="med-config-extras"><legend>Kiegészítő gondoskodás</legend>${Object.entries(extras).map(([id,e])=>`<label class="med-config-check" id="${prefix}-${id}" tabindex="-1"><input type="checkbox" data-extra="${id}" disabled><span>${e.label}<small>+ ${money(e.price)}${e.priceKey==='wetPrice'?(english?' and up':'-tól'):''} / ${e.unit}</small></span></label>`).join('')}<p class="med-config-note">A kiegészítést minden érintett bútorra számoljuk. A foltkezelés ülőhelyszámai: szófa 3, L kanapé 4, U kanapé 6, szófa-ágy 3, garnitúra 6, fotel és szék 1. ${english?'Wet cleaning usually needs 6–12 hours to dry. Use furniture only when fully dry. Mattress extras depend on the type and treated sides; the summary shows the exact amount.':'Nedves tisztítás után a száradás általában 6–12 óra. Csak teljes száradás után használd a bútort. A matrac kiegészítőinek pontos díja a típustól és a kezelt oldalak számától függ; az összesítőben látod.'} Az atkairtás nem jelent garantált teljes atka- vagy allergénmentességet.</p></fieldset><label class="med-config-field" for="${prefix}-zone"><span>Kiszállás · ${cityNames[city]} és környéke</span><select id="${prefix}-zone" data-zone><option value="">Válassz körzetet</option>${Object.entries(zones).map(([id,z])=>`<option value="${id}">${z.label} · ${money(travelAt(city,id))}</option>`).join('')}</select></label></div><aside class="med-config-summary" aria-label="Árkalkuláció összesítő"><span class="med-config-eyebrow">Az összeállításod</span><output class="med-config-total" aria-live="polite" aria-atomic="true">0 Ft</output><p class="med-config-summary-status"></p><ul class="med-config-breakdown"></ul><p class="studio-removal-status" role="status"></p><p class="med-config-note">Tájékoztató kalkuláció. Az anyagot, a méretet és az állapotot a munka előtt egyeztetjük. A következő oldalon átnézheted és átveheted az összeállítást, majd megadhatod az adataidat és kiválaszthatod az időpontot.</p><div class="med-config-actions"><a class="med-config-button" data-booking-handoff aria-disabled="true" tabindex="-1">Tovább a megrendelőhöz</a><a class="med-config-button med-config-button-secondary" href="tel:+36702408141">Egyeztetek telefonon</a></div><p class="med-config-note" data-handoff-status role="status"></p><details class="med-email-fallback"><summary>Másolható összeállítás</summary><textarea readonly rows="6" aria-label="Az összeállítás szövege" data-summary-text></textarea></details><button class="med-config-reset" type="button" data-reset>Összeállítás törlése</button></aside></div>`;
     root.querySelector('[data-zone]').value=state.travelZone;
     function update(){
       root.querySelectorAll('[data-extra]').forEach(c=>{const e=extras[c.dataset.extra];if(e.priceKey){const min=Math.min(...catalog.filter(p=>p.sides).map(p=>itemAt(p.id,state)[e.priceKey]));c.closest('label').querySelector('small').textContent='+ '+money(min)+(english?' and up':'-tól')+' / '+e.unit;}});
@@ -266,7 +285,7 @@
       const list=root.querySelector('.med-config-breakdown');list.replaceChildren();r.lines.forEach(l=>{const li=document.createElement('li');li.className='med-config-line';const span=document.createElement('span'),strong=document.createElement('strong');span.textContent=l.label;strong.textContent=money(l.amount);li.append(span,strong);if(l.itemId){const remove=document.createElement('button');remove.type='button';remove.className='studio-remove-item';remove.dataset.removeItem=l.itemId;remove.setAttribute('aria-label',byId[l.itemId].label+': tétel törlése, minden darab');remove.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6"/></svg><span>Tétel törlése</span>';li.append(remove);}list.append(li);});
       const link=root.querySelector('[data-booking-handoff]');link.setAttribute('aria-disabled',String(!state.items.length));link.tabIndex=state.items.length?0:-1;if(state.items.length)link.href=(root.dataset.bookingUrl||'index.html').split('#')[0]+encode(state);else link.removeAttribute('href');
       root.querySelector('[data-summary-text]').value=[cityNames[city],...r.lines.map(l=>l.label+': '+money(l.amount)),'Tájékoztató végösszeg: '+money(r.total)].join('\n');
-      groups.forEach(g=>{const el=root.querySelector('[data-group="'+g.id+'"]'),id=choices[g.id],p=itemAt(id,state),i=state.items.find(i=>i.id===id),im=imageFor(root,p);el.querySelector('[data-count]').textContent=(i?.count||0)+' db';el.querySelector('[data-delta="-1"]').disabled=!i;el.querySelector('[data-delta="1"]').disabled=i?.count>=99;el.querySelector('[data-unit-price]').textContent=money(p.price)+' / db';const img=el.querySelector('img');img.src=im.src;img.alt=im.alt;img.width=im.width;img.height=im.height;el.querySelectorAll('[data-item-extra]').forEach(c=>{c.disabled=!i;c.checked=!!i?.upsells.includes(c.dataset.itemExtra);c.closest('label').querySelector('small').textContent='+ '+money(p[c.dataset.itemExtra==='atkairtas'?'atkaPrice':'agyazhatoPrice'])+' / db';});});
+      groups.forEach(g=>{const el=root.querySelector('[data-group="'+g.id+'"]'),id=choices[g.id],p=itemAt(id,state),i=state.items.find(i=>i.id===id),im=imageFor(root,p);el.querySelector('[data-count]').textContent=(i?.count||0)+' db';el.querySelector('[data-delta="-1"]').disabled=!i;el.querySelector('[data-delta="1"]').disabled=i?.count>=99;el.querySelector('[data-unit-price]').textContent=money(p.price)+' / db';const img=el.querySelector('img');img.src=im.src;img.alt=im.alt;img.width=im.width;img.height=im.height;el.querySelectorAll('[data-item-extra]').forEach(c=>{const off=!offers(id,c.dataset.itemExtra);c.closest('label').style.display=off?'none':'';c.disabled=!i||off;c.checked=!!i?.upsells.includes(c.dataset.itemExtra);c.closest('label').querySelector('small').textContent='+ '+money(p[c.dataset.itemExtra==='atkairtas'?'atkaPrice':'agyazhatoPrice'])+' / db';});});
       root.querySelectorAll('[data-extra]').forEach(c=>{c.disabled=!state.items.some(i=>i.id.startsWith(c.dataset.extra.split('_')[0]+'_'));c.checked=state.extras.includes(c.dataset.extra);});
       return r;
     }

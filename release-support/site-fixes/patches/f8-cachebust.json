@@ -8,7 +8,7 @@
  {
   "glob": "**/*.html",
   "old": "mediterranean/configurator.js?v=6be2a3b8bc3f",
-  "new": "mediterranean/configurator.js?v=335676d253f1",
+  "new": "mediterranean/configurator.js?v=fc95ea464305",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
@@ -20,7 +20,7 @@
  {
   "glob": "**/*.html",
   "old": "studio/configurator.js?v=ba92db48993e",
-  "new": "studio/configurator.js?v=083a809ff9b8",
+  "new": "studio/configurator.js?v=339fbdea36cf",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
@@ -44,13 +44,13 @@
  {
   "glob": "**/*.html",
   "old": "ui/booking-live-en.js?v=96214edee64c",
-  "new": "ui/booking-live-en.js?v=f920d2bf30b9",
+  "new": "ui/booking-live-en.js?v=11245d130042",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
   "glob": "**/*.html",
   "old": "ui/booking-live.js?v=008af1fdde24",
-  "new": "ui/booking-live.js?v=b4be473390d1",
+  "new": "ui/booking-live.js?v=1f4a316818bb",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {

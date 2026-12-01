@@ -8,6 +8,7 @@ Két dolgot csinál:
      szabálynak legalább egy fájlban találnia kell (elavult szabály = hiba). Minden találat az EREDETI szövegen
      keresendő, a cserék nem fedhetik egymást.
   2. legal/*.html: új jogi oldalak (adatkezelési tájékoztató, ÁSZF, magyarul és angolul) közös keretben.
+  3. assets/**: új bináris fájlok (pl. képek) változatlanul a release/ azonos útvonalára.
 Minden cserét rögzít (overlay.json), így a verify-site-fixes-overlay.py bájtra pontosan visszaállítja a szülőt
 (b2b-hygiene), és lefuttatja annak teljes, változatlan ellenőrzési láncát. Újrafuttatható: ha a réteg már rajta
 van, előbb visszaállítja a szülőt.
@@ -34,7 +35,7 @@ sha = lambda b: hashlib.sha256(b).hexdigest()
 
 def inputs():
     """A réteg forrásai (hash-sel rögzítve az overlay-ben)."""
-    return sorted(p for p in HERE.rglob('*') if p.is_file() and p.suffix in ('.py', '.json', '.html')
+    return sorted(p for p in HERE.rglob('*') if p.is_file() and p.suffix in ('.py', '.json', '.html', '.webp')
                   and p.name not in ('overlay.json', 'baseline-manifest.json', 'baseline-verification.json')
                   and '__pycache__' not in p.parts)
 
@@ -236,6 +237,12 @@ def build():
             doc = legal_page(src, out, lang, pair).encode('utf-8')
             added[out] = dict(sha256=sha(doc), bytes=len(doc), source='release-support/site-fixes')
             (REL / out).write_bytes(doc)
+        for p in sorted((HERE / 'assets').rglob('*')):  # új képek (F16): assets/<release-útvonal>, bájtra másolva
+            if p.is_file():
+                out, data = p.relative_to(HERE / 'assets').as_posix(), p.read_bytes()
+                assert out not in parent['files'], out
+                added[out] = dict(sha256=sha(data), bytes=len(data), source='release-support/site-fixes')
+                (REL / out).write_bytes(data)
         check(parent, edited, added)
     except BaseException:  # félbemaradt építés: vissza a szülőhöz, hogy újrafuttatható maradjon
         for name, rec in edited.items():
@@ -302,7 +309,7 @@ def check(parent, edited, added):
             for path, h in vrefs(n, (REL / n).read_text(encoding='utf-8')):
                 if (REL / path).is_file():
                     assert sha((REL / path).read_bytes())[:12] == h, ('elavult ?v= hash', n, path)
-    for n in added:
+    for n in (n for n in added if n.endswith('.html')):
         doc = (REL / n).read_text(encoding='utf-8')
         assert '[KITÖLTENDŐ]' not in doc and doc.count('<h1') == 1, n
         for ref in set(re.findall(r'(?:src|href)="(?![a-z]+:|#)([^"#?]+)', doc)):

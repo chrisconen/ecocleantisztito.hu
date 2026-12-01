@@ -26,25 +26,25 @@
  {
   "glob": "**/*.html",
   "old": "\"price\": \"8000\"",
-  "new": "\"price\": \"9000\"",
-  "why": "F9: egyágyas matrac A oldal a díjszabás és a látható ár szerint 9 000 Ft"
+  "new": "\"price\": \"6000\"",
+  "why": "F9: egyágyas matrac A oldal a díjszabás és a látható ár szerint 9 000 Ft · F16 (2026-12-01): matrac 90×200 egy oldal 6 000, franciaágy egy oldal 9 000 Ft"
  },
  {
   "glob": "**/*.html",
   "old": "\"minPrice\": \"8000\"",
-  "new": "\"minPrice\": \"9000\"",
-  "why": "F9: lásd fent"
+  "new": "\"minPrice\": \"6000\"",
+  "why": "F9: lásd fent · F16 (2026-12-01): matrac 90×200 egy oldal 6 000, franciaágy egy oldal 9 000 Ft"
  },
  {
   "glob": "**/*.html",
   "old": "\"price\": \"12000\"",
-  "new": "\"price\": \"14000\"",
-  "why": "F9: franciaágy matrac A oldal a díjszabás szerint 14 000 Ft"
+  "new": "\"price\": \"9000\"",
+  "why": "F9: franciaágy matrac A oldal a díjszabás szerint 14 000 Ft · F16 (2026-12-01): matrac 90×200 egy oldal 6 000, franciaágy egy oldal 9 000 Ft"
  },
  {
   "glob": "**/*.html",
   "old": "\"minPrice\": \"12000\"",
-  "new": "\"minPrice\": \"14000\"",
-  "why": "F9: lásd fent"
+  "new": "\"minPrice\": \"9000\"",
+  "why": "F9: lásd fent · F16 (2026-12-01): matrac 90×200 egy oldal 6 000, franciaágy egy oldal 9 000 Ft"
  }
 ]

@@ -1,0 +1,992 @@
+[
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"szofa\": { name: \"Szófa, heverő\", price: 18000, duration: 40, atkaPrice: 4000, agyazhatoPrice: 6000 },",
+  "new": "\"szofa\": { name: \"Szófa (2 személyes)\", price: 10500, duration: 40, atkaPrice: 3500, agyazhatoPrice: 2500 },\n        \"szofa_agy\": { name: \"Szófa-ágy\", price: 15000, duration: 50, atkaPrice: 3500 },",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"l_kanape\": { name: \"L-kanapé\", price: 20000, duration: 50, atkaPrice: 4000, agyazhatoPrice: 6000 },",
+  "new": "\"l_kanape\": { name: \"L-kanapé\", price: 15000, duration: 50, atkaPrice: 3500, agyazhatoPrice: 2500 },",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"u_kanape\": { name: \"U-kanapé\", price: 26000, duration: 60, atkaPrice: 6000, agyazhatoPrice: 6000 },",
+  "new": "\"u_kanape\": { name: \"U-kanapé\", price: 17500, duration: 60, atkaPrice: 3500, agyazhatoPrice: 2500 },\n        \"garnitura\": { name: \"3+2+1 garnitúra\", price: 25000, duration: 90, atkaPrice: 7000 },",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"fotel\": { name: \"Fotel\", price: 7500,",
+  "new": "\"fotel\": { name: \"Fotel\", price: 5000,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"ebedlo_szek\": { name: \"Ebédlő szék\", price: 4000,",
+  "new": "\"ebedlo_szek\": { name: \"Ebédlő szék\", price: 2500,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"Egyágyas matrac 90×200 cm (A oldal)\", price: 9000, duration: 25, sides: 1, wetPrice: 6000, framePrice: 6000",
+  "new": "\"Egyágyas matrac 90×200 cm (A oldal)\", price: 6000, duration: 25, sides: 1, wetPrice: 4500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"Egyágyas matrac 90×200 cm (A+B oldal)\", price: 14000, duration: 40, sides: 2, wetPrice: 6000, framePrice: 6000",
+  "new": "\"Egyágyas matrac 90×200 cm (A+B oldal)\", price: 9000, duration: 40, sides: 2, wetPrice: 4500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"Franciaágy matrac 140/160/180×200 cm (A oldal)\", price: 14000, duration: 35, sides: 1, wetPrice: 6000, framePrice: 9000",
+  "new": "\"Franciaágy matrac 140/160/180×200 cm (A oldal)\", price: 9000, duration: 35, sides: 1, wetPrice: 4500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"Franciaágy matrac 140/160/180×200 cm (A+B oldal)\", price: 19500, duration: 55, sides: 2, wetPrice: 6000, framePrice: 9000",
+  "new": "\"Franciaágy matrac 140/160/180×200 cm (A+B oldal)\", price: 15000, duration: 55, sides: 2, wetPrice: 4500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "wetPrice: 3500, framePrice: 4500",
+  "new": "wetPrice: 3500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500",
+  "count": 4
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "itemIds: ['szofa', 'l_kanape', 'u_kanape']",
+  "new": "itemIds: ['szofa', 'szofa_agy', 'l_kanape', 'u_kanape', 'garnitura']",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "u_kanape:'living-room',fotel:'armchair'",
+  "new": "u_kanape:'living-room',szofa_agy:'sofa-bed',garnitura:'suite',fotel:'armchair'",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "const seatMap = { szofa: 3, l_kanape: 4, u_kanape: 6, fotel: 1,",
+  "new": "const seatMap = { szofa: 3, szofa_agy: 3, l_kanape: 4, u_kanape: 6, garnitura: 6, fotel: 1,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"szofa\": { name: \"Sofa / daybed\", price: 18000, duration: 40, atkaPrice: 4000, agyazhatoPrice: 6000 },",
+  "new": "\"szofa\": { name: \"Sofa (2-seater)\", price: 10500, duration: 40, atkaPrice: 3500, agyazhatoPrice: 2500 },\n        \"szofa_agy\": { name: \"Sofa bed\", price: 15000, duration: 50, atkaPrice: 3500 },",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"l_kanape\": { name: \"L-shaped sofa\", price: 20000, duration: 50, atkaPrice: 4000, agyazhatoPrice: 6000 },",
+  "new": "\"l_kanape\": { name: \"L-shaped sofa\", price: 15000, duration: 50, atkaPrice: 3500, agyazhatoPrice: 2500 },",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"u_kanape\": { name: \"U-shaped sofa\", price: 26000, duration: 60, atkaPrice: 6000, agyazhatoPrice: 6000 },",
+  "new": "\"u_kanape\": { name: \"U-shaped sofa\", price: 17500, duration: 60, atkaPrice: 3500, agyazhatoPrice: 2500 },\n        \"garnitura\": { name: \"3+2+1 living-room suite\", price: 25000, duration: 90, atkaPrice: 7000 },",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"fotel\": { name: \"Armchair\", price: 7500,",
+  "new": "\"fotel\": { name: \"Armchair\", price: 5000,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"ebedlo_szek\": { name: \"Dining chair\", price: 4000,",
+  "new": "\"ebedlo_szek\": { name: \"Dining chair\", price: 2500,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"Single mattress 90×200 cm (side A)\", price: 9000, duration: 25, sides: 1, wetPrice: 6000, framePrice: 6000",
+  "new": "\"Single mattress 90×200 cm (side A)\", price: 6000, duration: 25, sides: 1, wetPrice: 4500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"Single mattress 90×200 cm (sides A+B)\", price: 14000, duration: 40, sides: 2, wetPrice: 6000, framePrice: 6000",
+  "new": "\"Single mattress 90×200 cm (sides A+B)\", price: 9000, duration: 40, sides: 2, wetPrice: 4500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"Double mattress 140/160/180×200 cm (side A)\", price: 14000, duration: 35, sides: 1, wetPrice: 6000, framePrice: 9000",
+  "new": "\"Double mattress 140/160/180×200 cm (side A)\", price: 9000, duration: 35, sides: 1, wetPrice: 4500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"Double mattress 140/160/180×200 cm (sides A+B)\", price: 19500, duration: 55, sides: 2, wetPrice: 6000, framePrice: 9000",
+  "new": "\"Double mattress 140/160/180×200 cm (sides A+B)\", price: 15000, duration: 55, sides: 2, wetPrice: 4500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "wetPrice: 3500, framePrice: 4500",
+  "new": "wetPrice: 3500, framePrice: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500",
+  "count": 4
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "itemIds: ['szofa', 'l_kanape', 'u_kanape']",
+  "new": "itemIds: ['szofa', 'szofa_agy', 'l_kanape', 'u_kanape', 'garnitura']",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "u_kanape:'living-room',fotel:'armchair'",
+  "new": "u_kanape:'living-room',szofa_agy:'sofa-bed',garnitura:'suite',fotel:'armchair'",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "const seatMap = { szofa: 3, l_kanape: 4, u_kanape: 6, fotel: 1,",
+  "new": "const seatMap = { szofa: 3, szofa_agy: 3, l_kanape: 4, u_kanape: 6, garnitura: 6, fotel: 1,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "office:'karpitozott-irodai-szek-dolgozoszoba.webp'",
+  "new": "'sofa-bed':'szofa-agy-nyitott-vilagos-nappali.webp',suite:'garnitura-3-2-1-vilagos-nappali.webp',office:'karpitozott-irodai-szek-dolgozoszoba.webp'",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"label\": \"Szófa, heverő\",\n    \"price\": 18000,",
+  "new": "\"label\": \"Szófa (2 személyes)\",\n    \"price\": 10500,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"image\": \"sofa\",\n    \"atkaPrice\": 4000,\n    \"agyazhatoPrice\": 6000\n  },",
+  "new": "\"image\": \"sofa\",\n    \"atkaPrice\": 3500,\n    \"agyazhatoPrice\": 2500\n  },\n  {\n    \"id\": \"karpit_szofa_agy\",\n    \"label\": \"Szófa-ágy\",\n    \"price\": 15000,\n    \"duration\": 50,\n    \"seats\": 3,\n    \"image\": \"sofa-bed\",\n    \"atkaPrice\": 3500\n  },\n  {\n    \"id\": \"karpit_garnitura\",\n    \"label\": \"3+2+1 garnitúra\",\n    \"price\": 25000,\n    \"duration\": 90,\n    \"seats\": 6,\n    \"image\": \"suite\",\n    \"atkaPrice\": 7000\n  },",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"label\": \"L alakú kanapé\",\n    \"price\": 20000,",
+  "new": "\"label\": \"L alakú kanapé\",\n    \"price\": 15000,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"image\": \"l-sofa\",\n    \"atkaPrice\": 4000,\n    \"agyazhatoPrice\": 6000",
+  "new": "\"image\": \"l-sofa\",\n    \"atkaPrice\": 3500,\n    \"agyazhatoPrice\": 2500",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"label\": \"U alakú kanapé\",\n    \"price\": 26000,",
+  "new": "\"label\": \"U alakú kanapé\",\n    \"price\": 17500,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"image\": \"u-sofa\",\n    \"atkaPrice\": 6000,\n    \"agyazhatoPrice\": 6000",
+  "new": "\"image\": \"u-sofa\",\n    \"atkaPrice\": 3500,\n    \"agyazhatoPrice\": 2500",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"label\": \"Kárpitozott fotel\",\n    \"price\": 7500,",
+  "new": "\"label\": \"Kárpitozott fotel\",\n    \"price\": 5000,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"label\": \"Kárpitozott ebédlőszék\",\n    \"price\": 4000,",
+  "new": "\"label\": \"Kárpitozott ebédlőszék\",\n    \"price\": 2500,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"label\": \"Egyágyas matrac · egy oldal\",\n    \"price\": 9000,",
+  "new": "\"label\": \"Egyágyas matrac · egy oldal\",\n    \"price\": 6000,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"label\": \"Egyágyas matrac · két oldal\",\n    \"price\": 14000,",
+  "new": "\"label\": \"Egyágyas matrac · két oldal\",\n    \"price\": 9000,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"label\": \"Franciaágy matrac · egy oldal\",\n    \"price\": 14000,",
+  "new": "\"label\": \"Franciaágy matrac · egy oldal\",\n    \"price\": 9000,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"label\": \"Franciaágy matrac · két oldal\",\n    \"price\": 19500,",
+  "new": "\"label\": \"Franciaágy matrac · két oldal\",\n    \"price\": 15000,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"wetPrice\": 6000,\n    \"framePrice\": 6000",
+  "new": "\"wetPrice\": 4500,\n    \"framePrice\": 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500",
+  "count": 2
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"wetPrice\": 6000,\n    \"framePrice\": 9000",
+  "new": "\"wetPrice\": 4500,\n    \"framePrice\": 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500",
+  "count": 2
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"wetPrice\": 3500,\n    \"framePrice\": 4500",
+  "new": "\"wetPrice\": 3500,\n    \"framePrice\": 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500",
+  "count": 4
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "\"price\": 4500,\n    \"basis\": \"mattresses\",",
+  "new": "\"price\": 6000,\n    \"basis\": \"mattresses\",",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "{id:'sofa',label:'Szófa és heverő',ids:['karpit_szofa']}",
+  "new": "{id:'sofa',label:'Szófa, szófa-ágy, garnitúra',ids:['karpit_szofa','karpit_szofa_agy','karpit_garnitura']}",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "const sofa = id=>['karpit_szofa','karpit_l_kanape','karpit_u_kanape'].includes(id);",
+  "new": "const sofa = id=>['karpit_szofa','karpit_szofa_agy','karpit_l_kanape','karpit_u_kanape','karpit_garnitura'].includes(id);\r\n  const offers = (id,x)=>sofa(id)&&byId[id][x==='atkairtas'?'atkaPrice':'agyazhatoPrice']>0;",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "item.upsells.every(x=>sofa(item.id)&&",
+  "new": "item.upsells.every(x=>offers(item.id,x)&&",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "el.querySelectorAll('[data-item-extra]').forEach(c=>{c.disabled=!i;",
+  "new": "el.querySelectorAll('[data-item-extra]').forEach(c=>{const off=!offers(id,c.dataset.itemExtra);c.closest('label').style.display=off?'none':'';c.disabled=!i||off;",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "L kanapé 4, U kanapé 6, fotel",
+  "new": "L kanapé 4, U kanapé 6, szófa-ágy 3, garnitúra 6, fotel",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "${e.priceKey?(english?' and up':'-tól'):''}",
+  "new": "${e.priceKey==='wetPrice'?(english?' and up':'-tól'):''}",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "{ id: 'l', label: 'L alakú kanapé', price: 17500, seats: 4 },",
+  "new": "{ id: 'l', label: 'L alakú kanapé', price: 15000, seats: 4 },",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "{ id: 'u', label: 'U alakú kanapé', price: 22500, seats: 6 }",
+  "new": "{ id: 'u', label: 'U alakú kanapé', price: 17500, seats: 6 }",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "label: 'Szófa és kanapéágy',",
+  "new": "label: 'Szófa, szófa-ágy, garnitúra',",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "{ id: 'sofa', label: 'Szófa, heverő', price: 15500, seats: 3 },\r\n      { id: 'sofabed', label: 'Kanapéágy', price: 17500, seats: 3 }",
+  "new": "{ id: 'sofa', label: 'Szófa (2 személyes)', price: 10500, seats: 3 },\r\n      { id: 'sofabed', label: 'Szófa-ágy', price: 15000, seats: 3 },\r\n      { id: 'suite', label: '3+2+1 garnitúra', price: 25000, seats: 6, mite: 7000 }",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "label: 'Kárpitozott fotel', price: 6500,",
+  "new": "label: 'Kárpitozott fotel', price: 5000,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "label: 'Kárpitozott ebédlőszék', price: 3500,",
+  "new": "label: 'Kárpitozott ebédlőszék', price: 2500,",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "'90 × 200 cm · egy oldal', price: 8000",
+  "new": "'90 × 200 cm · egy oldal', price: 6000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "'90 × 200 cm · két oldal', price: 12000",
+  "new": "'90 × 200 cm · két oldal', price: 9000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "'140 × 200 cm · egy oldal', price: 10000",
+  "new": "'140 × 200 cm · egy oldal', price: 9000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "'160 × 200 cm · egy oldal', price: 12000",
+  "new": "'160 × 200 cm · egy oldal', price: 9000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "'160 × 200 cm · két oldal', price: 16000",
+  "new": "'160 × 200 cm · két oldal', price: 15000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "'180 × 200 cm · egy oldal', price: 13000",
+  "new": "'180 × 200 cm · egy oldal', price: 9000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "'180 × 200 cm · két oldal', price: 18000",
+  "new": "'180 × 200 cm · két oldal', price: 15000",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "price: 5000, unit: 'oldal'",
+  "new": "price: 4500, unit: 'oldal'",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "price: 3000, unit: 'matrac'",
+  "new": "price: 6000, unit: 'matrac'",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "' db)', 5000 * item.quantity, 'extra', key);\r\n        if (item.sleepSurface && variant.id !== 'sofabed')",
+  "new": "' db)', (variant.mite || 3500) * item.quantity, 'extra', key);\r\n        if (item.sleepSurface && variant.id !== 'sofabed' && variant.id !== 'suite')",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "' db)', 5000 * item.quantity, 'extra', key);\r\n      }",
+  "new": "' db)', 2500 * item.quantity, 'extra', key);\r\n      }",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "Száraz mélytisztítás<br><small>+ ${money(5000)} / db",
+  "new": "Száraz mélytisztítás<br><small>+ ${money(3500)}-tól / db",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "Ágyazható felület tisztítása<br><small>+ ${money(5000)} / db",
+  "new": "Ágyazható felület tisztítása<br><small>+ ${money(2500)} / db",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "sleepOption.hidden = variant.id === 'sofabed';",
+  "new": "sleepOption.hidden = variant.id === 'sofabed' || variant.id === 'suite';",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>Szófa, heverő</span><strong>18 000 Ft</strong>",
+  "new": "<span>Szófa (2 személyes)</span><strong>10 500 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>L alakú kanapé</span><strong>20 000 Ft</strong>",
+  "new": "<span>L alakú kanapé</span><strong>15 000 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>Ebédlőszék</span><strong>4 000 Ft</strong>",
+  "new": "<span>Ebédlőszék</span><strong>2 500 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "Szófa, heverő: <strong>18 000 Ft</strong>",
+  "new": "Szófa (2 személyes): <strong>10 500 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "L kanapé: <strong>20 000 Ft</strong>",
+  "new": "L kanapé: <strong>15 000 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "Ebédlőszék: <strong>4 000 Ft</strong>",
+  "new": "Ebédlőszék: <strong>2 500 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "szófa 18 000 Ft, L kanapé 20 000 Ft alap",
+  "new": "szófa 10 500 Ft, L kanapé 15 000 Ft alap",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": " – 18 000 Ft-tól | ECO Clean",
+  "new": " – 10 500 Ft-tól | ECO Clean",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>Sofa, daybed</span><strong>18 000 HUF</strong>",
+  "new": "<span>Sofa (2-seater)</span><strong>10 500 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>L-shaped sofa</span><strong>20 000 HUF</strong>",
+  "new": "<span>L-shaped sofa</span><strong>15 000 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>Dining chair</span><strong>4 000 HUF</strong>",
+  "new": "<span>Dining chair</span><strong>2 500 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "Sofa, daybed: <strong>18 000 HUF</strong>",
+  "new": "Sofa (2-seater): <strong>10 500 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "L-shaped sofa: <strong>20 000 HUF</strong>",
+  "new": "L-shaped sofa: <strong>15 000 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "Dining chair: <strong>4 000 HUF</strong>",
+  "new": "Dining chair: <strong>2 500 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "sofa from 18 000 HUF, L-shaped sofa from 20 000 HUF",
+  "new": "sofa from 10 500 HUF, L-shaped sofa from 15 000 HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": " – from 18 000 HUF | ECO Clean",
+  "new": " – from 10 500 HUF | ECO Clean",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>Szófa, heverő</span><strong>15 500 Ft</strong>",
+  "new": "<span>Szófa (2 személyes)</span><strong>10 500 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>L alakú kanapé</span><strong>17 500 Ft</strong>",
+  "new": "<span>L alakú kanapé</span><strong>15 000 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>Ebédlőszék</span><strong>3 500 Ft</strong>",
+  "new": "<span>Ebédlőszék</span><strong>2 500 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "Szófa, heverő: <strong>15 500 Ft</strong>",
+  "new": "Szófa (2 személyes): <strong>10 500 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "L kanapé: <strong>17 500 Ft</strong>",
+  "new": "L kanapé: <strong>15 000 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "Ebédlőszék: <strong>3 500 Ft</strong>",
+  "new": "Ebédlőszék: <strong>2 500 Ft</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "szófa 15 500 Ft, L kanapé 17 500 Ft alap",
+  "new": "szófa 10 500 Ft, L kanapé 15 000 Ft alap",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": " – 15 500 Ft-tól | ECO Clean",
+  "new": " – 10 500 Ft-tól | ECO Clean",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>Sofa, daybed</span><strong>15 500 HUF</strong>",
+  "new": "<span>Sofa (2-seater)</span><strong>10 500 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>L-shaped sofa</span><strong>17 500 HUF</strong>",
+  "new": "<span>L-shaped sofa</span><strong>15 000 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>Dining chair</span><strong>3 500 HUF</strong>",
+  "new": "<span>Dining chair</span><strong>2 500 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "Sofa, daybed: <strong>15 500 HUF</strong>",
+  "new": "Sofa (2-seater): <strong>10 500 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "L-shaped sofa: <strong>17 500 HUF</strong>",
+  "new": "L-shaped sofa: <strong>15 000 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "Dining chair: <strong>3 500 HUF</strong>",
+  "new": "Dining chair: <strong>2 500 HUF</strong>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "sofa from 15 500 HUF, L-shaped sofa from 17 500 HUF",
+  "new": "sofa from 10 500 HUF, L-shaped sofa from 15 000 HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": " – from 15 500 HUF | ECO Clean",
+  "new": " – from 10 500 HUF | ECO Clean",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "Egy fotel tisztítása 7.500 Ft-tól, egy kanapé 18.000 Ft-tól",
+  "new": "Egy fotel tisztítása 5.000 Ft-tól, egy kanapé 10.500 Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "Cleaning an armchair starts from 7,500 HUF, a sofa from 18,000 HUF",
+  "new": "Cleaning an armchair starts from 5,000 HUF, a sofa from 10,500 HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<h3 class=\"pricing-item-name\">Szófa, heverő</h3>",
+  "new": "<h3 class=\"pricing-item-name\">Szófa (2 személyes)</h3>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<h3 class=\"pricing-item-name\">Sofa, daybed</h3>",
+  "new": "<h3 class=\"pricing-item-name\">Sofa (2-seater)</h3>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<div class=\"pricing-item-name\">Szófa, heverő</div>",
+  "new": "<div class=\"pricing-item-name\">Szófa (2 személyes)</div>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<div class=\"pricing-item-name\">Sofa, daybed</div>",
+  "new": "<div class=\"pricing-item-name\">Sofa (2-seater)</div>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>18 000</span> Ft-tól",
+  "new": "<span>10 500</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>18 000</span> Ft-tól",
+  "new": "<span>10 500</span> HUF and up",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>20 000</span> Ft-tól",
+  "new": "<span>15 000</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>20 000</span> Ft-tól",
+  "new": "<span>15 000</span> HUF and up",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>26 000</span> Ft-tól",
+  "new": "<span>17 500</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>26 000</span> Ft-tól",
+  "new": "<span>17 500</span> HUF and up",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>7 500</span> Ft-tól",
+  "new": "<span>5 000</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>7 500</span> Ft-tól",
+  "new": "<span>5 000</span> HUF and up",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>7500</span> Ft-tól",
+  "new": "<span>5000</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>7500</span> Ft-tól",
+  "new": "<span>5000</span> HUF and up",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>4 000</span> Ft-tól",
+  "new": "<span>2 500</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>4 000</span> Ft-tól",
+  "new": "<span>2 500</span> HUF and up",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "<span>4000</span> Ft-tól",
+  "new": "<span>2500</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>4000</span> Ft-tól",
+  "new": "<span>2500</span> HUF and up",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>4 500</span> Ft-tól",
+  "new": "<span>4 500</span> HUF and up",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "<span>4500</span> Ft-tól",
+  "new": "<span>4500</span> HUF and up",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "választható + ATKAIRTÁS 4000 Ft",
+  "new": "választható + atka- és allergénkezelés 3 500 Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "optional + DUST MITE TREATMENT 4000 HUF",
+  "new": "optional + dust mite and allergen treatment 3,500 HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "old": "választható + ATKAIRTÁS 6000 Ft</p>\n                </div>",
+  "new": "választható + atka- és allergénkezelés 3 500 Ft</p>\n                </div>\n                <div class=\"pricing-card\"><img class=\"pricing-editorial-photo\" src=\"studio/assets/szofa-agy-nyitott-vilagos-nappali.webp\" alt=\"Kinyitott, ágyneművel bevetett világos szófa-ágy egy kortárs nappaliban – generált illusztráció\" width=\"1448\" height=\"1086\" loading=\"lazy\" data-generated-interior=\"true\">\n                    <h3 class=\"pricing-item-name\">Szófa-ágy</h3>\n                    <div class=\"pricing-price\"><span>15 000</span> Ft-tól</div>\n                    <p class=\"pricing-note\">az ágyfelülettel együtt</p>\n                    <p class=\"pricing-note\">választható + atka- és allergénkezelés 3 500 Ft</p>\n                </div>\n                <div class=\"pricing-card\"><img class=\"pricing-editorial-photo\" src=\"studio/assets/garnitura-3-2-1-vilagos-nappali.webp\" alt=\"Azonos szövetű háromszemélyes és kétszemélyes kanapé és fotel kerek travertin asztal körül – generált illusztráció\" width=\"1448\" height=\"1086\" loading=\"lazy\" data-generated-interior=\"true\">\n                    <h3 class=\"pricing-item-name\">3+2+1 garnitúra</h3>\n                    <div class=\"pricing-price\"><span>25 000</span> Ft-tól</div>\n                    <p class=\"pricing-note\">háromszemélyes és kétszemélyes kanapé + fotel</p>\n                    <p class=\"pricing-note\">választható + atka- és allergénkezelés 7 000 Ft</p>\n                </div>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "old": "optional + DUST MITE TREATMENT 6000 HUF</p>\n                </div>",
+  "new": "optional + dust mite and allergen treatment 3,500 HUF</p>\n                </div>\n                <div class=\"pricing-card\"><img class=\"pricing-editorial-photo\" src=\"../studio/assets/szofa-agy-nyitott-vilagos-nappali.webp\" alt=\"Opened light sofa bed made up with linen in a contemporary living room – generated illustration\" width=\"1448\" height=\"1086\" loading=\"lazy\" data-generated-interior=\"true\">\n                    <h3 class=\"pricing-item-name\">Sofa bed</h3>\n                    <div class=\"pricing-price\"><span>15 000</span> HUF and up</div>\n                    <p class=\"pricing-note\">sleeping surface included</p>\n                    <p class=\"pricing-note\">optional + dust mite and allergen treatment 3,500 HUF</p>\n                </div>\n                <div class=\"pricing-card\"><img class=\"pricing-editorial-photo\" src=\"../studio/assets/garnitura-3-2-1-vilagos-nappali.webp\" alt=\"Matching three-seater sofa, two-seater sofa and armchair around a round travertine table – generated illustration\" width=\"1448\" height=\"1086\" loading=\"lazy\" data-generated-interior=\"true\">\n                    <h3 class=\"pricing-item-name\">3+2+1 living-room suite</h3>\n                    <div class=\"pricing-price\"><span>25 000</span> HUF and up</div>\n                    <p class=\"pricing-note\">three-seater and two-seater sofa + armchair</p>\n                    <p class=\"pricing-note\">optional + dust mite and allergen treatment 7,000 HUF</p>\n                </div>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztito-gep-berles.html",
+  "old": "<span>18 000</span> Ft-tól",
+  "new": "<span>10 500</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "karpittisztito-gep-berles.html",
+  "old": "18 000 Ft-tól</a>",
+  "new": "10 500 Ft-tól</a>",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "komarom.html",
+  "old": "egy kanapé 12.000 Ft-tól, matractisztítás 9.000 Ft-tól",
+  "new": "egy kanapé 10.500 Ft-tól, matractisztítás 6.000 Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "komarom.html",
+  "old": "egy kanapé tisztítása 12.000 Ft-tól, egy fotel 6.000 Ft-tól",
+  "new": "egy kanapé tisztítása 10.500 Ft-tól, egy fotel 5.000 Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "komarom.html",
+  "old": "Matractisztítás 9.000 Ft-tól",
+  "new": "Matractisztítás 6.000 Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "komarom.html",
+  "old": "<span>12 000</span> Ft-tól",
+  "new": "<span>2 500</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "komarom.html",
+  "old": "<span>9 000</span> Ft-tól",
+  "new": "<span>6 000</span> Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "A oldal <span>9 000</span> Ft",
+  "new": "A oldal <span>6 000</span> Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "A oldal <span>9000</span> Ft",
+  "new": "A oldal <span>6000</span> Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "A + B oldal <span>14 000</span> Ft",
+  "new": "A + B oldal <span>9 000</span> Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "A oldal <span>14 000</span> Ft",
+  "new": "A oldal <span>9 000</span> Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "A + B oldal <span>19 500</span> Ft",
+  "new": "A + B oldal <span>15 000</span> Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "A oldal <span>7 000</span> Ft",
+  "new": "A oldal <span>5 000</span> Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "A + B oldal <span>10 500</span> Ft",
+  "new": "A + B oldal <span>7 500</span> Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "<span>+6 000</span> Ft/fekvőfelület",
+  "new": "<span>+4 500</span> Ft/fekvőfelület",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "kedvezményes árat adunk (7000 Ft/db A oldal)",
+  "new": "kedvezményes árat adunk (5000 Ft/db A oldal)",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "10+ matrac esetén kedvezményes ár: 7000 Ft/db",
+  "new": "10+ matrac esetén kedvezményes ár: 5000 Ft/db",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "old": "tisztítjuk +6000 Ft / fekvővelület!",
+  "new": "tisztítjuk +4500 Ft / fekvőfelület!",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-gyor.html",
+  "old": "Egyágyas és franciaágy-matracnál +6 000 Ft kezelt oldalanként",
+  "new": "Egyágyas és franciaágy-matracnál +4 500 Ft kezelt oldalanként",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Side A <span>9 000</span> HUF",
+  "new": "Side A <span>6 000</span> HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Side A <span>9000</span> HUF",
+  "new": "Side A <span>6000</span> HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Sides A+B <span>14,000</span> HUF",
+  "new": "Sides A+B <span>9,000</span> HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Sides A+B <span>14 000</span> HUF",
+  "new": "Sides A+B <span>9 000</span> HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Side A <span>14 000</span> HUF",
+  "new": "Side A <span>9 000</span> HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Sides A+B <span>19,500</span> HUF",
+  "new": "Sides A+B <span>15,000</span> HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Sides A+B <span>19 500</span> HUF",
+  "new": "Sides A+B <span>15 000</span> HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Side A <span>7 000</span> HUF",
+  "new": "Side A <span>5 000</span> HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Sides A+B <span>10,500</span> HUF",
+  "new": "Sides A+B <span>7,500</span> HUF",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "<span>+6,000</span> HUF/sleeping surface",
+  "new": "<span>+4,500</span> HUF/sleeping surface",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "(7000 HUF per mattress, side A)",
+  "new": "(5000 HUF per mattress, side A)",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "Discounted price for 10+ mattresses: 7000 HUF each",
+  "new": "Discounted price for 10+ mattresses: 5000 HUF each",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-*.html",
+  "old": "at +6000 HUF / sleeping surface!",
+  "new": "at +4500 HUF / sleeping surface!",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "en/mattress-cleaning-gyor.html",
+  "old": "Single and double mattresses: +6,000 HUF per treated side",
+  "new": "Single and double mattresses: +4,500 HUF per treated side",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "matractisztitas-cegeknek.html",
+  "old": "egyik oldalánál 9 000 Ft-tól indulnak",
+  "new": "egyik oldalánál 6 000 Ft-tól indulnak",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500",
+  "count": 2
+ },
+ {
+  "glob": "llms.txt",
+  "old": "- L kanapé 12.500 Ft-tól, U kanapé / kanapéágy 15.000 Ft-tól (kanapé 10.500 Ft-tól)",
+  "new": "- Szófa (2 személyes) 10.500 Ft, szófa-ágy 15.000 Ft, L kanapé 15.000 Ft, U kanapé 17.500 Ft, 3+2+1 garnitúra 25.000 Ft\n- Atka- és allergénkezelés kanapénként +3.500 Ft, ágyazható felület +2.500 Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "llms.txt",
+  "old": "- Egyszemélyes (90x200) 8.000 Ft-tól, King size (180x200) 13.000 Ft-ig",
+  "new": "- 90x200: egy oldal 6.000 Ft, két oldal 9.000 Ft; 140/160/180x200: egy oldal 9.000 Ft, két oldal 15.000 Ft\n- Nedves folteltávolítás 4.500 Ft/felület, ágykeret és fejtámla 6.000 Ft",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ },
+ {
+  "glob": "llms.txt",
+  "old": "- Gyerekmatrac 5.000 Ft-tól",
+  "new": "- Gyerekmatrac 6.000 Ft-tól",
+  "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
+ }
+]

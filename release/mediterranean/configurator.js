@@ -4,31 +4,32 @@
 
   const catalog = [
     { id: 'sectional-sofa', label: 'Sarokkanapé', image: 'living.webp', description: 'A közös esték tágas, kényelmes helye.', variants: [
-      { id: 'l', label: 'L alakú kanapé', price: 17500, seats: 4 },
-      { id: 'u', label: 'U alakú kanapé', price: 22500, seats: 6 }
+      { id: 'l', label: 'L alakú kanapé', price: 15000, seats: 4 },
+      { id: 'u', label: 'U alakú kanapé', price: 17500, seats: 6 }
     ] },
-    { id: 'straight-sofa', label: 'Szófa és kanapéágy', image: 'sofa.webp', description: 'Mindennapi pihenéshez, vendégváráshoz.', variants: [
-      { id: 'sofa', label: 'Szófa, heverő', price: 15500, seats: 3 },
-      { id: 'sofabed', label: 'Kanapéágy', price: 17500, seats: 3 }
+    { id: 'straight-sofa', label: 'Szófa, szófa-ágy, garnitúra', image: 'sofa.webp', description: 'Mindennapi pihenéshez, vendégváráshoz.', variants: [
+      { id: 'sofa', label: 'Szófa (2 személyes)', price: 10500, seats: 3 },
+      { id: 'sofabed', label: 'Szófa-ágy', price: 15000, seats: 3 },
+      { id: 'suite', label: '3+2+1 garnitúra', price: 25000, seats: 6, mite: 7000 }
     ] },
     { id: 'armchair', label: 'Fotel', image: 'armchair.webp', description: 'A kedvenc olvasósarok puha középpontja.', variants: [
-      { id: 'standard', label: 'Kárpitozott fotel', price: 6500, seats: 1 }
+      { id: 'standard', label: 'Kárpitozott fotel', price: 5000, seats: 1 }
     ] },
     { id: 'diningchair', label: 'Ebédlőszék', image: 'dining.webp', description: 'Szebb teríték, ápolt kárpit, közös étkezések.', variants: [
-      { id: 'standard', label: 'Kárpitozott ebédlőszék', price: 3500, seats: 1 }
+      { id: 'standard', label: 'Kárpitozott ebédlőszék', price: 2500, seats: 1 }
     ] },
     { id: 'officechair', label: 'Irodai szék', image: 'office.webp', description: 'Frissebb munkakörnyezet, otthon és az irodában.', variants: [
       { id: 'standard', label: 'Kárpitozott irodai szék', price: 4000, seats: 1 }
     ] },
     { id: 'mattress', label: 'Matrac', image: 'bedroom.webp', description: 'A pihenés alapja, gondosan ápolva.', variants: [
-      { id: 'single-a', label: '90 × 200 cm · egy oldal', price: 8000, sides: 1 },
-      { id: 'single-ab', label: '90 × 200 cm · két oldal', price: 12000, sides: 2 },
-      { id: 'double-a', label: '140 × 200 cm · egy oldal', price: 10000, sides: 1 },
+      { id: 'single-a', label: '90 × 200 cm · egy oldal', price: 6000, sides: 1 },
+      { id: 'single-ab', label: '90 × 200 cm · két oldal', price: 9000, sides: 2 },
+      { id: 'double-a', label: '140 × 200 cm · egy oldal', price: 9000, sides: 1 },
       { id: 'double-ab', label: '140 × 200 cm · két oldal', price: 15000, sides: 2 },
-      { id: 'queen-a', label: '160 × 200 cm · egy oldal', price: 12000, sides: 1 },
-      { id: 'queen-ab', label: '160 × 200 cm · két oldal', price: 16000, sides: 2 },
-      { id: 'king-a', label: '180 × 200 cm · egy oldal', price: 13000, sides: 1 },
-      { id: 'king-ab', label: '180 × 200 cm · két oldal', price: 18000, sides: 2 },
+      { id: 'queen-a', label: '160 × 200 cm · egy oldal', price: 9000, sides: 1 },
+      { id: 'queen-ab', label: '160 × 200 cm · két oldal', price: 15000, sides: 2 },
+      { id: 'king-a', label: '180 × 200 cm · egy oldal', price: 9000, sides: 1 },
+      { id: 'king-ab', label: '180 × 200 cm · két oldal', price: 15000, sides: 2 },
       { id: 'child-a', label: 'Gyerekmatrac · egy oldal', price: 5000, sides: 1 },
       { id: 'child-ab', label: 'Gyerekmatrac · két oldal', price: 8000, sides: 2 }
     ] }
@@ -44,8 +45,8 @@
     stain: { label: 'Extra folteltávolítás a kárpiton', price: 2000, unit: 'ülőhely', category: 'upholstery', basis: 'seats' },
     protection: { label: 'Impregnálás', price: 3000, unit: 'bútor', category: 'upholstery', basis: 'upholstery' },
     deodorizing: { label: 'Szagtalanítás', price: 2500, unit: 'bútor', category: 'upholstery', basis: 'upholstery' },
-    wet: { label: 'Matrac nedves tisztítása és foltkezelése', price: 5000, unit: 'oldal', category: 'mattress', basis: 'sides' },
-    frame: { label: 'Ágykeret, fejtámla tisztítása', price: 3000, unit: 'matrac', category: 'mattress', basis: 'mattresses' }
+    wet: { label: 'Matrac nedves tisztítása és foltkezelése', price: 4500, unit: 'oldal', category: 'mattress', basis: 'sides' },
+    frame: { label: 'Ágykeret, fejtámla tisztítása', price: 6000, unit: 'matrac', category: 'mattress', basis: 'mattresses' }
   };
   function freezeDeep(value) {
     Object.values(value).forEach(v => { if (v && typeof v === 'object') freezeDeep(v); });
@@ -76,8 +77,8 @@
         counts.seats += variant.seats * item.quantity;
       }
       if (product.id === 'sectional-sofa' || product.id === 'straight-sofa') {
-        if (item.mite) add('Száraz mélytisztítás · ' + variant.label + ' (' + item.quantity + ' db)', 5000 * item.quantity, 'extra', key);
-        if (item.sleepSurface && variant.id !== 'sofabed') add('Ágyazható felület · ' + variant.label + ' (' + item.quantity + ' db)', 5000 * item.quantity, 'extra', key);
+        if (item.mite) add('Száraz mélytisztítás · ' + variant.label + ' (' + item.quantity + ' db)', (variant.mite || 3500) * item.quantity, 'extra', key);
+        if (item.sleepSurface && variant.id !== 'sofabed' && variant.id !== 'suite') add('Ágyazható felület · ' + variant.label + ' (' + item.quantity + ' db)', 2500 * item.quantity, 'extra', key);
       }
     }
     for (const [id, extra] of Object.entries(extras)) {
@@ -133,7 +134,7 @@
         <p class="med-product-price" data-unit-price>${money(product.variants[0].price)}-tól / db</p>
         ${product.variants.length > 1 ? `<label class="med-config-field" for="${prefix}-${product.id}"><span>${product.id === 'mattress' ? 'Méret és tisztítandó oldalak' : 'Bútor kialakítása'}</span><select id="${prefix}-${product.id}" data-variant>${product.variants.map(v => `<option value="${v.id}">${v.label}</option>`).join('')}</select></label>` : `<p class="med-product-type">${product.variants[0].label}</p>`}
         <div class="med-config-quantity"><button type="button" data-delta="-1" aria-label="${product.label}: darabszám csökkentése" disabled>−</button><output aria-label="${product.label}: kiválasztott darabszám" data-count>0 db</output><button type="button" data-delta="1" aria-label="${product.label}: darabszám növelése">+</button></div>
-        ${product.id.includes('sofa') ? `<div class="med-product-options"><label class="med-config-check"><input type="checkbox" data-item-extra="mite"><span>Száraz mélytisztítás<br><small>+ ${money(5000)} / db</small></span></label><label class="med-config-check" data-sleep-option><input type="checkbox" data-item-extra="sleepSurface"><span>Ágyazható felület tisztítása<br><small>+ ${money(5000)} / db</small></span></label></div>` : ''}
+        ${product.id.includes('sofa') ? `<div class="med-product-options"><label class="med-config-check"><input type="checkbox" data-item-extra="mite"><span>Száraz mélytisztítás<br><small>+ ${money(3500)}-tól / db</small></span></label><label class="med-config-check" data-sleep-option><input type="checkbox" data-item-extra="sleepSurface"><span>Ágyazható felület tisztítása<br><small>+ ${money(2500)} / db</small></span></label></div>` : ''}
         </div></article>`).join('')}</div>
       <p class="med-config-note">Többféle matrac vagy kanapé? Válaszd ki a típust és a darabszámot, majd válts a következőre. A korábbi tételek az összesítőben megmaradnak. Egyedi méretet telefonon egyeztetünk.</p>
       <fieldset class="med-config-extras"><legend>Kiegészítő gondoskodás</legend><p class="med-config-note">A kijelölt kiegészítést minden érintett bútorra számoljuk. A szükséges kezelést a szövet és az állapot alapján egyeztetjük. A száraz mélytisztítás az árlistában atka- és allergénkezelésként szerepel; az eljárás nem jelent garantált teljes atka- vagy allergénmentességet.</p>${Object.entries(extras).map(([id, extra]) => `<label class="med-config-check"><input type="checkbox" data-extra="${id}"><span>${extra.label}<small>+ ${money(extra.price)} / ${extra.unit}</small></span></label>`).join('')}<p class="med-config-note">A foltkezelés ülőhelyszámai a főoldali kalkulátor szerint: szófa 3, L kanapé 4, U kanapé 6, fotel és szék 1. Nedves matractisztításnál a száradás körülbelül 24 óra.</p></fieldset>
@@ -188,7 +189,7 @@
         card.querySelector('[data-unit-price]').textContent = money(variant.price) + '-tól / db';
         card.querySelectorAll('[data-item-extra]').forEach(input => { input.checked = !!item?.[input.dataset.itemExtra]; input.disabled = !count; });
         const sleepOption = card.querySelector('[data-sleep-option]');
-        if (sleepOption) sleepOption.hidden = variant.id === 'sofabed';
+        if (sleepOption) sleepOption.hidden = variant.id === 'sofabed' || variant.id === 'suite';
       }
       root.dispatchEvent(new CustomEvent('med-config-change', { detail: result, bubbles: true }));
       return result;
