@@ -7,16 +7,23 @@
   if (!main || !calc || !api) return;
   const en = document.documentElement.lang === 'en', t = (hu, e) => en ? e : hu;
   const base = (root.dataset.assets || 'studio/assets').replace(/\/$/, '') + '/';
-  // n: ennyi darab látszik a képen, ennyit tesz be az első kattintás
+  // n: ennyi darab látszik a képen, ennyit tesz be az első kattintás; extra: a bútor kiegészítője (az L-kanapé ágyrésze);
+  // swap: ugyanannak a bútornak a másik tétele (szófa vagy szófa-ágy), a kettő egymást váltja
   const ITEMS = /*ITEMS*/[];
   const money = n => n.toLocaleString(en ? 'en-GB' : 'hu-HU') + t(' Ft', ' HUF');
-  const count = it => (calc.snapshot().items.find(i => i.id === it.id) || {count: 0}).count;
+  const count = it => { const i = calc.snapshot().items.find(i => i.id === it.id); return i && (!it.extra || i.upsells.includes(it.extra)) ? i.count : 0; };
   const step = (it, delta) => {
     const card = root.querySelector(`[data-group="${it.group}"]`), variant = card.querySelector('[data-variant]');
     if (variant && variant.value !== it.id) { variant.value = it.id; variant.dispatchEvent(new Event('change', {bubbles: true})); }
-    card.querySelector(`[data-delta="${delta}"]`).click();
+    card.querySelector(it.extra ? `[data-item-extra="${it.extra}"]` : `[data-delta="${delta}"]`).click();
   };
-  const toggle = it => { const c = count(it); for (let i = c || it.n; i > 0; i--) step(it, c ? -1 : 1); };
+  const toggle = it => {
+    const c = count(it), other = ITEMS.find(x => x.id === it.swap), sofa = {id: it.id, group: it.group};
+    if (!c && other && count(other)) step(other, -1);
+    if (it.extra && !count(sofa)) step(sofa, 1);
+    for (let i = it.extra ? 1 : c || it.n; i > 0; i--) step(it, c ? -1 : 1);
+  };
+  const price = it => { const p = api.catalog.find(p => p.id === it.id); return it.extra ? '+' + money(p.agyazhatoPrice) : money(p.price) + t(' / db', ' each'); };
 
   const box = document.createElement('section');
   box.className = 'eco-room';
@@ -25,13 +32,13 @@
     <p>${t('A választásod azonnal megjelenik az összegzőben, onnan egy lépés a megrendelő.', 'Your choice appears in the summary straight away, one step from booking.')}</p></div>
     <div class="eco-room-scroll"><div class="eco-room-stage">
       <img src="${base}nappali-3d-1280.webp?v=/*V1280*/" srcset="${base}nappali-3d-1280.webp?v=/*V1280*/ 1280w, ${base}nappali-3d-1920.webp?v=/*V1920*/ 1920w" sizes="(min-width: 1200px) 970px, (min-width: 760px) 94vw, 760px"
-        width="1920" height="960" loading="lazy" decoding="async" alt="${t('Világos nappali amerikai konyhával: L alakú kanapé párnákkal, szófa, kinyitott szófa-ágy, puff, ebédlőszékek, bárszékek és irodai szék – 3D látványkép', 'Bright living room with open kitchen: L-shaped sofa with cushions, sofa, opened sofa bed, pouf, dining chairs, bar stools and office chair – 3D rendering')}">
+        width="1920" height="960" loading="lazy" decoding="async" alt="${t('Világos nappali amerikai konyhával: L alakú kanapé párnákkal és kihúzható ágyrésszel, kinyitható szófa, puff, ebédlőszékek, bárszékek és irodai szék – 3D látványkép', 'Bright living room with open kitchen: L-shaped sofa with cushions and a pull-out bed, pull-out sofa, pouf, dining chairs, bar stools and office chair – 3D rendering')}">
       <svg viewBox="0 0 1920 960" aria-hidden="true" focusable="false">${ITEMS.map((it, i) => `<path data-i="${i}" d="${it.d}"/>`).join('')}</svg>
-      ${ITEMS.map((it, i) => `<button type="button" class="eco-room-pin${it.x > 1500 ? ' is-right' : it.x < 300 ? ' is-left' : ''}" data-i="${i}" aria-pressed="false" style="left:${(it.x / 19.2).toFixed(2)}%;top:${(it.y / 9.6).toFixed(2)}%"><b aria-hidden="true">+</b><span>${it.n > 1 ? it.n + ' × ' : ''}${t(it.hu, it.en)}<small>${money(it.price = api.catalog.find(p => p.id === it.id).price)}${t(' / db', ' each')}</small></span></button>`).join('')}
+      ${ITEMS.map((it, i) => `<button type="button" class="eco-room-pin${it.x > 1500 ? ' is-right' : it.x < 300 ? ' is-left' : ''}" data-i="${i}" aria-pressed="false" style="left:${(it.x / 19.2).toFixed(2)}%;top:${(it.y / 9.6).toFixed(2)}%"><b aria-hidden="true">+</b><span>${it.n > 1 ? it.n + ' × ' : ''}${t(it.hu, it.en)}<small>${price(it)}</small></span></button>`).join('')}
     </div></div>
     <p class="eco-room-swipe" aria-hidden="true">← ${t('Húzd oldalra a képet', 'Swipe the picture')} →</p>
     <div class="eco-room-bar"><p class="eco-room-empty">${t('Még nincs kiválasztott bútor.', 'Nothing selected yet.')}</p>
-      ${ITEMS.map((it, i) => `<div class="eco-room-chip" data-i="${i}" hidden><span>${t(it.hu, it.en)}</span><button type="button" data-step="-1" aria-label="${t(it.hu + ': eggyel kevesebb', it.en + ': one less')}">−</button><output></output><button type="button" data-step="1" aria-label="${t(it.hu + ': eggyel több', it.en + ': one more')}">+</button></div>`).join('')}
+      ${ITEMS.map((it, i) => `<div class="eco-room-chip" data-i="${i}" hidden><span>${t(it.hu, it.en)}</span><button type="button" data-step="-1" aria-label="${it.extra ? t(it.hu + ': eltávolítás', it.en + ': remove') : t(it.hu + ': eggyel kevesebb', it.en + ': one less')}">−</button><output></output>${it.extra ? '' : `<button type="button" data-step="1" aria-label="${t(it.hu + ': eggyel több', it.en + ': one more')}">+</button>`}</div>`).join('')}
       <button type="button" class="eco-room-total" hidden><span aria-live="polite"></span> · ${t('Összegző', 'Summary')} ↓</button></div>
     <p class="eco-room-more">${t('Más bútorod vagy matracod is van? Add hozzá a listából:', 'Other furniture or a mattress? Add it from the list:')}</p>`;
   main.prepend(box);
