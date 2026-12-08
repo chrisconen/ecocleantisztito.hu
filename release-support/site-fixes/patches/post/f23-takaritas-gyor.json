@@ -1,0 +1,53 @@
+[
+ {
+  "glob": "ablaktisztitas-*.html",
+  "pattern": "Alkalmazkodunk\\s+\\S+\\s+lakosainak\\s+elfoglalt\\s+életviteléhez,\\s+rugalmas\\s+időpontokat\\s+kínálva\\.",
+  "new": "Hétköznap és szombaton is dolgozunk, így a munka nem zavarja az irodát, az üzemet vagy a vendégeket.",
+  "why": "F23: csak céges oldalakon lakossági szöveg helyett B2B"
+ },
+ {
+  "glob": "szonyegtisztitas-*.html",
+  "pattern": "Alkalmazkodunk\\s+\\S+\\s+lakosainak\\s+elfoglalt\\s+életviteléhez,\\s+rugalmas\\s+időpontokat\\s+kínálva\\.",
+  "new": "Hétköznap és szombaton is dolgozunk, így a munka nem zavarja az irodát, az üzemet vagy a vendégeket.",
+  "why": "F23: csak céges oldalakon lakossági szöveg helyett B2B",
+  "exclude": [
+   "szonyegtisztitas-gyor.html"
+  ]
+ },
+ {
+  "glob": "takaritas-*.html",
+  "pattern": "Alkalmazkodunk\\s+\\S+\\s+lakosainak\\s+elfoglalt\\s+életviteléhez,\\s+rugalmas\\s+időpontokat\\s+kínálva\\.",
+  "new": "Hétköznap és szombaton is dolgozunk, így a munka nem zavarja az irodát, az üzemet vagy a vendégeket.",
+  "why": "F23: csak céges oldalakon lakossági szöveg helyett B2B"
+ },
+ {
+  "glob": "takaritas-gyor.html",
+  "pattern": "<title>Ipari\\ takarítás\\ Győr\\ \\|\\ ECO\\ Clean\\ \\-\\ Vegyszermentes\\ tisztítás</title>",
+  "new": "<title>Takarítás Győr cégeknek – iroda, nagytakarítás | ECO Clean</title>",
+  "why": "F23: kulcsszó a címben"
+ },
+ {
+  "glob": "takaritas-gyor.html",
+  "pattern": "content=\"ECO\\ Clean\\ Győr\\ ☎06702408141\\ Komplex\\ ipari\\ takarítás\\ Győr\\ és\\ környékén\\.\\ napi\\ takarítás,\\ nagytakarítás,\\ építés\\ utáni\\ takarítás\\ irodákban,\\ üzemekben\\.\"",
+  "new": "content=\"Céges takarítás Győrben: irodatakarítás 150 Ft/m²-től, nagytakarítás, építés utáni és gyártakarítás, éjszaka is. Kizárólag cégeknek. ☎ 06 70 240 8141\"",
+  "why": "F23: meta"
+ },
+ {
+  "glob": "takaritas-gyor.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\">Ipari\\ takarítás\\ <span\\ class=\"eco\\-gradient\">Győr</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\">Céges takarítás <span class=\"eco-gradient\">Győr</span></h1>",
+  "why": "F23: H1"
+ },
+ {
+  "glob": "takaritas-gyor.html",
+  "pattern": "\\ \\ \\ \\ <!\\-\\-\\ CTA\\ SECTION\\ \\-\\->\\\n",
+  "new": "    <section class=\"faq-section\" id=\"gyik\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">GYIK</div>\n                <h2 class=\"section-title\">Gyakori kérdések a győri céges takarításról</h2>\n            </div>\n            <div class=\"faq-list\">\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Vállaltok lakossági takarítást?</button></div><div class=\"faq-answer\">\n                    <p>Nem, takarítást csak cégeknek vállalunk: irodáknak, üzemeknek, építkezések után. Otthoni kanapéhoz, fotelhez és matrachoz viszont szívesen kimegyünk.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mennyibe kerül az irodatakarítás Győrben?</button></div><div class=\"faq-answer\">\n                    <p>Irodatakarítás 150 Ft/m²-től, nagytakarítás 350 Ft/m²-től, gyártakarítás 200 Ft/m²-től, építés utáni takarítás 500 Ft/m²-től. A végleges ár a felülettől és az állapottól függ, ezt az árajánlatban előre megadjuk.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mekkora a legkisebb megrendelés?</button></div><div class=\"faq-answer\">\n                    <p>A minimális megrendelés 30 000 Ft-tól indul.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Tudtok munkaidőn kívül vagy éjszaka takarítani?</button></div><div class=\"faq-answer\">\n                    <p>Igen, éjszakai munkavégzés is lehetséges, hogy a takarítás ne zavarja a munkát. Az időpontot előre egyeztetjük.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Van havi szerződés?</button></div><div class=\"faq-answer\">\n                    <p>Igen. Rendszeres, havi takarításra egyedi árajánlatot adunk a felület és a gyakoriság alapján.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Milyen településeken dolgoztok?</button></div><div class=\"faq-answer\">\n                    <p>Győrben és környékén, valamint Sopronban, Mosonmagyaróvárott, Pápán, Tatán, Tatabányán, Komáromban, Szombathelyen és Veszprémben.</p>\n                </div></div>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n\n    <!-- CTA SECTION -->\n",
+  "why": "F23: GYIK"
+ },
+ {
+  "glob": "takaritas-gyor.html",
+  "pattern": "</head>",
+  "new": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Vállaltok lakossági takarítást?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nem, takarítást csak cégeknek vállalunk: irodáknak, üzemeknek, építkezések után. Otthoni kanapéhoz, fotelhez és matrachoz viszont szívesen kimegyünk.\"}}, {\"@type\": \"Question\", \"name\": \"Mennyibe kerül az irodatakarítás Győrben?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Irodatakarítás 150 Ft/m²-től, nagytakarítás 350 Ft/m²-től, gyártakarítás 200 Ft/m²-től, építés utáni takarítás 500 Ft/m²-től. A végleges ár a felülettől és az állapottól függ, ezt az árajánlatban előre megadjuk.\"}}, {\"@type\": \"Question\", \"name\": \"Mekkora a legkisebb megrendelés?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A minimális megrendelés 30 000 Ft-tól indul.\"}}, {\"@type\": \"Question\", \"name\": \"Tudtok munkaidőn kívül vagy éjszaka takarítani?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Igen, éjszakai munkavégzés is lehetséges, hogy a takarítás ne zavarja a munkát. Az időpontot előre egyeztetjük.\"}}, {\"@type\": \"Question\", \"name\": \"Van havi szerződés?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Igen. Rendszeres, havi takarításra egyedi árajánlatot adunk a felület és a gyakoriság alapján.\"}}, {\"@type\": \"Question\", \"name\": \"Milyen településeken dolgoztok?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Győrben és környékén, valamint Sopronban, Mosonmagyaróvárott, Pápán, Tatán, Tatabányán, Komáromban, Szombathelyen és Veszprémben.\"}}]}</script>\n</head>",
+  "why": "F23: FAQPage séma"
+ }
+]
