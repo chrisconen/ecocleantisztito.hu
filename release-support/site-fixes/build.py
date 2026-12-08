@@ -73,7 +73,7 @@ def inject(name, before, hits=None, rules=None):
     s = before.decode('utf-8')
     spans = []
     for r in (RULES if rules is None else rules):
-        if not r['rx'].match(name):
+        if not r['rx'].match(name) or name in r.get('exclude', ()):
             continue
         n, at = 0, s.find(r['old'])
         while at >= 0:
@@ -172,6 +172,9 @@ def footer_strip(lang, prefix=''):
             f'<a href="{prefix}terms.html" style="color:inherit;text-decoration:underline">Terms</a></div>')
 
 
+CONSENT = json.loads((HERE / 'patches/f17-analytics.json').read_text(encoding='utf-8'))[0]['new'][:-len('</head>')]  # F17: a jogi oldalakon is legyen sütisáv
+
+
 def legal_page(src, out, lang, pair):
     raw = (HERE / 'legal' / src).read_text(encoding='utf-8')
     meta = dict(re.findall(r'<!--\s*(\w+):\s*(.*?)\s*-->', raw[:600]))
@@ -191,7 +194,7 @@ def legal_page(src, out, lang, pair):
             f'<link rel="alternate" hreflang="hu" href="{hu_url}"><link rel="alternate" hreflang="en" href="{en_url}"><link rel="alternate" hreflang="x-default" href="{hu_url}">\n'
             f'<meta name="theme-color" content="#f8f7f2"><link rel="icon" href="{up}favicon-32x32.png">{fonts}\n{css}<style>{CSS}</style>\n'
             f'<meta property="og:locale" content="{ui["locale"]}"><meta property="og:type" content="website"><meta property="og:site_name" content="ECO Clean"><meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:url" content="{BASE + out}">\n'
-            f'</head><body class="eco-site"><a href="#main-content" class="skip-link">{ui["skip"]}</a>\n'
+            f'{CONSENT}</head><body class="eco-site"><a href="#main-content" class="skip-link">{ui["skip"]}</a>\n'
             f'<header class="lg-top"><a href="{ui["home"]}" class="lg-logo">ECO Clean</a><span><a href="{other_href}" lang="{"en" if lang == "hu" else "hu"}">{ui["other"]}</a> · <a class="lg-book" href="{ui["book"]}">{ui["book_txt"]}</a></span></header>\n'
             f'<main id="main-content" class="lg">\n{body.strip()}\n</main>\n'
             f'<footer class="footer" role="contentinfo">{footer_strip(lang)}</footer>\n</body></html>\n')

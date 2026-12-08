@@ -15444,123 +15444,123 @@
       "source": "ECO_Clean_kárpittisztítás_logo.png"
     },
     "ablaktisztitas-badacsony.html": {
-      "sha256": "26b5d5e97632a9c677b0c98cae657c2a294aad62e6600b8e3d9aed142c27d75f",
-      "bytes": 64802,
+      "sha256": "621040e524e8dafe3eeefe156b2cb4cc4d7ed1c13b3af5cb2a823cfe8ac30f6e",
+      "bytes": 67942,
       "source": "demo/ablaktisztitas-badacsony.html"
     },
     "ablaktisztitas-balatonalmadi.html": {
-      "sha256": "103d2ea6b0caf2f7c4bbf33c10436abfaa1398503d5e5756054a6a96a1eb3b2e",
-      "bytes": 63709,
+      "sha256": "2c6c8d09d4312858563fdf3b1c900afb6bbf960b6e60dc42402b295a86de511a",
+      "bytes": 66849,
       "source": "demo/ablaktisztitas-balatonalmadi.html"
     },
     "ablaktisztitas-balatonfoldvar.html": {
-      "sha256": "c91d6f9bd9e64584e270ce5d68a4e30c518707f86bc29c825edd62b40784e84b",
-      "bytes": 63651,
+      "sha256": "7cbcf4e50e088825e1c66cff63d9b21d098ddc0a3d42d5522ba424095c8f2f7f",
+      "bytes": 66791,
       "source": "demo/ablaktisztitas-balatonfoldvar.html"
     },
     "ablaktisztitas-balatonfured.html": {
-      "sha256": "afe7604eee6594cc8c528347473b1ab59ab402c825c457c5cdb696f57f7da92f",
-      "bytes": 63388,
+      "sha256": "a5526d3912104280a7807f89a778ffd84c02ea312b2a1b789620c7b1e46e52ca",
+      "bytes": 66528,
       "source": "demo/ablaktisztitas-balatonfured.html"
     },
     "ablaktisztitas-balatonlelle.html": {
-      "sha256": "eabdc5cccc3e23f02e6a2edc3816c7ed0056e2246ccea542b7fd15b055534d71",
-      "bytes": 63327,
+      "sha256": "35ee8d4f28457f1c96bb873b21ea48dcaeeb8c54907366d12a39646cb2451be9",
+      "bytes": 66467,
       "source": "demo/ablaktisztitas-balatonlelle.html"
     },
     "ablaktisztitas-fonyod.html": {
-      "sha256": "b6dfd00ea7efe7f8ac953e3245a808f851837fc3ddd670d8ec305729f89dc537",
-      "bytes": 62722,
+      "sha256": "03501a5c6ca557929f2105093799528ff305c7bdfe0ec05707bba0460862839c",
+      "bytes": 65862,
       "source": "demo/ablaktisztitas-fonyod.html"
     },
     "ablaktisztitas-gyor.html": {
-      "sha256": "e55c71785b17fd1182f33d11995d82d6062b23ab5c83f4067acf1e1f86a504ef",
-      "bytes": 24386,
+      "sha256": "3e7aedf00ad0f8fb80c232c2219fba8054fdb381a18539eed36c00fd847ec374",
+      "bytes": 27526,
       "source": "demo/ablaktisztitas-gyor.html"
     },
     "ablaktisztitas-heviz.html": {
-      "sha256": "64cda4e96d5401ace3b4bb82b020900bffc179465792f8153f73a39dcfad8c30",
-      "bytes": 62822,
+      "sha256": "80bc513c3fd78697d3683dec907aa16c7e150f0448366a3c41220eb5912ccc19",
+      "bytes": 65962,
       "source": "demo/ablaktisztitas-heviz.html"
     },
     "ablaktisztitas-keszthely.html": {
-      "sha256": "0e251a2bdaf350d1ea4624b7e3818fd0f7780a08f6b1cd7f179c0420c6e64be3",
-      "bytes": 62994,
+      "sha256": "b498c49a6c366c181f54aebc7723c9fabb8f1ebe502a121eb1a4d8119ce92323",
+      "bytes": 66134,
       "source": "demo/ablaktisztitas-keszthely.html"
     },
     "ablaktisztitas-komarom.html": {
-      "sha256": "24c6f7bcc725751734418ec15576606ea55cba3d27099e9d71c36579ccfd1203",
-      "bytes": 24592,
+      "sha256": "7e60001ba63f32c3054892519f9ece6c662be36f88d375e536d21dd649e538d1",
+      "bytes": 27732,
       "source": "demo/ablaktisztitas-komarom.html"
     },
     "ablaktisztitas-mosonmagyarovar.html": {
-      "sha256": "337161328d15486e10a04ddd15750cb6fd3093c8d1bbd9af17fc4b6ee4a5d895",
-      "bytes": 25194,
+      "sha256": "94666c5dadde2b32e64206b30352839bee56b4f73c114ae1277820541342cd1c",
+      "bytes": 28334,
       "source": "demo/ablaktisztitas-mosonmagyarovar.html"
     },
     "ablaktisztitas-papa.html": {
-      "sha256": "88798d6093c3b533b982a81d6412ed3801735673d29f58e031029de66ccd2eee",
-      "bytes": 24388,
+      "sha256": "402d66cf9dbbc5fb1b0fa75d75ea969299d3c667cfcd634ce2ec40d05833cb80",
+      "bytes": 27528,
       "source": "demo/ablaktisztitas-papa.html"
     },
     "ablaktisztitas-revfulop.html": {
-      "sha256": "195a83067f5657aa815d4090890aa30ce20e374c1d68c97107707a5ac427dba4",
-      "bytes": 63241,
+      "sha256": "b29ef9d8395e384aad4a80ee43b544b28e06d7bdbabb152ddf93c85776bc7faf",
+      "bytes": 66381,
       "source": "demo/ablaktisztitas-revfulop.html"
     },
     "ablaktisztitas-siofok.html": {
-      "sha256": "6f4246b8bc681cfd45c5ff9c9cdf98479fa840e44b2c5bcc5a1413ec12893118",
-      "bytes": 62765,
+      "sha256": "850d45f0c0317788b8949878cd8e11d66b7da3706771fe9dbc28b23de03f01a5",
+      "bytes": 65905,
       "source": "demo/ablaktisztitas-siofok.html"
     },
     "ablaktisztitas-sopron.html": {
-      "sha256": "5402cf1e8d110bae0b76b670af6f188f61d0ca11c8de4bd3f6b56eb30abfe808",
-      "bytes": 24519,
+      "sha256": "2fbc7664bfe3da4c2e189ec41eb61ddaff090ef7b75cbd9d35701a60bb32388f",
+      "bytes": 27659,
       "source": "demo/ablaktisztitas-sopron.html"
     },
     "ablaktisztitas-szombathely.html": {
-      "sha256": "f42b03037bd7a377bd232786542678f222e8adddf2a01356ac67349678516446",
-      "bytes": 24810,
+      "sha256": "8982fae82e549f16d9be938e38694763d07301d0a7e5a6b507e4379fd9278905",
+      "bytes": 27950,
       "source": "demo/ablaktisztitas-szombathely.html"
     },
     "ablaktisztitas-tapolca.html": {
-      "sha256": "9784cae267df7aac9e605f3e581037a77a8a003defc2227612e51de56af1fa81",
-      "bytes": 62710,
+      "sha256": "174f1c0438af195f52dfa20dfaa4bd9d1782ac057ad891e6a0975f06381ac624",
+      "bytes": 65850,
       "source": "demo/ablaktisztitas-tapolca.html"
     },
     "ablaktisztitas-tata.html": {
-      "sha256": "1d51c354b09c230e6b33d2b10a6b9d6ac2b2c7f97e84f6d89cd1c757cb269889",
-      "bytes": 24378,
+      "sha256": "84bb9d9d6f5de778f47ae0c0088a74844874109aa190eca3bb7a41340ccaba34",
+      "bytes": 27518,
       "source": "demo/ablaktisztitas-tata.html"
     },
     "ablaktisztitas-tatabanya.html": {
-      "sha256": "f184fb896ec9086904a0a8e53472186d143a15b9c4afda5511378d194f8dc13d",
-      "bytes": 24755,
+      "sha256": "939756c6e8ddfeef4052940364ca56cdfc16ee86a2d5884f714f36a74e3a6f74",
+      "bytes": 27895,
       "source": "demo/ablaktisztitas-tatabanya.html"
     },
     "ablaktisztitas-tihany.html": {
-      "sha256": "6c4f1a961d4b03ecd89fab4d5ccb10134a5ae6b670a3fd279ac192a24d18e23e",
-      "bytes": 62705,
+      "sha256": "7d8a99828e11413197c4a5b1e6b13f84403980c1f167596af6b0aa3fa691591e",
+      "bytes": 65845,
       "source": "demo/ablaktisztitas-tihany.html"
     },
     "ablaktisztitas-veszprem.html": {
-      "sha256": "abc337dd138f7bde5c3da905bf9f187fe9c1abae93db366a0bae4accab763fc4",
-      "bytes": 24665,
+      "sha256": "5aafb138c87d28a6e01c08d4c363352614bfe13dc253134b99fcc57ef92da6e9",
+      "bytes": 27805,
       "source": "demo/ablaktisztitas-veszprem.html"
     },
     "ablaktisztitas-zamardi.html": {
-      "sha256": "3d42da757267a8578ee6e32a3f4cdb051115f5624cadcead2796c1f22cf1129a",
-      "bytes": 62928,
+      "sha256": "456c87ce9604fbca6dd1980972c95bf742c6306bfa1c0c0ec3ce50905e16007f",
+      "bytes": 66068,
       "source": "demo/ablaktisztitas-zamardi.html"
     },
     "ablaktisztitas.html": {
-      "sha256": "eafddf39447baef862d10e3fd5e8daeb53fa2d96b40baf419a05525f462e7b73",
-      "bytes": 655,
+      "sha256": "5c40723e191bf652b773f0b93f49d8ab84d88468b7d6ab1f01f9fbf7fff30425",
+      "bytes": 3795,
       "source": "legacy redirect from OLD/.htaccess"
     },
     "adatvedelem.html": {
-      "sha256": "80cdc4c460e6a99d4d0bfec84d9752319560817bdbc5e178891a39c5394b1e31",
-      "bytes": 15875,
+      "sha256": "d261d9694afcdf1e3dec7bb154bc852123b582ab97c62eb2da501751822f190a",
+      "bytes": 19670,
       "source": "release-support/site-fixes"
     },
     "agents.txt": {
@@ -16094,8 +16094,8 @@
       "source": "demo/assets/window-storefront.webp"
     },
     "aszf.html": {
-      "sha256": "a9378092cfa2cb278c5927cce4c63c1a1133173c42072bdc5785198c7e17aef9",
-      "bytes": 14002,
+      "sha256": "a90f1ab3c613047943d59e505c1911cd80b316f6a73d9b0ac7ccda9b6207cb71",
+      "bytes": 17142,
       "source": "release-support/site-fixes"
     },
     "before-after-slider.css": {
@@ -16114,368 +16114,368 @@
       "source": "booking-calendar.css"
     },
     "elotte-utana.html": {
-      "sha256": "3eef02ba5f3fcfa427c9d8b54fea36dc6c1aea79d7bdce6139361363596c76b6",
-      "bytes": 848,
+      "sha256": "d3ba6b459eaa32c77fc9a5e3eaded61ae2ad779733b9a5d1360000e48753ed0a",
+      "bytes": 3988,
       "source": "demo/elotte-utana.html"
     },
     "en/booking.html": {
       "source": "release-support/homepage-booking/booking-en.html",
-      "bytes": 23711,
-      "sha256": "c1bce0c471ee66d50966af6f5a3f0fafa253508e607a11548fa159f454c3b058"
+      "bytes": 26851,
+      "sha256": "de1b31f29c1730cabadd496a9b14d7a8135305b14472fc635e2d2ab88f9d9a18"
     },
     "en/index.html": {
-      "sha256": "e37726c3298271e3e0c6709f437cf8f12e18e3280acbfd3ca92692977d27ab8c",
-      "bytes": 92758,
+      "sha256": "ce3de5334e35c6c69ab584334819254499bb4ac64f4c8c18a043e49a575a0ba5",
+      "bytes": 95898,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-badacsony.html": {
-      "sha256": "04ad8008af7ed5f6a3ed0aedd901928abcd92f3c5d8f8205d064bd475f0ccd9b",
-      "bytes": 70171,
+      "sha256": "7281eb3306f48f1fd39d544d0010d214359ba1f4db72a2c03a7ab0ac79826b9b",
+      "bytes": 73311,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-baja.html": {
-      "sha256": "a370df145bafa9ce9910cb4e4180390f4af9c2461923cac08a6400d7093aea63",
-      "bytes": 75807,
+      "sha256": "05d39c8f796f06211c6b2d28e0f548c36bd202c2f2d86bc3b2a7c10acb849389",
+      "bytes": 78947,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-balatonalmadi.html": {
-      "sha256": "1ea1862dbfe102e793afc888d09504d184bc4293d95fcdb8836e29897a3e288f",
-      "bytes": 69492,
+      "sha256": "5276253fa7fc3f9a0abc14941b1fb7a837ae1fb2ea4a16cdd45a83c7904269d2",
+      "bytes": 72632,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-balatonboglar.html": {
-      "sha256": "dbdf53b824949d5233bb537132d7d4c3bf2db0bf6f2056d7104d08e62e05c3fe",
-      "bytes": 69011,
+      "sha256": "c2568a77fecb29be53f160c325e84de6d59f4237ec73b887f44f91dc186343e2",
+      "bytes": 72151,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-balatonfoldvar.html": {
-      "sha256": "7e845d8f86b00af2aef29283313b6bb36c7f5d35f1fcbdec01b01779ef106fa9",
-      "bytes": 69564,
+      "sha256": "6004ee085b29aa50d04df9cb2139a35f23ae152ca2b329635a85b0879a241988",
+      "bytes": 72704,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-balatonfured.html": {
-      "sha256": "9c767e2bac821da7bbe7041659c820a3f30df063fb2f249387d4777ed8012e4a",
-      "bytes": 69334,
+      "sha256": "50234f6ea9a16c9eb33257186f1e875c298e10b81b20aa60a8400a441dcf337a",
+      "bytes": 72474,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-balatonfuzfo.html": {
-      "sha256": "e089b8f02c3bd490784adf88e0cffab7f312ec47b521d37e3db5229e28817f8d",
-      "bytes": 68940,
+      "sha256": "0b8ffe3ab3f73c3c856ff612beee660c3c9cc432f1df5dc9bb40eadcbbf74f05",
+      "bytes": 72080,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-balatonkenese.html": {
-      "sha256": "e423469aa416b1b972eba567bd34ef4687014c6611852649032a17240a1def49",
-      "bytes": 68920,
+      "sha256": "8e6577e98f446b9301824bc10c9bc1fa3a38ea3dfe952e0a9053fad4e58c5f7b",
+      "bytes": 72060,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-balatonlelle.html": {
-      "sha256": "3fc387ad0b08de7e9b48c3a4797d0d064c76431cf32a6b1cadee366f95bcc050",
-      "bytes": 69340,
+      "sha256": "2f559aa4c4577da0e6066febc398f66e568d83c606cf83fb337bcb47821c52a6",
+      "bytes": 72480,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-balatonszemes.html": {
-      "sha256": "9470e1a84be19f25267bdbe64fa482f5d8c9ae314245f54ca1674a9f9b2c4059",
-      "bytes": 68951,
+      "sha256": "1088e6eed1e26b1fa9329201048fc8068f6ebdb4f686df94d38d750a55b3cbbc",
+      "bytes": 72091,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-dunafoldvar.html": {
-      "sha256": "f0614aea526f8bcad57d44a1083bb0437cbbb5950a81f023870b80ea55fc87f2",
-      "bytes": 75892,
+      "sha256": "51ce1dcc6ee35f8b8f018b315a9e3163967643ac7fb8b2b28111735b6e96b9fe",
+      "bytes": 79032,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-fonyod.html": {
-      "sha256": "f4fc34ce121c5169afce95e2d2bfecbfaede4c5d70266b2bf7aca351405bbc03",
-      "bytes": 68920,
+      "sha256": "909a3cb6e2fe137c68e965f9d7da4b76368ef852702cba661361826eaa3e3afd",
+      "bytes": 72060,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-gyor.html": {
-      "sha256": "367f3e8c57761250a3fc6cf9093e36fa5f88cc365d9767725c3a8c08201ca913",
-      "bytes": 35171,
+      "sha256": "dcca47910f458a6d83bbf439a2e02520913ca0e5cb61c82bd0188b4d71a1300c",
+      "bytes": 38311,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-heviz.html": {
-      "sha256": "3260fa702facd397a1a24fdb2bceee96564e17f7197de1f3e7afd4f0d16730b0",
-      "bytes": 68893,
+      "sha256": "aaa667c94cc2264f63f2691db2e58dbca7e01b47e9ba567db9837a565add4ed4",
+      "bytes": 72033,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-kalocsa.html": {
-      "sha256": "e600ec14a644a28fea758db2b2a544030ae2b30da3a5346f14c1e8996eda7f73",
-      "bytes": 75682,
+      "sha256": "4ee872b9c7f5eccc4531662c94a999c6c0207417ff56e281ef04f616d4bc4fed",
+      "bytes": 78822,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-keszthely.html": {
-      "sha256": "67adee731030006a6983e7905c15280536dee14d15a75b8dbcc24cbe38537aa2",
-      "bytes": 69071,
+      "sha256": "b84d386109de35b8cda4fc3ea76cbc0191c34abc16a132ae19c9e9f5c98ac89c",
+      "bytes": 72211,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-kiskoros.html": {
-      "sha256": "1da714da00cbe81af76d8113e6a64e0ec1bfe0acecffa767a9c72d2172d8c51d",
-      "bytes": 61043,
+      "sha256": "d28d26c41bea4ad39df66e2dee7b18d0316c4f321ac49cc6c4e936042361aadc",
+      "bytes": 64183,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-komarom.html": {
-      "sha256": "3bf7ece33c6d36af06a322d5bc48d839c659ea9201b4a3af7eded0f07e66811c",
-      "bytes": 36298,
+      "sha256": "1b5e2aff4849544fd20ba78ae1a839704013aa709db1456d6f8eda26d7077d45",
+      "bytes": 39438,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-mosonmagyarovar.html": {
-      "sha256": "ba495d2a7bfff78f2fbbb9c325bf6fe7998fa42b81aa476bb305360b8885752f",
-      "bytes": 36775,
+      "sha256": "db5e4207ade3e30113cb12e660e8e3fe172824c2179ac2c2e9b283133b62a806",
+      "bytes": 39915,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-paks.html": {
-      "sha256": "3da0fe425bf35e853a930aab60c93d3d2eb50a6a72c97f27303b3df1527bd479",
-      "bytes": 75639,
+      "sha256": "81bcdb845085380b375986e341f95d937c87e8eb53ce03b2f49ef375c99b823c",
+      "bytes": 78779,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-papa.html": {
-      "sha256": "59fede6b6dd4570471e711a121cca55596ea2c40b02f90cf6d86ed6acc5608e2",
-      "bytes": 35967,
+      "sha256": "087fe1a45b84612c48ff2e01283714238da37ee9c858459a03f5ffb833b13047",
+      "bytes": 39107,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-revfulop.html": {
-      "sha256": "567274ed72ce94c982a83f7a182f0a31adf2b00b01bfb557c07cda2a7d69925f",
-      "bytes": 69144,
+      "sha256": "46206143a6881a73dc6c3c42779dc70974db283eb4e2286110892ce1cd5d68ca",
+      "bytes": 72284,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-siofok.html": {
-      "sha256": "e4188c1d7631c5eee5c21a220ee0c39f5d82a41736ce2bf8ee33f70cee483562",
-      "bytes": 68896,
+      "sha256": "d7117ebace426e69829f364cad0a8032aeecf5ed3869500ab1f0275c1edb6455",
+      "bytes": 72036,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-solt.html": {
-      "sha256": "e98b586b60d4deb411495436230f215573179948d616e49c5af74afad3fcd0d6",
-      "bytes": 60883,
+      "sha256": "f937aef224d8589f78afddf3420640fa72b37aa965542bd3127f00705e09e726",
+      "bytes": 64023,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-sopron.html": {
-      "sha256": "729ed7568c883015e894d5c66894b6cf52639a71da3b97b5bc316151771a63ba",
-      "bytes": 36389,
+      "sha256": "16aea8597e8c7df1432d52c727b0c77c7d3bdde96ea0586edebaf2f1d2b41355",
+      "bytes": 39529,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-szekszard.html": {
-      "sha256": "737a3ed35a374732ab102671e0317cb609bf693ac7b3d7e66b5c1f9bce556707",
-      "bytes": 61129,
+      "sha256": "90c90c419a2d9f45a1e8be450ffb9dfb096ec26fd1648b4f3f0c6f7089bae656",
+      "bytes": 64269,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-szombathely.html": {
-      "sha256": "d3840c123e1c51aae2033350e5b488e3a6f4242616c9f9dc7b4f6c06e2828aed",
-      "bytes": 36533,
+      "sha256": "a824069eb07ef641648546369c70a83181cb9892ae9832d6134b811b8b919769",
+      "bytes": 39673,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-tapolca.html": {
-      "sha256": "d1159cbc2ba132256ca3bc27feb147930d22e29360a7f5c3be18ff60f692f398",
-      "bytes": 68885,
+      "sha256": "4c3c094474e1922af44dcfed08d7a478673b25145ad6574697bbe55b399af1f1",
+      "bytes": 72025,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-tata.html": {
-      "sha256": "112782094ebce9ec654287068c6d61559f1032408cce43ac5874d905657d0ad6",
-      "bytes": 35707,
+      "sha256": "ff217a5233dd176826f4297f2d8cff7a4fcb661ab86bb445eed65f2222375f85",
+      "bytes": 38847,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-tatabanya.html": {
-      "sha256": "4f1c5322c27e6b85f043190681b78d8784ffe49af36ea2086435d656d31b60c3",
-      "bytes": 36509,
+      "sha256": "8b1a25bf00450f662ab62a186a0e0707a237d2099717d3295287413f576922b8",
+      "bytes": 39649,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-tihany.html": {
-      "sha256": "17c7a31c65db7e5f1bb292db3661a7edfd03a48ac47e962b023cbf232e9f4f70",
-      "bytes": 68840,
+      "sha256": "933cf8345a04c972a5a6a19662efdd72b2af804b69b6300f2e88004429bf8cc3",
+      "bytes": 71980,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-veszprem.html": {
-      "sha256": "b0f571badd04a2f1c563554b6f4e1e72f0e30ec78e7cc73eb2363925d8bcfe22",
-      "bytes": 36370,
+      "sha256": "78b543ce6e82e962768ba563a3a1bc5867af5f9235ef1dbb8345e05b3e431885",
+      "bytes": 39510,
       "source": "release-support/english-overlay"
     },
     "en/mattress-cleaning-zamardi.html": {
-      "sha256": "62699de0b56dae2c116b550856c87eb24c7b8a6e415d2d86bd9fe4c2809a04d6",
-      "bytes": 68946,
+      "sha256": "43d4fa500482b22a278239e43d1dc79923de822e9a1ff743c8a57466529c878f",
+      "bytes": 72086,
       "source": "release-support/english-overlay"
     },
     "en/privacy.html": {
-      "sha256": "2f648814fd9e676f5b504236f9d0aab1f111bb60ef08286c4aede795bda7162b",
-      "bytes": 15507,
+      "sha256": "3bfcee3ffe57fb54c95ae3b75a01c663a81a16cd7c92e2dd39b89fb5e1104662",
+      "bytes": 19211,
       "source": "release-support/site-fixes"
     },
     "en/terms.html": {
-      "sha256": "71d5c23283c7da1d61fb4e11b3b2f0aef58716bbe7cff77e757d7a60a506b3dc",
-      "bytes": 13872,
+      "sha256": "0232b060e481db3636fc911f88ab141a27fc32b61661b491642956dd39d2baa0",
+      "bytes": 17012,
       "source": "release-support/site-fixes"
     },
     "en/upholstery-and-mattress-cleaning.html": {
-      "sha256": "6ae10ca639d16f40d3f052f06c29fe60aad4bcfd3cdf33f7e065d9315ee2b7e7",
-      "bytes": 103352,
+      "sha256": "9f77742ef259f73dcb445fbf0d259c937c21b103e586a09e97171d5f3ee90425",
+      "bytes": 106492,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-badacsony.html": {
-      "sha256": "ae6cc924d2de50674cb196e0e523ed2bb1e70104dd62bbcd3bba286d8100523d",
-      "bytes": 129716,
+      "sha256": "247697a3b86acf54a0ee242d0a9503174ce6c32a87b30b677c272c41cd8cfa23",
+      "bytes": 132856,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-baja.html": {
-      "sha256": "2b9495b7005743baee03e0b84946a8d299c3011f84fde76daa151ccc7a8bfd00",
-      "bytes": 88463,
+      "sha256": "9bdce16ca8c2501f7a43899a0698eaa7a6e5f7afa65597d4e909eb31f2dc9bc4",
+      "bytes": 91603,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonalmadi.html": {
-      "sha256": "c58b5252d74458b25796de591769bccb1839a3ff177c705cdfc1df58d1690e53",
-      "bytes": 130229,
+      "sha256": "e120d6a75a1cdaa1feaa5e9deb39ed624c7983d299bbcf2b1ce90d4d0a2f30d8",
+      "bytes": 133369,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonboglar.html": {
-      "sha256": "fb128d8a724c78434cfef768156216547883f3acc9b3db238c1ed9045628e4cb",
-      "bytes": 129617,
+      "sha256": "ef23c94e2c01d752886f95a66047319635dc8be63bdea29c81604f28005f9c13",
+      "bytes": 132757,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonfoldvar.html": {
-      "sha256": "8fdeddf9d329f7485ca12a85b7c699fbc0a67e2364aaab48448dbbb0e42e7957",
-      "bytes": 130438,
+      "sha256": "a905ab4c17f7777a9f5ae9b655301165b3e51771489db07d799d2f13c3845116",
+      "bytes": 133578,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonfured.html": {
-      "sha256": "a8d477776880fed779d87afa5169b5bb65a562effc0cba493de42d0629edee8e",
-      "bytes": 130155,
+      "sha256": "abe31492e4f891a1259168e3a56898392470f2a8e967cb914c1fc96faf1ed681",
+      "bytes": 133295,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonfuzfo.html": {
-      "sha256": "71cac238881140947d557278a2c980ba0a12597aeb20b88ef273648ec9bebd12",
-      "bytes": 129472,
+      "sha256": "0614ffaa997055bcadab74bf6a36d9e0a413b62b66e56f8a2be3541e6bba63b3",
+      "bytes": 132612,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonkenese.html": {
-      "sha256": "4a36ea06a11c0363bcb774848dca570dd40caf7d28aab8f39239253dc4a47638",
-      "bytes": 129552,
+      "sha256": "06fee69c4634db86fb2c695877a0df6db1d3e238a3ba22b1112cedab3e71827d",
+      "bytes": 132692,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonlelle.html": {
-      "sha256": "fad5b21b002d86ddcb5d9fc577d903a3e2c7553a11ef1abd3aeb7563f0845aba",
-      "bytes": 130084,
+      "sha256": "ef6bde56d2f6ab527eca0d2126d82afaf117aaf6ff607280f7057f7508f9a955",
+      "bytes": 133224,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonszemes.html": {
-      "sha256": "3b7840441ffcc1833d3ed5bcf143677a6391875622b7d75dec5432287f139b0d",
-      "bytes": 129498,
+      "sha256": "07b14120753ef3ff4771658bf4d3efa610ba9bc0ccf7bf51f2575edaf67e32f2",
+      "bytes": 132638,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-before-after.html": {
-      "sha256": "512417ade1fba9a3535ab267cbe291e401561a1ff2f566075a561012f22e0fe9",
-      "bytes": 203798,
+      "sha256": "11af7f9eda8cdf15ed937f64d3ed3454f9f615103cb7248c2c4287a7667a84e9",
+      "bytes": 206938,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-dunafoldvar.html": {
-      "sha256": "4ea9d81e4c0de02da7906836d80e3e7ea2e849a37ad44e82fa701415eff70967",
-      "bytes": 88576,
+      "sha256": "11fc34be97cc6dd87506dc5970708beb4af8cfb1e774d5899154a1f6256231b1",
+      "bytes": 91716,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-fonyod.html": {
-      "sha256": "b71a91340ba51ace1411cda70f70fd10914cb1d6bb2988a38df1277e54a17971",
-      "bytes": 129519,
+      "sha256": "ae3e3deca7d0863d1707f849689b6f10ff02a8fec721484af3011dbdf17a9773",
+      "bytes": 132659,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-gyor.html": {
-      "sha256": "faf34dd986e0da64feda771bca87c4857c24b3b23960d602ba575dccab0bc6d4",
-      "bytes": 102436,
+      "sha256": "ef24680e9002fe8101bf68b08592298200c5e6adb5ad82ab6321684ca37396b7",
+      "bytes": 108716,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-heviz.html": {
-      "sha256": "03a007bcdf92f9a04b8c4bb01aa71683d00c379842f027cd91a2a74f2afeec0e",
-      "bytes": 129423,
+      "sha256": "b1083e1dfa3287357b6598df5b34d75302e6a53c091dcbdf0263cf940bd3e47c",
+      "bytes": 132563,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-kalocsa.html": {
-      "sha256": "47e0b71788e26b15dbdf35fa7fb69fcc46adb7a7701544e8451c8effb3e6f5f7",
-      "bytes": 88608,
+      "sha256": "6156784cda7d3439fcf9677d31ab3f0bbb55930c84fe47021d57d3aff872320b",
+      "bytes": 91748,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-keszthely.html": {
-      "sha256": "b587b8ba3e533a449db6b62f64fb77438bdb1e96d66ac8fffc8fc38a497853de",
-      "bytes": 129643,
+      "sha256": "a108605c35c5d880e17c7935659e14129c6c5f0531cbb0c4d2ab481f7ebde7eb",
+      "bytes": 132783,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-kiskoros.html": {
-      "sha256": "18a3f457d212f15f1caf37fcf87e35196ce55805d615ea64de1ac8f13d343b22",
-      "bytes": 88396,
+      "sha256": "efac5735197b29fa160cfa0b2c3334d384e54bae966f389768e52ae2faf4f9e6",
+      "bytes": 91536,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-komarom.html": {
-      "sha256": "cde50c973c65834ee750d9e0534f5da07d45e28f566b8cb312422356bbba7752",
-      "bytes": 100628,
+      "sha256": "f2628208ab938851624e0bc1b3f5d2b5b24dec42b625f9add941f9a1764c4b78",
+      "bytes": 103768,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-mosonmagyarovar.html": {
-      "sha256": "134649b94e35a532d259bd2581aa83f936e3227b8b079c5e89216c4de4178d75",
-      "bytes": 101311,
+      "sha256": "a15f1c7530a29f66d722fb851523dd56926843f4591d1af276b0d300703df6e1",
+      "bytes": 104451,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-paks.html": {
-      "sha256": "23e60a4cff21072d9473c77235647b4cecbc9ba58c68d13c3106df5a691b4c94",
-      "bytes": 88353,
+      "sha256": "9735a79fee74198204fabcbd3144e770ac673286266a6a9c0d55aa0e1c38c3f3",
+      "bytes": 91493,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-papa.html": {
-      "sha256": "063ccfb49fe385c07ebd8c9fefa1264148f49f0ab6e9ec278256711d595a4fdf",
-      "bytes": 100173,
+      "sha256": "2b7be58d71474fd0908996a029aac32cffe524c3cb0672d5ac7176a0743985c0",
+      "bytes": 103313,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-revfulop.html": {
-      "sha256": "d2a0256f4ec2925072046a6bb5f3ed18181562fc22c7158c1880d293df4ade2c",
-      "bytes": 129784,
+      "sha256": "ecdb677610f0a4a1c2cb096fa78133c9fbdc6d8b931cad20d13bc44aff72d791",
+      "bytes": 132924,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-siofok.html": {
-      "sha256": "001ddc24d3786b789406272f63f091585b8aabaa6db6c155e363efcab0a798a5",
-      "bytes": 129602,
+      "sha256": "594f8f9ae917b5ca1e9e33db08431760362791e05038e397e574dc2eba32fe96",
+      "bytes": 132742,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-solt.html": {
-      "sha256": "0da7ea81ffc8ec5ddb94cf1510c65a51979d97efee14fbf77702a0fe3e36796a",
-      "bytes": 88271,
+      "sha256": "3edf6d3bb60092ff7875b02262323661ecaedbf31b15a6207dfbd66ea870d39c",
+      "bytes": 91411,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-sopron.html": {
-      "sha256": "fd474c418d3a173261b36eb1725d49b0ecf37847c7514c33b6e7c42f135727e7",
-      "bytes": 100474,
+      "sha256": "d69a44e02e3d2a6c43ecc1616ebbe28b54549425f076ac96b111d33846098527",
+      "bytes": 103614,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-szekszard.html": {
-      "sha256": "658973576dc2c06091ba264ee5744bcfb444ada86077f24c1ab5004656c1fdbc",
-      "bytes": 88567,
+      "sha256": "02f8d3057efd6690e282926e954add1a9b38c389e6da168748f90ff629656110",
+      "bytes": 91707,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-szombathely.html": {
-      "sha256": "dc9dc213f424d57a111c54cd3e50b5a1fc5d7e46b0b3b5d2ce4119e659e33a87",
-      "bytes": 100765,
+      "sha256": "87b2dd3e985b746cadf122d13fa36f66b2feb90e7096419b2a027aec41d64bb2",
+      "bytes": 103905,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-tapolca.html": {
-      "sha256": "6d445edeaeee5cb336fbb39628e85277b9f7a5771686976e08c943b2f1a10206",
-      "bytes": 129447,
+      "sha256": "847e88339f99b3db21f96924263699943de6d00cd9c089f9f19da4cf525f588b",
+      "bytes": 132587,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-tata.html": {
-      "sha256": "fa124a3f641882e34837386d5e0889d404de37e0337528680f1b56807e7792b7",
-      "bytes": 100107,
+      "sha256": "f260ab097d9d75bf575e5935a7579ffdc2c503c599307fb9d5b072332b1b23c6",
+      "bytes": 103247,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-tatabanya.html": {
-      "sha256": "4226b0e5dcef64baaba8199e0a59ff1d1db7834e6da32848871140dd719781e2",
-      "bytes": 100581,
+      "sha256": "0dcc115fa4f1ac7ef590d0f0d24e08ec69fefa32f2e45555566a4539718910fc",
+      "bytes": 103721,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-tihany.html": {
-      "sha256": "b40e1809c6894b94904e75a97cae447915e635d5854eb50d9817f3db2d96f9c8",
-      "bytes": 129227,
+      "sha256": "596581fe5193001a1584191e58bf3236e5995bbb444520c82c65e094b705be84",
+      "bytes": 132367,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-veszprem.html": {
-      "sha256": "ef6069d27cb5fa9b9e00f2b73b2d32765baf1b2c2f654506d51abf1ff37adf87",
-      "bytes": 100403,
+      "sha256": "e0b3f9757be9c1a3507bf1b3d50a01694c98cf1575bc6d3a4f3a94cc1c5d9cf9",
+      "bytes": 103543,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-zamardi.html": {
-      "sha256": "e9f23fe8e3f24799be5329ce49e5e0d2fb81f46e7373c42179727982403816a7",
-      "bytes": 129477,
+      "sha256": "2d4f00962558cc97438f8d2c30119f20aaaa84649542b5cfba1179e548a12c76",
+      "bytes": 132617,
       "source": "release-support/english-overlay"
     },
     "favicon-16x16.png": {
@@ -16599,198 +16599,198 @@
       "source": "img/vegyszermentes-karpittisztito.webp"
     },
     "index.html": {
-      "sha256": "05b75a1c5bd33541542301564ac4e163df47056acede324de4ff98d85f2ba0e2",
-      "bytes": 98057,
+      "sha256": "f6a52204c9afa7f2ae78b682624455ac4ad6bfb0f1102f61ec3ed4e10eefba2b",
+      "bytes": 101197,
       "source": "demo/index.html"
     },
     "karpittisztitas-badacsony.html": {
-      "sha256": "933ccf6ef5ce4a6db3ff47911b53b8294843aaba595c7d6e501301f01506f3b8",
-      "bytes": 137334,
+      "sha256": "d3707221829c5c850933aca9caf7792a96baedcb17d411003922acdf8f8dbf96",
+      "bytes": 140474,
       "source": "demo/karpittisztitas-badacsony.html"
     },
     "karpittisztitas-baja.html": {
-      "sha256": "583593616293eab16c007ba91108cb6a71322642e4e66edf77e0f510f752a82f",
-      "bytes": 93583,
+      "sha256": "7e7bcff27075aa185cf4e90e9a9f004eb14124cafbf755c8d52231d7167e790f",
+      "bytes": 96723,
       "source": "demo/karpittisztitas-baja.html"
     },
     "karpittisztitas-balatonalmadi.html": {
-      "sha256": "bed4ab3aaf94e8217faaac9cd074f6772b98dae7c30517869b1816053f6302f9",
-      "bytes": 137777,
+      "sha256": "24830b286d951b0f34111b5351e9dc9268c88ac89f442c2ad5b73f463ad0c1d3",
+      "bytes": 140917,
       "source": "demo/karpittisztitas-balatonalmadi.html"
     },
     "karpittisztitas-balatonboglar.html": {
-      "sha256": "8054aaf33682a1ed45136d139a51ee16ef773b835e5c917f61dd6d0a00b7ec0d",
-      "bytes": 137281,
+      "sha256": "5a2fc1524951126544d7d7211d706a24abf3e442dd1553ab607e3e5b0b4ab8e3",
+      "bytes": 140421,
       "source": "demo/karpittisztitas-balatonboglar.html"
     },
     "karpittisztitas-balatonfoldvar.html": {
-      "sha256": "0a10f0663f51b1e21f7d7398af4b344a190e4fcff55e8d7d958e20a4e64eb6bc",
-      "bytes": 138015,
+      "sha256": "0a7ccaf2b779c3433024494b311cdcb98a94af8e1db58d322b9ddc0b00282ec7",
+      "bytes": 141155,
       "source": "demo/karpittisztitas-balatonfoldvar.html"
     },
     "karpittisztitas-balatonfured.html": {
-      "sha256": "bab4c124555011f3e4f4469803fed61a3223b5d4415db1e022cb1cc8ddb2e575",
-      "bytes": 137846,
+      "sha256": "27e5de624929414ecf20c16da5dc2d7af1362c0205304cdffbbfda8817be9e2a",
+      "bytes": 140986,
       "source": "demo/karpittisztitas-balatonfured.html"
     },
     "karpittisztitas-balatonfuzfo.html": {
-      "sha256": "e405160fe7ca1ec655f590f110364070a38a2fd89ebd71f6057ccc23306e80a2",
-      "bytes": 137080,
+      "sha256": "292415d98d1a9ffdec5a4a2c82c4f81a6cfa57a6c719641397ee0b09c4fccca0",
+      "bytes": 140220,
       "source": "demo/karpittisztitas-balatonfuzfo.html"
     },
     "karpittisztitas-balatonkenese.html": {
-      "sha256": "6c39bf05ef34a3a146f7359cbf53c400e6aa8865bbe29f5d95c57fe607f092c6",
-      "bytes": 137072,
+      "sha256": "e1a6e8ac408a7a8642080d28390b5e0f2fd5d8e82438f3f71cf8901b1431101c",
+      "bytes": 140212,
       "source": "demo/karpittisztitas-balatonkenese.html"
     },
     "karpittisztitas-balatonlelle.html": {
-      "sha256": "77550d78a2919af13eb9fa1665445dc9b0b4c73656aa7cf5a224cadd559a80a0",
-      "bytes": 137681,
+      "sha256": "55204b2013907db1d3b4c69ae2b10140050e985fba57a50b6cce969983325286",
+      "bytes": 140821,
       "source": "demo/karpittisztitas-balatonlelle.html"
     },
     "karpittisztitas-balatonszemes.html": {
-      "sha256": "f8234f9cd3fb87b8dace6fb80dcb01842ed2a218d556072980cfd226841a68dd",
-      "bytes": 137086,
+      "sha256": "6039debee12c1cbed67d33a376fb5007c08db30b0a35950c0467923df99dee9c",
+      "bytes": 140226,
       "source": "demo/karpittisztitas-balatonszemes.html"
     },
     "karpittisztitas-dunafoldvar.html": {
-      "sha256": "1831adca4a227fa47da5e2fe4128cb8b48a87f3bac8ad5e18d20cc3e5da3aca2",
-      "bytes": 93676,
+      "sha256": "8cf66d9a8a03faf03bf7a9ce8aee9e358b4d46ff29c83a2982b421f18f2cef29",
+      "bytes": 96816,
       "source": "demo/karpittisztitas-dunafoldvar.html"
     },
     "karpittisztitas-elotte-utana.html": {
-      "sha256": "52b93b11f5ec987706f1db48f4af59dc195da8e2fa6a8400bc845226993c0194",
-      "bytes": 198626,
+      "sha256": "a8db9924219c2eb1c14674642a4a53522b4449c12be5dc848b2b75a3311f9bcc",
+      "bytes": 201766,
       "source": "demo/karpittisztitas-elotte-utana.html"
     },
     "karpittisztitas-fonyod.html": {
-      "sha256": "7f77004217ad3a90baee8c2f56e30c41be9ef9952d84ff73a21d524eb2e51dd2",
-      "bytes": 137017,
+      "sha256": "b24b48cfd73ca9d6d2cabef6360981974f23776e094268d46beebebdc0437e04",
+      "bytes": 140157,
       "source": "demo/karpittisztitas-fonyod.html"
     },
     "karpittisztitas-gyor.html": {
-      "sha256": "420a80c21e85615f0ca1f7a7f3902048ccd4a5c0a48548fd4ca45c95235aa427",
-      "bytes": 109522,
+      "sha256": "1ec4d362fb92bf1d7591d1442595a46b7730074295f11c40052f7a499cddec1a",
+      "bytes": 115802,
       "source": "demo/karpittisztitas-gyor.html"
     },
     "karpittisztitas-heviz.html": {
-      "sha256": "ea007c1bfc1017a2649505fb35998e64ef11ced6cd6307677265df9aa682fb65",
-      "bytes": 136935,
+      "sha256": "2c84fe856bb2b35e6359aabf9d080a3219f52a76ad02e580a023039fb04ad2aa",
+      "bytes": 140075,
       "source": "demo/karpittisztitas-heviz.html"
     },
     "karpittisztitas-kalocsa.html": {
-      "sha256": "68f9ba99314f24254b0e626e6ec75e778ed5b3ee32ebebb3c08ac4171da5789d",
-      "bytes": 93934,
+      "sha256": "da91bf7b9d108f4bb595cdf2bdb1292c134116fed89d0b12d3dab62d844ea1c9",
+      "bytes": 97074,
       "source": "demo/karpittisztitas-kalocsa.html"
     },
     "karpittisztitas-keszthely.html": {
-      "sha256": "5116214a34e31df657d47b6fd10b0740a8cfa81aea0c5a588895a5b00ceec4a8",
-      "bytes": 137251,
+      "sha256": "9c1feabdf3be5ac953001ba465eaa1f966a1c21f3381e5425029eb62d5a9e2f3",
+      "bytes": 140391,
       "source": "demo/karpittisztitas-keszthely.html"
     },
     "karpittisztitas-kiskoros.html": {
-      "sha256": "4dc6eccec2e62dd1a5413ea1674b725421f3cabb4261a8e9f3183ce382fc7988",
-      "bytes": 93525,
+      "sha256": "0daccab19c81a2bf6534ac730bdcf4c30c53e498290950a3f43c06df7c6fa847",
+      "bytes": 96665,
       "source": "demo/karpittisztitas-kiskoros.html"
     },
     "karpittisztitas-komarom.html": {
-      "sha256": "5915a3fbda66a3beff5bb0d0918de73847e8504cd58eaf8c22ab5d469245c4be",
-      "bytes": 106981,
+      "sha256": "de2dee722ccf5b0bf84a886499b50bfbfc0752ad5fe444d3dc886bc08eed8864",
+      "bytes": 110121,
       "source": "demo/karpittisztitas-komarom.html"
     },
     "karpittisztitas-matractisztitas.html": {
-      "sha256": "f052a3b0f8f037b1ca931f5631797bb3de915ed824e948b88d0f578598380e8d",
-      "bytes": 107642,
+      "sha256": "538d70b66ba5771526f4bfad82b2a3406b95eb2ead694381260633cab5f5430e",
+      "bytes": 110782,
       "source": "demo/karpittisztitas-matractisztitas.html"
     },
     "karpittisztitas-mosonmagyarovar.html": {
-      "sha256": "935c7539b8ec3bebe35cb60838f7327d52bcaa938e877128709c43aa1672aaf8",
-      "bytes": 107831,
+      "sha256": "3d16d6d40a2f1630eb95937b8d7fcf97cb0d446a6566901b3b61b5ddc8a6c9d9",
+      "bytes": 110971,
       "source": "demo/karpittisztitas-mosonmagyarovar.html"
     },
     "karpittisztitas-paks.html": {
-      "sha256": "e0049b7cbba559ab1fbc52dba2d09ccd1a9aaae742806b94e8146edcaa2c74f5",
-      "bytes": 93407,
+      "sha256": "4447d8ff780060d823cc8490c91c2f6aa55007d2788e04f786c65c67bdc0c08d",
+      "bytes": 96547,
       "source": "demo/karpittisztitas-paks.html"
     },
     "karpittisztitas-papa.html": {
-      "sha256": "b062931be0a0f8d43810a90a53ab2c424623b0f7624f8d97a97a3ba4fa8ff585",
-      "bytes": 106732,
+      "sha256": "cc8f616d9738e4e833e18db0859cb1830969c945941179f3024fedc7763f1b8c",
+      "bytes": 109872,
       "source": "demo/karpittisztitas-papa.html"
     },
     "karpittisztitas-revfulop.html": {
-      "sha256": "fdf7bc0a8d241d05a759f1509dc560ab0ec900b12c7cba3de175a702608b5262",
-      "bytes": 137368,
+      "sha256": "3527f8a31bafb4592fa0d325ec586f6701c1e5edfacd8d2a54fc058884cf86c5",
+      "bytes": 140508,
       "source": "demo/karpittisztitas-revfulop.html"
     },
     "karpittisztitas-siofok.html": {
-      "sha256": "19dcf9bc6b2b56c887123ca2b50120c6916c8ea81b116cb7606edfaccc39f54f",
-      "bytes": 137134,
+      "sha256": "777838a178369c333fafe4ebe3fe09abc9d1f0d51d3fb07faf314eed1a84a7cf",
+      "bytes": 140274,
       "source": "demo/karpittisztitas-siofok.html"
     },
     "karpittisztitas-solt.html": {
-      "sha256": "b539ed137d887ba6a0dfb6d1fb6b865dd0661a752ad0dbca97e0fb6c133017e4",
-      "bytes": 93359,
+      "sha256": "7e618efe59338996611278160a9ef77db0f32faec3408e69c65816bb2bc603ba",
+      "bytes": 96499,
       "source": "demo/karpittisztitas-solt.html"
     },
     "karpittisztitas-sopron.html": {
-      "sha256": "edcf2eb78455775a29f1e6303956139fb0df7013b660517fc06ad5049c712241",
-      "bytes": 107028,
+      "sha256": "2166c6f7149b26ed4c84ebbbe897efb6f1ba924f04716b6143ed05c2188b1f85",
+      "bytes": 110168,
       "source": "demo/karpittisztitas-sopron.html"
     },
     "karpittisztitas-szekszard.html": {
-      "sha256": "7753473e6f3c639c4c7b10dbc84fe84762c0edbd4444f3fd0b58e95190271610",
-      "bytes": 93639,
+      "sha256": "a939f1dcbc8470bd50158183a56e3c3a9de84ac9977880d64e7e66b44153b2b6",
+      "bytes": 96779,
       "source": "demo/karpittisztitas-szekszard.html"
     },
     "karpittisztitas-szombathely.html": {
-      "sha256": "cb40bf4106938e9d9c421167e5ee00fa5b941fa97043e30dce71a7e2e6caa26b",
-      "bytes": 107235,
+      "sha256": "bcf71e038b91785f851310ffbbb8e207b3d8edb1728cc94431ffa434509f1537",
+      "bytes": 110375,
       "source": "demo/karpittisztitas-szombathely.html"
     },
     "karpittisztitas-tapolca.html": {
-      "sha256": "61dff27a2e2dc2a2543c7628e5524a16798fb326a266d67ff179eb7a5761a26a",
-      "bytes": 137022,
+      "sha256": "40e4856d301f6e040c32b07acd5ff18da145f98be6ee254a36956520eb20b85e",
+      "bytes": 140162,
       "source": "demo/karpittisztitas-tapolca.html"
     },
     "karpittisztitas-tata.html": {
-      "sha256": "6c895f44c706c05d2345bb1861f778cf532acb1c8efe1ce428592121d0e0a821",
-      "bytes": 106691,
+      "sha256": "e071bd1a6562ac49b428cc4d4e12fdcce2871a828d331d5807238e4696336738",
+      "bytes": 109831,
       "source": "demo/karpittisztitas-tata.html"
     },
     "karpittisztitas-tatabanya.html": {
-      "sha256": "14555a8a06ae3db5d79f50d0a383a1e67cb2a5d27eb35e4bdfc4cac61e9ee736",
-      "bytes": 106998,
+      "sha256": "15ad3fae5683c1bab33d27be1d039afb953d82437af1b82986b10e5592389217",
+      "bytes": 110138,
       "source": "demo/karpittisztitas-tatabanya.html"
     },
     "karpittisztitas-tihany.html": {
-      "sha256": "2c5c64823b80fbf0db62e4c2d0211681aa7ee594ef9b0745c6bbeb7ad377d25b",
-      "bytes": 136741,
+      "sha256": "f21a658ce47edd8a41c5dca5788561d97ab5578a5fed6263ed9880c8c3e407f9",
+      "bytes": 139881,
       "source": "demo/karpittisztitas-tihany.html"
     },
     "karpittisztitas-veszprem.html": {
-      "sha256": "ab71ac20d605975ccb20bcecaab4754a30604201f4ac1228e201807cb8237b29",
-      "bytes": 106999,
+      "sha256": "661d1f86129425f45f94d30cbda5bbfeee51665db9ddba18bcff6fa636a105fc",
+      "bytes": 110139,
       "source": "demo/karpittisztitas-veszprem.html"
     },
     "karpittisztitas-zamardi.html": {
-      "sha256": "9357285982165e91bb102bbece80fd04049f49ac95596aeef07d3967afdd712a",
-      "bytes": 136969,
+      "sha256": "59b7b04467626c63a432d8bf8971eea8c9501b021f0672b53381ed0ba14fef0e",
+      "bytes": 140109,
       "source": "demo/karpittisztitas-zamardi.html"
     },
     "karpittisztitas.html": {
-      "sha256": "7400099e20e376fe48648863926520939953932de35390258ded7f50b72d9382",
-      "bytes": 658,
+      "sha256": "a59166033d91f71cc36a7051f2d901cd8f6cd69edc10694d7c7fc778007221fc",
+      "bytes": 3798,
       "source": "legacy redirect from OLD/.htaccess"
     },
     "karpittisztito-gep-berles.html": {
-      "sha256": "fb7d23d182bcf2716d11ecf7539a12aa1edfe98a5031581487bf5f582859302e",
-      "bytes": 53578,
+      "sha256": "dc5ba05b7036783c345a34ba161b62a791e231c29cb9911b29a257c4c63a0f84",
+      "bytes": 56718,
       "source": "demo/karpittisztito-gep-berles.html"
     },
     "komarom.html": {
-      "sha256": "92130f2832f21e933fe74863f50a9f50bbb440a284c80e4052da4cc56fd2413e",
-      "bytes": 53001,
+      "sha256": "e9352cc0585b49a50971802c33b7d853fae2d34dc7aba7d94d6a11682d3ff866",
+      "bytes": 56141,
       "source": "demo/komarom.html"
     },
     "large-order-panel.css": {
@@ -16819,283 +16819,283 @@
       "source": "demo/material-recognition/design.css"
     },
     "matracisztitas.html": {
-      "sha256": "a857a982ccb50fadd975b41d1a246c1cb77ccfcd9ef77587b2e09de736ad7574",
-      "bytes": 658,
+      "sha256": "13d1f757ac03f8cdc8e5db85172358ca7283d6a09c56c3dea59d032328cd6385",
+      "bytes": 3798,
       "source": "legacy redirect from OLD/.htaccess"
     },
     "matractisztitas-badacsony.html": {
-      "sha256": "e074923077a73c01d9665c4a3a51506fe6924d235228daf4bd053bd3727da5b1",
-      "bytes": 73302,
+      "sha256": "3c16e7d2f80f187b47f7396bb91de550727b3176094a668f7333c483dad8a28e",
+      "bytes": 76442,
       "source": "demo/matractisztitas-badacsony.html"
     },
     "matractisztitas-baja.html": {
-      "sha256": "5dc0a60c569b4944a6ab1d311a947a0ed0101052bd3ece560623e5f791cffeca",
-      "bytes": 80139,
+      "sha256": "a0c3311ef4f4fd10d24dcf47156df086a2d3ce58f0e92a7b4292f872613fc430",
+      "bytes": 83279,
       "source": "demo/matractisztitas-baja.html"
     },
     "matractisztitas-balatonalmadi.html": {
-      "sha256": "956f54d138a06b6c01db91f1503c4b54e867b280456b6258bde80ab1ebe8773f",
-      "bytes": 72576,
+      "sha256": "38ba30f44b9584686c6a5a263ab2c1a9fef9810e12e0b7affdbb035d271ed6bf",
+      "bytes": 75716,
       "source": "demo/matractisztitas-balatonalmadi.html"
     },
     "matractisztitas-balatonboglar.html": {
-      "sha256": "d2fb48fa5364fedc408c5cd0e4527546fc54c8fdf9363a8e2415f325c09a60e6",
-      "bytes": 72080,
+      "sha256": "fc769f46a88e52924768a228e81a88b5e267c5dd6c53abf71518a0c27d4423bf",
+      "bytes": 75220,
       "source": "demo/matractisztitas-balatonboglar.html"
     },
     "matractisztitas-balatonfoldvar.html": {
-      "sha256": "c38f2ab374386c663eabd46769f4182385ba44139a38341f5944a72ab3c09a0a",
-      "bytes": 72679,
+      "sha256": "6a1bf4c42fca9f793a83b3e6302b21edf57abc7a6ed3800f53b96a5768e531be",
+      "bytes": 75819,
       "source": "demo/matractisztitas-balatonfoldvar.html"
     },
     "matractisztitas-balatonfured.html": {
-      "sha256": "40567ae2e52dba6dc58a12af3474597d91bdd901dc9d70ffea56dc3bd7065317",
-      "bytes": 72477,
+      "sha256": "b1d4c5958b7a9e110b5a0e6afe3d54728cf9629999eae075b84a0cb037eb784e",
+      "bytes": 75617,
       "source": "demo/matractisztitas-balatonfured.html"
     },
     "matractisztitas-balatonfuzfo.html": {
-      "sha256": "709b1fd7e0719300a0badd062a6cdfa0634693205558b0bfa99228d6515c375a",
-      "bytes": 72010,
+      "sha256": "d73aac9213dcfae435c6614174dbfed3c18007590c7d72c61969522e9870e7fe",
+      "bytes": 75150,
       "source": "demo/matractisztitas-balatonfuzfo.html"
     },
     "matractisztitas-balatonkenese.html": {
-      "sha256": "586710a65eed281f37c54823940638a7f1b4f3689db6afca493a9ebbbddd7003",
-      "bytes": 71996,
+      "sha256": "8a32a71a27a7aa3169079d5767f51ace740cdf119479da5fb0c072ec84be705d",
+      "bytes": 75136,
       "source": "demo/matractisztitas-balatonkenese.html"
     },
     "matractisztitas-balatonlelle.html": {
-      "sha256": "1b6c50f6902d33e5aec6176b7600cff48ae9874d040a1550ab672bc57c670475",
-      "bytes": 72437,
+      "sha256": "45edb9546d0c694922aac710fb72f1c871f5dc4b58a8e6c87458d815c3fa3c71",
+      "bytes": 75577,
       "source": "demo/matractisztitas-balatonlelle.html"
     },
     "matractisztitas-balatonszemes.html": {
-      "sha256": "805c03ce43d16420807f80f25aa90bc8a196776b503c63d92674b8869ab66e28",
-      "bytes": 72022,
+      "sha256": "fb8a165ce5a6bbd7eaa485e9558b7e9dce894f4c81d1ecf2f4fcc028c702ac59",
+      "bytes": 75162,
       "source": "demo/matractisztitas-balatonszemes.html"
     },
     "matractisztitas-cegeknek-bacs-kiskun.html": {
-      "sha256": "25cee3910eb2d1cae8c6500b7312aab7082e37678fbb4e5e0ac7f716402ee946",
-      "bytes": 85219,
+      "sha256": "7eb98a50c9d6dc7f762c90d9ecfda27d422c9242c496d9437f245d4dc9a71106",
+      "bytes": 88359,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-baranya.html": {
-      "sha256": "7718fdb0fa0f878b5fc33700adfba5fda4951280daf48e0f3a3fa356c5fa7fee",
-      "bytes": 84762,
+      "sha256": "4b3bb6b8f51cb7a36629a9215fc2346630fc4e05167628afd373694f0e79c5e6",
+      "bytes": 87902,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-bekes.html": {
-      "sha256": "4d4537268ce244f71a83f6d36bbee62df9fa66dc309490a14af674ba1a965ebb",
-      "bytes": 84816,
+      "sha256": "219cd5fabba7ef7072f1bc9ebf4e4619b8b6c961a8e30ef8a07a00f31ecfb5d1",
+      "bytes": 87956,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-borsod-abauj-zemplen.html": {
-      "sha256": "5888316bf88bd4411c48299ccefcf3a9e6c43c0e8bda9a113ae6d7f605023a5e",
-      "bytes": 85541,
+      "sha256": "02b23f1a7d6aec2f7a1d5fb224475fa285dbbdda68a5aef5ccabb602b5538ef7",
+      "bytes": 88681,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-budapest.html": {
-      "sha256": "a695a509c1e14d0d231b6a71f93958653f45ccc2bac622d1180d236e2526a252",
-      "bytes": 85344,
+      "sha256": "dc9a9866fc3a9286dd40dffa37069353704581f1262060b2c100b7f27a07592c",
+      "bytes": 88484,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-csongrad-csanad.html": {
-      "sha256": "015133e91fbaa5ec5a6dfab4a2d0eb8d84da96e60cf7d3424ad5383851556e21",
-      "bytes": 85367,
+      "sha256": "20179e4b815f2a41211b829a8cec34c456a3d15e27ab72bc6a8f45d6378f25eb",
+      "bytes": 88507,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-fejer.html": {
-      "sha256": "e4fd77d3c94aa0383725007d88c3c751fc2ca0feefdcde0f922cb84ffc661798",
-      "bytes": 85166,
+      "sha256": "5a0ab029ec8b7f707a8d19f4c3b542f83726fbbecc91333f2f96c3c29046ce00",
+      "bytes": 88306,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-gyor-moson-sopron.html": {
-      "sha256": "130e992e4c2c513bc3ae2a690c062ea57635d1a1f7567aa745c96839ce5d668d",
-      "bytes": 85708,
+      "sha256": "745673261d70f0a15685b48be8d42d8b87ea7cde067a3fdea9d9acce3996acae",
+      "bytes": 88848,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-hajdu-bihar.html": {
-      "sha256": "2f2a9318affafcb6d503bbbd4116557cd50cf91d54740bae802e7bc64111fa69",
-      "bytes": 85495,
+      "sha256": "0be3d50b2c97c21ed0f9017932e22d7f006cf12aea8ccad308d440d5f139b809",
+      "bytes": 88635,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-heves.html": {
-      "sha256": "44cbebe037b8acdacae5051b5bbe1854b13614fa361b847baa10232102bf7f2e",
-      "bytes": 84818,
+      "sha256": "358a86f64712691b986d404591b0da695b356c6211e21a30200e5954f045fc64",
+      "bytes": 87958,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-jasz-nagykun-szolnok.html": {
-      "sha256": "1e5b0938175897550c04bbae84a63a01b21eda98ee752b04c7733ad3f6b59955",
-      "bytes": 85429,
+      "sha256": "3f2014e4ca985eff3d9f25826ae9c68ce6bda1bba237835ac4ee1f08f7693859",
+      "bytes": 88569,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-komarom-esztergom.html": {
-      "sha256": "bb52f033c9194dea2c117b08852336ef81dd9f5d11839767588a00a33030732b",
-      "bytes": 85437,
+      "sha256": "4709012da8db1b2de2789b5276ac52e0bf9356aad36a4adc30b2c67567e07070",
+      "bytes": 88577,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-nograd.html": {
-      "sha256": "888efb80e899664efa98c9425bb7686f4717ab9580a454d7b7e04e44ca18b722",
-      "bytes": 84817,
+      "sha256": "404744ecb04194c0946f79268fc11af0aefa6e13730f3556f5c6e704998cf9d4",
+      "bytes": 87957,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-pest.html": {
-      "sha256": "265136807ba9a46d3c686cf75924f7f359101975eb5436e743252caaac747209",
-      "bytes": 85275,
+      "sha256": "6c06adb0254a731854916c1da44e110ffdaa79783659c74744e1cbbbff7e2cd7",
+      "bytes": 88415,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-somogy.html": {
-      "sha256": "8962728cb2bf1afddfdb7e394d83fef44bb7950bc7fdbddbc5afa41427272e3a",
-      "bytes": 85034,
+      "sha256": "04b180640ebc58588278aedb4342381e5d2abc2024937efebda8f35bcf8d36e4",
+      "bytes": 88174,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-szabolcs-szatmar-bereg.html": {
-      "sha256": "48a979da6310395a4ffdc4d92bd7154c5989f47bd918ca60dc54d477b09dddfd",
-      "bytes": 85609,
+      "sha256": "e1706de468db26c79bc4de1e057f92a629a5f31810be46013073949e1f1fe213",
+      "bytes": 88749,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-tolna.html": {
-      "sha256": "4808d3e39678db66a6fceb718fc8f0efacc75d17f93b92b94c347237d9e6bcfd",
-      "bytes": 84963,
+      "sha256": "60ea283492af5508436070838f717cfdb7991811d3e9fcaa1a0cb1a4f9f0821c",
+      "bytes": 88103,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-vas.html": {
-      "sha256": "dd75ea4f9cb771476edeb08437f54e68264da1da4fa1a69a14c53f31862a740d",
-      "bytes": 84822,
+      "sha256": "27e6aceb72d9397e7619b38db23228ad7231a9756d29cfc57a86d618eddeebd4",
+      "bytes": 87962,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-veszprem.html": {
-      "sha256": "9886393caca6622eda2555f17fdded8c965a964e7a18776b0267c3dee9a1bbdb",
-      "bytes": 85493,
+      "sha256": "1f529863ded1ce07817f573ceb0f6a425c8a67ff3bec026caf7348d3d7f3ed38",
+      "bytes": 88633,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek-zala.html": {
-      "sha256": "cf285a449efa52f086a52489b7cbec6d321f948e4660e85137f3ec3a475b1134",
-      "bytes": 84886,
+      "sha256": "047d0a1891afcfc5098b0d91cfc33755d025c2cb66b1f730d8a86362db8571ce",
+      "bytes": 88026,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek.html": {
-      "sha256": "855720d8f724d43a5314613387f3f644079d67e8c2f8b471d687f9a9b6b3c283",
-      "bytes": 86980,
+      "sha256": "186419ef5ed260507736e4d251c5d910f0e9ff5fe92082bd5c4dc0777022bc9a",
+      "bytes": 90120,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-dunafoldvar.html": {
-      "sha256": "90e71b9f09517eb66842e06bc8fb03d41e084a8cccdd841181bacb779b58ed1d",
-      "bytes": 80320,
+      "sha256": "0410589c775e3c00789103f3e44fbe5d471fa3fa7e5f087ab3afe8f47ad213de",
+      "bytes": 83460,
       "source": "demo/matractisztitas-dunafoldvar.html"
     },
     "matractisztitas-fonyod.html": {
-      "sha256": "cbd1631d13af83c91bcb469f2c4dd6312f55c44eb00cd17a684fe979933a8094",
-      "bytes": 72004,
+      "sha256": "d17d08bf9476d9e92a6ade7660d505081bd9ecc01dd0263b63d6c35cbd3c46e7",
+      "bytes": 75144,
       "source": "demo/matractisztitas-fonyod.html"
     },
     "matractisztitas-gyor.html": {
-      "sha256": "0d8fc1f8c8b076a0def1636e0750c214289997a909ede2fb4de40c7b8fba37da",
-      "bytes": 39365,
+      "sha256": "cf988cd3666280d0473b3f45dd98e5eef01896822a904b85a0dbd20b8c5f7ca1",
+      "bytes": 42505,
       "source": "demo/matractisztitas-gyor.html"
     },
     "matractisztitas-heviz.html": {
-      "sha256": "e5f850faf8af23069308b6e6d8e31eb21cd4a707971e270b3428fa978ae25216",
-      "bytes": 71974,
+      "sha256": "3a6c4591ed3a196db473eafe9485374bdd6b3ed178fdf2ffee5fd06161678654",
+      "bytes": 75114,
       "source": "demo/matractisztitas-heviz.html"
     },
     "matractisztitas-kalocsa.html": {
-      "sha256": "03480ad2ce57f076fe499767a5253206628a137feb296c2c87c1c5a3cc00d899",
-      "bytes": 80124,
+      "sha256": "cae15180978276734d43833279633cd3416ba6a73f17429ac1776e636affc203",
+      "bytes": 83264,
       "source": "demo/matractisztitas-kalocsa.html"
     },
     "matractisztitas-keszthely.html": {
-      "sha256": "aa65ce5336d0cd93078dcfba3075b41c98b13900c6efb72b07492393eee700d3",
-      "bytes": 72205,
+      "sha256": "e0478c0067f405668b00d23da390752a811bb9f9805580697d1f070fbefa3085",
+      "bytes": 75345,
       "source": "demo/matractisztitas-keszthely.html"
     },
     "matractisztitas-kiskoros.html": {
-      "sha256": "00f601dd40ca5ac15211c8e857007a5454c69eac7354db4e0048f853805d1d20",
-      "bytes": 65247,
+      "sha256": "e061b0eeb744fdab8a3ab24ddb4ab99547edd4b26a17ffe8e73e55f81c16fca9",
+      "bytes": 68387,
       "source": "demo/matractisztitas-kiskoros.html"
     },
     "matractisztitas-komarom.html": {
-      "sha256": "44d808dab514b468c2c81f288156ac0bc115eff9056511b078114de3685cd2d2",
-      "bytes": 40519,
+      "sha256": "81615c2c8b766163cb01e751d7c8963d8fe4c337d88b964dc03a9b57b0f5dce9",
+      "bytes": 43659,
       "source": "demo/matractisztitas-komarom.html"
     },
     "matractisztitas-mosonmagyarovar.html": {
-      "sha256": "e34dc52c4c24bce1672fe30bb50f60784551f43610b363af34216d9eb1a082f5",
-      "bytes": 40835,
+      "sha256": "5934f3700aa36dbf85152c0df5a01b32384d922bc4bd0990ecc632478b8bb131",
+      "bytes": 43975,
       "source": "demo/matractisztitas-mosonmagyarovar.html"
     },
     "matractisztitas-paks.html": {
-      "sha256": "179004f9862359a249844f9ac4686653ebd7652fb99b6bfbc085e6238708d607",
-      "bytes": 79962,
+      "sha256": "1a3e1d906890e09857f8ca4dafbd6e6dbca34e61b0ea2e725e809100438d4e7c",
+      "bytes": 83102,
       "source": "demo/matractisztitas-paks.html"
     },
     "matractisztitas-papa.html": {
-      "sha256": "a76fbdbe3b99edc0efda20d64bb9060c68b4ff723fbad035c69a29f1ba43e70d",
-      "bytes": 40168,
+      "sha256": "ab0a3ae5681d7a461ece340b7f8392d947791de06cb898e6adcd98ed68913bd3",
+      "bytes": 43308,
       "source": "demo/matractisztitas-papa.html"
     },
     "matractisztitas-revfulop.html": {
-      "sha256": "adffe82d242e0c8045c809459a0e0d0c2dd58f9e9ee9ec0aa42906694bf11adf",
-      "bytes": 72326,
+      "sha256": "960a6a8531622aaba85616927ac4e77303c3f8725a74b3d5be5557f9ed07ca78",
+      "bytes": 75466,
       "source": "demo/matractisztitas-revfulop.html"
     },
     "matractisztitas-siofok.html": {
-      "sha256": "c3501067615c2cfb46c533967cafc12b7458f33d0d8ea14ef999cd6866cfba87",
-      "bytes": 72017,
+      "sha256": "f7734008a26dc96b00dbcc479d4637dc9789e2e33f925246e4b351b559cf6a2b",
+      "bytes": 75157,
       "source": "demo/matractisztitas-siofok.html"
     },
     "matractisztitas-solt.html": {
-      "sha256": "503f82779f25c1378816219b8cc7fa24ba21c2b89cbd4e54b6bb7dbed046165e",
-      "bytes": 65050,
+      "sha256": "cfc02b500d3216e23cc7a0b4d7d988d6d84c992c86b5e72562dea8404d9e9a05",
+      "bytes": 68190,
       "source": "demo/matractisztitas-solt.html"
     },
     "matractisztitas-sopron.html": {
-      "sha256": "bb725662d73d267ae6c99ddeeee6779a0b6106c4865addb7c33aad66854808b7",
-      "bytes": 40588,
+      "sha256": "1092ce00d7d304a96e33d6c6080f34b49f25d0eaa6b285f61f2f445ef94355e8",
+      "bytes": 43728,
       "source": "demo/matractisztitas-sopron.html"
     },
     "matractisztitas-szekszard.html": {
-      "sha256": "64e0a359b1b981fd6ad241f216e56a83021caa0d1f8a13b4e8c2959a75a330f8",
-      "bytes": 65240,
+      "sha256": "c36647265d2aa77de8f290ba412d795d9341149f6554e2a0a09f6fbcb4c316f9",
+      "bytes": 68380,
       "source": "demo/matractisztitas-szekszard.html"
     },
     "matractisztitas-szombathely.html": {
-      "sha256": "ca5df5722f5dd484b4487b12852ee24421993ade8925e20a8a31e82e3870753d",
-      "bytes": 40662,
+      "sha256": "e25c6bd4eae3f7409beb5a5f7ca628410aceb5a4061bbf8038927f44ca0fe499",
+      "bytes": 43802,
       "source": "demo/matractisztitas-szombathely.html"
     },
     "matractisztitas-tapolca.html": {
-      "sha256": "64171a04d2cb8e47a55cb07037ac87c612fef79076f0aa7367e2ad271b2751fa",
-      "bytes": 72028,
+      "sha256": "36df968c76101c2f15982086654a5f12ff02051dbdf485dd72232f8ded9c91ce",
+      "bytes": 75168,
       "source": "demo/matractisztitas-tapolca.html"
     },
     "matractisztitas-tata.html": {
-      "sha256": "8e7199064868f8939b680922454459525be29079a8f7bf71c57580cb36f26c59",
-      "bytes": 39856,
+      "sha256": "cc95018de57165d0aad425f8c0afcecbdbbab43ffed1927df5ad0c1888f8fb81",
+      "bytes": 42996,
       "source": "demo/matractisztitas-tata.html"
     },
     "matractisztitas-tatabanya.html": {
-      "sha256": "23adac30d79c0a3ebd0eee198b2548b3141ac0939ee5d848f567e930eae0c1b1",
-      "bytes": 40680,
+      "sha256": "29138ca04a08ebdddead31feb450f96182fc7fc1e3518b5d53eba787495a02db",
+      "bytes": 43820,
       "source": "demo/matractisztitas-tatabanya.html"
     },
     "matractisztitas-tihany.html": {
-      "sha256": "2a186280a8c5a527eaf2baa3fc56aab24c19b1ea7b4890e915e1d544fec520d9",
-      "bytes": 71941,
+      "sha256": "2078718e4dd8510bff9af299ce44d25dad0e658cade34f52b5b9924186248564",
+      "bytes": 75081,
       "source": "demo/matractisztitas-tihany.html"
     },
     "matractisztitas-veszprem.html": {
-      "sha256": "9fe8b01eee1e07dce67a65f4231e37c3e0d930ea1e565fded2a38796cbf2f28c",
-      "bytes": 40523,
+      "sha256": "f6be009a5c72cde2f38f7d7fee0e92547084753de572351a69dc5a5ad634d306",
+      "bytes": 43663,
       "source": "demo/matractisztitas-veszprem.html"
     },
     "matractisztitas-zamardi.html": {
-      "sha256": "4a100abf1facffbb40b3fbfa8768ea50a3cbd777b43fd1f898f874395e5c9166",
-      "bytes": 72085,
+      "sha256": "e8f540da1ecf786a6ceb22be9e32d5a0027b35a83c3e8aef63393f117e065ae7",
+      "bytes": 75225,
       "source": "demo/matractisztitas-zamardi.html"
     },
     "matractisztitas.html": {
-      "sha256": "a857a982ccb50fadd975b41d1a246c1cb77ccfcd9ef77587b2e09de736ad7574",
-      "bytes": 658,
+      "sha256": "13d1f757ac03f8cdc8e5db85172358ca7283d6a09c56c3dea59d032328cd6385",
+      "bytes": 3798,
       "source": "legacy redirect from OLD/.htaccess"
     },
     "mediterranean/assets/armchair.webp": {
@@ -17160,8 +17160,8 @@
     },
     "megrendeles.html": {
       "source": "release-support/homepage-booking/booking-hu.html",
-      "bytes": 24774,
-      "sha256": "60cff695b694a2b8e8dc8e88278a8d9ecb9983ff2ff98548e64e63de2427bc72"
+      "bytes": 27914,
+      "sha256": "ffb88925dd07b3b0eed36f5c7114a04c49fa2d4c7f2dd6027f4ddd93a80f5d87"
     },
     "mobile-menu.js": {
       "sha256": "5d683e7cd1f00f95fafe243588d4ebe7d5036ed200e22511181b0f3b5b082a0f",
@@ -17304,243 +17304,243 @@
       "source": "style.css"
     },
     "szonyegtisztitas-badacsony.html": {
-      "sha256": "4897291946d847c25de0955d6d4d6f0b1f98de1d4d3dd6d06fac1d56032c196a",
-      "bytes": 64018,
+      "sha256": "f801468e642b8872873b0036ff75250948746ce21d6219141360377a70b07b7c",
+      "bytes": 67158,
       "source": "demo/szonyegtisztitas-badacsony.html"
     },
     "szonyegtisztitas-balatonalmadi.html": {
-      "sha256": "8bee52ba0d4d24087749b308702187fba56bb338354d854df454250df5412168",
-      "bytes": 64522,
+      "sha256": "64dea65a1288a593d6b0774514f41c1f9873b6c4712a44a2b46fa4e0f4491c8a",
+      "bytes": 67662,
       "source": "demo/szonyegtisztitas-balatonalmadi.html"
     },
     "szonyegtisztitas-balatonboglar.html": {
-      "sha256": "e74446c28869f951bd79ad5a7bfde1420298999bc13941a9e5f2212e2cf7c537",
-      "bytes": 18801,
+      "sha256": "fcff2c51055a26fa3edafcb70fe01186eff95f65de21c58314baadfe72228b84",
+      "bytes": 21941,
       "source": "release-support/supplemental/szonyegtisztitas-balatonboglar.html"
     },
     "szonyegtisztitas-balatonfoldvar.html": {
-      "sha256": "42c1b3c1e55771f0ea13fe855e28b747499b71191cd4790ec75109b7efd0da91",
-      "bytes": 64550,
+      "sha256": "cf546a1c724fc808cad2527b5bb73866a888b3842832e1aadc91eb0ad19c55c8",
+      "bytes": 67690,
       "source": "demo/szonyegtisztitas-balatonfoldvar.html"
     },
     "szonyegtisztitas-balatonfured.html": {
-      "sha256": "453de9fa3c231b84c8dea83fef7414e878aa9d6ce776f4ed41fc344ba7ff6a79",
-      "bytes": 64232,
+      "sha256": "d0fb91bfda37921cb31ca2ae993500c2d1d7e9c33934e18236fdc1e9ef6d8503",
+      "bytes": 67372,
       "source": "demo/szonyegtisztitas-balatonfured.html"
     },
     "szonyegtisztitas-balatonfuzfo.html": {
-      "sha256": "86d8192892f64aa95f5f47bc0ebc0470cf11d96d6fa3172e3f77097b268264ce",
-      "bytes": 18784,
+      "sha256": "baeac8e52389913a2890c34aec0f6655e23ed7a12aaf4c482e1033681815afcc",
+      "bytes": 21924,
       "source": "release-support/supplemental/szonyegtisztitas-balatonfuzfo.html"
     },
     "szonyegtisztitas-balatonkenese.html": {
-      "sha256": "331ae8b35261e5b9c3d1937a5ff61e4746f112f4a04620de7f77bedf013ed86a",
-      "bytes": 18781,
+      "sha256": "8c62b385c8b6ea45380f91d17c87fee5234e9d7ab26f6d0604c00f1e0c0d043d",
+      "bytes": 21921,
       "source": "release-support/supplemental/szonyegtisztitas-balatonkenese.html"
     },
     "szonyegtisztitas-balatonlelle.html": {
-      "sha256": "35af6312d860677b74a865bdd73bd400f2a1c8a6d83900b440f9654d51b24ecb",
-      "bytes": 64147,
+      "sha256": "da210293345b20fe018c20cf02246aadbffb682c9dbe5d37c1a1053ec6b53786",
+      "bytes": 67287,
       "source": "demo/szonyegtisztitas-balatonlelle.html"
     },
     "szonyegtisztitas-balatonszemes.html": {
-      "sha256": "71a651ef28c294e6e6b126c4566807b5e1b9fbb7799f63b515937a74909cd600",
-      "bytes": 18773,
+      "sha256": "f9eb152a9e94712e4e317d1c21d9a31f0e88ef39b2166f66bb6150130d8c4a30",
+      "bytes": 21913,
       "source": "release-support/supplemental/szonyegtisztitas-balatonszemes.html"
     },
     "szonyegtisztitas-fonyod.html": {
-      "sha256": "37f5f200bbfab9d01c61d8500f2940c8571fdef9879f679d9d0ac4202e73b082",
-      "bytes": 63558,
+      "sha256": "ab8dd66da5e362f5938c80974d3dbbae28e461f58eabaed131193e71b185387b",
+      "bytes": 66698,
       "source": "demo/szonyegtisztitas-fonyod.html"
     },
     "szonyegtisztitas-gyor.html": {
-      "sha256": "b4af10dc6dbc8bbd3f6aa182866bd4e3f81e4d5f2286a014f817760b80dfdf9d",
-      "bytes": 24479,
+      "sha256": "659445f7b43fff149daae0899a324f9dec9a8151a7e7bd142c3122a0a5287e4b",
+      "bytes": 27619,
       "source": "demo/szonyegtisztitas-gyor.html"
     },
     "szonyegtisztitas-heviz.html": {
-      "sha256": "e049de9824538823e26db8887be46ea20e0c868113b96a1ab6863776e5e29f9b",
-      "bytes": 63647,
+      "sha256": "57844e564f51d304dd41c19f5cb37c9ccae66577ab4278090e99302f6b9811a0",
+      "bytes": 66787,
       "source": "demo/szonyegtisztitas-heviz.html"
     },
     "szonyegtisztitas-keszthely.html": {
-      "sha256": "b4ee4d28c483ad4e4d2cfced8abc65162772dc6c075daf0b08f195f5216f6bcc",
-      "bytes": 63865,
+      "sha256": "ab6c35677c4583add0965808f96d4bb2324634ae2be9d434ecc15256e0236481",
+      "bytes": 67005,
       "source": "demo/szonyegtisztitas-keszthely.html"
     },
     "szonyegtisztitas-komarom.html": {
-      "sha256": "2a27e697b0d75e2fc85e9fae2e14354f66e21e887f30e66a1c340a3df9f4039a",
-      "bytes": 24686,
+      "sha256": "24d2e8da1ad12260cb96afe3c67032d0b9619648d711fd9294e0679cfebc739b",
+      "bytes": 27826,
       "source": "demo/szonyegtisztitas-komarom.html"
     },
     "szonyegtisztitas-mosonmagyarovar.html": {
-      "sha256": "1478a41c9b64427de61312791f2a5d3141bd86585f55e4a3de0a9b3d1ffc9aba",
-      "bytes": 25294,
+      "sha256": "de43437a2170c57b31c5d452329a65a378c744637068b2c0a9e260cc897a9448",
+      "bytes": 28434,
       "source": "demo/szonyegtisztitas-mosonmagyarovar.html"
     },
     "szonyegtisztitas-papa.html": {
-      "sha256": "7ce688c8e09071cd4006ebf876718a62195135c96c9e0abe5b3e3464b3ec4bec",
-      "bytes": 24482,
+      "sha256": "8cc990a0c9a8cba0ebba4f55049791626cd7cd1c00e0e73f27e27cc5f7002adc",
+      "bytes": 27622,
       "source": "demo/szonyegtisztitas-papa.html"
     },
     "szonyegtisztitas-revfulop.html": {
-      "sha256": "3afc803e51a860bf949d2d24196b7ec0a0767921f11e8bac6a09854949221618",
-      "bytes": 64094,
+      "sha256": "0711e2a4a2b636df42f916fba49366f6671c84226dad8076b4d687aa5775dd73",
+      "bytes": 67234,
       "source": "demo/szonyegtisztitas-revfulop.html"
     },
     "szonyegtisztitas-siofok.html": {
-      "sha256": "44877b1e34e40bf36bd1499c70775b1dfa438519d063986fb2c5cd41e173d48e",
-      "bytes": 63633,
+      "sha256": "eeaf8e610f2368cabb542998903c90871e4520d4b1dfeb103f0fe5aec32f827f",
+      "bytes": 66773,
       "source": "demo/szonyegtisztitas-siofok.html"
     },
     "szonyegtisztitas-sopron.html": {
-      "sha256": "5b66ec9cd1db666b2e394726db489d66b2df8dc616ff0b30571d1efe8369ea85",
-      "bytes": 24613,
+      "sha256": "70bae850ef0607dd47cba54203837be53806fc0e6ea7e3ebf51ccfc6889db638",
+      "bytes": 27753,
       "source": "demo/szonyegtisztitas-sopron.html"
     },
     "szonyegtisztitas-szombathely.html": {
-      "sha256": "15210ae4451b74bbd140ead687c9a7e0e54d0f6724ba65e71d5ce9564bd5072a",
-      "bytes": 24904,
+      "sha256": "04ff906b502b7f9b63fd13705173f95dc320f1214f3630deca1628c1c852cd32",
+      "bytes": 28044,
       "source": "demo/szonyegtisztitas-szombathely.html"
     },
     "szonyegtisztitas-tapolca.html": {
-      "sha256": "66dbbdb61f5063596de93c25f1401950a09c6c2ece3b9360c897f2f8259a2c4b",
-      "bytes": 63592,
+      "sha256": "315f9b08725508f38064cf99db2e69778d6eedefe5d7989a63d4c43924746b5a",
+      "bytes": 66732,
       "source": "demo/szonyegtisztitas-tapolca.html"
     },
     "szonyegtisztitas-tata.html": {
-      "sha256": "77f19bcb9c8ced5fbec2905f27a2f979f3905a7404ca90fa749c0be7f9797b35",
-      "bytes": 24472,
+      "sha256": "53e75332442cdb0e347935a411ea5a18afa25c8abf93a45c6eed7a2cef2c8de3",
+      "bytes": 27612,
       "source": "demo/szonyegtisztitas-tata.html"
     },
     "szonyegtisztitas-tatabanya.html": {
-      "sha256": "30e7755fd3cea25b1fe64a8547dc35b94370734e4496d9a0e23a980c1cf20c49",
-      "bytes": 24849,
+      "sha256": "6710a621fcf2a1581b4da46b469d0fbe75d8a66cbed9f321a4f4d5e70e9066ef",
+      "bytes": 27989,
       "source": "demo/szonyegtisztitas-tatabanya.html"
     },
     "szonyegtisztitas-tihany.html": {
-      "sha256": "69a1e5fdf2e039e89597bb1f411b0bf64df4c9b65078010d3a09782153514213",
-      "bytes": 63579,
+      "sha256": "61972c7375fdda597f212750a00e1f1b0a8c784e75bb8b9f96edba4440803c76",
+      "bytes": 66719,
       "source": "demo/szonyegtisztitas-tihany.html"
     },
     "szonyegtisztitas-veszprem.html": {
-      "sha256": "506d5e0b5773968e592c099b9eabec57167b5e304f34a332448b63eab1224f2d",
-      "bytes": 24759,
+      "sha256": "047e636c121f7765a51bd8f904260403d85b1612ebe5beb8b5857a976310623b",
+      "bytes": 27899,
       "source": "demo/szonyegtisztitas-veszprem.html"
     },
     "szonyegtisztitas-zamardi.html": {
-      "sha256": "9fc531dead386eb1ad2b63956239cf7f5a0bf363eb9ccc8d186773c7ac23d1b7",
-      "bytes": 63833,
+      "sha256": "ef6619129d7ba05363f9901a5a9ae7f74dfdc526ccc832e3d760feae49c85e63",
+      "bytes": 66973,
       "source": "demo/szonyegtisztitas-zamardi.html"
     },
     "takaritas-badacsony.html": {
-      "sha256": "115265e4bf92922fd8e89b97761b865994cce060c20e38f62c49a431e036acf0",
-      "bytes": 63585,
+      "sha256": "ee7d4d9d0e4d6c745ec1443ef8c65a424c3f92240a68dd7feb7e8572d6c1e85d",
+      "bytes": 66725,
       "source": "demo/takaritas-badacsony.html"
     },
     "takaritas-balatonalmadi.html": {
-      "sha256": "144b2570ca0f76185f23ab74dfd346da59a0d1baf8a0ff49d4e7ce7d0db6d110",
-      "bytes": 64104,
+      "sha256": "c31256a32eb820966ec212a03fe1e5625afc4000a7d66e0f3cffa4389793cb8b",
+      "bytes": 67244,
       "source": "demo/takaritas-balatonalmadi.html"
     },
     "takaritas-balatonfoldvar.html": {
-      "sha256": "5b0a20cd196787f770e9b16f00da794af16b55195835624f75f79ad50e57ba4a",
-      "bytes": 64115,
+      "sha256": "3eae3e2a1d852dfceb7819c2a7c2fbae98947ea2d604dba119d58d0c5617282a",
+      "bytes": 67255,
       "source": "demo/takaritas-balatonfoldvar.html"
     },
     "takaritas-balatonfured.html": {
-      "sha256": "b0fc0a8d199a3c0010632254a762b91a9d54d769e879d1e1655323837e889fc3",
-      "bytes": 63877,
+      "sha256": "f544180d780781200dd2becb804301de8d03106bedc9f220431ddcecb2aa4b45",
+      "bytes": 67017,
       "source": "demo/takaritas-balatonfured.html"
     },
     "takaritas-balatonlelle.html": {
-      "sha256": "89bee6c88f6db3e52655fb1176f60f442f839ef34b6b84eafeb44b16c6f2959a",
-      "bytes": 63688,
+      "sha256": "5844add76e19d8d5fc0d1d0b5636109026dba6425918cb12b029bb2a8ba691ec",
+      "bytes": 66828,
       "source": "demo/takaritas-balatonlelle.html"
     },
     "takaritas-fonyod.html": {
-      "sha256": "2947b09ad671ff44b91b5e8019f62bf1e59a9756bf0c3bb96cd39574ad46d078",
-      "bytes": 63166,
+      "sha256": "01669cc7769e797a93d3f8f49f832e0898d490d92c3736deb4abc481b559951b",
+      "bytes": 66306,
       "source": "demo/takaritas-fonyod.html"
     },
     "takaritas-gyor.html": {
-      "sha256": "3502d111be25909dba8d0a6f86e660c34e1b9126e5ff3cb3106b361bbc139b2d",
-      "bytes": 24272,
+      "sha256": "e7d5a4c5df3d0b9396552987457646cce3dc19f799c0af256f2d9596bcccccd2",
+      "bytes": 27412,
       "source": "demo/takaritas-gyor.html"
     },
     "takaritas-heviz.html": {
-      "sha256": "ea8d1d9fd66e182036f5cb868b0a6fd983452da65fe03507d236039b81199d20",
-      "bytes": 63215,
+      "sha256": "2792de2fc68341b2422a055e06aa46676ecf8605e74b74cbee4b547466ab58c6",
+      "bytes": 66355,
       "source": "demo/takaritas-heviz.html"
     },
     "takaritas-keszthely.html": {
-      "sha256": "f12f526d6b72509a2923f0e0e8bcf24ebed90744a634db2d7ef6d1a2bb60b676",
-      "bytes": 63427,
+      "sha256": "83785d3e014db62ab8f830e7460ca798bd86267e3f92c3c611c9d8bae64ebaa3",
+      "bytes": 66567,
       "source": "demo/takaritas-keszthely.html"
     },
     "takaritas-komarom.html": {
-      "sha256": "94f7d37481cb09a2ee8706550fc2bff25bcce4d46707ba60fb68f234209fbcb7",
-      "bytes": 24479,
+      "sha256": "89f7113d1b3a79d6bc54187f6e3c8b47a0a54d4c91caa0e0fe8c7fac87ecd969",
+      "bytes": 27619,
       "source": "demo/takaritas-komarom.html"
     },
     "takaritas-mosonmagyarovar.html": {
-      "sha256": "4ab3e4a55e30587bd750863ebe540e328cff8cbe1fd409775da3fa55b529c44e",
-      "bytes": 25087,
+      "sha256": "b501b8b5a391ae4cb044a855289f3fac2700fad132f62682aca1bc8b6dde499b",
+      "bytes": 28227,
       "source": "demo/takaritas-mosonmagyarovar.html"
     },
     "takaritas-papa.html": {
-      "sha256": "3d2cc59d10f92ccde121c792e27645318d1b5c92dead8db62d9fb97c058d5463",
-      "bytes": 24275,
+      "sha256": "ccef72e5a1fedf716d5bc92d04e71246fb52aae5300248508b37b60027bfb02a",
+      "bytes": 27415,
       "source": "demo/takaritas-papa.html"
     },
     "takaritas-revfulop.html": {
-      "sha256": "6d68008981ace00da8d12cf01febb796068b3cfe9997fd489a8da64b7b83ae32",
-      "bytes": 63647,
+      "sha256": "d5ddb895fc16390a011af85c7d210d51797a0e77d39cf85147b03c4b0cb07795",
+      "bytes": 66787,
       "source": "demo/takaritas-revfulop.html"
     },
     "takaritas-siofok.html": {
-      "sha256": "fe9e16228ef26c97a13d567c56443626ca9662d46e4b36f86afe78bf7556631d",
-      "bytes": 63206,
+      "sha256": "22e4dac3ac4f3e4b86562d54f1a11cc48932358a48b2c308558ec704e87050cc",
+      "bytes": 66346,
       "source": "demo/takaritas-siofok.html"
     },
     "takaritas-sopron.html": {
-      "sha256": "a4ff1938982beef66bd8d3e3c5ec03f06cdade2a1f21c0e70ce3db210c536316",
-      "bytes": 24406,
+      "sha256": "65d23d4c9309d8c3e0ab8ac888557924d2498143d5dc8bf3b2117cd8011650fb",
+      "bytes": 27546,
       "source": "demo/takaritas-sopron.html"
     },
     "takaritas-szombathely.html": {
-      "sha256": "a86010cc3eb48b9566431d9051dbffbcc2654e0f95f2e0ccbe0b7aac27392749",
-      "bytes": 24697,
+      "sha256": "f476b2ae72eeef508ef9327adda6afccb263aee2083a4fd925f0d04f97c7937b",
+      "bytes": 27837,
       "source": "demo/takaritas-szombathely.html"
     },
     "takaritas-tapolca.html": {
-      "sha256": "7c35d93385b90f5c3e02bafabbde24b1cc5da1a0f8c9d301b055c502e4d864de",
-      "bytes": 63177,
+      "sha256": "6f28dfa048aeb118ec57668c6d142c71e94020af06fd7aafdcaa30e09d66e173",
+      "bytes": 66317,
       "source": "demo/takaritas-tapolca.html"
     },
     "takaritas-tata.html": {
-      "sha256": "3977932e2531f541da565010550afe499ac5ec9c76bce06781e1c568aa31a038",
-      "bytes": 24265,
+      "sha256": "176e929d72aa9b496c9ebfbf1800c602ed11513618f35f58eacd5474d0a2dc09",
+      "bytes": 27405,
       "source": "demo/takaritas-tata.html"
     },
     "takaritas-tatabanya.html": {
-      "sha256": "4ed70dfb295eced6b62df4929261ba4b180a4f49032405e14b92b74a2b37d2d4",
-      "bytes": 24642,
+      "sha256": "9a1e88ee20d7c4cb5ac8d0f3a27e26c3545d353ac9a89634fa7341a5f942fed0",
+      "bytes": 27782,
       "source": "demo/takaritas-tatabanya.html"
     },
     "takaritas-tihany.html": {
-      "sha256": "2a0f2ecbdacb4fc1800aca50da79364bf6824f7fd52970d7712caf999c9133c5",
-      "bytes": 63111,
+      "sha256": "9c706e599584da92d70fd43c77acc40c7c8daffd2903ae087a19d21f710cf430",
+      "bytes": 66251,
       "source": "demo/takaritas-tihany.html"
     },
     "takaritas-veszprem.html": {
-      "sha256": "50d11dff27fb775b5944e56b54a1ba55e52e5eb138e938007b593df222eb80e4",
-      "bytes": 24552,
+      "sha256": "1d229e1ba5d439e59b880303960047fe06a8a900cb59daf43e3b184f4bf73433",
+      "bytes": 27692,
       "source": "demo/takaritas-veszprem.html"
     },
     "takaritas-zamardi.html": {
-      "sha256": "d885ffb9d006e8cdc62a03ccfda46b3e8f2411e420d93836c9afb2c8abcf243f",
-      "bytes": 63379,
+      "sha256": "dc3c6032d4c92370f70be7c01884830ec38cf52a62f4a56f4ee9cab9123fa3fd",
+      "bytes": 66519,
       "source": "demo/takaritas-zamardi.html"
     },
     "ui/assets/dining-card.webp": {
@@ -18308,6 +18308,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "70c2ca254231e7f594bef3342d1dc873851c4a2676f075c9cfa379fba4bef395"
+    "sha256": "fd25e9e69c690e0e8b07b8e434baa31ae74990493745faf216a7e283f6663a6a"
   }
 }
