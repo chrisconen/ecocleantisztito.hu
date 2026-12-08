@@ -2,13 +2,13 @@
  {
   "glob": "**/*.html",
   "old": "\"reviewCount\": \"209\"",
-  "new": "\"reviewCount\": \"215\"",
+  "new": "\"reviewCount\": \"219\"",
   "why": "F9: élő Google-szám 2026-11-23 (215, 5,0)"
  },
  {
   "glob": "komarom.html",
   "old": "\"ratingCount\": \"48\"",
-  "new": "\"ratingCount\": \"215\"",
+  "new": "\"ratingCount\": \"219\"",
   "why": "F9: a cég összesített Google-értékelésszáma"
  },
  {
