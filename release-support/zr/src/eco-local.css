@@ -38,3 +38,7 @@
 .eco-local-src{font-size:10.5px;color:#7b877e;margin:14px 0 0}
 @media(max-width:900px){.eco-local-zones{grid-template-columns:1fr}.eco-local{padding:48px 0}}
 @media(max-width:520px){.eco-zip-row{flex-direction:column}.eco-zip button{width:100%}}
+.eco-local-far{margin-top:16px;background:#fbfaf5;border:1px solid #dce1d5;border-radius:5px;padding:14px 18px}
+.eco-local-far summary{cursor:pointer;font-weight:700;font-size:13px;color:#263f32}
+.eco-local-far p{font-size:12px;line-height:1.8;color:#59675d;margin:12px 0 0}
+.eco-local-far strong{color:#263f32}
