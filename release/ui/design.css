@@ -501,4 +501,4 @@ body[data-local-city] .section-title{overflow-wrap:anywhere}
 body[data-local-city] .nav-mobile:not(.active),body[data-local-city] .bixol-mobile-menu:not(.active){display:none!important}
 @media(min-width:1051px){.nav-main.eco-local-nav{gap:14px}.nav-main.eco-local-nav .nav-link{font-size:12px;padding-inline:0}}
 @media(max-width:1050px){body[data-local-city] .nav-logo{min-width:0;flex-shrink:1}body[data-local-city] .nav-logo-text span{max-width:140px;font-size:9px;letter-spacing:1px}body[data-local-city] .nav-mobile-toggle{flex-shrink:0}}
-@media(max-width:350px){body[data-local-city] .nav-logo-text span{max-width:105px}}
+@media(max-width:350px){body[data-local-city] .nav-logo-text span{max-width:105px}}@media(max-width:600px){body .comparison-table{display:block;overflow-x:auto}}

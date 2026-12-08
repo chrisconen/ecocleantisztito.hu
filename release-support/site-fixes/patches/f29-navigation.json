@@ -1,0 +1,68 @@
+[
+ {
+  "glob": "ui/navigation.js",
+  "old": "let currentOpenMenu = null;",
+  "new": "// Angol oldalak: csak a kárpit- és matracoldalaknak van angol változata, a többi link a magyar oldalra visz.\r\nconst menuEn = document.documentElement.lang.startsWith('en') && {\r\n    karpittisztitas: { path: 'upholstery-cleaning', title: 'Upholstery cleaning', subtitle: 'Deep cleaning for sofas, armchairs and chairs', desc: 'Upholstery cleaning for homes and offices: sofas, sofa beds, armchairs, dining chairs and office chairs.' },\r\n    matractisztitas: { path: 'mattress-cleaning', title: 'Mattress cleaning', subtitle: 'Deep cleaning, dust-mite and allergen treatment', desc: 'Mattress cleaning and dust-mite treatment for homes and accommodation such as hotels, student halls and children’s camps.' },\r\n    szonyegtisztitas: { path: '../szonyegtisztitas', title: 'Industrial carpet & rug cleaning', subtitle: 'Fitted carpets, large areas', desc: 'Business customers only: fitted carpets in offices, office buildings, hotels, banks and conference rooms. City pages are in Hungarian.' },\r\n    takaritas: { path: '../takaritas', title: 'Industrial cleaning services', subtitle: 'Offices, plants, factories', desc: 'Cleaning services for companies: daily cleaning, deep cleaning and post-construction cleaning. City pages are in Hungarian.' },\r\n    ablaktisztitas: { path: '../ablaktisztitas', title: 'Window and shop window cleaning', subtitle: 'Large glass surfaces', desc: 'One-off and regular cleaning of shop windows, glass façades, shopping centres and car showrooms. City pages are in Hungarian.' }\r\n};\r\n\r\nlet currentOpenMenu = null;",
+  "why": "F29: angol oldalon angol szöveg és élő városlinkek a menüben (az en/karpittisztitas-*.html 404 volt)"
+ },
+ {
+  "glob": "ui/navigation.js",
+  "old": "const data = menuData[normalizedKey];",
+  "new": "const data = menuData[normalizedKey] && { path: normalizedKey, ...menuData[normalizedKey], ...(menuEn && menuEn[normalizedKey]) };",
+  "why": "F29: angol oldalon angol szöveg és élő városlinkek a menüben (az en/karpittisztitas-*.html 404 volt)"
+ },
+ {
+  "glob": "ui/navigation.js",
+  "old": "normalizedKey + '-' + slug",
+  "new": "data.path + '-' + slug",
+  "why": "F29: angol oldalon angol szöveg és élő városlinkek a menüben (az en/karpittisztitas-*.html 404 volt)"
+ },
+ {
+  "glob": "ui/navigation.js",
+  "old": "<span class=\"badge-both\">Privát + céges</span>'",
+  "new": "<span class=\"badge-both\">' + (menuEn ? 'Private + business' : 'Privát + céges') + '</span>'",
+  "why": "F29: angol oldalon angol szöveg és élő városlinkek a menüben (az en/karpittisztitas-*.html 404 volt)"
+ },
+ {
+  "glob": "ui/navigation.js",
+  "old": "<span class=\"badge-business\">Csak céges</span>'",
+  "new": "<span class=\"badge-business\">' + (menuEn ? 'Business only' : 'Csak céges') + '</span>'",
+  "why": "F29: angol oldalon angol szöveg és élő városlinkek a menüben (az en/karpittisztitas-*.html 404 volt)"
+ },
+ {
+  "glob": "ui/navigation.js",
+  "old": "</svg> Válassz várost</div>'",
+  "new": "</svg> ' + (menuEn ? 'Choose a city' : 'Válassz várost') + '</div>'",
+  "why": "F29: angol oldalon angol szöveg és élő városlinkek a menüben (az en/karpittisztitas-*.html 404 volt)"
+ },
+ {
+  "glob": "ui/navigation.js",
+  "old": "aria-label=\"Bezárás\">",
+  "new": "aria-label=\"' + (menuEn ? 'Close' : 'Bezárás') + '\">",
+  "why": "F29: angol oldalon angol szöveg és élő városlinkek a menüben (az en/karpittisztitas-*.html 404 volt)"
+ },
+ {
+  "glob": "ui/rollout.js",
+  "old": "const link=item.querySelector(':scope > .nav-mobile-link,:scope > a');if(!link)return;",
+  "new": "const link=item.querySelector(':scope > .nav-mobile-link,:scope > a');if(!link)return;\n      if(!link.matches('a')){buttonize(link);onKey(link,()=>link.click());}",
+  "why": "F29: a városválasztó menü billentyűzettel is nyitható a városi oldalakon"
+ },
+ {
+  "glob": "ui/rollout.js",
+  "old": "menu.querySelectorAll('.open').forEach(x=>{x.classList.remove('open');x.querySelector('a')?.setAttribute",
+  "new": "menu.querySelectorAll('.open').forEach(x=>{x.classList.remove('open');x.querySelector('[aria-expanded]')?.setAttribute",
+  "why": "F29: a városválasztó menü billentyűzettel is nyitható a városi oldalakon"
+ },
+ {
+  "glob": "ui/rollout.js",
+  "old": "    let origin=null,lastOpen=false;\n",
+  "new": "    let origin=null,lastOpen=false;\n    d.querySelectorAll('.nav-item[data-menu] .nav-link').forEach(link=>{buttonize(link);onKey(link,()=>link.click());});\n",
+  "why": "F29: a városválasztó menü billentyűzettel is nyitható a városi oldalakon"
+ },
+ {
+  "glob": "ui/design.css",
+  "old": "@media(max-width:350px){body[data-local-city] .nav-logo-text span{max-width:105px}}",
+  "new": "@media(max-width:350px){body[data-local-city] .nav-logo-text span{max-width:105px}}@media(max-width:600px){body .comparison-table{display:block;overflow-x:auto}}",
+  "why": "F29: a balatoni matracoldalak táblázata szélesebb volt a telefonnál, és a menügombot kitolta a képernyőről"
+ }
+]

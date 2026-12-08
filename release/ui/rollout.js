@@ -35,8 +35,9 @@
     overlay.addEventListener('click',()=>setOpen(false));closeButton?.addEventListener('click',()=>setOpen(false));
     menu.querySelectorAll('.nav-mobile-item,.has-submenu').forEach(item=>{
       const link=item.querySelector(':scope > .nav-mobile-link,:scope > a');if(!link)return;
+      if(!link.matches('a')){buttonize(link);onKey(link,()=>link.click());}
       link.setAttribute('aria-expanded','false');
-      link.addEventListener('click',e=>{e.preventDefault();const open=!item.classList.contains('open');menu.querySelectorAll('.open').forEach(x=>{x.classList.remove('open');x.querySelector('a')?.setAttribute('aria-expanded','false');});item.classList.toggle('open',open);link.setAttribute('aria-expanded',String(open));});
+      link.addEventListener('click',e=>{e.preventDefault();const open=!item.classList.contains('open');menu.querySelectorAll('.open').forEach(x=>{x.classList.remove('open');x.querySelector('[aria-expanded]')?.setAttribute('aria-expanded','false');});item.classList.toggle('open',open);link.setAttribute('aria-expanded',String(open));});
     });
     menu.querySelectorAll('a[href]').forEach(a=>a.addEventListener('click',()=>{if(a.getAttribute('href')!=='#')setOpen(false);}));
     d.addEventListener('keydown',e=>{if(menu.classList.contains('active')){if(e.key==='Escape')setOpen(false);else trap(e,menu);}if(e.key==='Escape')d.querySelectorAll('.desktop-menu .open').forEach(x=>{x.classList.remove('open');x.querySelector('a')?.setAttribute('aria-expanded','false');});});
@@ -45,6 +46,7 @@
   const mega=d.getElementById('megaMenuContainer');
   if(mega){
     let origin=null,lastOpen=false;
+    d.querySelectorAll('.nav-item[data-menu] .nav-link').forEach(link=>{buttonize(link);onKey(link,()=>link.click());});
     const sync=()=>{
       const open=mega.classList.contains('active');mega.inert=!open;
       d.querySelectorAll('.nav-item').forEach(item=>{const link=item.querySelector('.nav-link');link?.setAttribute('aria-expanded',String(item.classList.contains('active')));link?.setAttribute('aria-controls',mega.id);});

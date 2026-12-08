@@ -1,0 +1,110 @@
+[
+ {
+  "glob": "studio/configurator.js",
+  "old": "const english=typeof document!=='undefined'&&document.documentElement.lang==='en';",
+  "new": "const english=typeof document!=='undefined'&&document.documentElement.lang==='en';\n  // magyar -> angol, a hosszabb kifejezés elöl; a smoke.py jelzi, ha egy szöveg kimarad\n  const EN=[\n    ['Tájékoztató kalkuláció. Az anyagot, a méretet és az állapotot a munka előtt egyeztetjük. A következő oldalon átnézheted és átveheted az összeállítást, majd megadhatod az adataidat és kiválaszthatod az időpontot.','This is an estimate. We agree on the fabric, size and condition with you before work begins. On the next page you can review and import your selection, then enter your details and choose an appointment.'],\n    ['A kiegészítést minden érintett bútorra számoljuk. A foltkezelés ülőhelyszámai: szófa 3, L kanapé 4, U kanapé 6, szófa-ágy 3, garnitúra 6, fotel és szék 1.','Extras are charged for every piece of furniture they apply to. Seats counted for stain treatment: sofa 3, L-shaped sofa 4, U-shaped sofa 6, sofa bed 3, suite 6, armchair and chair 1.'],\n    ['Folteltávolítást és higiénikus nedves tisztítást is kérsz? A matrac hozzáadása után válaszd lent, a kiegészítőknél.','Would you like stain removal and hygienic wet cleaning too? Add the mattress, then choose it below under the extras.'],\n    ['Többféle kanapé vagy matrac? A típusváltás után a korábban hozzáadott tételek megmaradnak az összesítőben.','Different sofas or mattresses? Items you have already added stay in the summary when you change the type.'],\n    ['Poratkák, bőrhulladék, atkatojások és atkaürülék eltávolítása száraz kezeléssel.','Dry removal of dust mites, skin flakes, mite eggs and mite droppings.'],\n    ['Az atkairtás nem jelent garantált teljes atka- vagy allergénmentességet.','Dust-mite treatment cannot guarantee the removal of every mite or allergen.'],\n    [' egy gondosan berendezett, világos enteriőrben – generált illusztráció',' in a bright, carefully furnished interior – generated illustration'],\n    ['Az árkalkuláció jelenleg nem tölthető be. Egyeztetés: 06 70 240 8141.','The price calculator is unavailable right now. Please call us: 06 70 240 8141.'],\n    ['Folteltávolítás és higiénikus nedves matractisztítás','Stain removal and hygienic wet mattress cleaning'],\n    ['Nagyobb összeállítás · egyedi időpontegyeztetés','Larger order · we will arrange an appointment with you'],\n    ['Az alapár atka- és allergénkezelést tartalmaz','The base price includes dust-mite and allergen treatment'],\n    ['Kiszállással együtt · tájékoztató összeg','Including travel · estimate'],\n    ['Kiszállás nélkül · válassz körzetet','Excluding travel · choose a zone'],\n    ['Ágykeret, fejtámla tisztítása','Bed frame and headboard cleaning'],\n    [': tétel törlése, minden darab',': remove item, all pieces'],\n    ['Ágyazható felület tisztítása','Sofa bed surface cleaning'],\n    ['Legalább 3 bútor kedvezménye','3 or more items discount'],\n    ['Típus és tisztítandó felület','Type and surface to clean'],\n    [' törölve az összeállításból.',' removed from your selection.'],\n    ['Szófa, szófa-ágy, garnitúra','Sofa, sofa bed, suite'],\n    ['A város 10 km-es körzetében','Up to 10 km from town'],\n    ['A város 20 km-es körzetében','Up to 20 km from town'],\n    ['A város 40 km-es körzetében','Up to 40 km from town'],\n    ['Kárpit + matrac kedvezmény','Upholstery + mattress discount'],\n    ['Atka- és allergénkezelés','Dust-mite and allergen treatment'],\n    [': kiválasztott darabszám',': selected quantity'],\n    ['Kárpitozott irodai szék','Upholstered office chair'],\n    [': darabszám csökkentése',': decrease quantity'],\n    ['Az összeállítás szövege','Your selection as text'],\n    ['Válaszd ki a bútorokat.','Choose your furniture.'],\n    ['Tájékoztató végösszeg: ','Estimated total: '],\n    ['Kárpitozott ebédlőszék','Upholstered dining chair'],\n    ['Kiegészítő gondoskodás','Optional extras'],\n    ['Árkalkuláció összesítő','Price summary'],\n    ['Tovább a megrendelőhöz','Continue to booking'],\n    ['Másolható összeállítás','Copy your selection'],\n    ['Extra folteltávolítás','Extra stain removal'],\n    [': darabszám növelése',': increase quantity'],\n    ['Egyeztetek telefonon','Discuss by phone'],\n    ['Összeállítás törlése','Clear selection'],\n    ['Szófa (2 személyes)','Sofa (2-seater)'],\n    ['Kárpitozott bárszék','Upholstered bar stool'],\n    ['Kárpitozott fotel','Upholstered armchair'],\n    ['Franciaágy matrac','Double mattress'],\n    ['Az összeállításod','Your selection'],\n    ['Válassz körzetet','Choose a zone'],\n    ['3+2+1 garnitúra','3+2+1 living-room suite'],\n    ['Egyágyas matrac','Single mattress'],\n    ['L alakú kanapé','L-shaped sofa'],\n    ['U alakú kanapé','U-shaped sofa'],\n    ['Kiságy matrac','Cot mattress'],\n    ['Szagtalanítás','Odour removal'],\n    ['Tétel törlése','Remove item'],\n    ['Gyerekmatrac','Children’s mattress'],\n    [' · egy oldal',' · one side'],\n    [' · két oldal',' · both sides'],\n    ['Kiszállás · ','Travel · '],\n    [' és környéke',' and surrounding areas'],\n    ['Sarokkanapé','Corner sofa'],\n    ['Irodai szék','Office chair'],\n    ['Impregnálás','Fabric protection'],\n    ['Ebédlőszék','Dining chair'],\n    ['Szófa-ágy','Sofa bed'],\n    ['Díszpárna','Decorative cushion'],\n    ['/ ülőhely','/ seat'],\n    ['Atkairtás','Dust-mite treatment'],\n    ['/ matrac','/ mattress'],\n    ['Belváros','Town centre'],\n    ['Külváros','Outskirts'],\n    ['Bárszék','Bar stool'],\n    ['/ bútor','/ piece of furniture'],\n    ['/ oldal','/ side'],\n    ['Matrac','Mattress'],\n    ['Fotel','Armchair'],\n    ['Puff','Pouf'],\n    ['/ db','/ item']\n  ];\n  const tr=s=>english?EN.reduce((x,[hu,en])=>x.split(hu).join(en),s).replace(/ · (\\d+) db\\b/g,' × $1').replace(/(\\d) db\\b/g,'$1'):s;",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "new Intl.NumberFormat('hu-HU').format(n)+' Ft'",
+  "new": "new Intl.NumberFormat(english?'en-GB':'hu-HU').format(n)+(english?' HUF':' Ft')",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "root.innerHTML=`<div class=\"med-config-layout\">",
+  "new": "root.innerHTML=tr(`<div class=\"med-config-layout\">",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "Összeállítás törlése</button></aside></div>`;",
+  "new": "Összeállítás törlése</button></aside></div>`);",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "textContent=!state.items.length?'Válaszd ki a bútorokat.'",
+  "new": "textContent=tr(!state.items.length?'Válaszd ki a bútorokat.'",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "'Kiszállás nélkül · válassz körzetet';",
+  "new": "'Kiszállás nélkül · válassz körzetet');",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "span.textContent=l.label;",
+  "new": "span.textContent=tr(l.label);",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "byId[l.itemId].label+': tétel törlése, minden darab'",
+  "new": "tr(byId[l.itemId].label+': tétel törlése, minden darab')",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "<span>Tétel törlése</span>'",
+  "new": "<span>'+tr('Tétel törlése')+'</span>'",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "value=[cityNames[city],...r.lines",
+  "new": "value=tr([cityNames[city],...r.lines",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "'Tájékoztató végösszeg: '+money(r.total)].join('\\n');",
+  "new": "'Tájékoztató végösszeg: '+money(r.total)].join('\\n'));",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "textContent=(i?.count||0)+' db';",
+  "new": "textContent=tr((i?.count||0)+' db');",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "textContent=money(p.price)+' / db';",
+  "new": "textContent=money(p.price)+tr(' / db');",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "'atkaPrice':'agyazhatoPrice'])+' / db';",
+  "new": "'atkaPrice':'agyazhatoPrice'])+tr(' / db');",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "+' / '+e.unit;",
+  "new": "+tr(' / '+e.unit);",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "textContent=byId[id].label+' törölve az összeállításból.';",
+  "new": "textContent=tr(byId[id].label+' törölve az összeállításból.');",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "alt:entry?.alt||(item.image==='u-sofa'?'Sarokkanapé':item.label)+' egy gondosan berendezett, világos enteriőrben – generált illusztráció'",
+  "new": "alt:!english&&entry?.alt||tr((item.image==='u-sofa'?'Sarokkanapé':item.label)+' egy gondosan berendezett, világos enteriőrben – generált illusztráció')",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "root.textContent='Az árkalkuláció jelenleg nem tölthető be. Egyeztetés: 06 70 240 8141.'",
+  "new": "root.textContent=tr('Az árkalkuláció jelenleg nem tölthető be. Egyeztetés: 06 70 240 8141.')",
+  "why": "F27: az angol oldalak kalkulátora angolul (Chris, 2026-12-08); az API magyar címkéi maradnak, mert a megrendelő és a matrackalkulátor azokból fordít"
+ }
+]

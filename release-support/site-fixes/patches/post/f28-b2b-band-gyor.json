@@ -1,0 +1,8 @@
+[
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "(<style id=\"eco-b2b-band-css\">.*?</style>)",
+  "new": "-->\\1<!--",
+  "why": "F28: a céges sáv (tanúsítvány) stílusa egy HTML-megjegyzésbe került, mert abban is szerepel a head záró címkéje; a stílus kiemelve a megjegyzésből"
+ }
+]

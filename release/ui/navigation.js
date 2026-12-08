@@ -69,6 +69,15 @@ const menuData = {
     }
 };
 
+// Angol oldalak: csak a kárpit- és matracoldalaknak van angol változata, a többi link a magyar oldalra visz.
+const menuEn = document.documentElement.lang.startsWith('en') && {
+    karpittisztitas: { path: 'upholstery-cleaning', title: 'Upholstery cleaning', subtitle: 'Deep cleaning for sofas, armchairs and chairs', desc: 'Upholstery cleaning for homes and offices: sofas, sofa beds, armchairs, dining chairs and office chairs.' },
+    matractisztitas: { path: 'mattress-cleaning', title: 'Mattress cleaning', subtitle: 'Deep cleaning, dust-mite and allergen treatment', desc: 'Mattress cleaning and dust-mite treatment for homes and accommodation such as hotels, student halls and children’s camps.' },
+    szonyegtisztitas: { path: '../szonyegtisztitas', title: 'Industrial carpet & rug cleaning', subtitle: 'Fitted carpets, large areas', desc: 'Business customers only: fitted carpets in offices, office buildings, hotels, banks and conference rooms. City pages are in Hungarian.' },
+    takaritas: { path: '../takaritas', title: 'Industrial cleaning services', subtitle: 'Offices, plants, factories', desc: 'Cleaning services for companies: daily cleaning, deep cleaning and post-construction cleaning. City pages are in Hungarian.' },
+    ablaktisztitas: { path: '../ablaktisztitas', title: 'Window and shop window cleaning', subtitle: 'Large glass surfaces', desc: 'One-off and regular cleaning of shop windows, glass façades, shopping centres and car showrooms. City pages are in Hungarian.' }
+};
+
 let currentOpenMenu = null;
 
 // Normalize accented menu keys to match menuData keys
@@ -78,7 +87,7 @@ function normalizeMenuKey(key) {
 
 function openMegaMenu(menuKey) {
     const normalizedKey = normalizeMenuKey(menuKey);
-    const data = menuData[normalizedKey];
+    const data = menuData[normalizedKey] && { path: normalizedKey, ...menuData[normalizedKey], ...(menuEn && menuEn[normalizedKey]) };
     if (!data) return;
 
     // Update active state on nav items
@@ -88,8 +97,8 @@ function openMegaMenu(menuKey) {
 
     // Build badge HTML
     const badgeHtml = data.badge === 'both'
-        ? '<span class="badge-both">Privát + céges</span>'
-        : '<span class="badge-business">Csak céges</span>';
+        ? '<span class="badge-both">' + (menuEn ? 'Private + business' : 'Privát + céges') + '</span>'
+        : '<span class="badge-business">' + (menuEn ? 'Business only' : 'Csak céges') + '</span>';
 
     // Build cities HTML
     const citiesHtml = data.cities.map(city => {
@@ -97,7 +106,7 @@ function openMegaMenu(menuKey) {
             .replace(/á/g, 'a').replace(/é/g, 'e').replace(/í/g, 'i')
             .replace(/ó/g, 'o').replace(/ö/g, 'o').replace(/ő/g, 'o')
             .replace(/ú/g, 'u').replace(/ü/g, 'u').replace(/ű/g, 'u');
-        const href = (data.directLink ? slug + '.html' : normalizedKey + '-' + slug + '.html');
+        const href = (data.directLink ? slug + '.html' : data.path + '-' + slug + '.html');
         return '<a href="' + href + '" class="mega-city"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>' + city + '</a>';
     }).join('');
 
@@ -117,11 +126,11 @@ function openMegaMenu(menuKey) {
 
         '</div>' +
         '<div class="mega-menu-right">' +
-        '<div class="mega-section-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Válassz várost</div>' +
+        '<div class="mega-section-label"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> ' + (menuEn ? 'Choose a city' : 'Válassz várost') + '</div>' +
         '<div class="mega-cities">' + citiesHtml + '</div>' +
         '</div>' +
         '</div>' +
-        '<button class="mega-menu-close" id="megaMenuCloseBtn" aria-label="Bezárás"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>';
+        '<button class="mega-menu-close" id="megaMenuCloseBtn" aria-label="' + (menuEn ? 'Close' : 'Bezárás') + '"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>';
 
     // Show menu
     megaMenuContainer.classList.add('active');

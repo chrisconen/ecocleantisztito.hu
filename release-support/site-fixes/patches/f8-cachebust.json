@@ -20,7 +20,7 @@
  {
   "glob": "**/*.html",
   "old": "studio/configurator.js?v=ba92db48993e",
-  "new": "studio/configurator.js?v=32b5886aab8f",
+  "new": "studio/configurator.js?v=646ea6a04a9a",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
@@ -68,7 +68,7 @@
  {
   "glob": "**/*.html",
   "old": "ui/design.css?v=801f2f4ea2dd",
-  "new": "ui/design.css?v=3123e013a558",
+  "new": "ui/design.css?v=77d68012350c",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
@@ -80,13 +80,19 @@
  {
   "glob": "**/*.html",
   "old": "ui/navigation.js?v=66cfab31fd7b",
-  "new": "ui/navigation.js?v=e1e186d7639e",
+  "new": "ui/navigation.js?v=59bac1059778",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
   "glob": "**/*.html",
   "old": "ui/reviews.js?v=32089c8a2041",
   "new": "ui/reviews.js?v=976e645d8e94",
+  "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
+ },
+ {
+  "glob": "**/*.html",
+  "old": "ui/rollout.js?v=354c7ee1b7c1",
+  "new": "ui/rollout.js?v=2bce75498e2b",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
