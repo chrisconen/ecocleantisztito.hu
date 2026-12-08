@@ -36,7 +36,8 @@ const PRICING = {
         "belvaros": { fee: 3500, label: "Town centre" },
         "kulso": { fee: 4000, label: "Outskirts" },
         "20km": { fee: 4500, label: "Up to 10 km" },
-        "40km": { fee: 5500, label: "Up to 20 km" }
+        "40km": { fee: 5500, label: "Up to 20 km" },
+        "80km": { fee: 6500, label: "Up to 40 km" }
     }
 };
 

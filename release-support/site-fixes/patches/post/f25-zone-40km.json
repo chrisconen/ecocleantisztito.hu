@@ -1,0 +1,20 @@
+[
+ {
+  "glob": "megrendeles.html",
+  "pattern": "(<span class=\"zone-name\">🚙 20 km-ig</span>\\s*<span class=\"zone-price\">5\\.500 Ft</span>\\s*</span>\\s*</label>)",
+  "new": "\\g<1>\n                                <label class=\"zone-option\">\n                                    <input type=\"radio\" name=\"travelZone\" value=\"80km\" onchange=\"handleZoneChange(this)\">\n                                    <span class=\"zone-card\">\n                                        <span class=\"zone-name\">🚐 40 km-ig</span>\n                                        <span class=\"zone-price\">6.500 Ft</span>\n                                    </span>\n                                </label>",
+  "why": "F25: Chris 2026-12-08: 20–40 km-es körzet 6 500 Ft, online is foglalható"
+ },
+ {
+  "glob": "en/booking.html",
+  "pattern": "(<span class=\"zone-name\">🚙 Up to 20 km</span> <span class=\"zone-price\">5,500 HUF</span> </span>\\s*</label>)",
+  "new": "\\g<1>\n                                <label class=\"zone-option\">\n                                    <input type=\"radio\" name=\"travelZone\" value=\"80km\" onchange=\"handleZoneChange(this)\"> <span class=\"zone-card\"> <span class=\"zone-name\">🚐 Up to 40 km</span> <span class=\"zone-price\">6,500 HUF</span> </span>\n                                </label>",
+  "why": "F25: Chris 2026-12-08: 20–40 km-es körzet 6 500 Ft, online is foglalható"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Kiszállás:\\ 3\\ 500–5\\ 500\\ Ft,\\ a\\ választott\\ körzettől\\ függően\\.",
+  "new": "Kiszállás: 3 500–6 500 Ft, a választott körzettől függően.",
+  "why": "F25: új felső határ"
+ }
+]

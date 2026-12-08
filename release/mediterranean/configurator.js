@@ -39,7 +39,8 @@
     belvaros: { label: 'Városon belül', fee: 3500 },
     kulso: { label: 'Külváros', fee: 4000 },
     '20km': { label: 'A város 10 km-es körzetében', fee: 4500 },
-    '40km': { label: 'A város 20 km-es körzetében', fee: 5500 }
+    '40km': { label: 'A város 20 km-es körzetében', fee: 5500 },
+    '80km': { label: 'A város 40 km-es körzetében', fee: 6500 }
   };
   const extras = {
     stain: { label: 'Extra folteltávolítás a kárpiton', price: 2000, unit: 'ülőhely', category: 'upholstery', basis: 'seats' },

@@ -1,0 +1,32 @@
+[
+ {
+  "glob": "studio/configurator.js",
+  "old": "'40km':{label:'A város 20 km-es körzetében',fee:5500}}",
+  "new": "'40km':{label:'A város 20 km-es körzetében',fee:5500},'80km':{label:'A város 40 km-es körzetében',fee:6500}}",
+  "why": "F25: Chris 2026-12-08: 20–40 km-es körzet 6 500 Ft, online is foglalható"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "'40km': { label: 'A város 20 km-es körzetében', fee: 5500 }",
+  "new": "'40km': { label: 'A város 20 km-es körzetében', fee: 5500 },\n    '80km': { label: 'A város 40 km-es körzetében', fee: 6500 }",
+  "why": "F25: Chris 2026-12-08: 20–40 km-es körzet 6 500 Ft, online is foglalható"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "\"40km\": { fee: 5500, label: \"20 km-ig\" }",
+  "new": "\"40km\": { fee: 5500, label: \"20 km-ig\" },\n        \"80km\": { fee: 6500, label: \"40 km-ig\" }",
+  "why": "F25: Chris 2026-12-08: 20–40 km-es körzet 6 500 Ft, online is foglalható"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "\"40km\": { fee: 5500, label: \"Up to 20 km\" }",
+  "new": "\"40km\": { fee: 5500, label: \"Up to 20 km\" },\n        \"80km\": { fee: 6500, label: \"Up to 40 km\" }",
+  "why": "F25: Chris 2026-12-08: 20–40 km-es körzet 6 500 Ft, online is foglalható"
+ },
+ {
+  "glob": "ui/mattress-calculator.js",
+  "old": "'40km':t('A város 20 km-es körzetében','Within 20 km of the city')",
+  "new": "'40km':t('A város 20 km-es körzetében','Within 20 km of the city'),'80km':t('A város 40 km-es körzetében','Within 40 km of the city')",
+  "why": "F25: Chris 2026-12-08: 20–40 km-es körzet 6 500 Ft, online is foglalható"
+ }
+]

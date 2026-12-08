@@ -36,7 +36,8 @@ const PRICING = {
         "belvaros": { fee: 3500, label: "Belváros" },
         "kulso": { fee: 4000, label: "Külváros" },
         "20km": { fee: 4500, label: "10 km-ig" },
-        "40km": { fee: 5500, label: "20 km-ig" }
+        "40km": { fee: 5500, label: "20 km-ig" },
+        "80km": { fee: 6500, label: "40 km-ig" }
     }
 };
 

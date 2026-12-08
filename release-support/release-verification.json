@@ -1,5 +1,5 @@
 {
-  "manifestSha256": "3b426be2f95144a94677c1eb1cf7334a1489aa8bd726c20250277662df7fc2d7",
+  "manifestSha256": "2f78155f766b906dc02f998ec9f0ed3341ed344230fe11d73eca7521b013d67e",
   "counts": {
     "pages": 142,
     "links": 7632,
@@ -13,7 +13,7 @@
     "addedFiles": 102
   },
   "siteFixes": {
-    "rules": 821,
+    "rules": 826,
     "editedFiles": 258,
     "addedFiles": 21
   }

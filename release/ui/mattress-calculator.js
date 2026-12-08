@@ -9,7 +9,7 @@
   const products=api.catalog.filter(p=>p.id.startsWith('matrac_')),byId=Object.fromEntries(products.map(p=>[p.id,p]));
   const names={egyagyas:'Single mattress · 90 × 200 cm',francia:'Double mattress · 140/160/180 × 200 cm',gyerek:'Children’s mattress',kisagy:'Cot mattress'};
   const label=p=>en?names[p.id.split('_')[1]]+' · '+(p.sides===1?'one side':'both sides'):p.label;
-  const zoneNames={belvaros:t('Belváros','City centre'),kulso:t('Külváros','Outskirts'),'20km':t('A város 10 km-es körzetében','Within 10 km of the city'),'40km':t('A város 20 km-es körzetében','Within 20 km of the city')};
+  const zoneNames={belvaros:t('Belváros','City centre'),kulso:t('Külváros','Outskirts'),'20km':t('A város 10 km-es körzetében','Within 10 km of the city'),'40km':t('A város 20 km-es körzetében','Within 20 km of the city'),'80km':t('A város 40 km-es körzetében','Within 40 km of the city')};
   const city=root.dataset.city,prefix='mattress-'+city;
   let selected=products[0].id;
   let state=api.validate({version:1,sourcePage:'matractisztitas-'+city+'.html',city,travelZone:city==='gyor'?'belvaros':'',items:[],extras:[]},true);

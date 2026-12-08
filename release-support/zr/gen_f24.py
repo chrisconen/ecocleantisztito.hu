@@ -41,7 +41,7 @@ BALATON_N = {'balatonfured', 'tihany', 'balatonalmadi', 'balatonfuzfo', 'balaton
 CENTER_FIX = {'Győr': (47.6875, 17.6504)}  # a GeoNames két pontja közül egyik sem a belváros
 R = 20.0
 RMAX = 40.0
-TIERS = [(10, 4500), (20, 5500), (40, 6500)]  # Chris 2026-12-08: 20–40 km egységesen 6 500 Ft, 40 km fölött telefon
+TIERS = [(10, 4500), (20, 5500), (40, 6500)]  # Chris 2026-12-08: 20–40 km egységesen 6 500 Ft (online is, '80km' körzet), 40 km fölött telefon
 tier = lambda d: next(f for k, f in TIERS if d <= k)
 
 rows = list(csv.reader(open(HERE / 'geonames-hu-postal.txt', encoding='utf-8'), delimiter='\t'))
@@ -165,7 +165,7 @@ for cid, (disp, gname) in CITIES.items():
            f'<div class="eco-local-zone"><h3>10 km-en belül</h3><strong>{fee(4500)}</strong><p>{lst(z1)}</p></div>'
            f'<div class="eco-local-zone"><h3>10–20 km</h3><strong>{fee(5500)}</strong><p>{lst(z2)}</p></div></div>'
            f'<details class="eco-local-far"><summary>Távolabb, 20–40 km: {fee(6500)} kiszállás · települések listája</summary>{farhtml}'
-           f'<p class="eco-local-src">A 20 km-nél távolabbi időpontot telefonon vagy Messengeren egyeztetjük. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details>'
+           f'<p class="eco-local-src">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details>'
            + (f'<p class="eco-local-near">Közeli városoldalaink: ' + ''.join(f'<a href="karpittisztitas-{c2}.html">Kárpittisztítás {esc(d2)}</a>' for c2, d2 in others) + '</p>' if others else '')
            + '<p class="eco-local-src">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href="tel:+36702408141" style="color:inherit">06 70 240 8141</a>.</p>'
            '</div></section>')

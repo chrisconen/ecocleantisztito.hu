@@ -36,7 +36,7 @@
   const input = form.querySelector('input'), out = form.querySelector('.eco-zip-out'), list = document.getElementById(input.getAttribute('list'));
   const city = form.dataset.city, booking = form.dataset.booking === '1';
   const PHONE = '<a href="tel:+36702408141">06 70 240 8141</a>';
-  const ZONES = {belvaros: 3500, kulso: 4000, '20km': 4500, '40km': 5500};
+  const ZONES = {belvaros: 3500, kulso: 4000, '20km': 4500, '40km': 5500, '80km': 6500};
   const money = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u00a0') + '\u00a0Ft';
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'})[c]);
   const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]/g, '');
@@ -50,7 +50,7 @@
   input.addEventListener('focus', () => { load().catch(() => {}); }, {once: true});
 
   const cityName = id => data.c[id][0];
-  const zoneOf = km => km <= 10 ? '20km' : '40km';
+  const zoneOf = km => km <= 10 ? '20km' : km <= 20 ? '40km' : '80km';
   const track = (result) => { try { if (typeof window.gtag === 'function') window.gtag('event', 'eco_zip_check', {city, result}); } catch (e) {} };
 
   function nextFree(id) {
@@ -86,7 +86,6 @@
 
   const tierFee = km => { const t = data.t.find(x => km <= x[0]); return t ? t[1] : null; };
   const kmText = km => Math.max(1, Math.round(km));
-  const PHONE_GO = ' <a class="eco-zip-go" href="tel:+36702408141">Időpont telefonon: 06 70 240 8141 →</a> <a class="eco-zip-go" href="https://m.me/EcoCleanGyor" target="_blank" rel="noopener">vagy írj Messengeren →</a>';
 
   function render(s) {
     const own = s[2].find(x => x[0] === city), near = s[2][0];
@@ -94,7 +93,7 @@
     if (norm(s[0]) === norm(data.c[city][1])) {
       result = 'own';
       html = '<strong>' + esc(s[0]) + '</strong> városán belül a kiszállás <strong>' + money(ZONES.belvaros) + '</strong> (belváros) vagy <strong>' + money(ZONES.kulso) + '</strong> (külváros).' + '<span data-slot></span>' + goLink('');
-    } else if (own && own[1] <= 20) {
+    } else if (own && (own[1] <= 20 || (own[1] <= 40 && !(near && near[0] !== city && near[1] <= 20)))) {
       const z = zoneOf(own[1]);
       result = z;
       html = '<strong>' + esc(s[0]) + '</strong> légvonalban kb. ' + kmText(own[1]) + ' km-re van ' + esc(cityName(city)) + ' központjától: a kiszállás <strong>' + money(ZONES[z]) + '</strong>.' + '<span data-slot></span>' + goLink(z);
@@ -104,9 +103,9 @@
       result = 'other';
       html = '<strong>' + esc(s[0]) + '</strong> a(z) ' + esc(c[0]) + ' környéki körzetünkbe tartozik, a kiszállás <strong>' + fee + '</strong>. <a class="eco-zip-go" href="karpittisztitas-' + near[0] + '.html">Kárpittisztítás ' + esc(c[0]) + ' oldal →</a>';
     } else if (near) {
-      const from = own || near, c = data.c[from[0]];
+      const c = data.c[near[0]];
       result = 'far';
-      html = '<strong>' + esc(s[0]) + '</strong> légvonalban kb. ' + kmText(from[1]) + ' km-re van ' + esc(c[0]) + ' központjától: a kiszállás <strong>' + money(tierFee(from[1])) + '</strong>.' + PHONE_GO;
+      html = '<strong>' + esc(s[0]) + '</strong> légvonalban kb. ' + kmText(near[1]) + ' km-re van ' + esc(c[0]) + ' központjától: a kiszállás <strong>' + money(tierFee(near[1])) + '</strong>. <a class="eco-zip-go" href="karpittisztitas-' + near[0] + '.html">Kárpittisztítás ' + esc(c[0]) + ' oldal →</a>';
     } else {
       result = 'out';
       html = '<strong>' + esc(s[0]) + '</strong> 40 km-nél messzebb van a városainktól, ide egyedi kiszállást egyeztetünk: ' + PHONE + '.';

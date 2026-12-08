@@ -211,7 +211,7 @@
     "priceKey": "framePrice"
   }
 };
-  const zones = {belvaros:{label:'Belváros',fee:3500},kulso:{label:'Külváros',fee:4000},'20km':{label:'A város 10 km-es körzetében',fee:4500},'40km':{label:'A város 20 km-es körzetében',fee:5500}};
+  const zones = {belvaros:{label:'Belváros',fee:3500},kulso:{label:'Külváros',fee:4000},'20km':{label:'A város 10 km-es körzetében',fee:4500},'40km':{label:'A város 20 km-es körzetében',fee:5500},'80km':{label:'A város 40 km-es körzetében',fee:6500}};
   const byId=Object.fromEntries(catalog.map(p=>[p.id,p]));
   const sofa = id=>['karpit_szofa','karpit_szofa_agy','karpit_l_kanape','karpit_u_kanape','karpit_garnitura'].includes(id);
   const offers = (id,x)=>sofa(id)&&byId[id][x==='atkairtas'?'atkaPrice':'agyazhatoPrice']>0;
