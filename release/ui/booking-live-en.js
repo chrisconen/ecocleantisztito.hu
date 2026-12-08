@@ -18,7 +18,8 @@ const PRICING = {
         "ebedlo_szek": { name: "Dining chair", price: 2500, duration: 10, atkaPrice: 0 },
         "irodai_szek": { name: "Office chair", price: 4500, duration: 15, atkaPrice: 0 },
         "puff": { name: "Pouf", price: 3500, duration: 15, atkaPrice: 0 },
-        "parna": { name: "Decorative cushion", price: 1000, duration: 5, atkaPrice: 0 }
+        "parna": { name: "Decorative cushion", price: 1000, duration: 5, atkaPrice: 0 },
+        "barszek": { name: "Bar stool", price: 1500, duration: 10, atkaPrice: 0 }
     },
 
     // MATRACTISZTÍTÁS (atkairtás)
@@ -302,7 +303,7 @@ function createItemHTML(category, id, item) {
 
     return `
         <div class="config-item" data-item-id="${fullId}">
-            ${category === 'karpit' ? `<img class="item-photo" src="../assets/${({szofa:'sofa',l_kanape:'living-room',u_kanape:'living-room',szofa_agy:'sofa-bed',garnitura:'suite',fotel:'armchair',ebedlo_szek:'dining',irodai_szek:'office',puff:'pouf',parna:'pillow'})[id]}-card.webp" alt="Generated interior image: ${item.name}" width="600" height="400" loading="lazy">` : ''}
+            ${category === 'karpit' ? `<img class="item-photo" src="../assets/${({szofa:'sofa',l_kanape:'living-room',u_kanape:'living-room',szofa_agy:'sofa-bed',garnitura:'suite',fotel:'armchair',ebedlo_szek:'dining',irodai_szek:'office',puff:'pouf',parna:'pillow',barszek:'barstool'})[id]}-card.webp" alt="Generated interior image: ${item.name}" width="600" height="400" loading="lazy">` : ''}
             <div class="item-main">
                 <div class="item-info">
                     <span class="item-name">${item.name}</span>
@@ -623,7 +624,7 @@ function updateSummary() {
         if (category === 'karpit') {
             if (id !== 'parna') hasKarpit = true;
             // Estimate seats: szófa=3, l_kanape=4, u_kanape=6, fotel=1, szék=1
-            const seatMap = { szofa: 3, szofa_agy: 3, l_kanape: 4, u_kanape: 6, garnitura: 6, fotel: 1, ebedlo_szek: 1, irodai_szek: 1, puff: 1, parna: 0 };
+            const seatMap = { szofa: 3, szofa_agy: 3, l_kanape: 4, u_kanape: 6, garnitura: 6, fotel: 1, ebedlo_szek: 1, irodai_szek: 1, puff: 1, parna: 0, barszek: 1 };
             totalSeats += (seatMap[id] ?? 1) * item.count;
         }
         if (category === 'matrac') {

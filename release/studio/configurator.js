@@ -6,7 +6,7 @@
   const allowedCities = ['badacsony','balatonalmadi','balatonboglar','balatonfoldvar','balatonfured','balatonfuzfo','balatonkenese','balatonlelle','balatonszemes','fonyod','gyor','heviz','keszthely','komarom','mosonmagyarovar','papa','revfulop','siofok','sopron','szombathely','tapolca','tata','tatabanya','tihany','veszprem','zamardi'];
   Object.keys(cityNames).forEach(id=>{if(!allowedCities.includes(id))delete cityNames[id];});
   const excluded = ['kalocsa','baja','kiskoros','szekszard','paks','solt','dunafoldvar'];
-  const images = {sofa:'szofa-lenkarpit-varosi-nappali.webp','l-sofa':'l-alaku-kanape-vilagos-nappali.webp','u-sofa':'l-alaku-kanape-vilagos-nappali.webp',armchair:'fotel-bukle-olvasosarok.webp',dining:'karpitozott-ebedloszek-tolgy-etkezo.webp','sofa-bed':'szofa-agy-nyitott-vilagos-nappali.webp',suite:'garnitura-3-2-1-vilagos-nappali.webp',office:'karpitozott-irodai-szek-dolgozoszoba.webp',mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp',pouf:'puff-vilagos-nappali.webp',pillow:'diszparna-l-kanapen.webp'};
+  const images = {sofa:'szofa-lenkarpit-varosi-nappali.webp','l-sofa':'l-alaku-kanape-vilagos-nappali.webp','u-sofa':'l-alaku-kanape-vilagos-nappali.webp',armchair:'fotel-bukle-olvasosarok.webp',dining:'karpitozott-ebedloszek-tolgy-etkezo.webp','sofa-bed':'szofa-agy-nyitott-vilagos-nappali.webp',suite:'garnitura-3-2-1-vilagos-nappali.webp',office:'karpitozott-irodai-szek-dolgozoszoba.webp',mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp',pouf:'puff-vilagos-nappali.webp',pillow:'diszparna-l-kanapen.webp',barstool:'karpitozott-barszek-konyhapult.webp'};
   const catalog = [
   {
     "id": "karpit_szofa",
@@ -102,6 +102,15 @@
     "atkaPrice": 0
   },
   {
+    "id": "karpit_barszek",
+    "label": "Kárpitozott bárszék",
+    "price": 1500,
+    "duration": 10,
+    "seats": 1,
+    "image": "barstool",
+    "atkaPrice": 0
+  },
+  {
     "id": "matrac_egyagyas_a",
     "label": "Egyágyas matrac · egy oldal",
     "price": 6000,
@@ -190,7 +199,8 @@
     {id:'office',label:'Irodai szék',ids:['karpit_irodai_szek']},
     {id:'mattress',label:'Matrac',ids:catalog.filter(p=>p.sides).map(p=>p.id)},
     {id:'pouf',label:'Puff',ids:['karpit_puff']},
-    {id:'pillow',label:'Díszpárna',ids:['karpit_parna']}
+    {id:'pillow',label:'Díszpárna',ids:['karpit_parna']},
+    {id:'barstool',label:'Bárszék',ids:['karpit_barszek']}
   ];
   const extras = {
   "karpit_folteltavolitas": {
@@ -246,7 +256,7 @@
     assert(Object.hasOwn(cityNames,input.city)&&!excluded.includes(input.city),'Ehhez a városhoz nem tartozik online foglalás.');
     assert(['karpittisztitas-'+input.city+'.html','matractisztitas-'+input.city+'.html'].includes(input.sourcePage),'A forrásoldal és a város nem egyezik.');
     assert(input.travelZone===''||Object.hasOwn(zones,input.travelZone),'Ismeretlen kiszállási körzet.');
-    assert(Array.isArray(input.items)&&input.items.length<=18&&(allowEmpty||input.items.length>0),'Válassz legalább egy bútort.');
+    assert(Array.isArray(input.items)&&input.items.length<=20&&(allowEmpty||input.items.length>0),'Válassz legalább egy bútort.');
     const seen=new Set();
     const items=input.items.map(item=>{
       keys(item,['id','count','upsells']);

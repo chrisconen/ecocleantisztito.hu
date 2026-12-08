@@ -20,7 +20,7 @@
  {
   "glob": "**/*.html",
   "old": "studio/configurator.js?v=ba92db48993e",
-  "new": "studio/configurator.js?v=74607d9e3985",
+  "new": "studio/configurator.js?v=32b5886aab8f",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
@@ -44,13 +44,13 @@
  {
   "glob": "**/*.html",
   "old": "ui/booking-live-en.js?v=96214edee64c",
-  "new": "ui/booking-live-en.js?v=b11a744484ad",
+  "new": "ui/booking-live-en.js?v=fcedd1ab5dce",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
   "glob": "**/*.html",
   "old": "ui/booking-live.js?v=008af1fdde24",
-  "new": "ui/booking-live.js?v=ceed7fb4a07c",
+  "new": "ui/booking-live.js?v=a5cd85506dd1",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {

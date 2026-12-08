@@ -2,26 +2,26 @@
  {
   "glob": "studio/configurator.js",
   "old": "mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp'}",
-  "new": "mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp',pouf:'puff-vilagos-nappali.webp',pillow:'diszparna-l-kanapen.webp'}",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp',pouf:'puff-vilagos-nappali.webp',pillow:'diszparna-l-kanapen.webp',barstool:'karpitozott-barszek-konyhapult.webp'}",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "studio/configurator.js",
   "old": "\"image\": \"office\",\n    \"atkaPrice\": 0\n  }",
-  "new": "\"image\": \"office\",\n    \"atkaPrice\": 0\n  },\n  {\n    \"id\": \"karpit_puff\",\n    \"label\": \"Puff\",\n    \"price\": 3500,\n    \"duration\": 15,\n    \"seats\": 1,\n    \"image\": \"pouf\",\n    \"atkaPrice\": 0\n  },\n  {\n    \"id\": \"karpit_parna\",\n    \"label\": \"Díszpárna\",\n    \"price\": 1000,\n    \"duration\": 5,\n    \"seats\": 0,\n    \"image\": \"pillow\",\n    \"atkaPrice\": 0\n  }",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "\"image\": \"office\",\n    \"atkaPrice\": 0\n  },\n  {\n    \"id\": \"karpit_puff\",\n    \"label\": \"Puff\",\n    \"price\": 3500,\n    \"duration\": 15,\n    \"seats\": 1,\n    \"image\": \"pouf\",\n    \"atkaPrice\": 0\n  },\n  {\n    \"id\": \"karpit_parna\",\n    \"label\": \"Díszpárna\",\n    \"price\": 1000,\n    \"duration\": 5,\n    \"seats\": 0,\n    \"image\": \"pillow\",\n    \"atkaPrice\": 0\n  },\n  {\n    \"id\": \"karpit_barszek\",\n    \"label\": \"Kárpitozott bárszék\",\n    \"price\": 1500,\n    \"duration\": 10,\n    \"seats\": 1,\n    \"image\": \"barstool\",\n    \"atkaPrice\": 0\n  }",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "studio/configurator.js",
   "old": "{id:'mattress',label:'Matrac',ids:catalog.filter(p=>p.sides).map(p=>p.id)}",
-  "new": "{id:'mattress',label:'Matrac',ids:catalog.filter(p=>p.sides).map(p=>p.id)},\n    {id:'pouf',label:'Puff',ids:['karpit_puff']},\n    {id:'pillow',label:'Díszpárna',ids:['karpit_parna']}",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "{id:'mattress',label:'Matrac',ids:catalog.filter(p=>p.sides).map(p=>p.id)},\n    {id:'pouf',label:'Puff',ids:['karpit_puff']},\n    {id:'pillow',label:'Díszpárna',ids:['karpit_parna']},\n    {id:'barstool',label:'Bárszék',ids:['karpit_barszek']}",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "studio/configurator.js",
   "old": "input.items.length<=14",
-  "new": "input.items.length<=18",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "input.items.length<=20",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "studio/configurator.js",
@@ -56,26 +56,26 @@
  {
   "glob": "ui/booking-live.js",
   "old": "\"irodai_szek\": { name: \"Irodai szék\", price: 4500, duration: 15, atkaPrice: 0 }",
-  "new": "\"irodai_szek\": { name: \"Irodai szék\", price: 4500, duration: 15, atkaPrice: 0 },\n        \"puff\": { name: \"Puff\", price: 3500, duration: 15, atkaPrice: 0 },\n        \"parna\": { name: \"Díszpárna\", price: 1000, duration: 5, atkaPrice: 0 }",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "\"irodai_szek\": { name: \"Irodai szék\", price: 4500, duration: 15, atkaPrice: 0 },\n        \"puff\": { name: \"Puff\", price: 3500, duration: 15, atkaPrice: 0 },\n        \"parna\": { name: \"Díszpárna\", price: 1000, duration: 5, atkaPrice: 0 },\n        \"barszek\": { name: \"Bárszék\", price: 1500, duration: 10, atkaPrice: 0 }",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "ui/booking-live.js",
   "old": "irodai_szek:'office'})[id]",
-  "new": "irodai_szek:'office',puff:'pouf',parna:'pillow'})[id]",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "irodai_szek:'office',puff:'pouf',parna:'pillow',barszek:'barstool'})[id]",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "ui/booking-live.js",
   "old": "irodai_szek: 1 };",
-  "new": "irodai_szek: 1, puff: 1, parna: 0 };",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "irodai_szek: 1, puff: 1, parna: 0, barszek: 1 };",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "ui/booking-live.js",
   "old": "(seatMap[id] || 1)",
   "new": "(seatMap[id] ?? 1)",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "ui/booking-live.js",
@@ -98,26 +98,26 @@
  {
   "glob": "ui/booking-live-en.js",
   "old": "\"irodai_szek\": { name: \"Office chair\", price: 4500, duration: 15, atkaPrice: 0 }",
-  "new": "\"irodai_szek\": { name: \"Office chair\", price: 4500, duration: 15, atkaPrice: 0 },\n        \"puff\": { name: \"Pouf\", price: 3500, duration: 15, atkaPrice: 0 },\n        \"parna\": { name: \"Decorative cushion\", price: 1000, duration: 5, atkaPrice: 0 }",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "\"irodai_szek\": { name: \"Office chair\", price: 4500, duration: 15, atkaPrice: 0 },\n        \"puff\": { name: \"Pouf\", price: 3500, duration: 15, atkaPrice: 0 },\n        \"parna\": { name: \"Decorative cushion\", price: 1000, duration: 5, atkaPrice: 0 },\n        \"barszek\": { name: \"Bar stool\", price: 1500, duration: 10, atkaPrice: 0 }",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "ui/booking-live-en.js",
   "old": "irodai_szek:'office'})[id]",
-  "new": "irodai_szek:'office',puff:'pouf',parna:'pillow'})[id]",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "irodai_szek:'office',puff:'pouf',parna:'pillow',barszek:'barstool'})[id]",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "ui/booking-live-en.js",
   "old": "irodai_szek: 1 };",
-  "new": "irodai_szek: 1, puff: 1, parna: 0 };",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "new": "irodai_szek: 1, puff: 1, parna: 0, barszek: 1 };",
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "ui/booking-live-en.js",
   "old": "(seatMap[id] || 1)",
   "new": "(seatMap[id] ?? 1)",
-  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft (tulaj, 2026-12-08)"
+  "why": "F26: puff 3 500 Ft, díszpárna 1 000 Ft, bárszék 1 500 Ft (tulaj, 2026-12-08)"
  },
  {
   "glob": "ui/booking-live-en.js",
