@@ -1,0 +1,68 @@
+[
+ {
+  "glob": "**/*.html",
+  "old": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/bedroom.webp\"",
+  "new": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/bedroom.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/business-lounge.webp\"",
+  "new": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/business-lounge.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/cleaning-atrium.webp\"",
+  "new": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/cleaning-atrium.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/living-room.webp\"",
+  "new": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/living-room.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta name=\"twitter:image\" content=\"https://ecocleantisztito.hu/assets/living-room.webp\"",
+  "new": "<meta name=\"twitter:image\" content=\"https://ecocleantisztito.hu/assets/living-room.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/window-storefront.webp\"",
+  "new": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/window-storefront.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/img/karpittisztitas-utan-2.webp\"",
+  "new": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/img/karpittisztitas-utan-2.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/mediterranean/assets/bedroom.webp\"",
+  "new": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/mediterranean/assets/bedroom.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta name=\"twitter:image\" content=\"https://ecocleantisztito.hu/mediterranean/assets/bedroom.webp\"",
+  "new": "<meta name=\"twitter:image\" content=\"https://ecocleantisztito.hu/mediterranean/assets/bedroom.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/mediterranean/assets/living.webp\"",
+  "new": "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/mediterranean/assets/living.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ },
+ {
+  "glob": "**/*.html",
+  "old": "<meta name=\"twitter:image\" content=\"https://ecocleantisztito.hu/mediterranean/assets/living.webp\"",
+  "new": "<meta name=\"twitter:image\" content=\"https://ecocleantisztito.hu/mediterranean/assets/living.jpg\"",
+  "why": "F19: a Facebook/X linkelőnézet nem kezeli megbízhatóan a WebP-t; JPG megosztási kép."
+ }
+]
