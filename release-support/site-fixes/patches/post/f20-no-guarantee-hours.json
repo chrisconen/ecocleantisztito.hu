@@ -1,0 +1,404 @@
+[
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>100%\\s+Elégedettségi\\s+Garancia</h3>(\\s*)<p>Ha\\s+bármilyen\\s+okból\\s+nem\\s+vagy\\s+elégedett\\s+az\\s+eredménnyel,\\s+ingyen\\s+visszajövünk\\s+és\\s+újra\\s+elvégezzük\\s+a\\s+munkát\\.(?:\\s+Nincs\\s+vita,\\s+nincs\\s+kifogás\\.)?</p>",
+  "new": "<h3>Alapos munka elsőre</h3>\\1<p>Az első alkalommal mindent megteszünk, amit az anyag elbír, és előre megmondjuk, mire számíthatsz.</p>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Prémium\\s+Minőség\\s+Garancia</h3>(\\s*)<p>Nem\\s+ismerünk\\s+kompromisszumot\\.\\s+Ha\\s+nem\\s+vagy\\s+elégedett\\s+az\\s+eredménnyel,\\s+ingyen\\s+visszajövünk\\s+és\\s+újra\\s+megcsináljuk\\.</p>",
+  "new": "<h3>Prémium minőség</h3>\\1<p>Nem ismerünk kompromisszumot: az első alkalommal mindent megteszünk, amit az anyag elbír.</p>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Pontos\\s+Időpont\\s+Garancia</h3>(\\s*)<p>Precízen\\s+érkezünk\\s+a\\s+megbeszélt\\s+időpontra\\.\\s+Ha\\s+15\\s+percnél\\s+többet\\s+késnénk(?:\\s+\\(ami\\s+szinte\\s+soha\\s+nem\\s+fordul\\s+elő\\))?,\\s+10%\\s+kedvezményt\\s+adunk\\.\\s*</p>",
+  "new": "<h3>Pontos érkezés</h3>\\1<p>Precízen érkezünk a megbeszélt időpontra, és ha mégis közbejön valami, előre telefonálunk.</p>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Csíkmentes\\s+Garancia</h3>(\\s*)<p>Ioncserélt\\s+vízzel\\s+és\\s+professzionális\\s+eszközökkel\\s+dolgozunk\\.\\s+Ha\\s+csíkot\\s+találsz,\\s+ingyen\\s+visszajövünk\\.\\s*</p>",
+  "new": "<h3>Csíkmentes eredmény</h3>\\1<p>Ioncserélt vízzel és professzionális eszközökkel dolgozunk a csíkmentes eredményért.</p>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Garancia\\s+az\\s+eredményre</h3>(\\s*)<p>Ha\\s+nem\\s+vagy\\s+elégedett,\\s+30\\s+napon\\s+belül\\s+ingyen\\s+újratisztítjuk\\.</p>",
+  "new": "<h3>Alapos munka elsőre</h3>\\1<p>Az első alkalommal mindent megteszünk, amit az anyag elbír, és előre megmondjuk, mire számíthatsz.</p>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Vegyszermentes\\s+Garancia</h3>",
+  "new": "<h3>Természetes tisztítószerek</h3>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Gyors\\s+Száradás\\s+Garancia</h3>",
+  "new": "<h3>Gyors száradás</h3>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Felületvédelmi\\s+Garancia</h3>",
+  "new": "<h3>Felületkímélő munka</h3>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Szőnyelvédelmi\\s+Garancia</h3>",
+  "new": "<h3>Szálkímélő tisztítás</h3>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>HACCP-kompatibilis\\s+Garancia</h3>",
+  "new": "<h3>HACCP-kompatibilis takarítás</h3>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Chemical-Free\\s+Guarantee</h3>",
+  "new": "<h3>Natural cleaning products</h3>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Fast\\s+Drying\\s+Guarantee</h3>",
+  "new": "<h3>Fast drying</h3>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>100%\\s+Satisfaction\\s+Guarantee</h3>(\\s*)<p>If\\s+(?:for\\s+any\\s+reason\\s+you\\s+are\\s+not\\s+satisfied\\s+with\\s+the\\s+result|you\\s+are\\s+not\\s+satisfied\\s+with\\s+the\\s+result\\s+for\\s+any\\s+reason),\\s+we\\s+will\\s+come\\s+back\\s+free\\s+of\\s+charge\\s+and\\s+(?:redo\\s+the\\s+work|redo\\s+the\\s+job)\\.(?:\\s+No\\s+debate,\\s+no\\s+excuses\\.)?</p>",
+  "new": "<h3>Thorough work, first time</h3>\\1<p>We give it everything on the first visit, as far as the fabric allows, and tell you upfront what to expect.</p>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Premium\\s+Quality\\s+Guarantee</h3>(\\s*)<p>We\\s+accept\\s+no\\s+compromises\\.\\s+If\\s+you\\s+are\\s+not\\s+satisfied\\s+with\\s+the\\s+result,\\s+we\\s+will\\s+come\\s+back\\s+free\\s+of\\s+charge\\s+and\\s+do\\s+it\\s+again\\.</p>",
+  "new": "<h3>Premium quality</h3>\\1<p>We accept no compromises: we give it everything on the first visit, as far as the fabric allows.</p>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Punctuality\\s+Guarantee</h3>(\\s*)<p>We\\s+arrive\\s+promptly\\s+at\\s+the\\s+agreed\\s+time\\.\\s+If\\s+we\\s+are\\s+more\\s+than\\s+15\\s+minutes\\s+late\\s+\\(which\\s+almost\\s+never\\s+happens\\),\\s+we\\s+give\\s+you\\s+a\\s+10%\\s+discount\\.</p>",
+  "new": "<h3>On-time arrival</h3>\\1<p>We arrive promptly at the agreed time, and if anything comes up, we call ahead.</p>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<h3>Guaranteed\\s+results</h3>(\\s*)<p>If\\s+you\\s+are\\s+not\\s+satisfied,\\s+we\\s+will\\s+re-clean\\s+it\\s+for\\s+free\\s+within\\s+30\\s+days\\.</p>",
+  "new": "<h3>Thorough work, first time</h3>\\1<p>We give it everything on the first visit, as far as the fabric allows, and tell you upfront what to expect.</p>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<div\\s+class=\"section-label\">Garanciáink</div>",
+  "new": "<div class=\"section-label\">Amit vállalunk</div>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "Ezek\\s+a\\s+garanciáink\\s+köteleznek(\\s+)minket\\.",
+  "new": "Ezekhez tartjuk magunkat.",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<div\\s+class=\"section-label\">Our\\s+guarantees</div>",
+  "new": "<div class=\"section-label\">Our commitments</div>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "We\\s+are\\s+bound\\s+by\\s+these\\s+guarantees\\.",
+  "new": "These are the standards we hold ourselves to.",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "(?:<strong>)?100%\\s+elégedettségi\\s+garanciát\\s+vállalunk[.!](?:</strong>)?\\s+Ha\\s+bármilyen\\s+okból\\s+nem\\s+vagy\\s+elégedett(?:\\s+az\\s+eredménnyel)?,\\s+ingyen\\s+visszajövünk\\s+és\\s+újra\\s+elvégezzük\\s+a\\s+munkát\\.\\s+15\\+\\s+év\\s+alatt\\s+egyszer\\s+sem\\s+kellett\\s+élnünk\\s+ezzel\\s+a\\s+garanciával(?:\\.|\\s+–\\s+de\\s+ha\\s+mégis\\s+kellene,\\s+megtesszük\\s+kérdés\\s+nélkül\\.)",
+  "new": "Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszíni felméréskor megmondjuk, így előre tudod, mire számíthatsz.",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<strong>100%-os\\s+elégedettségi\\s+garancia!</strong>\\s+Ha\\s+nem\\s+vagy\\s+elégedett,\\s+ingyen\\s+visszajövünk\\.\\s+15\\+\\s+év\\s+alatt\\s+egyszer\\s+sem\\s+kellett\\s+élnünk\\s+ezzel\\s+–\\s+de\\s+ha\\s+mégis\\s+kellene,\\s+megtesszük\\s+kérdés\\s+nélkül\\.",
+  "new": "Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszíni felméréskor megmondjuk, így előre tudod, mire számíthatsz.",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "❓\\s+Van\\s+garancia\\?",
+  "new": "❓ Mi van, ha egy folt nem jön ki?",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "(?:<strong>)?We\\s+offer\\s+a\\s+100%\\s+satisfaction\\s+guarantee\\.(?:</strong>)?\\s+If\\s+(?:for\\s+any\\s+reason\\s+you\\s+are\\s+not\\s+satisfied\\s+with\\s+the\\s+result|you\\s+are\\s+not\\s+satisfied\\s+with\\s+the\\s+result\\s+for\\s+any\\s+reason),\\s+we\\s+will\\s+come\\s+back\\s+free\\s+of\\s+charge\\s+and\\s+redo\\s+the\\s+work\\.\\s+In\\s+15\\+\\s+years,?\\s+we\\s+have\\s+never\\s+had\\s+to\\s+(?:invoke|use)\\s+this\\s+guarantee(?:\\.|\\s+–\\s+but\\s+if\\s+we\\s+ever\\s+need\\s+to,\\s+we\\s+will\\s+do\\s+it\\s+without\\s+question\\.)",
+  "new": "We give it everything on the first visit, as far as the fabric allows. If a stain or discolouration cannot be removed by cleaning, we tell you at the on-site assessment, so you know what to expect in advance.",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<strong>100%\\s+satisfaction\\s+guarantee!</strong>\\s+If\\s+you\\s+are\\s+not\\s+satisfied,\\s+we\\s+will\\s+come\\s+back\\s+for\\s+free\\.\\s+In\\s+15\\+\\s+years\\s+we\\s+have\\s+never\\s+had\\s+to\\s+use\\s+it\\s+–\\s+but\\s+if\\s+we\\s+ever\\s+need\\s+to,\\s+we\\s+will\\s+do\\s+it\\s+no\\s+questions\\s+asked\\.",
+  "new": "We give it everything on the first visit, as far as the fabric allows. If a stain or discolouration cannot be removed by cleaning, we tell you at the on-site assessment, so you know what to expect in advance.",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "❓\\s+Is\\s+there\\s+a\\s+guarantee\\?",
+  "new": "❓ What if a stain does not come out?",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "\"name\":\\s+\"Vállaltok-e\\s+garanciát\\s+a\\s+kárpittisztításra\\?\",(\\s*\"acceptedAnswer\":\\s+\\{\\s*\"@type\":\\s+\"Answer\",\\s*\"text\":\\s+)\"Igen,\\s+100%\\s+elégedettségi\\s+garanciát\\s+vállalunk\\.\\s+Ha\\s+nem\\s+vagy\\s+elégedett\\s+az\\s+eredménnyel,\\s+ingyen\\s+visszajövünk\\s+és\\s+újratisztítjuk\\s+a\\s+bútort\\.\"",
+  "new": "\"name\": \"Mi van, ha egy folt nem jön ki?\",\\1\"Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszíni felméréskor megmondjuk, így előre tudod, mire számíthatsz.\"",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "en/upholstery-cleaning-gyor.html",
+  "pattern": "\"name\":\\s+\"Do\\s+you\\s+offer\\s+a\\s+guarantee\\s+on\\s+upholstery\\s+cleaning\\?\",(\\s*\"acceptedAnswer\":\\s+\\{\\s*\"@type\":\\s+\"Answer\",\\s*\"text\":\\s+)\"Yes,\\s+we\\s+offer\\s+a\\s+100%\\s+satisfaction\\s+guarantee\\.\\s+If\\s+you\\s+are\\s+not\\s+satisfied\\s+with\\s+the\\s+result,\\s+we\\s+will\\s+come\\s+back\\s+free\\s+of\\s+charge\\s+and\\s+re-clean\\s+the\\s+furniture\\.\"",
+  "new": "\"name\": \"What if a stain does not come out?\",\\1\"We give it everything on the first visit, as far as the fabric allows. If a stain or discolouration cannot be removed by cleaning, we tell you at the on-site assessment, so you know what to expect in advance.\"",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": ",\\s+de\\s+garanciát\\s+vállalunk:\\s+ha\\s+nem\\s+vagy\\s+elégedett,\\s+ingyen\\s+újratisztítjuk\\.",
+  "new": ".",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": ",\\s+but\\s+we\\s+offer\\s+a\\s+guarantee:\\s+if\\s+you\\s+are\\s+not\\s+satisfied,\\s+we\\s+will\\s+re-clean\\s+for\\s+free\\.",
+  "new": ".",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "\\s+Garanciát\\s+vállalunk:\\s+ha\\s+nem\\s+vagy\\s+elégedett(?:\\s+az\\s+eredménnyel)?,\\s+ingyen\\s+(?:újratisztítjuk\\.|visszajövünk!)",
+  "new": "",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "\\s*<tr>\\s*<td>Garancia</td>\\s*<td\\s+class=\"check-yes\">✓\\s+100%</td>\\s*<td\\s+class=\"check-no\">✗\\s+Nincs</td>\\s*<td\\s+class=\"check-no\">✗\\s+Nincs</td>\\s*</tr>",
+  "new": "",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "\\s*<tr>\\s*<td>Guarantee</td>\\s*<td\\s+class=\"check-yes\">✓\\s+100%</td>\\s*<td\\s+class=\"check-no\">✗\\s+None</td>\\s*<td\\s+class=\"check-no\">✗\\s+None</td>\\s*</tr>",
+  "new": "",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<strong>számla\\s+és\\s+garancialevél</strong>",
+  "new": "<strong>számla</strong>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "<strong>an\\s+invoice\\s+and\\s+a\\s+guarantee\\s+certificate</strong>",
+  "new": "<strong>an invoice</strong>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "<strong>Garanciával</strong>(\\s*)<span>100%\\s+elégedettség</span>",
+  "new": "<strong>5,0 ★ Google</strong>\\1<span>219 vélemény</span>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "en/index.html",
+  "pattern": "<strong>Guaranteed</strong>\\s+<span>100%\\s+satisfaction</span>",
+  "new": "<strong>5.0 ★ Google</strong> <span>219 reviews</span>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "extra\\s+garancia\\s+a\\s+te\\s+vendég<wbr>eid\\s+számára",
+  "new": "írásos igazolás a vendég<wbr>eid számára",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "an\\s+extra\\s+guarantee\\s+for\\s+your\\s+<wbr>guests",
+  "new": "written proof for your <wbr>guests",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "karpittisztito-gep-berles.html",
+  "pattern": "<strong>100%-os\\s+elégedettségi\\s+garanciát</strong>\\s+jelent:\\s+ha\\s+nem\\s+vagy\\s+elégedett,\\s+30\\s+napon\\s+belül\\s+ingyen\\s+újratisztítjuk\\.",
+  "new": "<strong>alapos munkát</strong> jelent: az első alkalommal mindent megteszünk, amit az anyag elbír.",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "Garanciát\\s+vállalunk\\s+munkánkra:\\s+ha\\s+tisztítás\\s+után\\s+nem\\s+érzed\\s+úgy,\\s+hogy\\s+matracaid\\s+újjászülettek,\\s+a\\s+szolgáltatásunk\\s+ingyenes\\s+volt\\.",
+  "new": "Az első alkalommal mindent megteszünk, amit az anyag elbír.",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "We\\s+guarantee\\s+our\\s+work:\\s+if\\s+after\\s+cleaning\\s+you\\s+don.{1,6}t\\s+feel\\s+your\\s+mattresses\\s+have\\s+been\\s+given\\s+a\\s+new\\s+lease\\s+of\\s+life,\\s+our\\s+service\\s+was\\s+free\\.",
+  "new": "We give it everything on the first visit, as far as the fabric allows.",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "guarantee\\s+(?:a\\s+perfect\\s+result|perfect\\s+results)",
+  "new": "deliver excellent results",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "guaranteed\\s+results\\s+–\\s+just",
+  "new": "thorough results – just",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "and\\s+guarantees\\s+freedom\\s+from\\s+dust\\s+mites",
+  "new": "and removes built-up dust",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "you\\s+can\\s+guarantee\\s+your\\s+guests",
+  "new": "you can offer your guests",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*",
+  "pattern": ",\\s+100%\\s+elégedettségi\\s+garancia\\.",
+  "new": ".",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*",
+  "pattern": "(?:,|\\s+and\\s+a)\\s+100%\\s+satisfaction\\s+guarantee\\.",
+  "new": ".",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*",
+  "pattern": ",\\s+100%\\s+garancia",
+  "new": "",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "*.txt",
+  "pattern": "-\\s+Garancia:\\s+100%\\s+elégedettségi\\s+garancia\\s+\\(elégedetlenség\\s+esetén\\s+ingyenes\\s+újratisztítás\\)",
+  "new": "- Garancia: nincs külön elégedettségi garancia vagy ingyenes újratisztítás; az első alkalommal mindent megteszünk, a törvényes szavatossági jogok érvényesek",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "*.txt",
+  "pattern": "\\n-\\s+100%\\s+elégedettségi\\s+garancia:\\s+ha\\s+nem\\s+elégedett,\\s+ingyen\\s+újratisztítjuk",
+  "new": "",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "\"sameAs\":\\s+\\[(\\s*)\"https://www\\.facebook\\.com/ecocleankarpittisztitas\"",
+  "new": "\"sameAs\": [\\1\"https://www.facebook.com/EcoCleanGyor\"",
+  "why": "F20: a valódi Facebook-oldal"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "<li>Garancia\\s+az\\s+eredményre</li>",
+  "new": "<li>Helyszíni felmérés, előre tisztázott eredmény</li>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "en/index.html",
+  "pattern": "<li>Guaranteed\\s+results</li>",
+  "new": "<li>On-site assessment, clear expectations upfront</li>",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "karpittisztito-gep-berles.html",
+  "pattern": "aria-label=\"Előnyök\\s+és\\s+garanciák\"",
+  "new": "aria-label=\"Előnyök\"",
+  "why": "F20: nincs elégedettségi garancia, újratisztítás vagy kedvezmény-ígéret (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "(\"Friday\"\\s*\\],\\s*\"opens\":\\s+\"08:00\",\\s*\"closes\":\\s+)\"18:00\"",
+  "new": "\\1\"20:00\"",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "(\"dayOfWeek\":\\s+\"Saturday\",\\s*\"opens\":\\s+)\"09:00\"",
+  "new": "\\1\"10:00\"",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "H-P:\\s+08:00-18:00",
+  "new": "H-P: 08:00-20:00",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "Szo:\\s+09:00-14:00",
+  "new": "Szo: 10:00-14:00",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "Mon-Fri:\\s+08:00-18:00",
+  "new": "Mon-Fri: 08:00-20:00",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "Sat:\\s+09:00-14:00",
+  "new": "Sat: 10:00-14:00",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "Hétfő\\s+-\\s+([Pp])éntek:\\s+08:00\\s+-\\s+18:00",
+  "new": "Hétfő - \\1éntek: 08:00 - 20:00, szombat: 10:00 - 14:00",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "Monday\\s+-\\s+Friday:\\s+08:00\\s+-\\s+18:00",
+  "new": "Monday - Friday: 08:00 - 20:00, Saturday: 10:00 - 14:00",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "\"Mo-Fr\\s+08:00-18:00\",(\\s*)\"Sa\\s+08:00-14:00\"",
+  "new": "\"Mo-Fr 08:00-20:00\",\\1\"Sa 10:00-14:00\"",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "*.txt",
+  "pattern": "H–P\\s+8:00–18:00,\\s+Szo\\s+8:00–14:00",
+  "new": "H–P 8:00–20:00, Szo 10:00–14:00, V zárva",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "hétfőtől\\s+péntekig\\s+8-18\\s+óra\\s+között,\\s+szombaton\\s+8-14",
+  "new": "hétfőtől péntekig 8-20 óra között, szombaton 10-14",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "Monday\\s+to\\s+Friday\\s+8am–6pm,\\s+Saturday\\s+8am–2pm",
+  "new": "Monday to Friday 8am–8pm, Saturday 10am–2pm",
+  "why": "F20: nyitvatartás H–P 8–20, Szo 10–14, V zárva (tulaj, 2026-12-08)"
+ }
+]

@@ -66,6 +66,46 @@ def load_patches():
 RULES = load_patches()
 
 
+def load_post():
+    """2. kör (patches/post/*.json): regex-cserék a már javított szövegen {glob, pattern, new, why, optional exclude}.
+    Az overlay.json-ba a két kör egyesített, az EREDETI szövegre vonatkozó cseréi kerülnek."""
+    rules = []
+    for p in sorted((HERE / 'patches/post').glob('*.json')):
+        for k, r in enumerate(json.loads(p.read_text(encoding='utf-8-sig'))):
+            rules.append(dict(r, src=f'post/{p.name}#{k}', rx=glob_re(r['glob']), pat=re.compile(r['pattern'], re.S)))
+    return rules
+
+
+POST = load_post()
+
+
+def compose(s0, e1, s1, spans2):
+    """Az 1. kör (e1: [pos0, régi, új]) és a 2. kör (spans2: s1-beli (a, b, új)) cseréinek összevonása s0-ra."""
+    segs, shift = [], 0  # minden 1. körös csere s1-beli helye
+    for pos, old, new in e1:
+        segs.append((pos + shift, pos + shift + len(new), pos, old, new)); shift += len(new) - len(old)
+    def to0(p, side):  # s1-pozíció -> (s1-pozíció kiterjesztve, s0-pozíció)
+        sh = 0
+        for a1, b1, p0, old, new in segs:
+            if p <= a1:
+                break
+            if p < b1:
+                return (a1, p0) if side == 'a' else (b1, p0 + len(old))
+            sh += len(new) - len(old)
+        return p, p - sh
+    merged, used = [], set()
+    for a, b, new2 in spans2:
+        A1, A0 = to0(a, 'a'); B1, B0 = to0(b, 'b')
+        for i, sg in enumerate(segs):
+            if A1 <= sg[0] and sg[1] <= B1 and not (sg[0] == sg[1] == B1 and B1 > A1):
+                used.add(i)
+        merged.append([A0, s0[A0:B0], s1[A1:a] + new2 + s1[b:B1]])
+    out = sorted([[p0, old, new] for i, (_, _, p0, old, new) in enumerate(segs) if i not in used] + merged)
+    for x, y in zip(out, out[1:]):
+        assert x[0] + len(x[1]) <= y[0], 'átfedő 2. körös cserék'
+    return out
+
+
 def inject(name, before, hits=None, rules=None):
     """Az összes illeszkedő szabály alkalmazása; visszaadja az új bájtokat és a [pozíció, régi, új] listát."""
     if not name.endswith(TEXT):
@@ -91,7 +131,26 @@ def inject(name, before, hits=None, rules=None):
     for a, b, new, _ in spans:
         out += [s[last:a], new]; edits.append([a, s[a:b], new]); last = b
     out.append(s[last:])
-    return ''.join(out).encode('utf-8'), edits
+    s1, spans2 = ''.join(out), []
+    for r in (POST if rules is None else ()):
+        if not r['rx'].match(name) or name in r.get('exclude', ()):
+            continue
+        for m in r['pat'].finditer(s1):
+            spans2.append((m.start(), m.end(), m.expand(r['new'])))
+            if hits is not None:
+                hits[r['src']] = hits.get(r['src'], 0) + 1
+    if not spans2:
+        return s1.encode('utf-8'), edits
+    spans2.sort()
+    for a, b in zip(spans2, spans2[1:]):
+        assert a[1] <= b[0], f'{name}: átfedő 2. körös cserék'
+    s2, last, parts = '', 0, []
+    for a, b, new in spans2:
+        parts += [s1[last:a], new]; last = b
+    parts.append(s1[last:]); s2 = ''.join(parts)
+    edits = compose(s, edits, s1, spans2)
+    assert restore(s2.encode('utf-8'), edits).decode('utf-8') == s, f'{name}: összevonás hibás'
+    return s2.encode('utf-8'), edits
 
 
 def restore(data, edits):
@@ -224,6 +283,8 @@ def build():
     global RULES
     write_bust(parent)
     RULES = load_patches()
+    global POST
+    POST = load_post()
 
     edited, hits, added = {}, {}, {}
     try:
@@ -233,7 +294,7 @@ def build():
             if edits:
                 edited[name] = dict(beforeSha256=sha(before), afterSha256=sha(after), edits=edits)
                 (REL / name).write_bytes(after)
-        stale = [r['src'] for r in RULES if r['src'] not in hits]
+        stale = [r['src'] for r in RULES + POST if r['src'] not in hits]
         assert not stale, 'Szabály, ami sehol sem talál: ' + ', '.join(stale)
         for src, (out, lang, pair) in LEGAL.items():
             assert out not in parent['files'], out
@@ -275,9 +336,11 @@ def build():
 
 BANNED = re.compile(r'99[,.]9|elpusztít|kórokozó|baktérium|vírus|atkamentes|allergiamentes|csíramentes|fertőtlenít|sanitis|disinfect|'
                     r'\bkills?\b|bacteria|virus|pathogen|mite-free|allergen-free|hamarosan elérhető|coming soon|'
-                    r'pénzvisszafizet|visszaadjuk a pénz|money-back|refund your money', re.I)  # nincs pénzvisszafizetés (tulaj, 2026-11-23)
+                    r'pénzvisszafizet|visszaadjuk a pénz|money-back|refund your money|'
+                    r'újratisztít|visszajövünk|elégedettségi garancia|satisfaction guarantee|re-clean|come back free|10% kedvezményt adunk|10% discount', re.I)  # nincs garancia/újratisztítás (tulaj, 2026-12-08)  # nincs pénzvisszafizetés (tulaj, 2026-11-23)
 NEGATIONS = ('nem ígérünk „atkamentességet”, fertőtlenítést vagy allergiamentes szobát', 'kártevőirtást vagy az egészségügyi fertőtlenítést',
-             'pénzvisszafizetést nem tartalmaz', 'it does not include a money-back promise')
+             'pénzvisszafizetést nem tartalmaz', 'it does not include a money-back promise',
+             'Külön elégedettségi garanciát, ingyenes ismételt tisztítást vagy pénzvisszafizetést nem vállalunk', 'We do not offer a separate satisfaction guarantee')
 
 
 def visible(doc):
