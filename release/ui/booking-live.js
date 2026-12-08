@@ -16,7 +16,9 @@ const PRICING = {
         "garnitura": { name: "3+2+1 garnitúra", price: 25000, duration: 90, atkaPrice: 7000 },
         "fotel": { name: "Fotel", price: 5000, duration: 20, atkaPrice: 0 },
         "ebedlo_szek": { name: "Ebédlő szék", price: 2500, duration: 10, atkaPrice: 0 },
-        "irodai_szek": { name: "Irodai szék", price: 4500, duration: 15, atkaPrice: 0 }
+        "irodai_szek": { name: "Irodai szék", price: 4500, duration: 15, atkaPrice: 0 },
+        "puff": { name: "Puff", price: 3500, duration: 15, atkaPrice: 0 },
+        "parna": { name: "Díszpárna", price: 1000, duration: 5, atkaPrice: 0 }
     },
 
     // MATRACTISZTÍTÁS (atkairtás)
@@ -107,7 +109,7 @@ const PILLOW_CLEANING = {
     description: 'Mosógépben nem mosható méretű párnák tisztítása',
     price: 1200,
     duration: 5, // Becsült többletidő párnánként.
-    itemIds: ['szofa', 'szofa_agy', 'l_kanape', 'u_kanape', 'garnitura']
+    itemIds: []
 };
 
 // ═══════════════════════════════════════════════════════════════════════════════
@@ -300,7 +302,7 @@ function createItemHTML(category, id, item) {
 
     return `
         <div class="config-item" data-item-id="${fullId}">
-            ${category === 'karpit' ? `<img class="item-photo" src="assets/${({szofa:'sofa',l_kanape:'living-room',u_kanape:'living-room',szofa_agy:'sofa-bed',garnitura:'suite',fotel:'armchair',ebedlo_szek:'dining',irodai_szek:'office'})[id]}-card.webp" alt="Generált enteriőrkép: ${item.name}" width="600" height="400" loading="lazy">` : ''}
+            ${category === 'karpit' ? `<img class="item-photo" src="assets/${({szofa:'sofa',l_kanape:'living-room',u_kanape:'living-room',szofa_agy:'sofa-bed',garnitura:'suite',fotel:'armchair',ebedlo_szek:'dining',irodai_szek:'office',puff:'pouf',parna:'pillow'})[id]}-card.webp" alt="Generált enteriőrkép: ${item.name}" width="600" height="400" loading="lazy">` : ''}
             <div class="item-main">
                 <div class="item-info">
                     <span class="item-name">${item.name}</span>
@@ -616,13 +618,13 @@ function updateSummary() {
 
         subtotal += itemTotal;
         totalDuration += itemDuration;
-        totalItems += item.count;
+        if (id !== 'parna') totalItems += item.count; // a díszpárna nem külön bútor
 
         if (category === 'karpit') {
-            hasKarpit = true;
+            if (id !== 'parna') hasKarpit = true;
             // Estimate seats: szófa=3, l_kanape=4, u_kanape=6, fotel=1, szék=1
-            const seatMap = { szofa: 3, szofa_agy: 3, l_kanape: 4, u_kanape: 6, garnitura: 6, fotel: 1, ebedlo_szek: 1, irodai_szek: 1 };
-            totalSeats += (seatMap[id] || 1) * item.count;
+            const seatMap = { szofa: 3, szofa_agy: 3, l_kanape: 4, u_kanape: 6, garnitura: 6, fotel: 1, ebedlo_szek: 1, irodai_szek: 1, puff: 1, parna: 0 };
+            totalSeats += (seatMap[id] ?? 1) * item.count;
         }
         if (category === 'matrac') {
             hasMatrac = true;
@@ -681,7 +683,7 @@ function updateSummary() {
             upsellDuration *= totalSides;
         } else if (upsell.priceType === 'perItem') {
             const relevantItems = Object.entries(State.selectedItems)
-                .filter(([fid, _]) => fid.startsWith(info.category))
+                .filter(([fid, _]) => fid.startsWith(info.category) && fid !== 'karpit_parna')
                 .reduce((sum, [_, i]) => sum + i.count, 0);
             upsellTotal = upsell.price * relevantItems;
             upsellDuration *= relevantItems;

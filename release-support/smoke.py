@@ -64,6 +64,12 @@ def main():
                         fails.append(f'{label} index.html: a zárt mobilmenü-panel nem inert')
                 if path == 'matractisztitas-gyor.html' and 'díjmentes kiszállás' in page.content():
                     fails.append(f'{label} {path}: díjmentes kiszállást ígér')
+                if path in ('karpittisztitas-gyor.html', 'en/upholstery-cleaning-gyor.html'):  # F26: kép -> összegző
+                    pin = page.locator('.eco-room-pin').first
+                    if pin.count():
+                        pin.evaluate('e => e.click()')
+                    if page.locator('[data-remove-item="karpit_l_kanape"]').count() != 1:
+                        fails.append(f'{label} {path}: a 3D bútorválasztó nem ír az összegzőbe')
                 page.close()
             ctx.close()
         browser.close()

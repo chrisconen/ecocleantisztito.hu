@@ -6,7 +6,7 @@
   const allowedCities = ['badacsony','balatonalmadi','balatonboglar','balatonfoldvar','balatonfured','balatonfuzfo','balatonkenese','balatonlelle','balatonszemes','fonyod','gyor','heviz','keszthely','komarom','mosonmagyarovar','papa','revfulop','siofok','sopron','szombathely','tapolca','tata','tatabanya','tihany','veszprem','zamardi'];
   Object.keys(cityNames).forEach(id=>{if(!allowedCities.includes(id))delete cityNames[id];});
   const excluded = ['kalocsa','baja','kiskoros','szekszard','paks','solt','dunafoldvar'];
-  const images = {sofa:'szofa-lenkarpit-varosi-nappali.webp','l-sofa':'l-alaku-kanape-vilagos-nappali.webp','u-sofa':'l-alaku-kanape-vilagos-nappali.webp',armchair:'fotel-bukle-olvasosarok.webp',dining:'karpitozott-ebedloszek-tolgy-etkezo.webp','sofa-bed':'szofa-agy-nyitott-vilagos-nappali.webp',suite:'garnitura-3-2-1-vilagos-nappali.webp',office:'karpitozott-irodai-szek-dolgozoszoba.webp',mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp'};
+  const images = {sofa:'szofa-lenkarpit-varosi-nappali.webp','l-sofa':'l-alaku-kanape-vilagos-nappali.webp','u-sofa':'l-alaku-kanape-vilagos-nappali.webp',armchair:'fotel-bukle-olvasosarok.webp',dining:'karpitozott-ebedloszek-tolgy-etkezo.webp','sofa-bed':'szofa-agy-nyitott-vilagos-nappali.webp',suite:'garnitura-3-2-1-vilagos-nappali.webp',office:'karpitozott-irodai-szek-dolgozoszoba.webp',mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp',pouf:'puff-vilagos-nappali.webp',pillow:'diszparna-l-kanapen.webp'};
   const catalog = [
   {
     "id": "karpit_szofa",
@@ -81,6 +81,24 @@
     "duration": 15,
     "seats": 1,
     "image": "office",
+    "atkaPrice": 0
+  },
+  {
+    "id": "karpit_puff",
+    "label": "Puff",
+    "price": 3500,
+    "duration": 15,
+    "seats": 1,
+    "image": "pouf",
+    "atkaPrice": 0
+  },
+  {
+    "id": "karpit_parna",
+    "label": "Díszpárna",
+    "price": 1000,
+    "duration": 5,
+    "seats": 0,
+    "image": "pillow",
     "atkaPrice": 0
   },
   {
@@ -170,7 +188,9 @@
     {id:'armchair',label:'Fotel',ids:['karpit_fotel']},
     {id:'dining',label:'Ebédlőszék',ids:['karpit_ebedlo_szek']},
     {id:'office',label:'Irodai szék',ids:['karpit_irodai_szek']},
-    {id:'mattress',label:'Matrac',ids:catalog.filter(p=>p.sides).map(p=>p.id)}
+    {id:'mattress',label:'Matrac',ids:catalog.filter(p=>p.sides).map(p=>p.id)},
+    {id:'pouf',label:'Puff',ids:['karpit_puff']},
+    {id:'pillow',label:'Díszpárna',ids:['karpit_parna']}
   ];
   const extras = {
   "karpit_folteltavolitas": {
@@ -215,6 +235,7 @@
   const byId=Object.fromEntries(catalog.map(p=>[p.id,p]));
   const sofa = id=>['karpit_szofa','karpit_szofa_agy','karpit_l_kanape','karpit_u_kanape','karpit_garnitura'].includes(id);
   const offers = (id,x)=>sofa(id)&&byId[id][x==='atkairtas'?'atkaPrice':'agyazhatoPrice']>0;
+  const takes = (x,id)=>id!=='karpit_parna'&&id.startsWith(x.split('_')[0]+'_');
   const money=n=>new Intl.NumberFormat('hu-HU').format(n)+' Ft';
   const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function assert(ok,message){if(!ok)throw new TypeError(message);}
@@ -225,7 +246,7 @@
     assert(Object.hasOwn(cityNames,input.city)&&!excluded.includes(input.city),'Ehhez a városhoz nem tartozik online foglalás.');
     assert(['karpittisztitas-'+input.city+'.html','matractisztitas-'+input.city+'.html'].includes(input.sourcePage),'A forrásoldal és a város nem egyezik.');
     assert(input.travelZone===''||Object.hasOwn(zones,input.travelZone),'Ismeretlen kiszállási körzet.');
-    assert(Array.isArray(input.items)&&input.items.length<=14&&(allowEmpty||input.items.length>0),'Válassz legalább egy bútort.');
+    assert(Array.isArray(input.items)&&input.items.length<=18&&(allowEmpty||input.items.length>0),'Válassz legalább egy bútort.');
     const seen=new Set();
     const items=input.items.map(item=>{
       keys(item,['id','count','upsells']);
@@ -235,7 +256,7 @@
       return {id:item.id,count:item.count,upsells:[...item.upsells]};
     });
     assert(Array.isArray(input.extras)&&input.extras.length<=5&&new Set(input.extras).size===input.extras.length&&input.extras.every(x=>Object.hasOwn(extras,x)),'Ismeretlen vagy ismétlődő kiegészítés.');
-    assert(input.extras.every(x=>items.some(i=>i.id.startsWith(x.split('_')[0]+'_'))),'A kiegészítéshez válassz megfelelő bútort.');
+    assert(input.extras.every(x=>items.some(i=>takes(x,i.id))),'A kiegészítéshez válassz megfelelő bútort.');
     return {version:1,sourcePage:input.sourcePage,city:input.city,travelZone:input.travelZone,items,extras:[...input.extras]};
   }
   function itemAt(id){return byId[id];}
@@ -243,7 +264,7 @@
   function calculate(input){
     const s=validate(input,true),lines=[],counts={upholstery:0,mattresses:0,seats:0,sides:0};let subtotal=0,duration=0;
     const add=(label,amount,itemId)=>{subtotal+=amount;lines.push({label,amount,...(itemId?{itemId}:{})});};
-    s.items.forEach(i=>{const p=itemAt(i.id,s);add(i.count+' × '+p.label,p.price*i.count,i.id);duration+=p.duration*i.count;counts[p.sides?'mattresses':'upholstery']+=i.count;counts.seats+=(p.seats||0)*i.count;counts.sides+=(p.sides||0)*i.count;i.upsells.forEach(x=>{add((x==='atkairtas'?'Atkairtás':'Ágyazható felület tisztítása')+' · '+i.count+' db',p[x==='atkairtas'?'atkaPrice':'agyazhatoPrice']*i.count);duration+=(x==='atkairtas'?15:20)*i.count;});});
+    s.items.forEach(i=>{const p=itemAt(i.id,s);add(i.count+' × '+p.label,p.price*i.count,i.id);duration+=p.duration*i.count;if(i.id!=='karpit_parna')counts[p.sides?'mattresses':'upholstery']+=i.count;counts.seats+=(p.seats||0)*i.count;counts.sides+=(p.sides||0)*i.count;i.upsells.forEach(x=>{add((x==='atkairtas'?'Atkairtás':'Ágyazható felület tisztítása')+' · '+i.count+' db',p[x==='atkairtas'?'atkaPrice':'agyazhatoPrice']*i.count);duration+=(x==='atkairtas'?15:20)*i.count;});});
     s.extras.forEach(x=>{const e=extras[x];if(e.priceKey){s.items.filter(i=>i.id.startsWith('matrac_')).forEach(i=>{const p=itemAt(i.id,s),n=i.count*(e.basis==='sides'?p.sides:1);add(e.label+' · '+p.label,p[e.priceKey]*n);duration+=e.duration*n;});}else{const n=counts[e.basis];add(e.label,e.price*n);duration+=e.duration*(e.basis==='seats'?Math.ceil(n/2):n);}});
     const travelFee=s.items.length&&s.travelZone?travelAt(s.city,s.travelZone):0;if(s.items.length&&s.travelZone)add('Kiszállás · '+zones[s.travelZone].label,travelFee);
     const percent=counts.upholstery&&counts.mattresses?10:counts.upholstery+counts.mattresses>=3?5:0,discount=Math.round(subtotal*percent/100);
@@ -279,14 +300,14 @@
     function update(){
       root.querySelectorAll('[data-extra]').forEach(c=>{const e=extras[c.dataset.extra];if(e.priceKey){const min=Math.min(...catalog.filter(p=>p.sides).map(p=>itemAt(p.id,state)[e.priceKey]));c.closest('label').querySelector('small').textContent='+ '+money(min)+(english?' and up':'-tól')+' / '+e.unit;}});
 
-      state.extras=state.extras.filter(x=>state.items.some(i=>i.id.startsWith(x.split('_')[0]+'_')));
+      state.extras=state.extras.filter(x=>state.items.some(i=>takes(x,i.id)));
       const r=calculate(state);root.querySelector('.med-config-total').textContent=money(r.total);
       root.querySelector('.med-config-summary-status').textContent=!state.items.length?'Válaszd ki a bútorokat.':r.isLargeOrder?'Nagyobb összeállítás · egyedi időpontegyeztetés':state.travelZone?'Kiszállással együtt · tájékoztató összeg':'Kiszállás nélkül · válassz körzetet';
       const list=root.querySelector('.med-config-breakdown');list.replaceChildren();r.lines.forEach(l=>{const li=document.createElement('li');li.className='med-config-line';const span=document.createElement('span'),strong=document.createElement('strong');span.textContent=l.label;strong.textContent=money(l.amount);li.append(span,strong);if(l.itemId){const remove=document.createElement('button');remove.type='button';remove.className='studio-remove-item';remove.dataset.removeItem=l.itemId;remove.setAttribute('aria-label',byId[l.itemId].label+': tétel törlése, minden darab');remove.innerHTML='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 6h18M9 6V4h6v2M5 6l1 14h12l1-14M10 10v6M14 10v6"/></svg><span>Tétel törlése</span>';li.append(remove);}list.append(li);});
       const link=root.querySelector('[data-booking-handoff]');link.setAttribute('aria-disabled',String(!state.items.length));link.tabIndex=state.items.length?0:-1;if(state.items.length)link.href=(root.dataset.bookingUrl||'index.html').split('#')[0]+encode(state);else link.removeAttribute('href');
       root.querySelector('[data-summary-text]').value=[cityNames[city],...r.lines.map(l=>l.label+': '+money(l.amount)),'Tájékoztató végösszeg: '+money(r.total)].join('\n');
       groups.forEach(g=>{const el=root.querySelector('[data-group="'+g.id+'"]'),id=choices[g.id],p=itemAt(id,state),i=state.items.find(i=>i.id===id),im=imageFor(root,p);el.querySelector('[data-count]').textContent=(i?.count||0)+' db';el.querySelector('[data-delta="-1"]').disabled=!i;el.querySelector('[data-delta="1"]').disabled=i?.count>=99;el.querySelector('[data-unit-price]').textContent=money(p.price)+' / db';const img=el.querySelector('img');img.src=im.src;img.alt=im.alt;img.width=im.width;img.height=im.height;el.querySelectorAll('[data-item-extra]').forEach(c=>{const off=!offers(id,c.dataset.itemExtra);c.closest('label').style.display=off?'none':'';c.disabled=!i||off;c.checked=!!i?.upsells.includes(c.dataset.itemExtra);c.closest('label').querySelector('small').textContent='+ '+money(p[c.dataset.itemExtra==='atkairtas'?'atkaPrice':'agyazhatoPrice'])+' / db';});});
-      root.querySelectorAll('[data-extra]').forEach(c=>{c.disabled=!state.items.some(i=>i.id.startsWith(c.dataset.extra.split('_')[0]+'_'));c.checked=state.extras.includes(c.dataset.extra);});
+      root.querySelectorAll('[data-extra]').forEach(c=>{c.disabled=!state.items.some(i=>takes(c.dataset.extra,i.id));c.checked=state.extras.includes(c.dataset.extra);});
       return r;
     }
     root.addEventListener('click',e=>{const button=e.target.closest('button');if(button?.hasAttribute('data-remove-item')){const id=button.dataset.removeItem,index=state.items.findIndex(i=>i.id===id);if(index<0)return;state.items=state.items.filter(i=>i.id!==id);update();root.querySelector('.studio-removal-status').textContent=byId[id].label+' törölve az összeállításból.';const remaining=root.querySelectorAll('[data-remove-item]');(remaining[Math.min(index,remaining.length-1)]||root.querySelector('[data-reset]')).focus({preventScroll:true});}else if(button?.hasAttribute('data-reset')){state.items=[];state.extras=[];state.travelZone='';root.querySelector('[data-zone]').value='';update();}else if(button?.hasAttribute('data-delta')){const id=choices[button.closest('[data-group]').dataset.group];let item=state.items.find(i=>i.id===id);if(!item){item={id,count:0,upsells:[]};state.items.push(item);}item.count=Math.max(0,Math.min(99,item.count+Number(button.dataset.delta)));state.items=state.items.filter(i=>i.count>0);update();}if(e.target.closest('[data-booking-handoff][aria-disabled="true"]'))e.preventDefault();});

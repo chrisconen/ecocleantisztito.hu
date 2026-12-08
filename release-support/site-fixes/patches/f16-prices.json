@@ -63,7 +63,7 @@
  {
   "glob": "ui/booking-live.js",
   "old": "itemIds: ['szofa', 'l_kanape', 'u_kanape']",
-  "new": "itemIds: ['szofa', 'szofa_agy', 'l_kanape', 'u_kanape', 'garnitura']",
+  "new": "itemIds: []",
   "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
  },
  {
@@ -142,7 +142,7 @@
  {
   "glob": "ui/booking-live-en.js",
   "old": "itemIds: ['szofa', 'l_kanape', 'u_kanape']",
-  "new": "itemIds: ['szofa', 'szofa_agy', 'l_kanape', 'u_kanape', 'garnitura']",
+  "new": "itemIds: []",
   "why": "F16: új díjszabás a tulaj szerint (2026-12-01), a déli oldalakon is: szófa 10 500, szófa-ágy 15 000, L 15 000, U 17 500, 3+2+1 garnitúra 25 000, fotel 5 000, ebédlőszék 2 500, atka- és allergénkezelés 3 500 (garnitúra 7 000), ágyazható felület 2 500; matrac 90×200 6 000/9 000, 140–180×200 9 000/15 000, nedves mosás 4 500/felület, ágykeret+fejtámla 6 000, hotel 10+ 5 000/7 500"
  },
  {

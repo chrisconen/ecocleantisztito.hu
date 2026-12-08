@@ -1,0 +1,26 @@
+[
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "(<script src=\"(?:\\.\\./)?studio/configurator\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
+  "new": "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=2acaaa65350d\">\\1",
+  "why": "F26: 3D bútorválasztó stílusa"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "(<script src=\"(?:\\.\\./)?studio/interactions\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
+  "new": "<script src=\"ui/eco-room.js?v=5c2f87c0249f\" defer=\"\"></script>\\1",
+  "why": "F26: 3D bútorválasztó (a kalkulátor után fut)"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "pattern": "(<script src=\"(?:\\.\\./)?studio/configurator\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
+  "new": "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=2acaaa65350d\">\\1",
+  "why": "F26: 3D bútorválasztó stílusa"
+ },
+ {
+  "glob": "en/upholstery-cleaning-*.html",
+  "pattern": "(<script src=\"(?:\\.\\./)?studio/interactions\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
+  "new": "<script src=\"../ui/eco-room.js?v=5c2f87c0249f\" defer=\"\"></script>\\1",
+  "why": "F26: 3D bútorválasztó (a kalkulátor után fut)"
+ }
+]
