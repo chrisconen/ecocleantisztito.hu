@@ -1,0 +1,194 @@
+[
+ {
+  "glob": "matractisztitas-gyor.html",
+  "pattern": "<title>Matractisztítás\\ Győr\\ \\|\\ ECO\\ Clean\\ \\-\\ Vegyszermentes\\ atkaírtás</title>",
+  "new": "<title>Matractisztítás Győr 6 000 Ft-tól, helyszínen | ECO Clean</title>",
+  "why": "F22: ár és kulcsszó a címben"
+ },
+ {
+  "glob": "matractisztitas-gyor.html",
+  "pattern": "content=\"ECO\\ Clean\\ Győr\\ ☎06702408141\\ Pihenj\\ frissebb,\\ tisztább\\ matracon!\\ Professzionális\\ matractisztítás\\ és\\ atkaírtás\\ Győrben\\.\\ Atka\\-\\ és\\ allergénkezelés\\ a\\ frissebb,\\ tisztább\\ matracért\\.\"",
+  "new": "content=\"Matractisztítás Győrben, helyszínen: egyágyas matrac 6 000 Ft-tól, franciaágy 9 000 Ft-tól. Száraz atkairtás az alapárban, tanúsítvánnyal. ☎ 06 70 240 8141\"",
+  "why": "F22: meta leírás árakkal"
+ },
+ {
+  "glob": "matractisztitas-gyor.html",
+  "pattern": "Az atkák allergiás tüneteket, orrdugulást, köhögést, szemirritációt,\\s+asztmás panaszokat és bőrproblémákat okozhatnak\\. ",
+  "new": "",
+  "why": "F22: tünetlista (egészségügyi állítás) törölve"
+ },
+ {
+  "glob": "matractisztitas-gyor.html",
+  "pattern": "<section class=\"seo-content\">.*?</section>",
+  "new": "<section class=\"seo-content\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <h2 class=\"section-title\">Matractisztítás Győrben – így dolgozunk</h2>\n                <p class=\"section-description\">Helyszíni matractisztítás és száraz atkairtás Győrben és környékén, előre látható árakkal.</p>\n            </div>\n\n            <div class=\"content-grid\">\n                <div class=\"content-block\">\n                    <h3>Helyszíni tisztítás az otthonodban</h3>\n                    <p>Győrben és környékén kimegyünk hozzád, a matracot nem kell elszállítani. Az alapárban benne van a száraz atkairtás: HEPA-szűrős porszívózás és UV-C felületkezelés.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3>Nedves folteltávolítás, ha kell</h3>\n                    <p>Foltos matracnál külön kérhető a nedves kezelés. Utána a matrac általában 6–12 óra alatt szárad meg, ezért érdemes reggelre vagy délelőttre időpontot kérni.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3>Időpont műszakban dolgozóknak</h3>\n                    <p>Győrben sokan dolgoznak műszakban. Hétköznap 8 és 20 óra között és szombaton is jövünk, a hétvégi időpontért nincs felár.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3>Gyerek- és kiságymatrac is</h3>\n                    <p>Gyerekmatracot 6 000 Ft-tól, kiságymatracot 4 500 Ft-tól tisztítunk, természetes, vegyszermentes tisztítószerekkel.</p>\n                </div>\n\n            </div>\n\n            <div class=\"cta-box\">\n                <h3>Kérj időpontot Győrben</h3>\n                <p>Hívj a <strong>06 70 240 8141</strong>-es számon, vagy állítsd össze a tisztítást a fenti kalkulátorban, és foglalj online.</p>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n\n    <section class=\"faq-section\" id=\"gyik\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">GYIK</div>\n                <h2 class=\"section-title\">Gyakori kérdések a győri matractisztításról</h2>\n            </div>\n            <div class=\"faq-list\">\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mennyibe kerül a matractisztítás Győrben?</button></div><div class=\"faq-answer\">\n                    <p>Egyágyas matrac (90×200) egy oldala 6 000 Ft, mindkét oldala 9 000 Ft. Franciaágy-matrac (140–180) 9 000 Ft, illetve 15 000 Ft. Gyerekmatrac 6 000 Ft, illetve 8 000 Ft, kiságymatrac 4 500 Ft, illetve 7 000 Ft. A kiszállást a kalkulátor a címed alapján számolja.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mit tartalmaz az alapár?</button></div><div class=\"faq-answer\">\n                    <p>A száraz atkairtást: HEPA-szűrős porszívózást és UV-C felületkezelést. Az atka- és allergénkezelési tanúsítványt ingyen adjuk.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mennyibe kerül a nedves folteltávolítás?</button></div><div class=\"faq-answer\">\n                    <p>Külön kérhető. Egyágyas és franciaágy-matracnál +4 500 Ft, gyerek- és kiságymatracnál +3 500 Ft kezelt oldalanként.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mennyi idő alatt szárad meg a matrac?</button></div><div class=\"faq-answer\">\n                    <p>Nedves folteltávolítás után a száradás általában 6–12 óra, az anyagtól, a tölteltől, a hőmérséklettől és a szellőzéstől függően. Csak teljes száradás után használd és takard le.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Hétvégén is jöttök?</button></div><div class=\"faq-answer\">\n                    <p>Igen. Hétköznap 8 és 20 óra között, szombaton 10 és 14 óra között dolgozunk, a hétvégi időpontért nem kérünk felárat.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mi van, ha egy folt nem jön ki?</button></div><div class=\"faq-answer\">\n                    <p>Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszínen megmondjuk, így előre tudod, mire számíthatsz.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Szállodáknak, kollégiumoknak is dolgoztok?</button></div><div class=\"faq-answer\">\n                    <p>Igen, 10 matractól helyben tisztítjuk a szálláshelyek matracait, objektumonként tanúsítvánnyal. Erről a céges matractisztítás oldalon olvashatsz többet.</p>\n                </div></div>\n            </div>\n        </div>\n    </section>",
+  "why": "F22: Audi/PM10/„2 kg por”/asztma/„garantált eredmény” szöveg helyett tényszerű tartalom + GYIK"
+ },
+ {
+  "glob": "matractisztitas-gyor.html",
+  "pattern": "</head>",
+  "new": "<script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Mennyibe kerül a matractisztítás Győrben?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Egyágyas matrac (90×200) egy oldala 6 000 Ft, mindkét oldala 9 000 Ft. Franciaágy-matrac (140–180) 9 000 Ft, illetve 15 000 Ft. Gyerekmatrac 6 000 Ft, illetve 8 000 Ft, kiságymatrac 4 500 Ft, illetve 7 000 Ft. A kiszállást a kalkulátor a címed alapján számolja.\"}}, {\"@type\": \"Question\", \"name\": \"Mit tartalmaz az alapár?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A száraz atkairtást: HEPA-szűrős porszívózást és UV-C felületkezelést. Az atka- és allergénkezelési tanúsítványt ingyen adjuk.\"}}, {\"@type\": \"Question\", \"name\": \"Mennyibe kerül a nedves folteltávolítás?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Külön kérhető. Egyágyas és franciaágy-matracnál +4 500 Ft, gyerek- és kiságymatracnál +3 500 Ft kezelt oldalanként.\"}}, {\"@type\": \"Question\", \"name\": \"Mennyi idő alatt szárad meg a matrac?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nedves folteltávolítás után a száradás általában 6–12 óra, az anyagtól, a tölteltől, a hőmérséklettől és a szellőzéstől függően. Csak teljes száradás után használd és takard le.\"}}, {\"@type\": \"Question\", \"name\": \"Hétvégén is jöttök?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Igen. Hétköznap 8 és 20 óra között, szombaton 10 és 14 óra között dolgozunk, a hétvégi időpontért nem kérünk felárat.\"}}, {\"@type\": \"Question\", \"name\": \"Mi van, ha egy folt nem jön ki?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszínen megmondjuk, így előre tudod, mire számíthatsz.\"}}, {\"@type\": \"Question\", \"name\": \"Szállodáknak, kollégiumoknak is dolgoztok?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Igen, 10 matractól helyben tisztítjuk a szálláshelyek matracait, objektumonként tanúsítvánnyal. Erről a céges matractisztítás oldalon olvashatsz többet.\"}}]}</script>\n</head>",
+  "why": "F22: FAQPage séma"
+ },
+ {
+  "glob": "matractisztitas-gyor.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"matractisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "matractisztitas-sopron.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"matractisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "matractisztitas-mosonmagyarovar.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"matractisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "matractisztitas-papa.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"matractisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "matractisztitas-tata.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"matractisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "matractisztitas-tatabanya.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"matractisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "matractisztitas-komarom.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"matractisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "matractisztitas-szombathely.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"matractisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "matractisztitas-veszprem.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"matractisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "ablaktisztitas-gyor.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"ablaktisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "ablaktisztitas-sopron.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"ablaktisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "ablaktisztitas-mosonmagyarovar.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"ablaktisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"ablaktisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "ablaktisztitas-tata.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"ablaktisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "ablaktisztitas-tatabanya.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"ablaktisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "ablaktisztitas-komarom.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"ablaktisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "ablaktisztitas-szombathely.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"ablaktisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "ablaktisztitas-veszprem.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"ablaktisztitas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "takaritas-gyor.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"takaritas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "takaritas-sopron.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"takaritas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "takaritas-mosonmagyarovar.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"takaritas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"takaritas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "takaritas-tata.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"takaritas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "takaritas-tatabanya.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"takaritas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "takaritas-komarom.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"takaritas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "takaritas-szombathely.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"takaritas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ },
+ {
+  "glob": "takaritas-veszprem.html",
+  "pattern": "(<div class=\"cities-links\">\\n)(?:\\s*<a href=\"takaritas-[a-z]+\\.html\">[^<]+</a>\\n)+",
+  "new": "\\1                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n",
+  "why": "F22: a városlinkek mind önmagukra mutattak"
+ }
+]

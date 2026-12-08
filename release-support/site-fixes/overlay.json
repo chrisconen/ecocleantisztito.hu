@@ -27,7 +27,8 @@
   "patches/f8-cachebust.json": "846a35f2190c42839f04456f4a5e230ddf8b62393bd6f4b894a4537f54b0841b",
   "patches/f9-schema.json": "0eb149c004618b176a62cfac011f4f9b6731e073b22f7c4ad8677fad5a4f615e",
   "patches/post/f20-no-guarantee-hours.json": "5313f81d3959929db73ab78f884692746185358306aea142935b8dc05e4a48ce",
-  "patches/post/f21-szonyeg-gyor.json": "d04ed1a2208874dd1a666e652e7f6e511aad342a65ade1af1933d8e9ec7549f4"
+  "patches/post/f21-szonyeg-gyor.json": "d04ed1a2208874dd1a666e652e7f6e511aad342a65ade1af1933d8e9ec7549f4",
+  "patches/post/f22-matrac-gyor.json": "4ae8c53e33b3bece6c7024e6726d5c0299a5a4ebaec181acc63d8171a8514fba"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -932,7 +933,39 @@
   "post/f21-szonyeg-gyor.json#6": 1,
   "post/f21-szonyeg-gyor.json#7": 1,
   "post/f21-szonyeg-gyor.json#8": 1,
-  "post/f21-szonyeg-gyor.json#9": 1
+  "post/f21-szonyeg-gyor.json#9": 1,
+  "post/f22-matrac-gyor.json#0": 1,
+  "post/f22-matrac-gyor.json#1": 1,
+  "post/f22-matrac-gyor.json#10": 1,
+  "post/f22-matrac-gyor.json#11": 1,
+  "post/f22-matrac-gyor.json#12": 1,
+  "post/f22-matrac-gyor.json#13": 1,
+  "post/f22-matrac-gyor.json#14": 1,
+  "post/f22-matrac-gyor.json#15": 1,
+  "post/f22-matrac-gyor.json#16": 1,
+  "post/f22-matrac-gyor.json#17": 1,
+  "post/f22-matrac-gyor.json#18": 1,
+  "post/f22-matrac-gyor.json#19": 1,
+  "post/f22-matrac-gyor.json#2": 1,
+  "post/f22-matrac-gyor.json#20": 1,
+  "post/f22-matrac-gyor.json#21": 1,
+  "post/f22-matrac-gyor.json#22": 1,
+  "post/f22-matrac-gyor.json#23": 1,
+  "post/f22-matrac-gyor.json#24": 1,
+  "post/f22-matrac-gyor.json#25": 1,
+  "post/f22-matrac-gyor.json#26": 1,
+  "post/f22-matrac-gyor.json#27": 1,
+  "post/f22-matrac-gyor.json#28": 1,
+  "post/f22-matrac-gyor.json#29": 1,
+  "post/f22-matrac-gyor.json#3": 1,
+  "post/f22-matrac-gyor.json#30": 1,
+  "post/f22-matrac-gyor.json#31": 1,
+  "post/f22-matrac-gyor.json#4": 1,
+  "post/f22-matrac-gyor.json#5": 1,
+  "post/f22-matrac-gyor.json#6": 1,
+  "post/f22-matrac-gyor.json#7": 1,
+  "post/f22-matrac-gyor.json#8": 1,
+  "post/f22-matrac-gyor.json#9": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -1813,7 +1846,7 @@
   },
   "ablaktisztitas-gyor.html": {
    "beforeSha256": "cd08567f53fa693b13f06b6280fdc0c4fc53cd2a57ae4e040f409ea6f344883e",
-   "afterSha256": "d99b51f357daaa437cea9c956bceb30de4de868a20ba787fce0ad4c9494c9e5e",
+   "afterSha256": "25c0b6c11b21ddad98a9cba7d680dd0b874135cc0153915ede1b051e6a706702",
    "edits": [
     [
      1894,
@@ -1844,6 +1877,11 @@
      17632,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     17920,
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n"
     ],
     [
      21353,
@@ -2161,7 +2199,7 @@
   },
   "ablaktisztitas-komarom.html": {
    "beforeSha256": "dd6842ce44c184fa4dfaeb623cd9ec2230e7a9f7768a993aca41863dae9dc4b5",
-   "afterSha256": "22a8e68330c95564ff6c1795b3e2b15915dae1d721c85ec37a76342e7d24e4bb",
+   "afterSha256": "79c4346ca3063d33278754e6170de158eb3229ab500d24da09e61b580f9ddd04",
    "edits": [
     [
      1927,
@@ -2194,6 +2232,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     18021,
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n"
+    ],
+    [
      21495,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -2217,7 +2260,7 @@
   },
   "ablaktisztitas-mosonmagyarovar.html": {
    "beforeSha256": "acb83bf4e2f69cf80fca8c54ab13f09b328100a442324bf570d618f6b8e3bf3a",
-   "afterSha256": "c276929c85efa1d0bdec81691eadc1b951550e733ef32f6a813f84897acf2ce9",
+   "afterSha256": "93f9745f5f6ee4622522d5f54a25d1428cc5c5da6eef5b1a9bbfffcd91961d3e",
    "edits": [
     [
      2014,
@@ -2250,6 +2293,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     18338,
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n"
+    ],
+    [
      21980,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -2273,7 +2321,7 @@
   },
   "ablaktisztitas-papa.html": {
    "beforeSha256": "de92bfc94d164745da1ac9d3d97dbe945722a963f2434c0192d2348daec65f4f",
-   "afterSha256": "6fbd9fe4bfb2700a0df301391bf68d5972482396a76b7cd08f17b9eccb21ba91",
+   "afterSha256": "6468e7851a16f61292598c47c069f7173c16ffbb676121085f0c2649568defc0",
    "edits": [
     [
      1892,
@@ -2304,6 +2352,11 @@
      17622,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     17910,
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n"
     ],
     [
      21316,
@@ -2621,7 +2674,7 @@
   },
   "ablaktisztitas-sopron.html": {
    "beforeSha256": "2387bbec0f72adf3bf70f3c994de16def36d7dcfb03782f20fb5a01b6c50bfc6",
-   "afterSha256": "a964faec696ef0ce5b6d0a1b7bc31524d8f8e52b1cddfd660161c3e22f6c915f",
+   "afterSha256": "23086a5de012527039c4af6dc9aa688425080f81a2d9075d2a4b992b9279a666",
    "edits": [
     [
      1916,
@@ -2654,6 +2707,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     17998,
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n"
+    ],
+    [
      21469,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -2677,7 +2735,7 @@
   },
   "ablaktisztitas-szombathely.html": {
    "beforeSha256": "39411efc6fd211d6dd55b4c014d1943aa3fdea1565b384b7862155c978ee3db4",
-   "afterSha256": "34a6471d2e967dd41c6aa45b2cd5db1d1eb28e78a412f75cf7ee788f22fe01fd",
+   "afterSha256": "b1dc62c7558e3e9fe59e56fd580eca57232e188647397e7200bfde55ceab1c64",
    "edits": [
     [
      1970,
@@ -2708,6 +2766,11 @@
      17900,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     18188,
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n"
     ],
     [
      21713,
@@ -2879,7 +2942,7 @@
   },
   "ablaktisztitas-tata.html": {
    "beforeSha256": "f421309c3e6d016e50dd93f521ecc428615e808d733539f772ca4ae26931a362",
-   "afterSha256": "b9e5efdb24919ce03575a67c1fe4089dddde174aa5da32a90242c6ea81a2fb0b",
+   "afterSha256": "e01dd54bba1f1d3c0f22dd693c9a01317de0821e540277756c14fda8b1516be2",
    "edits": [
     [
      1892,
@@ -2912,6 +2975,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     17910,
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n"
+    ],
+    [
      21343,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -2935,7 +3003,7 @@
   },
   "ablaktisztitas-tatabanya.html": {
    "beforeSha256": "2c6b345e8638a4895e30c99f6c898d50260233d6cde17aa31ecea747ba9bf67b",
-   "afterSha256": "8864f2d14694616283988b77f037275d71d8266d65f7e042843127429565af99",
+   "afterSha256": "daafcec00e1178fdf400811fa04df5e5c0274828f824da7db3316ca4ff5e4920",
    "edits": [
     [
      1947,
@@ -2966,6 +3034,11 @@
      17817,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     18105,
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n"
     ],
     [
      21633,
@@ -3137,7 +3210,7 @@
   },
   "ablaktisztitas-veszprem.html": {
    "beforeSha256": "9f039b6513db6f2b0a53dc89febf938acba66e857c73362b01f28ac8196c94e9",
-   "afterSha256": "21832cc25709a923e84601d1b046d083d209868e7dbfe506c17829d86cebfc88",
+   "afterSha256": "bb8ff96b7c7b94ed76f580ac28cfb0a8c4908769fdd61e4b30b6bb1f54e1fedf",
    "edits": [
     [
      1938,
@@ -3168,6 +3241,11 @@
      17788,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     18076,
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n                <a href=\"ablaktisztitas-veszprem.html\">Ablaktisztítás · Veszprém</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"ablaktisztitas-gyor.html\">Ablaktisztítás · Győr</a>\n                <a href=\"ablaktisztitas-sopron.html\">Ablaktisztítás · Sopron</a>\n                <a href=\"ablaktisztitas-mosonmagyarovar.html\">Ablaktisztítás · Mosonmagyaróvár</a>\n                <a href=\"ablaktisztitas-papa.html\">Ablaktisztítás · Pápa</a>\n                <a href=\"ablaktisztitas-tata.html\">Ablaktisztítás · Tata</a>\n                <a href=\"ablaktisztitas-tatabanya.html\">Ablaktisztítás · Tatabánya</a>\n                <a href=\"ablaktisztitas-komarom.html\">Ablaktisztítás · Komárom</a>\n                <a href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás · Szombathely</a>\n"
     ],
     [
      21558,
@@ -34072,17 +34150,17 @@
   },
   "matractisztitas-gyor.html": {
    "beforeSha256": "1219a952966e519ec5e0bdd880f7d07655e89a4bdaf22c53b391b0a0c46aa2c9",
-   "afterSha256": "33a62ae4001e4b471a96be7efa8017b82adffae719e98a64fcf48e9c2d8a2315",
+   "afterSha256": "91e50a650c0d1b7d298f030e2dca69e4f5a528c69f0e30db90be082997bb955d",
    "edits": [
     [
-     507,
-     "Aludj újra egészségesen!",
-     "Pihenj frissebb, tisztább matracon!"
+     366,
+     "<title>Matractisztítás Győr | ECO Clean - Vegyszermentes atkaírtás</title>",
+     "<title>Matractisztítás Győr 6 000 Ft-tól, helyszínen | ECO Clean</title>"
     ],
     [
-     586,
-     "Allergénmentesítés, fertőtlenítés, 100% vegyszermentes.",
-     "Atka- és allergénkezelés a frissebb, tisztább matracért."
+     470,
+     "content=\"ECO Clean Győr ☎06702408141 Aludj újra egészségesen! Professzionális matractisztítás és atkaírtás Győrben. Allergénmentesítés, fertőtlenítés, 100% vegyszermentes.\"",
+     "content=\"Matractisztítás Győrben, helyszínen: egyágyas matrac 6 000 Ft-tól, franciaágy 9 000 Ft-tól. Száraz atkairtás az alapárban, tanúsítvánnyal. ☎ 06 70 240 8141\""
     ],
     [
      1741,
@@ -34122,7 +34200,7 @@
     [
      6276,
      "</head>",
-     "<script id=\"eco-consent\">(function(){var ID='G-Q9SEBK94SW',K='eco_consent_v1',w=window,d=document;w.dataLayer=w.dataLayer||[];function gtag(){dataLayer.push(arguments)}w.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});var on=false;function load(){if(on)return;on=true;gtag('consent','update',{analytics_storage:'granted'});gtag('js',new Date());gtag('config',ID,{anonymize_ip:true});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;d.head.appendChild(s)}var c=null;try{c=localStorage.getItem(K)}catch(e){}if(c==='granted')load();var en=(d.documentElement.lang||'').slice(0,2)==='en';var T=en?{t:'We use Google Analytics cookies to see how visitors use the site, only if you allow it.',y:'Accept',n:'Decline',p:'Privacy notice',u:'privacy.html',s:'Cookie settings'}:{t:'Google Analytics sütiket csak a hozzájárulásoddal használunk, hogy lássuk, hogyan használják a látogatók az oldalt.',y:'Elfogadom',n:'Elutasítom',p:'Adatkezelési tájékoztató',u:'adatvedelem.html',s:'Sütibeállítások'};var base=(location.pathname.indexOf('/en/')===0?'/en/':'/');function save(v){try{localStorage.setItem(K,v)}catch(e){}if(v==='granted')load();else if(on){gtag('consent','update',{analytics_storage:'denied'})}var b=d.getElementById('eco-cb');if(b)b.remove()}function show(){if(d.getElementById('eco-cb'))return;var b=d.createElement('div');b.id='eco-cb';b.setAttribute('role','dialog');b.setAttribute('aria-label',T.s);b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:720px;margin:0 auto;background:#2c4432;color:#fffdf5;border-radius:12px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.35);font:14px/1.5 Manrope,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center';var p=d.createElement('p');p.style.cssText='margin:0;flex:1 1 320px';p.textContent=T.t+' ';var a=d.createElement('a');a.href=base+T.u;a.textContent=T.p;a.style.cssText='color:#d9e8c9;text-decoration:underline';p.appendChild(a);b.appendChild(p);[[T.n,'denied','transparent','#fffdf5'],[T.y,'granted','#d9e8c9','#2c4432']].forEach(function(o){var x=d.createElement('button');x.type='button';x.textContent=o[0];x.style.cssText='cursor:pointer;border:1px solid #d9e8c9;border-radius:8px;padding:9px 16px;font:600 14px Manrope,system-ui,sans-serif;background:'+o[2]+';color:'+o[3];x.onclick=function(){save(o[1])};b.appendChild(x)});d.body.appendChild(b)}w.ecoCookieSettings=show;function ready(){if(c!=='granted'&&c!=='denied')show();var l=d.querySelector('.eco-legal');if(l&&!d.getElementById('eco-cs')){var s=d.createElement('a');s.id='eco-cs';s.href='#';s.textContent=T.s;s.style.cssText='color:inherit;text-decoration:underline';s.onclick=function(e){e.preventDefault();show()};var q=d.createElement('div');q.style.cssText='text-align:center;font-size:.8rem;padding:0 16px 10px;opacity:.85';q.appendChild(s);l.parentNode.insertBefore(q,l.nextSibling)}}if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',ready);else ready()})();</script></head>"
+     "<script id=\"eco-consent\">(function(){var ID='G-Q9SEBK94SW',K='eco_consent_v1',w=window,d=document;w.dataLayer=w.dataLayer||[];function gtag(){dataLayer.push(arguments)}w.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});var on=false;function load(){if(on)return;on=true;gtag('consent','update',{analytics_storage:'granted'});gtag('js',new Date());gtag('config',ID,{anonymize_ip:true});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;d.head.appendChild(s)}var c=null;try{c=localStorage.getItem(K)}catch(e){}if(c==='granted')load();var en=(d.documentElement.lang||'').slice(0,2)==='en';var T=en?{t:'We use Google Analytics cookies to see how visitors use the site, only if you allow it.',y:'Accept',n:'Decline',p:'Privacy notice',u:'privacy.html',s:'Cookie settings'}:{t:'Google Analytics sütiket csak a hozzájárulásoddal használunk, hogy lássuk, hogyan használják a látogatók az oldalt.',y:'Elfogadom',n:'Elutasítom',p:'Adatkezelési tájékoztató',u:'adatvedelem.html',s:'Sütibeállítások'};var base=(location.pathname.indexOf('/en/')===0?'/en/':'/');function save(v){try{localStorage.setItem(K,v)}catch(e){}if(v==='granted')load();else if(on){gtag('consent','update',{analytics_storage:'denied'})}var b=d.getElementById('eco-cb');if(b)b.remove()}function show(){if(d.getElementById('eco-cb'))return;var b=d.createElement('div');b.id='eco-cb';b.setAttribute('role','dialog');b.setAttribute('aria-label',T.s);b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:720px;margin:0 auto;background:#2c4432;color:#fffdf5;border-radius:12px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.35);font:14px/1.5 Manrope,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center';var p=d.createElement('p');p.style.cssText='margin:0;flex:1 1 320px';p.textContent=T.t+' ';var a=d.createElement('a');a.href=base+T.u;a.textContent=T.p;a.style.cssText='color:#d9e8c9;text-decoration:underline';p.appendChild(a);b.appendChild(p);[[T.n,'denied','transparent','#fffdf5'],[T.y,'granted','#d9e8c9','#2c4432']].forEach(function(o){var x=d.createElement('button');x.type='button';x.textContent=o[0];x.style.cssText='cursor:pointer;border:1px solid #d9e8c9;border-radius:8px;padding:9px 16px;font:600 14px Manrope,system-ui,sans-serif;background:'+o[2]+';color:'+o[3];x.onclick=function(){save(o[1])};b.appendChild(x)});d.body.appendChild(b)}w.ecoCookieSettings=show;function ready(){if(c!=='granted'&&c!=='denied')show();var l=d.querySelector('.eco-legal');if(l&&!d.getElementById('eco-cs')){var s=d.createElement('a');s.id='eco-cs';s.href='#';s.textContent=T.s;s.style.cssText='color:inherit;text-decoration:underline';s.onclick=function(e){e.preventDefault();show()};var q=d.createElement('div');q.style.cssText='text-align:center;font-size:.8rem;padding:0 16px 10px;opacity:.85';q.appendChild(s);l.parentNode.insertBefore(q,l.nextSibling)}}if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',ready);else ready()})();</script><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Mennyibe kerül a matractisztítás Győrben?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Egyágyas matrac (90×200) egy oldala 6 000 Ft, mindkét oldala 9 000 Ft. Franciaágy-matrac (140–180) 9 000 Ft, illetve 15 000 Ft. Gyerekmatrac 6 000 Ft, illetve 8 000 Ft, kiságymatrac 4 500 Ft, illetve 7 000 Ft. A kiszállást a kalkulátor a címed alapján számolja.\"}}, {\"@type\": \"Question\", \"name\": \"Mit tartalmaz az alapár?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A száraz atkairtást: HEPA-szűrős porszívózást és UV-C felületkezelést. Az atka- és allergénkezelési tanúsítványt ingyen adjuk.\"}}, {\"@type\": \"Question\", \"name\": \"Mennyibe kerül a nedves folteltávolítás?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Külön kérhető. Egyágyas és franciaágy-matracnál +4 500 Ft, gyerek- és kiságymatracnál +3 500 Ft kezelt oldalanként.\"}}, {\"@type\": \"Question\", \"name\": \"Mennyi idő alatt szárad meg a matrac?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nedves folteltávolítás után a száradás általában 6–12 óra, az anyagtól, a tölteltől, a hőmérséklettől és a szellőzéstől függően. Csak teljes száradás után használd és takard le.\"}}, {\"@type\": \"Question\", \"name\": \"Hétvégén is jöttök?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Igen. Hétköznap 8 és 20 óra között, szombaton 10 és 14 óra között dolgozunk, a hétvégi időpontért nem kérünk felárat.\"}}, {\"@type\": \"Question\", \"name\": \"Mi van, ha egy folt nem jön ki?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszínen megmondjuk, így előre tudod, mire számíthatsz.\"}}, {\"@type\": \"Question\", \"name\": \"Szállodáknak, kollégiumoknak is dolgoztok?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Igen, 10 matractól helyben tisztítjuk a szálláshelyek matracait, objektumonként tanúsítvánnyal. Erről a céges matractisztítás oldalon olvashatsz többet.\"}}]}</script>\n</head>"
     ],
     [
      9609,
@@ -34153,6 +34231,11 @@
      13367,
      "Egészségmegőrzés és allergének csökkentése",
      "Por és atkaallergén csökkentése"
+    ],
+    [
+     13579,
+     "Az atkák allergiás tüneteket, orrdugulást, köhögést, szemirritációt,\n                                asztmás panaszokat és bőrproblémákat okozhatnak. ",
+     ""
     ],
     [
      13729,
@@ -34205,24 +34288,19 @@
      "<h3>Alapos munka elsőre</h3>\n                    <p>Az első alkalommal mindent megteszünk, amit az anyag elbír, és előre megmondjuk, mire számíthatsz.</p>"
     ],
     [
-     28019,
-     "A tiszta matrac jobb alvást, a jobb alvás jobb teljesítményt jelent a gyárban.",
-     "A tiszta matrac frissebb, tisztább környezetet ad a műszak utáni pihenéshez."
-    ],
-    [
-     28550,
-     "100%-ban vegyszermentes bio-enzimes + UV-C\n                        technológiánk kíméletlen a kórokozókkal, de teljesen biztonságos a babáknak és kisgyerekeknek.",
-     "Atka- és allergénkezelésünk HEPA-szűrős porszívózásból és UV-C felületkezelésből áll, és csökkenti a felgyűlt por, bőrhám és atkaallergén mennyiségét."
-    ],
-    [
-     29411,
-     "Aludj úgy, mint egy bajnok – teljesíts úgy is!",
-     "Pihenj frissebb, tisztább matracon!"
+     26366,
+     "<section class=\"seo-content\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <h2 class=\"section-title\">Ipari precizitás otthoni környezetben – Matractisztítás Győrben</h2>\n                <p class=\"section-description\">Győr Magyarország ipari szívverése. Az Audi-gyár, a járműipari beszállítók és a modern logisztikai központok ezrei dolgoznak napi 3 műszakban. A kemény munka után jár a pihentető alvás – mi gondoskodunk róla, hogy hálószobád valóban a regeneráció szigete legyen.\n                </p>\n            </div>\n\n            <div class=\"content-grid\">\n                <div class=\"content-block\">\n                    <h3>Ipari por vs. otthoni tisztaság</h3>\n                    <p>Győr dinamikus iparvárosi jellege sajnos magasabb <strong>PM10 és PM2.5 porterhelést</strong>\n                        jelent. A gyárak, építkezések és forgalmas utak porát a szél a lakásokba is beviszi. Egy átlagos\n                        győri matracban évente akár <strong>2 kg por és bőrhulladék</strong> gyűlik össze – ez a légúti\n                        allergiák és asztma fő kiváltója. Mélytisztításunkkal eltávolítjuk a láthatatlan ellenséget.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3>Műszakos munkavállalóknak: Rugalmas időpontok</h3>\n                    <p>Tudjuk, milyen az Audi-gyári vagy ipari parki élet: <strong>reggel 6-tól éjjel 10-ig</strong>\n                        váltják egymást a műszakok. Szolgáltatásunk ehhez igazodik! Kérj időpontot műszakváltás előtt vagy után, akár hétvégén is. Nincs felár, csak megértés és professzionalizmus. A tiszta matrac jobb alvást, a jobb alvás jobb teljesítményt jelent a gyárban.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3>Fiatal családok paradicsoma – de mi van a matracban?</h3>\n                    <p>Győr rengeteg fiatal család otthona, akik az Audi és a beszállítók vonzásában telepedtek le. A\n                        gyerekek immunrendszere még fejlődik – egy <strong>atkákkal és allergénekkel teli\n                            matrac</strong> komoly egészségügyi kockázat. 100%-ban vegyszermentes bio-enzimes + UV-C\n                        technológiánk kíméletlen a kórokozókkal, de teljesen biztonságos a babáknak és kisgyerekeknek.\n                        Ideális babavárás előtt!</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3>Győri minőség, világszínvonal</h3>\n                    <p>Te büszke vagy a munkádra az Audi-gyárban vagy a beszállítóknál? Mi is a miénkre. Ugyanazt a\n                        <strong>precizitást, megbízhatóságot és minőséget</strong> nyújtjuk a matractisztításban, amit a\n                        győri ipar képvisel a világpiacon. Pontos érkezés, tiszta munka, garantált eredmény – ahogy\n                        Győrben megszokott.\n                    </p>\n                </div>\n            </div>\n\n            <div class=\"cta-box\">\n                <h3>Aludj úgy, mint egy bajnok – teljesíts úgy is!</h3>\n                <p>A minőségi alvás a siker alapja, legyen szó gyári munkáról, irodai feladatokról vagy családi életről. Kérj időpontot Győrben a <strong>06 70 240 8141</strong>-es számon! Hétvégén is dolgozunk,\n                    műszakosoknak rugalmas időpontokkal, felár nélkül.</p>\n            </div>\n        </div>\n    </section>",
+     "<section class=\"seo-content\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <h2 class=\"section-title\">Matractisztítás Győrben – így dolgozunk</h2>\n                <p class=\"section-description\">Helyszíni matractisztítás és száraz atkairtás Győrben és környékén, előre látható árakkal.</p>\n            </div>\n\n            <div class=\"content-grid\">\n                <div class=\"content-block\">\n                    <h3>Helyszíni tisztítás az otthonodban</h3>\n                    <p>Győrben és környékén kimegyünk hozzád, a matracot nem kell elszállítani. Az alapárban benne van a száraz atkairtás: HEPA-szűrős porszívózás és UV-C felületkezelés.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3>Nedves folteltávolítás, ha kell</h3>\n                    <p>Foltos matracnál külön kérhető a nedves kezelés. Utána a matrac általában 6–12 óra alatt szárad meg, ezért érdemes reggelre vagy délelőttre időpontot kérni.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3>Időpont műszakban dolgozóknak</h3>\n                    <p>Győrben sokan dolgoznak műszakban. Hétköznap 8 és 20 óra között és szombaton is jövünk, a hétvégi időpontért nincs felár.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3>Gyerek- és kiságymatrac is</h3>\n                    <p>Gyerekmatracot 6 000 Ft-tól, kiságymatracot 4 500 Ft-tól tisztítunk, természetes, vegyszermentes tisztítószerekkel.</p>\n                </div>\n\n            </div>\n\n            <div class=\"cta-box\">\n                <h3>Kérj időpontot Győrben</h3>\n                <p>Hívj a <strong>06 70 240 8141</strong>-es számon, vagy állítsd össze a tisztítást a fenti kalkulátorban, és foglalj online.</p>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n\n    <section class=\"faq-section\" id=\"gyik\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">GYIK</div>\n                <h2 class=\"section-title\">Gyakori kérdések a győri matractisztításról</h2>\n            </div>\n            <div class=\"faq-list\">\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mennyibe kerül a matractisztítás Győrben?</button></div><div class=\"faq-answer\">\n                    <p>Egyágyas matrac (90×200) egy oldala 6 000 Ft, mindkét oldala 9 000 Ft. Franciaágy-matrac (140–180) 9 000 Ft, illetve 15 000 Ft. Gyerekmatrac 6 000 Ft, illetve 8 000 Ft, kiságymatrac 4 500 Ft, illetve 7 000 Ft. A kiszállást a kalkulátor a címed alapján számolja.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mit tartalmaz az alapár?</button></div><div class=\"faq-answer\">\n                    <p>A száraz atkairtást: HEPA-szűrős porszívózást és UV-C felületkezelést. Az atka- és allergénkezelési tanúsítványt ingyen adjuk.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mennyibe kerül a nedves folteltávolítás?</button></div><div class=\"faq-answer\">\n                    <p>Külön kérhető. Egyágyas és franciaágy-matracnál +4 500 Ft, gyerek- és kiságymatracnál +3 500 Ft kezelt oldalanként.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mennyi idő alatt szárad meg a matrac?</button></div><div class=\"faq-answer\">\n                    <p>Nedves folteltávolítás után a száradás általában 6–12 óra, az anyagtól, a tölteltől, a hőmérséklettől és a szellőzéstől függően. Csak teljes száradás után használd és takard le.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Hétvégén is jöttök?</button></div><div class=\"faq-answer\">\n                    <p>Igen. Hétköznap 8 és 20 óra között, szombaton 10 és 14 óra között dolgozunk, a hétvégi időpontért nem kérünk felárat.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mi van, ha egy folt nem jön ki?</button></div><div class=\"faq-answer\">\n                    <p>Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszínen megmondjuk, így előre tudod, mire számíthatsz.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Szállodáknak, kollégiumoknak is dolgoztok?</button></div><div class=\"faq-answer\">\n                    <p>Igen, 10 matractól helyben tisztítjuk a szálláshelyek matracait, objektumonként tanúsítvánnyal. Erről a céges matractisztítás oldalon olvashatsz többet.</p>\n                </div></div>\n            </div>\n        </div>\n    </section>"
     ],
     [
      31360,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     31575,
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n"
     ],
     [
      34967,
@@ -35042,7 +35120,7 @@
   },
   "matractisztitas-komarom.html": {
    "beforeSha256": "cf78d4bfc50aa5f2f3f7708be10cb43f10671238c682741eee3ee29f444fdc98",
-   "afterSha256": "486d8dd53172879dd98bf537440242eda4efb57be5b7d0f45e53a9d69846c888",
+   "afterSha256": "bf93b11ea5681607172e50eafd1b48fd11dab458a46b93a4464cce7f19c3c315",
    "edits": [
     [
      567,
@@ -35185,6 +35263,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     32644,
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n"
+    ],
+    [
      36138,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -35218,7 +35301,7 @@
   },
   "matractisztitas-mosonmagyarovar.html": {
    "beforeSha256": "37105cb0f94759fba300b43610af144c2b3cc9d6d02d0d718e6a8d658bfc92c7",
-   "afterSha256": "e88a282b532ea54dace356c0eea007b896197bc85fecd66956a011702de6bf5b",
+   "afterSha256": "4dac669d54cc63058c038edafc795c4f508e4410eab62f6e39a669f3903bf4a4",
    "edits": [
     [
      591,
@@ -35376,6 +35459,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     32804,
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n"
+    ],
+    [
      36466,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -35465,7 +35553,7 @@
   },
   "matractisztitas-papa.html": {
    "beforeSha256": "e4fc2d3c8683036ec7daff8633cb9234df3c6bffd347160346600c6c059bc89f",
-   "afterSha256": "975b34a0f63f9ee4c1d5c91bde1bc77ade16acf6d28e648efa26017264f8c349",
+   "afterSha256": "aef45030fda5017eb6da29ecb454c08fd84241102c96548a5e630b03a135acf1",
    "edits": [
     [
      558,
@@ -35606,6 +35694,11 @@
      32098,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     32380,
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n"
     ],
     [
      35806,
@@ -36374,7 +36467,7 @@
   },
   "matractisztitas-sopron.html": {
    "beforeSha256": "d35b3e6f5c69b63403eb2d73a29fae04facde391c8ce9f3dc5b9ff7583396331",
-   "afterSha256": "18523d201c6b17648f78b1d88b23d0d69faf7ad56014f7785d6cd556dc06409e",
+   "afterSha256": "3340376a54d5bce54aacc8902f2c182c42a8581ff35c9fa68c84576c3a245759",
    "edits": [
     [
      564,
@@ -36522,6 +36615,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     32734,
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n"
+    ],
+    [
      36225,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -36596,7 +36694,7 @@
   },
   "matractisztitas-szombathely.html": {
    "beforeSha256": "01ea17b7dc3592605a3267d85b07b286249394f44a34a673d16aa8e885940229",
-   "afterSha256": "7309cb64f909ec445f1ab48b87c7e89504c6a74a27d27fde3d6c7187a3ae4e25",
+   "afterSha256": "7520480fa6ea6b3ea5be284be7a445682a842abc7b6d1d861fa5b03c8e63fe24",
    "edits": [
     [
      579,
@@ -36782,6 +36880,11 @@
      32491,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     32773,
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n"
     ],
     [
      36318,
@@ -37163,7 +37266,7 @@
   },
   "matractisztitas-tata.html": {
    "beforeSha256": "26719adac5b6436eb6e70e163d6edbc2863a06e264a9fdefe9cb027dcd449234",
-   "afterSha256": "609d79c068e34fd6c7993988b003f356e3f35585186d057c1f2b7b63ba9972a4",
+   "afterSha256": "311162d87655ca42cd74c2ba364b2b5fea33f774d181d3b3380bd2bcad1b5e0b",
    "edits": [
     [
      558,
@@ -37326,6 +37429,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     32218,
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n"
+    ],
+    [
      35671,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -37359,7 +37467,7 @@
   },
   "matractisztitas-tatabanya.html": {
    "beforeSha256": "7833068ecf87b5ee8360302798890dcf32f23684462d2871063f8d84eb1e13dc",
-   "afterSha256": "426cedc4a09ad62ff1c43b8a2ddddbb5148755b31fe01a398435a14c06c7a4ff",
+   "afterSha256": "5756f9a6bcffc4f39b96be870b8abca4305283a7962546521c775249cf1872ce",
    "edits": [
     [
      573,
@@ -37515,6 +37623,11 @@
      32424,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     32706,
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n"
     ],
     [
      36254,
@@ -37896,7 +38009,7 @@
   },
   "matractisztitas-veszprem.html": {
    "beforeSha256": "9785ca5e79840c06f5f27b39838962afd6c1dd73be58e20609e9f9d667733258",
-   "afterSha256": "f8650c9be2a7300e1bcdaa8e7b5c076bd5e53559410827f3c8791167f7a6a32c",
+   "afterSha256": "1e01eacda4f395b5734171cc79197a055fbe1e8377976a36d6b663bdd444ccab",
    "edits": [
     [
      570,
@@ -38047,6 +38160,11 @@
      32369,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     32651,
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n                <a href=\"matractisztitas-veszprem.html\">Matractisztítás · Veszprém</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"matractisztitas-gyor.html\">Matractisztítás · Győr</a>\n                <a href=\"matractisztitas-sopron.html\">Matractisztítás · Sopron</a>\n                <a href=\"matractisztitas-mosonmagyarovar.html\">Matractisztítás · Mosonmagyaróvár</a>\n                <a href=\"matractisztitas-papa.html\">Matractisztítás · Pápa</a>\n                <a href=\"matractisztitas-tata.html\">Matractisztítás · Tata</a>\n                <a href=\"matractisztitas-tatabanya.html\">Matractisztítás · Tatabánya</a>\n                <a href=\"matractisztitas-komarom.html\">Matractisztítás · Komárom</a>\n                <a href=\"matractisztitas-szombathely.html\">Matractisztítás · Szombathely</a>\n"
     ],
     [
      36153,
@@ -42616,7 +42734,7 @@
   },
   "takaritas-gyor.html": {
    "beforeSha256": "60f945ca26d0862187ad59400011c25728ce3027eb6f7ea7df221d8ade22c865",
-   "afterSha256": "832b39a4a76dce449373ebcf35c11785df9fbd44d3d08a2320c351d14c78e197",
+   "afterSha256": "0da55bcb08e092816024eb2560f3da873c54383224836db96d2c47654ee6f46b",
    "edits": [
     [
      1852,
@@ -42647,6 +42765,11 @@
      17581,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     17863,
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n"
     ],
     [
      21216,
@@ -42974,7 +43097,7 @@
   },
   "takaritas-komarom.html": {
    "beforeSha256": "31323fdb705c4afc1a79687401a2b00bcc21a6f8351ab7b580f7ad01508a0325",
-   "afterSha256": "45651f08021546822a5a457cc1602e43ea5daa4f0e16da7d2e9134c6db587e42",
+   "afterSha256": "06d752cc00c075df406ec32da9162953bcb7095b5e4cc7480a3b8ea2ad16ccba",
    "edits": [
     [
      1885,
@@ -43007,6 +43130,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     17965,
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n"
+    ],
+    [
      21359,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -43030,7 +43158,7 @@
   },
   "takaritas-mosonmagyarovar.html": {
    "beforeSha256": "33f84c283366c07d04890d825fd98ac79d3b75f63534d7c2774f6727c4e23adc",
-   "afterSha256": "ca944eacc0dfa277dda3096c42600b234169a332fc9d992102ea7ae7edbdad18",
+   "afterSha256": "864a7034b899226b15164c72245629148fa8713de897e57416d2021e36fddad3",
    "edits": [
     [
      1972,
@@ -43063,6 +43191,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     18288,
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n"
+    ],
+    [
      21850,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -43086,7 +43219,7 @@
   },
   "takaritas-papa.html": {
    "beforeSha256": "b0e4177113337db59d0eecb1db2dd5af094a5600f8a42cbe3cfc5a24af0a8169",
-   "afterSha256": "9352a5967a314a4ac68f6d39a93fc8c61bab72a7c72bcd02e0a6c026163feb68",
+   "afterSha256": "5f7198112401420437fe292b99a00aaffe25af7f7bfa6ce11416b7e7bdb30b40",
    "edits": [
     [
      1850,
@@ -43117,6 +43250,11 @@
      17572,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     17854,
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n"
     ],
     [
      21180,
@@ -43444,7 +43582,7 @@
   },
   "takaritas-sopron.html": {
    "beforeSha256": "70f61bfc36a58de87eb01b398b0bbbb695cfa1ef06453ddc61236d78a59621c0",
-   "afterSha256": "1ad8c454f6e9bf29aee871c43ad0c01eeea8e46aebd688b3fe11660396248e0a",
+   "afterSha256": "031c2ab30a950c8b6838db2cb41ace72940ce4eb5d1a9dbc3e30c609ebc15748",
    "edits": [
     [
      1874,
@@ -43477,6 +43615,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     17942,
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n"
+    ],
+    [
      21333,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -43500,7 +43643,7 @@
   },
   "takaritas-szombathely.html": {
    "beforeSha256": "fae84f341f7d41c79a9ddf9266e577b7f4dbfb7800d08a4826a6bb57756b2bef",
-   "afterSha256": "467c29a6f4e708de2cd40f6771b368343ed867268f2123ec28dd3291a9ac5db6",
+   "afterSha256": "50c0062eb73ffb8647c9d15d5913306a1a410e7442eec7c351c2c0eb260bebbe",
    "edits": [
     [
      1928,
@@ -43531,6 +43674,11 @@
      17850,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     18132,
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n"
     ],
     [
      21577,
@@ -43707,7 +43855,7 @@
   },
   "takaritas-tata.html": {
    "beforeSha256": "2591b96bc1634d68e7e8200f4fcf64feb39ab484fcf56580be53ee52ba33de76",
-   "afterSha256": "ab4c7327ee129160a27d7634e1752b8c53ef15b4c7b884d59770f1773b2875a0",
+   "afterSha256": "dc41c82b00fd776d4c54dd0a745ab020eac76d88e79fdc8dcb99c81d31e1e1a9",
    "edits": [
     [
      1850,
@@ -43740,6 +43888,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     17854,
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n"
+    ],
+    [
      21207,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -43763,7 +43916,7 @@
   },
   "takaritas-tatabanya.html": {
    "beforeSha256": "ca39d335605a788bb7d36babc5e4745e7091eff210a38db9fe927af06d0428d9",
-   "afterSha256": "5606f520f4a046ddf6fa863734df831706e4f3b6cb49dc503b57df5f5d8d0b96",
+   "afterSha256": "6b8ac35d97fd17c74af9aaf092c45d7acd2e0d4e21dedf2ae4737dd53f47f27e",
    "edits": [
     [
      1905,
@@ -43794,6 +43947,11 @@
      17767,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     18049,
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n"
     ],
     [
      21497,
@@ -43970,7 +44128,7 @@
   },
   "takaritas-veszprem.html": {
    "beforeSha256": "63e043f5d0893fc6c6f7e5a676a22c4a7ddc04ea3ab79b82ed5aa62b81da9687",
-   "afterSha256": "0641837aa310b73d98c3c285239c1f399ef3d5636dc0409eba3fd10e3ca1a5b2",
+   "afterSha256": "9d2dd6a4456988df9d9c7a9444d816d0dd716797a36e5c8608905dff0cf9e525",
    "edits": [
     [
      1896,
@@ -44001,6 +44159,11 @@
      17738,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     18020,
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n                <a href=\"takaritas-veszprem.html\">Takarítás · Veszprém</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"takaritas-gyor.html\">Takarítás · Győr</a>\n                <a href=\"takaritas-sopron.html\">Takarítás · Sopron</a>\n                <a href=\"takaritas-mosonmagyarovar.html\">Takarítás · Mosonmagyaróvár</a>\n                <a href=\"takaritas-papa.html\">Takarítás · Pápa</a>\n                <a href=\"takaritas-tata.html\">Takarítás · Tata</a>\n                <a href=\"takaritas-tatabanya.html\">Takarítás · Tatabánya</a>\n                <a href=\"takaritas-komarom.html\">Takarítás · Komárom</a>\n                <a href=\"takaritas-szombathely.html\">Takarítás · Szombathely</a>\n"
     ],
     [
      21422,

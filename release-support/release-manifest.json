@@ -15474,8 +15474,8 @@
       "source": "demo/ablaktisztitas-fonyod.html"
     },
     "ablaktisztitas-gyor.html": {
-      "sha256": "d99b51f357daaa437cea9c956bceb30de4de868a20ba787fce0ad4c9494c9e5e",
-      "bytes": 27056,
+      "sha256": "25c0b6c11b21ddad98a9cba7d680dd0b874135cc0153915ede1b051e6a706702",
+      "bytes": 27118,
       "source": "demo/ablaktisztitas-gyor.html"
     },
     "ablaktisztitas-heviz.html": {
@@ -15489,18 +15489,18 @@
       "source": "demo/ablaktisztitas-keszthely.html"
     },
     "ablaktisztitas-komarom.html": {
-      "sha256": "22a8e68330c95564ff6c1795b3e2b15915dae1d721c85ec37a76342e7d24e4bb",
-      "bytes": 27262,
+      "sha256": "79c4346ca3063d33278754e6170de158eb3229ab500d24da09e61b580f9ddd04",
+      "bytes": 27270,
       "source": "demo/ablaktisztitas-komarom.html"
     },
     "ablaktisztitas-mosonmagyarovar.html": {
-      "sha256": "c276929c85efa1d0bdec81691eadc1b951550e733ef32f6a813f84897acf2ce9",
-      "bytes": 27864,
+      "sha256": "93f9745f5f6ee4622522d5f54a25d1428cc5c5da6eef5b1a9bbfffcd91961d3e",
+      "bytes": 27719,
       "source": "demo/ablaktisztitas-mosonmagyarovar.html"
     },
     "ablaktisztitas-papa.html": {
-      "sha256": "6fbd9fe4bfb2700a0df301391bf68d5972482396a76b7cd08f17b9eccb21ba91",
-      "bytes": 27058,
+      "sha256": "6468e7851a16f61292598c47c069f7173c16ffbb676121085f0c2649568defc0",
+      "bytes": 27120,
       "source": "demo/ablaktisztitas-papa.html"
     },
     "ablaktisztitas-revfulop.html": {
@@ -15514,13 +15514,13 @@
       "source": "demo/ablaktisztitas-siofok.html"
     },
     "ablaktisztitas-sopron.html": {
-      "sha256": "a964faec696ef0ce5b6d0a1b7bc31524d8f8e52b1cddfd660161c3e22f6c915f",
-      "bytes": 27189,
+      "sha256": "23086a5de012527039c4af6dc9aa688425080f81a2d9075d2a4b992b9279a666",
+      "bytes": 27224,
       "source": "demo/ablaktisztitas-sopron.html"
     },
     "ablaktisztitas-szombathely.html": {
-      "sha256": "34a6471d2e967dd41c6aa45b2cd5db1d1eb28e78a412f75cf7ee788f22fe01fd",
-      "bytes": 27480,
+      "sha256": "b1dc62c7558e3e9fe59e56fd580eca57232e188647397e7200bfde55ceab1c64",
+      "bytes": 27425,
       "source": "demo/ablaktisztitas-szombathely.html"
     },
     "ablaktisztitas-tapolca.html": {
@@ -15529,13 +15529,13 @@
       "source": "demo/ablaktisztitas-tapolca.html"
     },
     "ablaktisztitas-tata.html": {
-      "sha256": "b9e5efdb24919ce03575a67c1fe4089dddde174aa5da32a90242c6ea81a2fb0b",
-      "bytes": 27048,
+      "sha256": "e01dd54bba1f1d3c0f22dd693c9a01317de0821e540277756c14fda8b1516be2",
+      "bytes": 27119,
       "source": "demo/ablaktisztitas-tata.html"
     },
     "ablaktisztitas-tatabanya.html": {
-      "sha256": "8864f2d14694616283988b77f037275d71d8266d65f7e042843127429565af99",
-      "bytes": 27425,
+      "sha256": "daafcec00e1178fdf400811fa04df5e5c0274828f824da7db3316ca4ff5e4920",
+      "bytes": 27397,
       "source": "demo/ablaktisztitas-tatabanya.html"
     },
     "ablaktisztitas-tihany.html": {
@@ -15544,8 +15544,8 @@
       "source": "demo/ablaktisztitas-tihany.html"
     },
     "ablaktisztitas-veszprem.html": {
-      "sha256": "21832cc25709a923e84601d1b046d083d209868e7dbfe506c17829d86cebfc88",
-      "bytes": 27335,
+      "sha256": "bb8ff96b7c7b94ed76f580ac28cfb0a8c4908769fdd61e4b30b6bb1f54e1fedf",
+      "bytes": 27325,
       "source": "demo/ablaktisztitas-veszprem.html"
     },
     "ablaktisztitas-zamardi.html": {
@@ -17019,8 +17019,8 @@
       "source": "demo/matractisztitas-fonyod.html"
     },
     "matractisztitas-gyor.html": {
-      "sha256": "33a62ae4001e4b471a96be7efa8017b82adffae719e98a64fcf48e9c2d8a2315",
-      "bytes": 42035,
+      "sha256": "91e50a650c0d1b7d298f030e2dca69e4f5a528c69f0e30db90be082997bb955d",
+      "bytes": 45996,
       "source": "demo/matractisztitas-gyor.html"
     },
     "matractisztitas-heviz.html": {
@@ -17044,13 +17044,13 @@
       "source": "demo/matractisztitas-kiskoros.html"
     },
     "matractisztitas-komarom.html": {
-      "sha256": "486d8dd53172879dd98bf537440242eda4efb57be5b7d0f45e53a9d69846c888",
-      "bytes": 43189,
+      "sha256": "bf93b11ea5681607172e50eafd1b48fd11dab458a46b93a4464cce7f19c3c315",
+      "bytes": 43197,
       "source": "demo/matractisztitas-komarom.html"
     },
     "matractisztitas-mosonmagyarovar.html": {
-      "sha256": "e88a282b532ea54dace356c0eea007b896197bc85fecd66956a011702de6bf5b",
-      "bytes": 43505,
+      "sha256": "4dac669d54cc63058c038edafc795c4f508e4410eab62f6e39a669f3903bf4a4",
+      "bytes": 43360,
       "source": "demo/matractisztitas-mosonmagyarovar.html"
     },
     "matractisztitas-paks.html": {
@@ -17059,8 +17059,8 @@
       "source": "demo/matractisztitas-paks.html"
     },
     "matractisztitas-papa.html": {
-      "sha256": "975b34a0f63f9ee4c1d5c91bde1bc77ade16acf6d28e648efa26017264f8c349",
-      "bytes": 42838,
+      "sha256": "aef45030fda5017eb6da29ecb454c08fd84241102c96548a5e630b03a135acf1",
+      "bytes": 42900,
       "source": "demo/matractisztitas-papa.html"
     },
     "matractisztitas-revfulop.html": {
@@ -17079,8 +17079,8 @@
       "source": "demo/matractisztitas-solt.html"
     },
     "matractisztitas-sopron.html": {
-      "sha256": "18523d201c6b17648f78b1d88b23d0d69faf7ad56014f7785d6cd556dc06409e",
-      "bytes": 43258,
+      "sha256": "3340376a54d5bce54aacc8902f2c182c42a8581ff35c9fa68c84576c3a245759",
+      "bytes": 43293,
       "source": "demo/matractisztitas-sopron.html"
     },
     "matractisztitas-szekszard.html": {
@@ -17089,8 +17089,8 @@
       "source": "demo/matractisztitas-szekszard.html"
     },
     "matractisztitas-szombathely.html": {
-      "sha256": "7309cb64f909ec445f1ab48b87c7e89504c6a74a27d27fde3d6c7187a3ae4e25",
-      "bytes": 43255,
+      "sha256": "7520480fa6ea6b3ea5be284be7a445682a842abc7b6d1d861fa5b03c8e63fe24",
+      "bytes": 43200,
       "source": "demo/matractisztitas-szombathely.html"
     },
     "matractisztitas-tapolca.html": {
@@ -17099,13 +17099,13 @@
       "source": "demo/matractisztitas-tapolca.html"
     },
     "matractisztitas-tata.html": {
-      "sha256": "609d79c068e34fd6c7993988b003f356e3f35585186d057c1f2b7b63ba9972a4",
-      "bytes": 42526,
+      "sha256": "311162d87655ca42cd74c2ba364b2b5fea33f774d181d3b3380bd2bcad1b5e0b",
+      "bytes": 42597,
       "source": "demo/matractisztitas-tata.html"
     },
     "matractisztitas-tatabanya.html": {
-      "sha256": "426cedc4a09ad62ff1c43b8a2ddddbb5148755b31fe01a398435a14c06c7a4ff",
-      "bytes": 43350,
+      "sha256": "5756f9a6bcffc4f39b96be870b8abca4305283a7962546521c775249cf1872ce",
+      "bytes": 43322,
       "source": "demo/matractisztitas-tatabanya.html"
     },
     "matractisztitas-tihany.html": {
@@ -17114,8 +17114,8 @@
       "source": "demo/matractisztitas-tihany.html"
     },
     "matractisztitas-veszprem.html": {
-      "sha256": "f8650c9be2a7300e1bcdaa8e7b5c076bd5e53559410827f3c8791167f7a6a32c",
-      "bytes": 43193,
+      "sha256": "1e01eacda4f395b5734171cc79197a055fbe1e8377976a36d6b663bdd444ccab",
+      "bytes": 43183,
       "source": "demo/matractisztitas-veszprem.html"
     },
     "matractisztitas-zamardi.html": {
@@ -17504,8 +17504,8 @@
       "source": "demo/takaritas-fonyod.html"
     },
     "takaritas-gyor.html": {
-      "sha256": "832b39a4a76dce449373ebcf35c11785df9fbd44d3d08a2320c351d14c78e197",
-      "bytes": 26942,
+      "sha256": "0da55bcb08e092816024eb2560f3da873c54383224836db96d2c47654ee6f46b",
+      "bytes": 27004,
       "source": "demo/takaritas-gyor.html"
     },
     "takaritas-heviz.html": {
@@ -17519,18 +17519,18 @@
       "source": "demo/takaritas-keszthely.html"
     },
     "takaritas-komarom.html": {
-      "sha256": "45651f08021546822a5a457cc1602e43ea5daa4f0e16da7d2e9134c6db587e42",
-      "bytes": 27149,
+      "sha256": "06d752cc00c075df406ec32da9162953bcb7095b5e4cc7480a3b8ea2ad16ccba",
+      "bytes": 27157,
       "source": "demo/takaritas-komarom.html"
     },
     "takaritas-mosonmagyarovar.html": {
-      "sha256": "ca944eacc0dfa277dda3096c42600b234169a332fc9d992102ea7ae7edbdad18",
-      "bytes": 27757,
+      "sha256": "864a7034b899226b15164c72245629148fa8713de897e57416d2021e36fddad3",
+      "bytes": 27612,
       "source": "demo/takaritas-mosonmagyarovar.html"
     },
     "takaritas-papa.html": {
-      "sha256": "9352a5967a314a4ac68f6d39a93fc8c61bab72a7c72bcd02e0a6c026163feb68",
-      "bytes": 26945,
+      "sha256": "5f7198112401420437fe292b99a00aaffe25af7f7bfa6ce11416b7e7bdb30b40",
+      "bytes": 27007,
       "source": "demo/takaritas-papa.html"
     },
     "takaritas-revfulop.html": {
@@ -17544,13 +17544,13 @@
       "source": "demo/takaritas-siofok.html"
     },
     "takaritas-sopron.html": {
-      "sha256": "1ad8c454f6e9bf29aee871c43ad0c01eeea8e46aebd688b3fe11660396248e0a",
-      "bytes": 27076,
+      "sha256": "031c2ab30a950c8b6838db2cb41ace72940ce4eb5d1a9dbc3e30c609ebc15748",
+      "bytes": 27111,
       "source": "demo/takaritas-sopron.html"
     },
     "takaritas-szombathely.html": {
-      "sha256": "467c29a6f4e708de2cd40f6771b368343ed867268f2123ec28dd3291a9ac5db6",
-      "bytes": 27367,
+      "sha256": "50c0062eb73ffb8647c9d15d5913306a1a410e7442eec7c351c2c0eb260bebbe",
+      "bytes": 27312,
       "source": "demo/takaritas-szombathely.html"
     },
     "takaritas-tapolca.html": {
@@ -17559,13 +17559,13 @@
       "source": "demo/takaritas-tapolca.html"
     },
     "takaritas-tata.html": {
-      "sha256": "ab4c7327ee129160a27d7634e1752b8c53ef15b4c7b884d59770f1773b2875a0",
-      "bytes": 26935,
+      "sha256": "dc41c82b00fd776d4c54dd0a745ab020eac76d88e79fdc8dcb99c81d31e1e1a9",
+      "bytes": 27006,
       "source": "demo/takaritas-tata.html"
     },
     "takaritas-tatabanya.html": {
-      "sha256": "5606f520f4a046ddf6fa863734df831706e4f3b6cb49dc503b57df5f5d8d0b96",
-      "bytes": 27312,
+      "sha256": "6b8ac35d97fd17c74af9aaf092c45d7acd2e0d4e21dedf2ae4737dd53f47f27e",
+      "bytes": 27284,
       "source": "demo/takaritas-tatabanya.html"
     },
     "takaritas-tihany.html": {
@@ -17574,8 +17574,8 @@
       "source": "demo/takaritas-tihany.html"
     },
     "takaritas-veszprem.html": {
-      "sha256": "0641837aa310b73d98c3c285239c1f399ef3d5636dc0409eba3fd10e3ca1a5b2",
-      "bytes": 27222,
+      "sha256": "9d2dd6a4456988df9d9c7a9444d816d0dd716797a36e5c8608905dff0cf9e525",
+      "bytes": 27212,
       "source": "demo/takaritas-veszprem.html"
     },
     "takaritas-zamardi.html": {
@@ -18348,6 +18348,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "9b44330fdeb127dcd3400792c825be8faa56f4e40359ec9488ec969bb92c9b4d"
+    "sha256": "5f5e5509fb2b2e184340efe0d0eeab37f4b31625364b93c4675e420e6474fa7b"
   }
 }
