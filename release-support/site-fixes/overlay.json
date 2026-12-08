@@ -26,7 +26,8 @@
   "patches/f6-booking-live.json": "bbf5f4c791c6f4945795f052e1c97a00a635e4ea618dd5ac92702014873e31f0",
   "patches/f8-cachebust.json": "846a35f2190c42839f04456f4a5e230ddf8b62393bd6f4b894a4537f54b0841b",
   "patches/f9-schema.json": "0eb149c004618b176a62cfac011f4f9b6731e073b22f7c4ad8677fad5a4f615e",
-  "patches/post/f20-no-guarantee-hours.json": "5313f81d3959929db73ab78f884692746185358306aea142935b8dc05e4a48ce"
+  "patches/post/f20-no-guarantee-hours.json": "5313f81d3959929db73ab78f884692746185358306aea142935b8dc05e4a48ce",
+  "patches/post/f21-szonyeg-gyor.json": "d04ed1a2208874dd1a666e652e7f6e511aad342a65ade1af1933d8e9ec7549f4"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -916,7 +917,22 @@
   "post/f20-no-guarantee-hours.json#66": 1,
   "post/f20-no-guarantee-hours.json#7": 13,
   "post/f20-no-guarantee-hours.json#8": 13,
-  "post/f20-no-guarantee-hours.json#9": 13
+  "post/f20-no-guarantee-hours.json#9": 13,
+  "post/f21-szonyeg-gyor.json#0": 1,
+  "post/f21-szonyeg-gyor.json#1": 1,
+  "post/f21-szonyeg-gyor.json#10": 1,
+  "post/f21-szonyeg-gyor.json#11": 1,
+  "post/f21-szonyeg-gyor.json#12": 1,
+  "post/f21-szonyeg-gyor.json#13": 1,
+  "post/f21-szonyeg-gyor.json#14": 1,
+  "post/f21-szonyeg-gyor.json#2": 1,
+  "post/f21-szonyeg-gyor.json#3": 1,
+  "post/f21-szonyeg-gyor.json#4": 1,
+  "post/f21-szonyeg-gyor.json#5": 1,
+  "post/f21-szonyeg-gyor.json#6": 1,
+  "post/f21-szonyeg-gyor.json#7": 1,
+  "post/f21-szonyeg-gyor.json#8": 1,
+  "post/f21-szonyeg-gyor.json#9": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -39993,8 +40009,18 @@
   },
   "szonyegtisztitas-gyor.html": {
    "beforeSha256": "081877c8ac4ac736ca284323e4f746e56aae7a7780544fab1a77c82901dcf353",
-   "afterSha256": "05d937e0bbf6e0db779dabee61afe4bb8527ba075aaa8ef7671b4394888eb2bc",
+   "afterSha256": "33ae4b6ad2f6bdcb7bbc215ec030b272b04f207a12e0acdde02710d5277c423b",
    "edits": [
+    [
+     366,
+     "<title>Ipari szőnyegtisztítás Győr | ECO Clean - Vegyszermentes tisztítás</title>",
+     "<title>Szőnyegtisztítás Győr cégeknek – irodák, hotelek | ECO Clean</title>"
+    ],
+    [
+     477,
+     "content=\"ECO Clean Győr ☎06702408141 Ipari szőnyegtisztítás vállalatoknak Győr és környékén. irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
+     "content=\"Céges szőnyegtisztítás Győrben: irodák, hotelek, bankok szőnyegpadlója helyszínen, vegyszermentesen. 800 Ft/m²-től, hétvégén felár nélkül. ☎ 06 70 240 8141\""
+    ],
     [
      1919,
      "\"reviewCount\": \"209\"",
@@ -40013,7 +40039,17 @@
     [
      4334,
      "</head>",
-     "<script id=\"eco-consent\">(function(){var ID='G-Q9SEBK94SW',K='eco_consent_v1',w=window,d=document;w.dataLayer=w.dataLayer||[];function gtag(){dataLayer.push(arguments)}w.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});var on=false;function load(){if(on)return;on=true;gtag('consent','update',{analytics_storage:'granted'});gtag('js',new Date());gtag('config',ID,{anonymize_ip:true});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;d.head.appendChild(s)}var c=null;try{c=localStorage.getItem(K)}catch(e){}if(c==='granted')load();var en=(d.documentElement.lang||'').slice(0,2)==='en';var T=en?{t:'We use Google Analytics cookies to see how visitors use the site, only if you allow it.',y:'Accept',n:'Decline',p:'Privacy notice',u:'privacy.html',s:'Cookie settings'}:{t:'Google Analytics sütiket csak a hozzájárulásoddal használunk, hogy lássuk, hogyan használják a látogatók az oldalt.',y:'Elfogadom',n:'Elutasítom',p:'Adatkezelési tájékoztató',u:'adatvedelem.html',s:'Sütibeállítások'};var base=(location.pathname.indexOf('/en/')===0?'/en/':'/');function save(v){try{localStorage.setItem(K,v)}catch(e){}if(v==='granted')load();else if(on){gtag('consent','update',{analytics_storage:'denied'})}var b=d.getElementById('eco-cb');if(b)b.remove()}function show(){if(d.getElementById('eco-cb'))return;var b=d.createElement('div');b.id='eco-cb';b.setAttribute('role','dialog');b.setAttribute('aria-label',T.s);b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:720px;margin:0 auto;background:#2c4432;color:#fffdf5;border-radius:12px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.35);font:14px/1.5 Manrope,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center';var p=d.createElement('p');p.style.cssText='margin:0;flex:1 1 320px';p.textContent=T.t+' ';var a=d.createElement('a');a.href=base+T.u;a.textContent=T.p;a.style.cssText='color:#d9e8c9;text-decoration:underline';p.appendChild(a);b.appendChild(p);[[T.n,'denied','transparent','#fffdf5'],[T.y,'granted','#d9e8c9','#2c4432']].forEach(function(o){var x=d.createElement('button');x.type='button';x.textContent=o[0];x.style.cssText='cursor:pointer;border:1px solid #d9e8c9;border-radius:8px;padding:9px 16px;font:600 14px Manrope,system-ui,sans-serif;background:'+o[2]+';color:'+o[3];x.onclick=function(){save(o[1])};b.appendChild(x)});d.body.appendChild(b)}w.ecoCookieSettings=show;function ready(){if(c!=='granted'&&c!=='denied')show();var l=d.querySelector('.eco-legal');if(l&&!d.getElementById('eco-cs')){var s=d.createElement('a');s.id='eco-cs';s.href='#';s.textContent=T.s;s.style.cssText='color:inherit;text-decoration:underline';s.onclick=function(e){e.preventDefault();show()};var q=d.createElement('div');q.style.cssText='text-align:center;font-size:.8rem;padding:0 16px 10px;opacity:.85';q.appendChild(s);l.parentNode.insertBefore(q,l.nextSibling)}}if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',ready);else ready()})();</script></head>"
+     "<script id=\"eco-consent\">(function(){var ID='G-Q9SEBK94SW',K='eco_consent_v1',w=window,d=document;w.dataLayer=w.dataLayer||[];function gtag(){dataLayer.push(arguments)}w.gtag=gtag;gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied'});var on=false;function load(){if(on)return;on=true;gtag('consent','update',{analytics_storage:'granted'});gtag('js',new Date());gtag('config',ID,{anonymize_ip:true});var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;d.head.appendChild(s)}var c=null;try{c=localStorage.getItem(K)}catch(e){}if(c==='granted')load();var en=(d.documentElement.lang||'').slice(0,2)==='en';var T=en?{t:'We use Google Analytics cookies to see how visitors use the site, only if you allow it.',y:'Accept',n:'Decline',p:'Privacy notice',u:'privacy.html',s:'Cookie settings'}:{t:'Google Analytics sütiket csak a hozzájárulásoddal használunk, hogy lássuk, hogyan használják a látogatók az oldalt.',y:'Elfogadom',n:'Elutasítom',p:'Adatkezelési tájékoztató',u:'adatvedelem.html',s:'Sütibeállítások'};var base=(location.pathname.indexOf('/en/')===0?'/en/':'/');function save(v){try{localStorage.setItem(K,v)}catch(e){}if(v==='granted')load();else if(on){gtag('consent','update',{analytics_storage:'denied'})}var b=d.getElementById('eco-cb');if(b)b.remove()}function show(){if(d.getElementById('eco-cb'))return;var b=d.createElement('div');b.id='eco-cb';b.setAttribute('role','dialog');b.setAttribute('aria-label',T.s);b.style.cssText='position:fixed;left:12px;right:12px;bottom:12px;z-index:2147483000;max-width:720px;margin:0 auto;background:#2c4432;color:#fffdf5;border-radius:12px;padding:14px 16px;box-shadow:0 10px 30px rgba(0,0,0,.35);font:14px/1.5 Manrope,system-ui,sans-serif;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center';var p=d.createElement('p');p.style.cssText='margin:0;flex:1 1 320px';p.textContent=T.t+' ';var a=d.createElement('a');a.href=base+T.u;a.textContent=T.p;a.style.cssText='color:#d9e8c9;text-decoration:underline';p.appendChild(a);b.appendChild(p);[[T.n,'denied','transparent','#fffdf5'],[T.y,'granted','#d9e8c9','#2c4432']].forEach(function(o){var x=d.createElement('button');x.type='button';x.textContent=o[0];x.style.cssText='cursor:pointer;border:1px solid #d9e8c9;border-radius:8px;padding:9px 16px;font:600 14px Manrope,system-ui,sans-serif;background:'+o[2]+';color:'+o[3];x.onclick=function(){save(o[1])};b.appendChild(x)});d.body.appendChild(b)}w.ecoCookieSettings=show;function ready(){if(c!=='granted'&&c!=='denied')show();var l=d.querySelector('.eco-legal');if(l&&!d.getElementById('eco-cs')){var s=d.createElement('a');s.id='eco-cs';s.href='#';s.textContent=T.s;s.style.cssText='color:inherit;text-decoration:underline';s.onclick=function(e){e.preventDefault();show()};var q=d.createElement('div');q.style.cssText='text-align:center;font-size:.8rem;padding:0 16px 10px;opacity:.85';q.appendChild(s);l.parentNode.insertBefore(q,l.nextSibling)}}if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',ready);else ready()})();</script><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\", \"@type\": \"FAQPage\", \"mainEntity\": [{\"@type\": \"Question\", \"name\": \"Vállaltok lakossági szőnyegtisztítást?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Nem, szőnyegtisztítást csak cégeknek vállalunk: irodáknak, szállodáknak és nagy felületű szőnyegpadlóra. Otthoni kanapéhoz, fotelhez és matrachoz viszont szívesen kimegyünk.\"}}, {\"@type\": \"Question\", \"name\": \"Mennyibe kerül a céges szőnyegtisztítás Győrben?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Szőnyegpadló 800 Ft/m²-től, irodaszőnyeg 900 Ft/m²-től, hotelszőnyeg 750 Ft/m²-től, futószőnyeg 1 500 Ft/folyóméter-től. A végleges ár a felülettől és a szőnyeg állapotától függ, ezt az árajánlatban előre megadjuk.\"}}, {\"@type\": \"Question\", \"name\": \"Mekkora a legkisebb megrendelés?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"A minimális megrendelés 25 000 Ft-tól indul, a pontos összeg a helyszíntől és a szőnyeg állapotától függ.\"}}, {\"@type\": \"Question\", \"name\": \"Hétvégén is tudtok jönni?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Igen. Hétköznap 8 és 20 óra között, szombaton 10 és 14 óra között vállalunk munkát, és a hétvégi munkavégzésért nem számolunk fel felárat.\"}}, {\"@type\": \"Question\", \"name\": \"Van kedvezmény rendszeres tisztításra?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Igen. Ha rendszeres szerződést kötünk, például negyedéves vagy féléves tisztításra, kedvezményes áron dolgozunk. Kérj rá ajánlatot telefonon vagy e-mailben.\"}}, {\"@type\": \"Question\", \"name\": \"Mi van, ha egy folt nem jön ki?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a felméréskor megmondjuk, így előre tudod, mire számíthatsz.\"}}, {\"@type\": \"Question\", \"name\": \"Milyen településeken dolgoztok?\", \"acceptedAnswer\": {\"@type\": \"Answer\", \"text\": \"Győrben és környékén, valamint Sopronban, Mosonmagyaróvárott, Pápán, Tatán, Tatabányán, Komáromban, Szombathelyen és Veszprémben.\"}}]}</script>\n</head>"
+    ],
+    [
+     9154,
+     "<h1 class=\"subpage-hero-title\">Ipari szőnyegtisztítás <span class=\"eco-gradient\">Győr</span></h1>",
+     "<h1 class=\"subpage-hero-title\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Győr</span></h1>"
+    ],
+    [
+     14516,
+     "Alkalmazkodunk Győr lakosainak elfoglalt életviteléhez, rugalmas időpontokat kínálva.",
+     "Hétköznap és szombaton is dolgozunk, hétvégén felár nélkül, így a munka nem zavarja az irodát vagy a vendégeket."
     ],
     [
      15435,
@@ -40021,9 +40057,19 @@
      "<h3>Alapos munka elsőre</h3>\n                    <p>Az első alkalommal mindent megteszünk, amit az anyag elbír, és előre megmondjuk, mire számíthatsz.</p>"
     ],
     [
+     16234,
+     "    <!-- CTA SECTION -->\n",
+     "    <section class=\"why-us\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Kiknek dolgozunk?</div>\n                <h2 class=\"section-title\">Szőnyegtisztítás győri cégeknek</h2>\n                <p class=\"section-description\">Szőnyegpadlót a helyszínen, vegyszermentes eljárással tisztítunk. Lakossági szőnyeget nem vállalunk.</p>\n            </div>\n            <div class=\"why-us-grid\">\n                <div class=\"why-us-card\">\n                    <div class=\"why-us-icon\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"></rect><line x1=\"9\" y1=\"22\" x2=\"9\" y2=\"18\"></line><line x1=\"15\" y1=\"22\" x2=\"15\" y2=\"18\"></line><line x1=\"8\" y1=\"6\" x2=\"8\" y2=\"6.01\"></line><line x1=\"16\" y1=\"6\" x2=\"16\" y2=\"6.01\"></line><line x1=\"8\" y1=\"10\" x2=\"8\" y2=\"10.01\"></line><line x1=\"16\" y1=\"10\" x2=\"16\" y2=\"10.01\"></line><line x1=\"8\" y1=\"14\" x2=\"8\" y2=\"14.01\"></line><line x1=\"16\" y1=\"14\" x2=\"16\" y2=\"14.01\"></line></svg>\n                    </div>\n                    <h3>Irodák és irodaházak</h3>\n                    <p>Tárgyalók, folyosók és nyitott irodaterek szőnyegpadlója, a munkarendhez igazított időpontban.</p>\n                </div>\n                <div class=\"why-us-card\">\n                    <div class=\"why-us-icon\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"></rect><line x1=\"9\" y1=\"22\" x2=\"9\" y2=\"18\"></line><line x1=\"15\" y1=\"22\" x2=\"15\" y2=\"18\"></line><line x1=\"8\" y1=\"6\" x2=\"8\" y2=\"6.01\"></line><line x1=\"16\" y1=\"6\" x2=\"16\" y2=\"6.01\"></line><line x1=\"8\" y1=\"10\" x2=\"8\" y2=\"10.01\"></line><line x1=\"16\" y1=\"10\" x2=\"16\" y2=\"10.01\"></line><line x1=\"8\" y1=\"14\" x2=\"8\" y2=\"14.01\"></line><line x1=\"16\" y1=\"14\" x2=\"16\" y2=\"14.01\"></line></svg>\n                    </div>\n                    <h3>Szállodák és panziók</h3>\n                    <p>Szobák, folyosók, recepció és rendezvénytermek. A vendégforgalomhoz igazodva, szakaszosan is dolgozunk.</p>\n                </div>\n                <div class=\"why-us-card\">\n                    <div class=\"why-us-icon\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"></rect><line x1=\"9\" y1=\"22\" x2=\"9\" y2=\"18\"></line><line x1=\"15\" y1=\"22\" x2=\"15\" y2=\"18\"></line><line x1=\"8\" y1=\"6\" x2=\"8\" y2=\"6.01\"></line><line x1=\"16\" y1=\"6\" x2=\"16\" y2=\"6.01\"></line><line x1=\"8\" y1=\"10\" x2=\"8\" y2=\"10.01\"></line><line x1=\"16\" y1=\"10\" x2=\"16\" y2=\"10.01\"></line><line x1=\"8\" y1=\"14\" x2=\"8\" y2=\"14.01\"></line><line x1=\"16\" y1=\"14\" x2=\"16\" y2=\"14.01\"></line></svg>\n                    </div>\n                    <h3>Bankok és ügyfélterek</h3>\n                    <p>Nagy forgalmú ügyfélterek és futószőnyegek rendszeres tisztítása, hétvégén felár nélkül.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n\n    <section class=\"why-us\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Így dolgozunk</div>\n                <h2 class=\"section-title\">Hogyan zajlik a céges szőnyegtisztítás?</h2>\n                <p class=\"section-description\">Négy lépés az árajánlattól a tiszta szőnyegpadlóig.</p>\n            </div>\n            <div class=\"why-us-grid\">\n                <div class=\"why-us-card\">\n                    <div class=\"why-us-icon\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h3>1. Felmérés</h3>\n                    <p>Megadod a felület nagyságát és a szőnyeg típusát, szükség esetén helyben felmérjük. Ha egy folt nem fog kijönni, már ekkor megmondjuk.</p>\n                </div>\n                <div class=\"why-us-card\">\n                    <div class=\"why-us-icon\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h3>2. Árajánlat</h3>\n                    <p>A négyzetméterár és az állapot alapján árajánlatot küldünk, hogy előre tudd, mennyibe kerül.</p>\n                </div>\n                <div class=\"why-us-card\">\n                    <div class=\"why-us-icon\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h3>3. Tisztítás a helyszínen</h3>\n                    <p>Egyeztetett időpontban, vegyszermentes eljárással tisztítjuk a szőnyegpadlót, hétköznap vagy szombaton.</p>\n                </div>\n                <div class=\"why-us-card\">\n                    <div class=\"why-us-icon\">\n                        <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"20 6 9 17 4 12\"></polyline></svg>\n                    </div>\n                    <h3>4. Rendszeres karbantartás</h3>\n                    <p>Rendszeres szerződéssel kedvezményes áron, előre ütemezve tartjuk tisztán a szőnyegeket.</p>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n\n    <section class=\"faq-section\" id=\"gyik\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">GYIK</div>\n                <h2 class=\"section-title\">Gyakori kérdések a győri szőnyegtisztításról</h2>\n            </div>\n            <div class=\"faq-list\">\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Vállaltok lakossági szőnyegtisztítást?</button></div><div class=\"faq-answer\">\n                    <p>Nem, szőnyegtisztítást csak cégeknek vállalunk: irodáknak, szállodáknak és nagy felületű szőnyegpadlóra. Otthoni kanapéhoz, fotelhez és matrachoz viszont szívesen kimegyünk, erről a <a href=\"karpittisztitas-gyor.html\">győri kárpittisztítás</a> oldalon olvashatsz.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mennyibe kerül a céges szőnyegtisztítás Győrben?</button></div><div class=\"faq-answer\">\n                    <p>Szőnyegpadló 800 Ft/m²-től, irodaszőnyeg 900 Ft/m²-től, hotelszőnyeg 750 Ft/m²-től, futószőnyeg 1 500 Ft/folyóméter-től. A végleges ár a felülettől és a szőnyeg állapotától függ, ezt az árajánlatban előre megadjuk.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mekkora a legkisebb megrendelés?</button></div><div class=\"faq-answer\">\n                    <p>A minimális megrendelés 25 000 Ft-tól indul, a pontos összeg a helyszíntől és a szőnyeg állapotától függ.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Hétvégén is tudtok jönni?</button></div><div class=\"faq-answer\">\n                    <p>Igen. Hétköznap 8 és 20 óra között, szombaton 10 és 14 óra között vállalunk munkát, és a hétvégi munkavégzésért nem számolunk fel felárat.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Van kedvezmény rendszeres tisztításra?</button></div><div class=\"faq-answer\">\n                    <p>Igen. Ha rendszeres szerződést kötünk, például negyedéves vagy féléves tisztításra, kedvezményes áron dolgozunk. Kérj rá ajánlatot telefonon vagy e-mailben.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Mi van, ha egy folt nem jön ki?</button></div><div class=\"faq-answer\">\n                    <p>Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a felméréskor megmondjuk, így előre tudod, mire számíthatsz.</p>\n                </div></div>\n                <div class=\"faq-item\">\n                    <div class=\"faq-heading\"><button type=\"button\" class=\"faq-question\">Milyen településeken dolgoztok?</button></div><div class=\"faq-answer\">\n                    <p>Győrben és környékén, valamint Sopronban, Mosonmagyaróvárott, Pápán, Tatán, Tatabányán, Komáromban, Szombathelyen és Veszprémben.</p>\n                </div></div>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n\n    <!-- CTA SECTION -->\n"
+    ],
+    [
      17668,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     17957,
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n"
     ],
     [
      21422,
@@ -40371,7 +40417,7 @@
   },
   "szonyegtisztitas-komarom.html": {
    "beforeSha256": "e09be29858be00f512e379348d2d6658dee81cb47a5e534d0d9a75e3e36cee3d",
-   "afterSha256": "8d3d5ec592bf66a462269e444b928718a347912bd1934dd6fa29e7a5b3f7f3b9",
+   "afterSha256": "17d0c722058581f8f7bbe054f0f5d29785d5918ff2d6c9640021dee81a7928ef",
    "edits": [
     [
      1952,
@@ -40404,6 +40450,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     18059,
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n"
+    ],
+    [
      21565,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -40427,7 +40478,7 @@
   },
   "szonyegtisztitas-mosonmagyarovar.html": {
    "beforeSha256": "33ab42fa32ed11b179961a50f85487ecdec3ea0fab9dd8d4615e66a60b8caf23",
-   "afterSha256": "90bf858f25237a2f48cb711b35e1505797633b72942c3d5162b9d1321dcb320e",
+   "afterSha256": "a37d1e981023010bccb106039d8ed7b54d8a7b5bbe7121dcb5485e744e644110",
    "edits": [
     [
      2039,
@@ -40460,6 +40511,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     18382,
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n"
+    ],
+    [
      22056,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -40483,7 +40539,7 @@
   },
   "szonyegtisztitas-papa.html": {
    "beforeSha256": "a8fe6473efc1951fbbb11b5b10005ee4127f43e757c234937f8d19e3a32accc5",
-   "afterSha256": "143cae6a8cdb2ccbb5426bf5444121eb9a9c4f0e209ea46e2f609e9c26e4123f",
+   "afterSha256": "dd522e8da8850a62a431901a6f666e33968f7dabf81dc108e21031cf647e1414",
    "edits": [
     [
      1917,
@@ -40514,6 +40570,11 @@
      17659,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     17948,
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n"
     ],
     [
      21386,
@@ -40861,7 +40922,7 @@
   },
   "szonyegtisztitas-sopron.html": {
    "beforeSha256": "749268053d7390bf0673e2e334c9b7e5a1c40396b6202f24757dc83b5055a9d5",
-   "afterSha256": "9733a138cd811031caa908ebef843bb579653af28ecc73173d556db8d2d9676d",
+   "afterSha256": "3b65b5e81810f8dc872292676ed44cb94f429ce677b34a6c740f8258e71af688",
    "edits": [
     [
      1941,
@@ -40894,6 +40955,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     18036,
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n"
+    ],
+    [
      21539,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -40917,7 +40983,7 @@
   },
   "szonyegtisztitas-szombathely.html": {
    "beforeSha256": "6a386121ede38d3adad911971865bae2135fe882ce160b4f7cc057a83af29c39",
-   "afterSha256": "70059333f46bd060f0390700289d9681e223ad8e87b55136b31f1942bc91c398",
+   "afterSha256": "aaba7d964f7cd81f2c2cb60b7c5a1fe7216cdef04e6241e7f80f79bc02aced3d",
    "edits": [
     [
      1995,
@@ -40948,6 +41014,11 @@
      17937,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     18226,
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n"
     ],
     [
      21783,
@@ -41134,7 +41205,7 @@
   },
   "szonyegtisztitas-tata.html": {
    "beforeSha256": "e2f4c8875f9c40533502e6a048adfaf1c6c878350450809117d4e5d1c00b4fb9",
-   "afterSha256": "d991c69662d80040c8f5e353d78bb80bd9cf307bf945b40fe408b5b13a5e1a1c",
+   "afterSha256": "2ba81f98f5c96f65c6693263e478671566711b48306c1138b505b1cdb06809ce",
    "edits": [
     [
      1917,
@@ -41167,6 +41238,11 @@
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
     ],
     [
+     17948,
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n"
+    ],
+    [
      21413,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -41190,7 +41266,7 @@
   },
   "szonyegtisztitas-tatabanya.html": {
    "beforeSha256": "3f6eeb8ef541479ee2b4394e3f9fd3de6490b6997471386ee8bd29bd524fc0d7",
-   "afterSha256": "6be28a793dc6ab17abfcff2045cc2232ed1c86303069381de3ae1e20200378f5",
+   "afterSha256": "eaf9f0c60eb016dbfe442e583adea195449ce46ad6c926ac0726301d84796e81",
    "edits": [
     [
      1972,
@@ -41221,6 +41297,11 @@
      17854,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     18143,
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n"
     ],
     [
      21703,
@@ -41407,7 +41488,7 @@
   },
   "szonyegtisztitas-veszprem.html": {
    "beforeSha256": "57ef49f8913333fbebfe43c0c13f2b1d3c0b2b6a6431522c7f4057a16b4a9290",
-   "afterSha256": "ce9937c5f04996c4b6575cfae64d044148fd3e2b7559a2da11ef6680d23f3a67",
+   "afterSha256": "f29cb20651f6e69750e87ec30879da295a41d818eea9bbf6327cdcaf732eb474",
    "edits": [
     [
      1963,
@@ -41438,6 +41519,11 @@
      17825,
      "Hétfő - Péntek: 08:00 - 18:00",
      "Hétfő - Péntek: 08:00 - 20:00, szombat: 10:00 - 14:00"
+    ],
+    [
+     18114,
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n                <a href=\"szonyegtisztitas-veszprem.html\">Szőnyegtisztítás · Veszprém</a>\n",
+     "<div class=\"cities-links\">\n                <a href=\"szonyegtisztitas-gyor.html\">Szőnyegtisztítás · Győr</a>\n                <a href=\"szonyegtisztitas-sopron.html\">Szőnyegtisztítás · Sopron</a>\n                <a href=\"szonyegtisztitas-mosonmagyarovar.html\">Szőnyegtisztítás · Mosonmagyaróvár</a>\n                <a href=\"szonyegtisztitas-papa.html\">Szőnyegtisztítás · Pápa</a>\n                <a href=\"szonyegtisztitas-tata.html\">Szőnyegtisztítás · Tata</a>\n                <a href=\"szonyegtisztitas-tatabanya.html\">Szőnyegtisztítás · Tatabánya</a>\n                <a href=\"szonyegtisztitas-komarom.html\">Szőnyegtisztítás · Komárom</a>\n                <a href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás · Szombathely</a>\n"
     ],
     [
      21628,
