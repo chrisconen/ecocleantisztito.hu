@@ -61,10 +61,71 @@
     sync();
   }
 
+  // Keys are the booking system's round-trip identifiers. Display one-way distances.
+  const zones = [
+    ['belvaros','Belváros','Town centre'], ['kulso','Külváros','Outskirts'],
+    ['20km','10 km-ig','Up to 10 km'], ['40km','20 km-ig','Up to 20 km'],
+    ['80km','40 km-ig','Up to 40 km']
+  ];
+  function travelSelect(where,change) {
+    const field = document.createElement('label');
+    field.className='ec-zone';
+    const title=document.createElement('span');
+    title.textContent=label('Kiszállási körzet','Travel zone');
+    const select=document.createElement('select');
+    select.dataset.travel=where;
+    const prompt=new Option(label('Válassz körzetet','Choose a zone'),'');
+    prompt.disabled=true;
+    select.add(prompt);
+    for(const [id,hu,eng] of zones){
+      const amount=window.EcoStudioConfig.zones[id].fee;
+      const price=amount.toLocaleString(en?'en-GB':'hu-HU')+label(' Ft',' HUF');
+      select.add(new Option(label(hu,eng)+' · '+price,id));
+    }
+    select.onchange=()=>change(select.value);
+    field.append(title,select);
+    return {field,select};
+  }
+  function studioZones(root) {
+    const actual=root.querySelector('[data-zone]');
+    const set=value=>{
+      actual.value=value;
+      actual.dispatchEvent(new Event('change',{bubbles:true}));
+    };
+    const city=travelSelect('summary',set),cart=travelSelect('cart',set);
+    root.querySelector('.med-config-breakdown').after(city.field);
+    document.querySelector('.ec-cart-list ul')?.after(cart.field);
+    const sync=()=>{
+      city.select.value=cart.select.value=actual.value;
+    };
+    new MutationObserver(sync).observe(root.querySelector('.med-config-total'),{childList:true});
+    // Győr used to start with a preselected district, before an address was known.
+    if(actual.value==='belvaros' && !root.ecoStudioConfigurator.snapshot().items.length)set('');
+    sync();
+  }
+  function bookingZones(details) {
+    const radios=[...document.querySelectorAll('input[name="travelZone"]')];
+    if(!radios.length)return;
+    const {field,select}=travelSelect('booking',value=>{
+      const radio=radios.find(r=>r.value===value);
+      if(!radio)return;
+      radio.checked=true;
+      radio.dispatchEvent(new Event('change',{bubbles:true}));
+    });
+    details.after(field);
+    const sync=()=>{
+      select.value=radios.find(r=>r.checked)?.value || '';
+      field.hidden=!details.querySelector('[data-qty-item]');
+    };
+    new MutationObserver(sync).observe(details,{childList:true});
+    sync();
+  }
+
   function start() {
     const root = document.querySelector('[data-studio-configurator]');
     const calc = root?.ecoStudioConfigurator;
     if (calc && root.querySelector('.eco-room')) {
+      studioZones(root);
       for (const list of [root.querySelector('.med-config-breakdown'),document.querySelector('.ec-cart-list ul')]) {
         observe(list,row => {
           const id = row.dataset.qtyItem || row.querySelector('[data-remove-item]')?.dataset.removeItem;
@@ -88,6 +149,7 @@
     }
 
     const details = document.getElementById('summaryDetails');
+    if(details && window.EcoStudioConfig)bookingZones(details);
     observe(details,row => {
       const id = row.dataset.qtyItem;
       if (!id) return;
@@ -103,6 +165,17 @@
   // The pending order stays separate from the current booking until explicit import.
   window.EcoQuantity = {
     review(list,selection,lines,render) {
+      const holder=document.createElement('li');
+      holder.className='ec-zone-row';
+      const {field,select}=travelSelect('review',value=>{
+        selection.travelZone=value;
+        render();
+        history.replaceState(history.state,'',location.pathname+location.search+window.EcoStudioConfig.encode(selection));
+        list.querySelector('[data-travel="review"]')?.focus({preventScroll:true});
+      });
+      select.value=selection.travelZone;
+      holder.append(field);
+      list.append(holder);
       lines.forEach((line,index)=>{
         if (!line.itemId) return;
         const item = selection.items.find(i=>i.id===line.itemId);
