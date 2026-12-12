@@ -145,3 +145,15 @@ dialog.flat-choice::backdrop{background:#0d281c89}
 }
 @media(max-height:755px){.flat-photo{display:none}.flat-choice fieldset:first-of-type{margin-top:0}}
 @media(max-height:510px){.flat-heading{padding:4px 12px}.flat-foot{padding:7px 12px}.flat-sheet .flat-line{margin-bottom:4px}.loft-frame:is(:fullscreen,.loft-wide) .loft-menu{flex-wrap:nowrap;overflow-x:auto;justify-content:start;padding:4px 0}}
+/* Compact, dismissible alternatives in both order summaries. */
+.eco-suggest[hidden]{display:none!important}
+.eco-suggest{position:relative;background:#edf2e8;border:1px solid #d5dfcc;border-radius:12px;padding:14px 13px 12px;margin:12px 0 16px;text-align:left;color:#294831}
+.eco-suggest h4{font:600 15px/1.35 var(--font-main,sans-serif);margin:0 27px 5px 0;color:#284532;text-transform:none;letter-spacing:normal}
+.eco-suggest p,.med-config-summary .eco-suggest p{font:400 13px/1.5 var(--font-main,sans-serif)!important;margin:0 0 10px!important;color:#425642!important}
+.eco-suggest button,.ec-cart-sheet .eco-suggest button{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;min-height:44px;min-width:44px;color:#234c31;touch-action:manipulation}
+.eco-suggest .eco-skip,.ec-cart-sheet .eco-skip{position:absolute;top:0;right:0;border:0;background:transparent;font:400 21px/1 system-ui;padding:0;border-radius:50%}
+.eco-suggest .eco-add,.ec-cart-sheet .eco-add{font:600 13px/1.2 var(--font-main,sans-serif);padding:9px 14px;border:1px solid #adc1a7;border-radius:9px;background:#fffef8}
+.eco-suggest button:focus-visible{outline:2px solid #ad752d;outline-offset:2px}
+.eco-suggest button:hover{background:#e1eadb}
+.flat-sheet .flat-line strong{display:block;color:#264c2d;font-weight:600}
+@media (max-width:480px){.flat-sheet .flat-line{font-size:12px}.flat-sheet .flat-foot{padding-block:9px 12px}}

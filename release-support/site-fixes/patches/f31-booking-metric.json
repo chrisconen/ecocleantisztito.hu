@@ -1,0 +1,14 @@
+[
+ {
+  "glob": "ui/booking-live.js",
+  "old": "BookingTransport[kind + 'Sent'] = true;",
+  "new": "BookingTransport[kind + 'Sent'] = true;\n        try { window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice); } catch {}",
+  "why": "F31: Csak a szerver által elfogadott foglalási és ajánlatkérés összegének mérése, kizárólag hozzájárulással."
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "BookingTransport[kind + 'Sent'] = true;",
+  "new": "BookingTransport[kind + 'Sent'] = true;\n        try { window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice); } catch {}",
+  "why": "F31: Csak a szerver által elfogadott foglalási és ajánlatkérés összegének mérése, kizárólag hozzájárulással."
+ }
+]

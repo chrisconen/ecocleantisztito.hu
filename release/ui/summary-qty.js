@@ -193,3 +193,99 @@
   if (document.readyState==='loading') document.addEventListener('DOMContentLoaded',start,{once:true});
   else start();
 })();
+
+// The site consent banner owns analytics. No identifiers, form data, address,
+// appointment details, URL parameters or booking fragments enter these events.
+(() => {
+  'use strict';
+  function send(event,fields={}){
+    try{
+      if(typeof window.gtag!=='function'||localStorage.getItem('eco_consent_v1')!=='granted')return false;
+      const commands=window.dataLayer;
+      if(!Array.isArray(commands))return false;
+      let granted=false;
+      for(let i=commands.length-1;i>=0;i--){
+        const v=commands[i];
+        if(v?.[0]==='consent' && v[2]?.analytics_storage){
+          granted=v[2].analytics_storage==='granted';break;
+        }
+      }
+      if(!granted)return false;
+      window.gtag('event',event,{
+        page_location:location.origin+location.pathname,
+        page_referrer:location.origin+'/',
+        site_language:document.documentElement.lang==='en'?'en':'hu',
+        ...fields
+      });
+      return true;
+    }catch{return false}
+  }
+  let quality='photo';
+  window.ecoHome={
+    attempt(){send('eco_tour_attempt')},
+    tour(compact,ms){
+      quality=compact?'compact':'full';
+      send('eco_tour_ready',{tour_quality:quality,load_ms:Math.round(ms)});
+    },
+    view(room){
+      if(['overview','lounge','dining','kitchen','study','suite','bedroom','children'].includes(room))
+        send('eco_room_view',{room_name:room,tour_quality:quality});
+    },
+    fallback(){quality='photo';send('eco_tour_fallback')},
+    suggest(key,action){
+      if(!['armchair','cushion','mattress'].includes(key)||!['seen','opened','added','dismissed'].includes(action))return false;
+      return send('eco_suggestion',{suggestion:key,action});
+    },
+    accepted(kind,value){
+      if(!Number.isFinite(value)||value<0)return;
+      if(kind==='booking')send('generate_lead',{currency:'HUF',value,lead_type:'booking_request'});
+      else if(kind==='largeOrder')send('eco_quote_sent',{currency:'HUF',value});
+    }
+  };
+  function init(){
+    const root=document.querySelector('[data-studio-configurator]');
+    const calc=root?.ecoStudioConfigurator;
+    if(calc&&root.querySelector('.eco-room')){
+      const catalog=new Map(window.EcoStudioConfig.catalog.map(p=>[p.id,p]));
+      const mode=()=>root.querySelector('.loft-frame')?.hidden?'photo':quality;
+      const line=(i,count=i.count)=>({item_id:i.id,item_name:catalog.get(i.id).label,quantity:count,price:catalog.get(i.id).price});
+      const cartFields=()=>{
+        const {total,discount}=calc.calculate();
+        return {currency:'HUF',value:total,cart_discount:discount,tour_quality:mode(),items:calc.snapshot().items.map(i=>line(i))};
+      };
+      let previous=calc.snapshot();
+      new MutationObserver(()=>{
+        const state=calc.snapshot();
+        const deltas={add_to_cart:[],remove_from_cart:[]};
+        for(const entry of catalog.values()){
+          const before=previous.items.find(i=>i.id===entry.id);
+          const after=state.items.find(i=>i.id===entry.id);
+          const delta=(after?.count||0)-(before?.count||0);
+          if(delta)deltas[delta>0?'add_to_cart':'remove_from_cart'].push(line(after||before,Math.abs(delta)));
+        }
+        for(const [event,items] of Object.entries(deltas))if(items.length){
+          const value=items.reduce((sum,i)=>sum+i.price*i.quantity,0);
+          send(event,{currency:'HUF',value,items,tour_quality:mode()});
+        }
+        if(state.extras.length>previous.extras.length)send('eco_extra_added',{tour_quality:mode()});
+        previous=state;
+      }).observe(root.querySelector('.med-config-breakdown'),{childList:true});
+      root.addEventListener('click',e=>{
+        if(e.target.closest('[data-booking-handoff][href]')&&calc.snapshot().items.length)
+          send('begin_checkout',cartFields());
+      },true);
+      document.querySelector('.ec-cart-tab')?.addEventListener('click',()=>send('view_cart',cartFields()));
+    }
+    const panel=document.querySelector('.studio-handoff');
+    if(panel){
+      const imported=new MutationObserver(()=>{
+        if(panel.isConnected&&!panel.querySelector('[data-studio-import]')&&panel.querySelector('[role=status]')?.textContent){
+          send('eco_import_complete');imported.disconnect();
+        }
+      });
+      if(panel.querySelector('[data-studio-import]'))imported.observe(panel,{childList:true,subtree:true});
+    }
+  }
+  if(document.readyState==='complete')init();
+  else window.addEventListener('DOMContentLoaded',()=>setTimeout(init,0),{once:true});
+})();

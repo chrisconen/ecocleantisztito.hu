@@ -1250,6 +1250,7 @@ async function transmitBookingRequest(url, payload, button, kind) {
             return false;
         }
         BookingTransport[kind + 'Sent'] = true;
+        try { window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice); } catch {}
         if (kind === 'booking') {
             showBookingResult({
                 success: true,

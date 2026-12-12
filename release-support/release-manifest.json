@@ -16164,8 +16164,8 @@
       "source": "release-support/site-fixes"
     },
     "eco-loft/7b10adb7623b/activate.js": {
-      "sha256": "981d5453ce78222dea4f93768fca2f66f3f5887e9d9692d67437b3ee76df72a7",
-      "bytes": 22397,
+      "sha256": "f56ae14f3ef597646f8a180a8f7fb4918cadcc8ce9e161f3e291af8c99abe283",
+      "bytes": 26722,
       "source": "release-support/site-fixes"
     },
     "eco-loft/7b10adb7623b/american_walnut_veneer.webp": {
@@ -16176,6 +16176,26 @@
     "eco-loft/7b10adb7623b/bedroom.webp": {
       "sha256": "a20621448dcd5f0ca48a9242d040950d07de81e4d549be8978842029949b5d54",
       "bytes": 55174,
+      "source": "release-support/site-fixes"
+    },
+    "eco-loft/7b10adb7623b/compact-garden.webp": {
+      "sha256": "e3c9952b2ae7464d4fda450f569a49f1fa9422d040fc1920cba65dc86329640a",
+      "bytes": 92626,
+      "source": "release-support/site-fixes"
+    },
+    "eco-loft/7b10adb7623b/compact-light.webp": {
+      "sha256": "c328e1661ad58fc74e5db1ede349fc6464fdbbbe7961916ffd7ff8e49a9154e8",
+      "bytes": 400842,
+      "source": "release-support/site-fixes"
+    },
+    "eco-loft/7b10adb7623b/compact-wood_floor.webp": {
+      "sha256": "0e3eff34a6b2c9247972f165af031d42853b1755c393c3ed907b1f848f09738c",
+      "bytes": 81190,
+      "source": "release-support/site-fixes"
+    },
+    "eco-loft/7b10adb7623b/compact.glb": {
+      "sha256": "dead21c7a201c45138bbc14fa16b1e34f642e9e9e650b26e858d60ef47ac7d5d",
+      "bytes": 3705224,
       "source": "release-support/site-fixes"
     },
     "eco-loft/7b10adb7623b/garden.jpg": {
@@ -16204,8 +16224,8 @@
       "source": "release-support/site-fixes"
     },
     "eco-loft/7b10adb7623b/loft.css": {
-      "sha256": "eab790552ede286ef87c91be6734cb88487d62b919ce211d18ab35f79531e631",
-      "bytes": 12405,
+      "sha256": "af795f2c6ee05783beb120f4ef3795c4119ab7bd11288a3203bfe48b83530933",
+      "bytes": 13834,
       "source": "release-support/site-fixes"
     },
     "eco-loft/7b10adb7623b/marble_01.webp": {
@@ -16249,8 +16269,8 @@
       "source": "release-support/site-fixes"
     },
     "eco-loft/7b10adb7623b/tour.js": {
-      "sha256": "6c8d5eade561e478e6a716af2fd00b94673b05393f18ce1fa959ac742ec459e7",
-      "bytes": 596391,
+      "sha256": "6e5695daff05211957c569f680333f7b6d2e609a05740e2553547576429f4d0b",
+      "bytes": 599534,
       "source": "release-support/site-fixes"
     },
     "eco-loft/7b10adb7623b/tour.js.LEGAL.txt": {
@@ -16271,7 +16291,7 @@
     "en/booking.html": {
       "source": "release-support/homepage-booking/booking-en.html",
       "bytes": 27332,
-      "sha256": "34cc3d03f3dcc068e7a687d28675ddfe0b0577302f493353053b9bb31164b1fc"
+      "sha256": "3845df6559f532f1084e71657c61fffaaa9a55a9303ca3f64eb025f08df94c8a"
     },
     "en/index.html": {
       "sha256": "fe8a129e977720bd762eef77858657f3a6b7baf79c1808e20c60895443b5ab07",
@@ -16459,7 +16479,7 @@
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-badacsony.html": {
-      "sha256": "9aab75ac769deda8c7e483394b4c18ad62e5d490655df88b2b636d7008cdfe06",
+      "sha256": "617f46b5cd680dac73ad201d4024eaec68113cf1f0ce75e3e48f67d563db6769",
       "bytes": 141444,
       "source": "release-support/english-overlay"
     },
@@ -16469,42 +16489,42 @@
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonalmadi.html": {
-      "sha256": "364664ffd2dde866c8f216c53065b6b5b65769363f8e37fba6072f6f70d21e40",
+      "sha256": "8ed99644cdde7600a113e6c962008983f7727d8e708278e048b33ce065503bbb",
       "bytes": 141902,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonboglar.html": {
-      "sha256": "71050618bb122212e7091d282098c4664ed53453d3261e7344afcd8a738e39bd",
+      "sha256": "7bb9e5611847a2395becc9f5566ca2b4e0d4f720a421d16d4c2841ab899e7dcb",
       "bytes": 141785,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonfoldvar.html": {
-      "sha256": "cf6ef56c5bc59754d221c439bdccd40e2c2740cd4652865838161a8e8e967d57",
+      "sha256": "6b12b9d5a48ca971f610ae11e9ca3441486be37e39544db218dd2ac4068efdee",
       "bytes": 142095,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonfured.html": {
-      "sha256": "2dc07874c8d5105c68ff22dca464feb89a1fbc59fe25a13f9a1f9dd9e7493080",
+      "sha256": "02c33f0d79b35416638691adbb9575c22a39ab04f26b233d4b788febdca1d231",
       "bytes": 141840,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonfuzfo.html": {
-      "sha256": "a038bbe2d4dea4390de051371ed773479e1fabee367e7d1e052c6043f5b73274",
+      "sha256": "9333aed4c16c85acae4becea149c6de2620bd7cabeeec98c9a7c622328663b57",
       "bytes": 141646,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonkenese.html": {
-      "sha256": "ef4c0baba068a191d4d0acf9dfa88729884cd0e74e8ca5ff5d8ce767259a3c84",
+      "sha256": "238c1a1e05c42ebbf00328d11e023d68cfc3858b97bb8223d1d6eb1406cb88b8",
       "bytes": 141723,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonlelle.html": {
-      "sha256": "678a980bda1e187482b050428b5d99a05118a9cedb2afe2476c575a7db252a52",
+      "sha256": "99e28014a84c3a4d6248a4314e38eb5488dad8b76d3d9e108250aad1dc14be3b",
       "bytes": 141772,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-balatonszemes.html": {
-      "sha256": "e6bc77d76176db53adcc8edc41e40b250e2bba287f4db547d17bfddf78856fa7",
+      "sha256": "d23dd3480d21ae7d7b546eac5b1798da66974381447a89a900ddb7d0912b863f",
       "bytes": 141669,
       "source": "release-support/english-overlay"
     },
@@ -16519,17 +16539,17 @@
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-fonyod.html": {
-      "sha256": "74e47e8a567411bc0224e61ca6c4e9509bd9355fb32a18c5dcff93a53671bb1e",
+      "sha256": "97f56e9c3855f48ba6ce0a6039577292535d99211307ee97eee0156c8605481c",
       "bytes": 141283,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-gyor.html": {
-      "sha256": "dd2d62c1786aad71e92069aa8d1dabb9c94cfb759b0ce526bdc8da88ecb02ee8",
+      "sha256": "9254adbfa2e85d9f1f29b6cb9abc0400e4ee0dddf9e57063a24c1540579f7e7a",
       "bytes": 117506,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-heviz.html": {
-      "sha256": "851541a7b6a900d55124af4ee340ee1979a55b8721040c2b64c9fa33bc2ba7f4",
+      "sha256": "41844bc626f9ac5acc0ee29311d24b89022a8b531333c05849b3ad15809d6903",
       "bytes": 141197,
       "source": "release-support/english-overlay"
     },
@@ -16539,7 +16559,7 @@
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-keszthely.html": {
-      "sha256": "4c145d4f9987606d5cf181abb3ccdc6685fdfa2a04cf2c8ad3ea7bb672874e8c",
+      "sha256": "99395b94fa561f4a370005b9e398b66f8f11106d10197375cfee82c94ce2e883",
       "bytes": 141371,
       "source": "release-support/english-overlay"
     },
@@ -16549,12 +16569,12 @@
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-komarom.html": {
-      "sha256": "5ac1380ec9fdc0dda4a9f04ef6726031edbef198fff9147f6f69263d595188a0",
+      "sha256": "d71829ad7087ccbcc89cedef8cf63617bcd808153f9299254c4622b2248fa060",
       "bytes": 112472,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-mosonmagyarovar.html": {
-      "sha256": "03dc38373eba3c96a2bc76dce6d758429520f7916473d8b80b5d6abac4a1109d",
+      "sha256": "b4f0cb8296d66eb70a555d4120a3111a64f9dfdf46b9df0b692db80f9d20a7e5",
       "bytes": 113043,
       "source": "release-support/english-overlay"
     },
@@ -16564,17 +16584,17 @@
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-papa.html": {
-      "sha256": "c46084b7b47bd11f8eb26fbe3be5527ee8600ae8ef9df4bc3592885c7804d94d",
+      "sha256": "f84abbce7a6d1268d8a7ecb3fadb2bd7d52c8c883355cfde40cc23c4768d1a77",
       "bytes": 112056,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-revfulop.html": {
-      "sha256": "090ef8274dfb20b049b3d9e6261708512589ad57a78724bf2e8283e83249d49f",
+      "sha256": "0a5f7c55bf2d723844328a8b014fe2de481f916a531db17298faed471e777e7e",
       "bytes": 141503,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-siofok.html": {
-      "sha256": "a7e652189455636ed0aac0ac2b01930867f6a3fd405f395f38361580aa2f53ec",
+      "sha256": "66b448b5931aa8a7202cbc71067a317660e8912a6779b79f99e9d18e0a90d354",
       "bytes": 141366,
       "source": "release-support/english-overlay"
     },
@@ -16584,7 +16604,7 @@
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-sopron.html": {
-      "sha256": "e3608073a5e67b75d56a45e2d655f295cdee5a5e3ec6f82287da080634d01983",
+      "sha256": "99a135c7f1ec73e2ac47922d32a121d11f917a895fe20b5d5d86aa709c79721c",
       "bytes": 112334,
       "source": "release-support/english-overlay"
     },
@@ -16594,37 +16614,37 @@
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-szombathely.html": {
-      "sha256": "7385a400777db4f4ab317ee99f92d6f3cb7ad4545684b4dd4098ca6228ceefb8",
+      "sha256": "d967e8aaa7a4656d9382c98d2c54a10e2a21abc65c7fd1676f0cf5bcadf48e1d",
       "bytes": 112560,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-tapolca.html": {
-      "sha256": "cd72ef786bc9344d25c1ad1a02c04dc5dcafb123ae681d4aa8630869cb475c9b",
+      "sha256": "8a47a5a713856ec37a002aa97628d48ae11268eaa3e227bb32cced10d6d272db",
       "bytes": 141201,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-tata.html": {
-      "sha256": "a373548f3c0ddd4aa2ac6664d3733e417ce0446bc925e1159a11fcec749cd72e",
+      "sha256": "2851d34f212b8b8ca563f873c61739a500d1029b3edcd38418230f2450766856",
       "bytes": 111993,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-tatabanya.html": {
-      "sha256": "b93d52a0f1dd0a234faf90f86395e5d6692d12ef327575dcad8c69eac0fc9906",
+      "sha256": "838249116edb3bdbacdc3c60f350b3f6f6c70b0fe6b612f9d2fd64ea5109ddfc",
       "bytes": 112399,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-tihany.html": {
-      "sha256": "b886b5308d83ca01a0dfed25dfc2076100346d17646dc8135c6258cef7548beb",
+      "sha256": "e7c6780a0c2dda71133116bebf6a2754fcf789ba1fd2c37d252643f48e78c02e",
       "bytes": 140994,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-veszprem.html": {
-      "sha256": "f2caa1e17a57eebf51f9759389f811ea90da53ef2d536495641937ff356226c9",
+      "sha256": "06b9d85964de3c03d6c2c374cae40ee2b4f3b65beefbd491a132bdafceb1f839",
       "bytes": 112234,
       "source": "release-support/english-overlay"
     },
     "en/upholstery-cleaning-zamardi.html": {
-      "sha256": "86cd7a4fc0b8724b0942b01c95c8dd9262e2e335e3c253e5c0e208adf8e5c639",
+      "sha256": "59d932896699c47edd18ceb02d70af4789fef053280dc853dbb368f15bf4e666",
       "bytes": 141228,
       "source": "release-support/english-overlay"
     },
@@ -16769,7 +16789,7 @@
       "source": "demo/index.html"
     },
     "karpittisztitas-badacsony.html": {
-      "sha256": "84909b1c8db876c0755e4af6ee5a2aa1be61e4cd40b100e41d6f2d8db917a3b6",
+      "sha256": "28cdbf1f7fc77390598635858dd2d49ba004e2f2e477860f64289a21599cece7",
       "bytes": 153102,
       "source": "demo/karpittisztitas-badacsony.html"
     },
@@ -16779,42 +16799,42 @@
       "source": "demo/karpittisztitas-baja.html"
     },
     "karpittisztitas-balatonalmadi.html": {
-      "sha256": "2811063b5865c8ba9183850bb7ec4618587a41bbca9f9532019fd9ad0abc7e40",
+      "sha256": "52e4068a322d5bd1281089be6bc1a770ca741bd41719107b91b38ea6fb1bbccc",
       "bytes": 153565,
       "source": "demo/karpittisztitas-balatonalmadi.html"
     },
     "karpittisztitas-balatonboglar.html": {
-      "sha256": "bea81ee9352b176475c12f4650bd6653ccceb7baec1178ea29a6ad7280001bad",
+      "sha256": "b2d2c4d96812d943c062eb2726dfda7209e0f0a8707927f79adfe5820d36b538",
       "bytes": 153551,
       "source": "demo/karpittisztitas-balatonboglar.html"
     },
     "karpittisztitas-balatonfoldvar.html": {
-      "sha256": "71b3e16e7faaaaad3506432aad6ecf10085133ae4f5eed7a15fb58936baf5de8",
+      "sha256": "f89e8d0e9f14ae5d2aa1c6fa1a0949ad09178c5cb3b8d099337e90cf48a56728",
       "bytes": 153419,
       "source": "demo/karpittisztitas-balatonfoldvar.html"
     },
     "karpittisztitas-balatonfured.html": {
-      "sha256": "aab37f5653d2e6d6a957af40ffe9c0c3b4aa52278af3ea177d31b753e5c5bc8b",
+      "sha256": "82caaa49f4754d63417e9dd7a09b79515aa656495f50586792cdcac99ee6912b",
       "bytes": 153342,
       "source": "demo/karpittisztitas-balatonfured.html"
     },
     "karpittisztitas-balatonfuzfo.html": {
-      "sha256": "ea63f1f6d3e51fac80b955dcda84e1d722f2d75212e0d408e2bc69fab82667bd",
+      "sha256": "8e447fe16f04303aa2dc490a08948e3820568115101e206dbc7dd1c5ab30442b",
       "bytes": 153440,
       "source": "demo/karpittisztitas-balatonfuzfo.html"
     },
     "karpittisztitas-balatonkenese.html": {
-      "sha256": "ce3b3d39436209236cb49b1d95e27a5eacf93cda1aa5d131485b2c366e3f769b",
+      "sha256": "07247bc4f3f79b291741183f031a74031a488c1a223df25e6e9b732910b76c55",
       "bytes": 153461,
       "source": "demo/karpittisztitas-balatonkenese.html"
     },
     "karpittisztitas-balatonlelle.html": {
-      "sha256": "48f2f0cba8c15da7a90ab212dabbac5866d461668520a2a9890412430a4e7aeb",
+      "sha256": "c21f747689dbc20ea4c28125924c46d9d9c20cbe85339ea9b991f04cdc115f68",
       "bytes": 153471,
       "source": "demo/karpittisztitas-balatonlelle.html"
     },
     "karpittisztitas-balatonszemes.html": {
-      "sha256": "34f2f038200f7c224f4169deb1d46b392da2717b151f5a1a778fc60b950d9341",
+      "sha256": "993051b2ded0d6f761716d96947a9e68b1cbd24a7d3bb4c6e7f4fb6fce8e50fb",
       "bytes": 153228,
       "source": "demo/karpittisztitas-balatonszemes.html"
     },
@@ -16829,17 +16849,17 @@
       "source": "demo/karpittisztitas-elotte-utana.html"
     },
     "karpittisztitas-fonyod.html": {
-      "sha256": "4cff458771a43d2b2b5760aa50d99550f7f5644d7fa769e1d4f6ffef3b879dc9",
+      "sha256": "643b67f3297f7bfd6b56c7e9938acb4cd6adeb8339c12917b7baddcb4b9fcefe",
       "bytes": 152837,
       "source": "demo/karpittisztitas-fonyod.html"
     },
     "karpittisztitas-gyor.html": {
-      "sha256": "1acc89f71dd76cd12b490b4609b84999856d82054cb66e1b0e0c8b2d37e43f6f",
+      "sha256": "61513ab922cb6a542cd5674bb0185aa06dad7d39fde3e776edd1a97762aca4bd",
       "bytes": 130241,
       "source": "demo/karpittisztitas-gyor.html"
     },
     "karpittisztitas-heviz.html": {
-      "sha256": "acd1e56839150cbce490bec289d68a6ec36a720d88fcd4e10f75c7be3f613d6e",
+      "sha256": "daf51ea3d24bd489e3f87f7c2304864b40cc999511af529ed08475addf636e91",
       "bytes": 154391,
       "source": "demo/karpittisztitas-heviz.html"
     },
@@ -16849,7 +16869,7 @@
       "source": "demo/karpittisztitas-kalocsa.html"
     },
     "karpittisztitas-keszthely.html": {
-      "sha256": "0ba44a9c598bdc1b49e3ecc85223d39bb0043551c742ef531fd67f41c2b0e27b",
+      "sha256": "98bebf0f7a9197b15d31681331d42437a6ae7a252a9c48481b926dc2da472c8f",
       "bytes": 154255,
       "source": "demo/karpittisztitas-keszthely.html"
     },
@@ -16859,7 +16879,7 @@
       "source": "demo/karpittisztitas-kiskoros.html"
     },
     "karpittisztitas-komarom.html": {
-      "sha256": "0fe9406b322b13da7545474ece4a5a1d6bfe3dc1408d98db1d6696603be49c5a",
+      "sha256": "89817b6d767700e6af9f3130f634b5c3b37324e1e58c97bd2b95b6f738401478",
       "bytes": 122060,
       "source": "demo/karpittisztitas-komarom.html"
     },
@@ -16869,7 +16889,7 @@
       "source": "demo/karpittisztitas-matractisztitas.html"
     },
     "karpittisztitas-mosonmagyarovar.html": {
-      "sha256": "0c8b425b65d20f89cce861982849d101c19636f675174d3d8e100c82cdab1d46",
+      "sha256": "02c1491d6bf9ff26e23b77c94639e8dd3410550786ec32282ea18dc985dd6af7",
       "bytes": 123114,
       "source": "demo/karpittisztitas-mosonmagyarovar.html"
     },
@@ -16879,17 +16899,17 @@
       "source": "demo/karpittisztitas-paks.html"
     },
     "karpittisztitas-papa.html": {
-      "sha256": "814f4e082e9801412e349ba411427b1f41790a75d1f0fd1150b623ee7c7fa38c",
+      "sha256": "5b63e6ec385f1de229e4faffd2112f32979a95b7ec4d6e2942c674182622fac2",
       "bytes": 123625,
       "source": "demo/karpittisztitas-papa.html"
     },
     "karpittisztitas-revfulop.html": {
-      "sha256": "2225c29c1ee4ea48ed20ba94aaa29bf15a880ed13afae3163c65fae716c18b2b",
+      "sha256": "89747d8f874e0b64166282f302368be353990b3de21ef5246c8a59d36ec90d1f",
       "bytes": 152953,
       "source": "demo/karpittisztitas-revfulop.html"
     },
     "karpittisztitas-siofok.html": {
-      "sha256": "be928526c60806d3d22f007f7fdfc93f885b089cb3f3f340d015e8e0c78b644d",
+      "sha256": "23472a63eebf25fab0235f6a8d4f99048e02b3dfd1e897eaeb8009efd8c48103",
       "bytes": 152318,
       "source": "demo/karpittisztitas-siofok.html"
     },
@@ -16899,7 +16919,7 @@
       "source": "demo/karpittisztitas-solt.html"
     },
     "karpittisztitas-sopron.html": {
-      "sha256": "5c29fc4725712beea7c24c53c6b8523a0166e8aafec873fa78da148ceffb75d9",
+      "sha256": "b2f27fd9a8705533f491ac7d86a7dc9cddf4a30f189708c887d810af73cc65e6",
       "bytes": 122023,
       "source": "demo/karpittisztitas-sopron.html"
     },
@@ -16909,37 +16929,37 @@
       "source": "demo/karpittisztitas-szekszard.html"
     },
     "karpittisztitas-szombathely.html": {
-      "sha256": "59dd047113625123e5b6e416bb7836d538910d93e53e2acde124b38777bf3741",
+      "sha256": "fd1305d52474006b74610e101b658d3770bba20a94cc864c6e4b9b2b19d04ad8",
       "bytes": 124111,
       "source": "demo/karpittisztitas-szombathely.html"
     },
     "karpittisztitas-tapolca.html": {
-      "sha256": "ccf82135f97669ea58be659c9b390d1f65cfdf40cb529b4c47b4ef95eac7ec39",
+      "sha256": "50d863b92ddbb689457feb196139ed56e85a884fcbe294e5e793031bf5acda2e",
       "bytes": 153269,
       "source": "demo/karpittisztitas-tapolca.html"
     },
     "karpittisztitas-tata.html": {
-      "sha256": "a9a14306a08d04fe1b6112194cb96f99dab222c50b876995914ffb1501c10fd8",
+      "sha256": "a854135540301896fc2124c80bc6c750606029be1d27cc12d068c6ac73c9386c",
       "bytes": 122266,
       "source": "demo/karpittisztitas-tata.html"
     },
     "karpittisztitas-tatabanya.html": {
-      "sha256": "4aecfcea960b27f3cfccf6249d3f6eaeb83a3353ca85102a33d59001c1c45577",
+      "sha256": "f39d09a487642b76b26019bd01d984feae854fd4399357f026e0aa797637b5cd",
       "bytes": 122921,
       "source": "demo/karpittisztitas-tatabanya.html"
     },
     "karpittisztitas-tihany.html": {
-      "sha256": "b1a22b5f8023458092459b09b839f7f1a0c303b9237f1ead09eed1467dea8731",
+      "sha256": "4948356b5dc43885c3029462f11a9c44bf159c55a4d4e5f16baf66d781bfeedc",
       "bytes": 152143,
       "source": "demo/karpittisztitas-tihany.html"
     },
     "karpittisztitas-veszprem.html": {
-      "sha256": "c4cef36d856f449bad7b730db7b59fc85fc31a103a53b2cb988549fa1fe5395a",
+      "sha256": "a3a6234003624ca20b4b810d8cb2018a673b773d9b264180debedeb1a68108c1",
       "bytes": 123030,
       "source": "demo/karpittisztitas-veszprem.html"
     },
     "karpittisztitas-zamardi.html": {
-      "sha256": "2d1c5d5503698b46f1c5107b48f9c4854bba7f3f9c15a993f46dbf291c0fe13e",
+      "sha256": "f53a2f5aa7f4a400e5d97c24abecd15177c15970b4303c43fbbff0ea81d0f06a",
       "bytes": 152274,
       "source": "demo/karpittisztitas-zamardi.html"
     },
@@ -17336,7 +17356,7 @@
     "megrendeles.html": {
       "source": "release-support/homepage-booking/booking-hu.html",
       "bytes": 28537,
-      "sha256": "87d429de6970016189d29bfe6455db00dd62a333b4a37071dff67a36e7fe2143"
+      "sha256": "41e5b21adc842d4ebe5f9117168e0c85fea797035ef3cbbe974018cfaaa213fc"
     },
     "mobile-menu.js": {
       "sha256": "5d683e7cd1f00f95fafe243588d4ebe7d5036ed200e22511181b0f3b5b082a0f",
@@ -17774,13 +17794,13 @@
       "bytes": 1052
     },
     "ui/booking-live-en.js": {
-      "sha256": "21753d501cfb7b0b21f58ed2793ca17ddae3ceaff6f56b9c28c908f77dea1a87",
-      "bytes": 61097,
+      "sha256": "2ade37aa3d78684c3ce4ab184caa7d9dc066857d5d765bf8b85c477c0fe448c6",
+      "bytes": 61228,
       "source": "release/ui/booking-live.js"
     },
     "ui/booking-live.js": {
-      "sha256": "f07797b39917b341d58ddd811de2565a46961f8ba27ac673c34a73cd0ebecc5d",
-      "bytes": 61492,
+      "sha256": "750281052e0150c0e9947a5fd6bb3bce0684a55b947f511bc6ecef40a93f80e7",
+      "bytes": 61623,
       "source": "release-support/booking-live.js"
     },
     "ui/booking-page.css": {
@@ -18494,8 +18514,8 @@
       "source": "release-support/site-fixes"
     },
     "ui/summary-qty.js": {
-      "sha256": "f679de11ee877eda2e05939a44f43325b01591db1537d8f7690d257265f2c507",
-      "bytes": 8655,
+      "sha256": "7b394c9658fbaa219622c00353ff380cf13908e93ca77d3202f604edee48fff5",
+      "bytes": 13132,
       "source": "release-support/site-fixes"
     },
     "ui/supplemental.css": {
@@ -18543,6 +18563,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "3f90a07990de7547314344cb2b9d4523e69df737cdb049570595deb4b3c8e988"
+    "sha256": "1e52259a3cc8156f8a9a7def9c2bcbcc55bcfd17dce7f2b55a9cbb966eeb9ed2"
   }
 }
