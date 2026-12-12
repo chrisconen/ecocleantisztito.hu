@@ -8,7 +8,7 @@
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "(<script src=\"(?:\\.\\./)?studio/interactions\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
-  "new": "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js\" defer=\"\"></script>\\1",
+  "new": "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=e918933a7d58\" defer=\"\"></script>\\1",
   "why": "F26: 3D bútorválasztó (a kalkulátor után fut)"
  },
  {
@@ -20,7 +20,7 @@
  {
   "glob": "en/upholstery-cleaning-*.html",
   "pattern": "(<script src=\"(?:\\.\\./)?studio/interactions\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
-  "new": "<script src=\"../ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"../eco-loft/7b10adb7623b/activate.js\" defer=\"\"></script>\\1",
+  "new": "<script src=\"../ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"../eco-loft/7b10adb7623b/activate.js?v=e918933a7d58\" defer=\"\"></script>\\1",
   "why": "F26: 3D bútorválasztó (a kalkulátor után fut)"
  }
 ]
