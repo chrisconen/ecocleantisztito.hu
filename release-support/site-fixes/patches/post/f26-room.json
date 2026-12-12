@@ -2,25 +2,25 @@
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "(<script src=\"(?:\\.\\./)?studio/configurator\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
-  "new": "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=af795f2c6ee0\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\">\\1",
+  "new": "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\">\\1",
   "why": "F26: 3D bútorválasztó stílusa"
  },
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "(<script src=\"(?:\\.\\./)?studio/interactions\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
-  "new": "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=f56ae14f3ef5\" defer=\"\"></script><script src=\"ui/summary-qty.js?v=7b394c9658fb\" defer=\"\"></script>\\1",
+  "new": "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=8eae1439c697\" defer=\"\"></script><script src=\"ui/summary-qty.js?v=7b394c9658fb\" defer=\"\"></script>\\1",
   "why": "F26: 3D bútorválasztó (a kalkulátor után fut)"
  },
  {
   "glob": "en/upholstery-cleaning-*.html",
   "pattern": "(<script src=\"(?:\\.\\./)?studio/configurator\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
-  "new": "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=af795f2c6ee0\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\">\\1",
+  "new": "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\">\\1",
   "why": "F26: 3D bútorválasztó stílusa"
  },
  {
   "glob": "en/upholstery-cleaning-*.html",
   "pattern": "(<script src=\"(?:\\.\\./)?studio/interactions\\.js\\?v=[0-9a-f]{12}\" defer=\"\">)",
-  "new": "<script src=\"../ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"../eco-loft/7b10adb7623b/activate.js?v=f56ae14f3ef5\" defer=\"\"></script><script src=\"../ui/summary-qty.js?v=7b394c9658fb\" defer=\"\"></script>\\1",
+  "new": "<script src=\"../ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"../eco-loft/7b10adb7623b/activate.js?v=8eae1439c697\" defer=\"\"></script><script src=\"../ui/summary-qty.js?v=7b394c9658fb\" defer=\"\"></script>\\1",
   "why": "F26: 3D bútorválasztó (a kalkulátor után fut)"
  }
 ]

@@ -157,3 +157,30 @@ dialog.flat-choice::backdrop{background:#0d281c89}
 .eco-suggest button:hover{background:#e1eadb}
 .flat-sheet .flat-line strong{display:block;color:#264c2d;font-weight:600}
 @media (max-width:480px){.flat-sheet .flat-line{font-size:12px}.flat-sheet .flat-foot{padding-block:9px 12px}}
+/* This notice stays beside the quote, outside the scrolling mattress list. */
+.flat-choice .flat-wet{margin:0 0 10px;padding:10px 12px 0;border:1px solid #e3d3ad;border-radius:10px;background:#fff7e6;color:#60441e;font:400 13px/1.4 var(--font-main,sans-serif)}
+.flat-wet strong,.flat-wet .wet-base{display:block}
+.flat-wet strong{font-weight:650;font-size:14px}
+.flat-wet .wet-base{margin:2px 0 6px}
+.flat-choice .flat-wet .wet-option{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;margin:0;padding:5px 0;min-height:44px;background:transparent;border:0;border-top:1px solid #e5d7b6;box-shadow:none;border-radius:0;font-size:13px;color:inherit}
+.flat-wet input[type=checkbox]{appearance:auto;accent-color:#305737;flex:none;width:19px;height:19px;margin:0;cursor:pointer}
+.flat-wet .wet-option span{flex:1 1 124px}
+.flat-wet .wet-price{white-space:nowrap;margin-left:auto;font-variant-numeric:tabular-nums}
+.flat-choice .flat-wet:has(input:checked){background:#edf4e9;border-color:#bad1b2;color:#23482c}
+.flat-choice .flat-wet:has(input:checked) .wet-option{border-color:#cddfc7}
+.flat-choice .flat-wet:has(input:disabled) .wet-option{cursor:default}
+@media(max-height:945px){.flat-sheet:has(.flat-wet:not([hidden])) .flat-photo{display:none}.flat-sheet:has(.flat-wet:not([hidden])) fieldset:first-of-type{margin-top:0}}
+@media(max-height:760px){.flat-choice .flat-wet{font-size:12px;padding:7px 9px 0;margin-bottom:6px}.flat-wet strong{font-size:13px}.flat-wet .wet-base{margin:2px 0 4px}}
+@media(max-height:520px){.flat-sheet:has(.flat-wet:not([hidden])){display:block;overflow:auto;overscroll-behavior:contain}.flat-sheet:has(.flat-wet:not([hidden])) .flat-heading{position:sticky;top:0;z-index:1}.flat-sheet:has(.flat-wet:not([hidden])) .flat-body{overflow:visible}}
+/* Keep the side choice in view on short phones and laptops. */
+.flat-sheet:has(.flat-wet:not([hidden])) .flat-photo{height:clamp(92px,92dvh - 810px,172px)}
+@media(max-height:760px){
+  .flat-sheet:has(.flat-wet:not([hidden])) .flat-heading{padding-block:5px}
+  .flat-sheet:has(.flat-wet:not([hidden])) .flat-body{padding-block:8px}
+  .flat-sheet:has(.flat-wet:not([hidden])) .flat-sides{margin-top:8px}
+  .flat-sheet:has(.flat-wet:not([hidden])) legend{margin-bottom:5px}
+  .flat-sheet:has(.flat-wet:not([hidden])) .flat-types{gap:4px}
+  .flat-sheet:has(.flat-wet:not([hidden])) .flat-body label{padding:4px 8px;min-height:46px}
+  .flat-sheet:has(.flat-wet:not([hidden])) .flat-body label small{margin-top:1px;line-height:1.24}
+  .flat-sheet:has(.flat-wet:not([hidden])) .flat-info{margin-top:7px}
+}
