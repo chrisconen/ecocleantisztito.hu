@@ -306,6 +306,7 @@ def build():
                 out, data = p.relative_to(HERE / 'assets').as_posix(), p.read_bytes()
                 assert out not in parent['files'], out
                 added[out] = dict(sha256=sha(data), bytes=len(data), source='release-support/site-fixes')
+                (REL / out).parent.mkdir(parents=True, exist_ok=True)
                 (REL / out).write_bytes(data)
         check(parent, edited, added)
     except BaseException:  # félbemaradt építés: vissza a szülőhöz, hogy újrafuttatható maradjon
