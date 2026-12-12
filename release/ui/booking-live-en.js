@@ -634,7 +634,7 @@ function updateSummary() {
 
         details.push({
             text: `${item.count}x ${pricing.name}`,
-            price: itemTotal
+            price: itemTotal, fullId
         });
 
         // Item-level upsells (atkairtás, ágyazható felület)
@@ -776,7 +776,7 @@ function updateSummary() {
         detailsEl.innerHTML = '<p class="summary-empty">Choose a service to get started…</p>';
     } else {
         detailsEl.innerHTML = details.map(d => `
-            <div class="summary-item ${d.isUpsell ? 'is-upsell' : ''} ${d.isDiscount ? 'is-discount' : ''} ${d.isTravel ? 'is-travel' : ''}">
+            <div ${d.fullId ? 'data-qty-item="' + d.fullId + '"' : ''} class="summary-item ${d.isUpsell ? 'is-upsell' : ''} ${d.isDiscount ? 'is-discount' : ''} ${d.isTravel ? 'is-travel' : ''}">
                 <span>${d.text}</span>
                 <span>${d.price >= 0 ? '' : ''}${d.price.toLocaleString('en-GB')} HUF</span>
             </div>

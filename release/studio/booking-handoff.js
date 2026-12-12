@@ -14,6 +14,8 @@
     const actions=document.createElement('div');actions.className='med-config-actions';panel.append(title,text,list,actions,status);host.prepend(panel);
     let selection;
     try{selection=api.decode(location.hash);}catch{title.textContent=t('Az összeállítást nem tudtuk átvenni','Your selection could not be imported');text.textContent=t('A hivatkozás hiányos vagy ehhez a városhoz nem tartozik ez a megrendelő. Ellenőrizd a kiinduló oldalt, vagy egyeztess telefonon: 06 70 240 8141.','The link is incomplete or this booking page does not serve the selected town. Check the original page or call: 06 70 240 8141.');cleanup();title.focus();return;}
+    const render=()=>{
+    list.replaceChildren();
     const result=api.calculate(selection);
     text.textContent=api.cities[selection.city]+t(' és környéke · ',' and surrounding areas · ')+money(result.total)+(selection.travelZone?t(' · kiszállással együtt',' · including travel'):t(' · kiszállás nélkül',' · excluding travel'))+t('. Az átvétel után ellenőrizheted a tételeket. Időpontot később választasz.','. Review the items after importing them. You will choose an appointment later.');
     const labels=en?[
@@ -23,6 +25,9 @@
       ['Atkairtás','Dust mite treatment'],['Ágyazható felület tisztítása','Sofa bed surface cleaning'],['Kiszállás','Travel'],['Kárpit + matrac kedvezmény','Upholstery + mattress discount'],['Legalább 3 bútor kedvezménye','3+ items discount'],[' db',' items']
     ].sort((a,b)=>b[0].length-a[0].length):[];
     result.lines.forEach(line=>{const li=document.createElement('li');li.textContent=labels.reduce((label,[hu,english])=>label.split(hu).join(english),line.label)+': '+money(line.amount);list.append(li);});
+    window.EcoQuantity?.review(list,selection,result.lines,render);
+    };
+    render();
     const accept=document.createElement('button');accept.type='button';accept.className='med-config-button';accept.dataset.studioImport='';
     const discard=document.createElement('button');discard.type='button';discard.className='med-config-button med-config-button-secondary';discard.textContent=t('Maradok a jelenlegi összeállításnál','Keep my current selection');
     const hasBasket=()=>typeof State!=='undefined'&&Object.values(State.selectedItems).some(i=>i.count>0);
@@ -47,7 +52,7 @@
         selection.extras.forEach(fullId=>{const sep=fullId.indexOf('_'),category=fullId.slice(0,sep),id=fullId.slice(sep+1);if(category==='matrac'){selection.items.filter(i=>i.id.startsWith('matrac_')).forEach(item=>{toggleItemUpsell(item.id,id);const wrap=document.getElementById('upsell-'+item.id);const box=[...wrap.querySelectorAll('input')].find(c=>(c.getAttribute('onchange')||'').includes("'"+id+"'"));if(box)box.checked=true;});}else{toggleGlobalUpsell(fullId,category,id);const box=[...document.querySelectorAll('#upsellOptions input')].find(c=>(c.getAttribute('onchange')||'').includes("'"+fullId+"'"));if(box)box.checked=true;}});
         if(selection.travelZone){const radio=[...document.querySelectorAll('[name="travelZone"]')].find(r=>r.value===selection.travelZone);if(radio)radio.checked=true;State.travelZone=selection.travelZone;}
         updateSummary();citySelect.value=selection.city;handleCityChange(citySelect);updateSummary();
-        cleanup();actions.remove();warning.remove();
+        cleanup();actions.remove();warning.remove();list.remove();text.remove();
         status.textContent=State.isLargeOrder?t('A tételeket átvettük. Ez nagyobb összeállítás: az egyedi ajánlatkérőben egyeztetünk időpontot.','Your items have been imported. This is a large order: we will arrange an appointment through the tailored quote request.'):t('A tételeket átvettük. Ellenőrizd az összeállítást, majd válassz időpontot és add meg az adataidat.','Your items have been imported. Review your selection, then choose an appointment and enter your details.');
         status.tabIndex=-1;status.focus();
       }catch(error){status.textContent=en?'Import failed. Please review the booking items and prices, or call 06 70 240 8141.':error.message||'Az átvétel nem sikerült. Kérjük, ellenőrizd a megrendelő tételeit.';if(!imported)accept.disabled=false;}

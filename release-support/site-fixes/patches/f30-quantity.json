@@ -1,0 +1,44 @@
+[
+ {
+  "glob": "ui/booking-live.js",
+  "old": "price: itemTotal\n",
+  "new": "price: itemTotal, fullId\n",
+  "why": "F30: A bútor azonosítója az összegzőben"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "<div class=\"summary-item ${d.isUpsell",
+  "new": "<div ${d.fullId ? 'data-qty-item=\"' + d.fullId + '\"' : ''} class=\"summary-item ${d.isUpsell",
+  "why": "F30: A mennyiségállító a megfelelő termékhez kapcsolódik"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "price: itemTotal\n",
+  "new": "price: itemTotal, fullId\n",
+  "why": "F30: A bútor azonosítója az összegzőben"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "<div class=\"summary-item ${d.isUpsell",
+  "new": "<div ${d.fullId ? 'data-qty-item=\"' + d.fullId + '\"' : ''} class=\"summary-item ${d.isUpsell",
+  "why": "F30: A mennyiségállító a megfelelő termékhez kapcsolódik"
+ },
+ {
+  "glob": "studio/booking-handoff.js",
+  "old": "const result=api.calculate(selection);",
+  "new": "const render=()=>{\n    list.replaceChildren();\n    const result=api.calculate(selection);",
+  "why": "F30: Az átvétel előtti módosítás újraszámolja a teljes árat"
+ },
+ {
+  "glob": "studio/booking-handoff.js",
+  "old": "const accept=document.createElement('button');",
+  "new": "window.EcoQuantity?.review(list,selection,result.lines,render);\n    };\n    render();\n    const accept=document.createElement('button');",
+  "why": "F30: A függőben lévő összeállítás az átvételig külön marad"
+ },
+ {
+  "glob": "studio/booking-handoff.js",
+  "old": "cleanup();actions.remove();warning.remove();",
+  "new": "cleanup();actions.remove();warning.remove();list.remove();text.remove();",
+  "why": "F30: Átvétel után csak a tényleges megrendelés aktuális tételei és ára látszanak"
+ }
+]

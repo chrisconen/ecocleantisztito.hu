@@ -1,0 +1,65 @@
+/* Keep the quantity and the delete action together under the item. */
+.ec-qty-actions {
+  grid-column:1/-1;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:6px;
+}
+.ec-qty-actions .studio-remove-item {padding:5px 8px;min-width:44px;justify-content:center}
+.ec-qty {
+  grid-column:1/-1;
+  justify-self:start;
+  display:inline-flex;
+  align-items:center;
+  background:#faf9ee;
+  border:1px solid #becbb6;
+  border-radius:8px;
+  color:#27472e;
+  font:600 15px/1.2 var(--font-main,sans-serif);
+  vertical-align:middle;
+}
+.ec-qty b {
+  font-weight:600;
+  font-size:15px;
+  line-height:1.2;
+  min-width:28px;
+  text-align:center;
+  font-variant-numeric:tabular-nums;
+}
+.ec-qty button[data-adjust],#booking .ec-qty button[data-adjust],.ec-cart-sheet .ec-qty button[data-adjust] {
+  display:grid;
+  place-items:center;
+  min-width:44px;
+  width:44px;
+  height:44px;
+  min-height:44px;
+  color:#28533a;
+  border:0;
+  padding:0;
+  margin:0;
+  background:transparent;
+  font:500 22px/1 system-ui,sans-serif;
+  border-radius:7px;
+  cursor:pointer;
+  touch-action:manipulation;
+}
+.ec-qty button[data-adjust]:focus-visible {outline:3px solid #ae6a26;outline-offset:1px}
+.ec-qty button[data-adjust]:disabled {opacity:.36;cursor:default}
+@media (hover:hover) {
+  .ec-qty button[data-adjust]:enabled:hover,#booking .ec-qty button[data-adjust]:enabled:hover,
+  .ec-cart-sheet .ec-qty button[data-adjust]:enabled:hover {background:#e2ebdb}
+}
+.ec-cart-list li.ec-cart-item:has(.ec-qty) {row-gap:2px}
+#summaryDetails .summary-item[data-qty-item] {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) auto;
+  align-items:baseline;
+  gap:8px;
+}
+#summaryDetails .summary-item[data-qty-item]>span:nth-child(2) {white-space:nowrap}
+#booking .studio-handoff li .ec-qty {display:flex;width:fit-content;margin:6px 0 12px}
+@media(max-width:370px),(min-width:1200px) and (max-width:1450px) {
+  .ec-qty-actions .studio-remove-item span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+}
