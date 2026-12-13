@@ -16784,8 +16784,8 @@
       "source": "img/vegyszermentes-karpittisztito.webp"
     },
     "index.html": {
-      "sha256": "d0d13516fe00bdc45fbbc2f1bc35f0ac5423759c783012042ebf039856df271b",
-      "bytes": 101799,
+      "sha256": "892d030c9208910149273f8041ae746275001581b71d509841b51ef46964eafe",
+      "bytes": 102376,
       "source": "demo/index.html"
     },
     "karpittisztitas-badacsony.html": {
@@ -16854,8 +16854,8 @@
       "source": "demo/karpittisztitas-fonyod.html"
     },
     "karpittisztitas-gyor.html": {
-      "sha256": "d8c49ab762bcde5ce91de9e9d75929f92a84d83e30465fc526defc330b35db19",
-      "bytes": 133275,
+      "sha256": "80ad814699081905f6d6344ad84e0ac46c8680f60201c6b94c6707d4abee1cab",
+      "bytes": 133573,
       "source": "demo/karpittisztitas-gyor.html"
     },
     "karpittisztitas-heviz.html": {
@@ -17574,8 +17574,8 @@
       "source": "demo/szonyegtisztitas-fonyod.html"
     },
     "szonyegtisztitas-gyor.html": {
-      "sha256": "eb90942004f511a3d9a4c4de09765c711f331c5c5eb4f9b5fd1fe2d02b8875c6",
-      "bytes": 48509,
+      "sha256": "45ab61baf77d5bc3ddef5f3d28676a096136f0ab549a5a56758949f1a62fc65d",
+      "bytes": 49964,
       "source": "demo/szonyegtisztitas-gyor.html"
     },
     "szonyegtisztitas-heviz.html": {
@@ -18568,6 +18568,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "c7ca169a2fc90783cf0b1fc97e08b6d77e137c5ef6b38f2daf9954c6489ccae7"
+    "sha256": "0f22d5045365ddb58635f967fa3d74028d4926ec7d604ef76e544777da43b14c"
   }
 }
