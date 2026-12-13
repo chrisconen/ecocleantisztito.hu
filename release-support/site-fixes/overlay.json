@@ -57,10 +57,10 @@
   "patches/f30-quantity.json": "a9bafdc81475c32e4ff2a1a5173cf7cbe309c284d8b3d74d3930572029fdadc6",
   "patches/f31-booking-metric.json": "dcf022796bdb41a01bb2a2db32cdf8215904afb22d51c23baa947eb3f0891197",
   "patches/f32-gyor-package-booking.json": "06c84403cdc9d4aad0f53fa06c553554272c284ca6d871ff7b7b26b0ebe27bcb",
-  "patches/f35-terms.json": "cbf92c6482a20381bcd6b7ae98886d6da8dce8849783cf959f56b99051e4b939",
+  "patches/f35-terms.json": "d842547b1247a845688720c8b9ad5a042ed290738c14d1d90767d15c8f481ef8",
   "patches/f4-f5.json": "41e1566b03837d1f8977c540638200af25835ef667e8fe5da4d06c8576109099",
   "patches/f6-booking-live.json": "bbf5f4c791c6f4945795f052e1c97a00a635e4ea618dd5ac92702014873e31f0",
-  "patches/f8-cachebust.json": "a54378dbefd9f6a124f655bc27d5dab299e0bb2279bab739b3fc8d34832d7dca",
+  "patches/f8-cachebust.json": "02e4bac8d30196efa206eeeec9dd4b581e0fc32eecec81da4355bea4185b56d8",
   "patches/f9-schema.json": "0eb149c004618b176a62cfac011f4f9b6731e073b22f7c4ad8677fad5a4f615e",
   "patches/post/f20-no-guarantee-hours.json": "5313f81d3959929db73ab78f884692746185358306aea142935b8dc05e4a48ce",
   "patches/post/f21-szonyeg-gyor.json": "d04ed1a2208874dd1a666e652e7f6e511aad342a65ade1af1933d8e9ec7549f4",
@@ -930,6 +930,7 @@
   "f35-terms.json#0": 1,
   "f35-terms.json#1": 1,
   "f35-terms.json#2": 1,
+  "f35-terms.json#3": 1,
   "f4-f5.json#0": 1,
   "f4-f5.json#1": 1,
   "f4-f5.json#2": 3,
@@ -4377,7 +4378,7 @@
   },
   "en/mattress-cleaning-badacsony.html": {
    "beforeSha256": "d1c7bb581cf16725dfe656f7089700266eae06cf1466e2fc46868a4a7f6e8e8c",
-   "afterSha256": "0ccddc6b7d8c409d48f711a402bec5794e7dba291db171591af97036688f3a7d",
+   "afterSha256": "c51bd272794f45e3c2232877dc398647d9a19d2c962270e0a213026c103a388f",
    "edits": [
     [
      755,
@@ -4717,7 +4718,7 @@
     [
      69442,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -4774,7 +4775,7 @@
   },
   "en/mattress-cleaning-balatonalmadi.html": {
    "beforeSha256": "d4e39f37c89aa8b84139929be9db093fcf3a116c912b340a46b1795c7991263f",
-   "afterSha256": "4d456ebfb729ee9ac18ca2fe3d1a5ed72b336e8fcfb62aadc7c78e6629d99856",
+   "afterSha256": "15392f694dbf56575c4d7421cbdd7278b21052a25998a0afa3941393e55c93b9",
    "edits": [
     [
      770,
@@ -5114,13 +5115,13 @@
     [
      68718,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-balatonboglar.html": {
    "beforeSha256": "a338e6de01422711f566006f70a7a1c3ae35bea6ca3dccfc7d264f16e94eafd2",
-   "afterSha256": "5a26c7f32f7ba7fa2a861e986e571d988ae69b6497b6dc027009f51ac0832130",
+   "afterSha256": "2d79371097fa3e782511ebed019ee2d55fd6dc99b6b55ef4a39752d8d2a99c01",
    "edits": [
     [
      770,
@@ -5460,13 +5461,13 @@
     [
      68244,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-balatonfoldvar.html": {
    "beforeSha256": "a256432e6273a5690e27e8cfd7e3626c47d875feee2b392741b0c4aef1dc138e",
-   "afterSha256": "c422beb0051c31c66e8f488c2806bc9bc0fb84c501407ef330dfeb8a1f9cc8cf",
+   "afterSha256": "08ba15a3dbd880a4a7f44fa771705593da91247c8eec268d8784ce118d68b573",
    "edits": [
     [
      773,
@@ -5806,13 +5807,13 @@
     [
      68746,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-balatonfured.html": {
    "beforeSha256": "22e2eeb44d2c8e37f88f4c4de86ca5f99a2e7a364989817152fb814bd8724449",
-   "afterSha256": "9eea22f4b06b2a67a05559c074fe90290fcdbf3580cec20c69e4d68bfa4c2803",
+   "afterSha256": "8035893e953578f0fc35b40b67d7d9086819dd3a2a4d5c68b4c45311e51e06ee",
    "edits": [
     [
      764,
@@ -6167,13 +6168,13 @@
     [
      68573,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-balatonfuzfo.html": {
    "beforeSha256": "436bbe0243ab1dfd028efaae3389225548c1263c74c6ab5e1f5c100ac2e2c989",
-   "afterSha256": "5b6cd145f770d03ce262f26ef3b1d5590ed77f78c6e576214923659972386ab3",
+   "afterSha256": "e43e517359432a1367ec445397795a1dbf0778a3914e2b9a0ade88a9e3da73ca",
    "edits": [
     [
      764,
@@ -6513,13 +6514,13 @@
     [
      68116,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-balatonkenese.html": {
    "beforeSha256": "451e693707687ad90bc767f6e594c0c0cccfbda0443dd2cfe7f873e6024b5f9c",
-   "afterSha256": "74aa2ed06998264bfbc2152b22389d2629bec6eba17f4500374fc9ca0b104ddb",
+   "afterSha256": "48a90eebeb728089dfc908b515fb7a443772a0ff3b8448f465594386d2792a46",
    "edits": [
     [
      770,
@@ -6859,13 +6860,13 @@
     [
      68196,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-balatonlelle.html": {
    "beforeSha256": "737974808902187dfabefff311776f10b70ffda6c095418ead8c02f80dd2b964",
-   "afterSha256": "679f6399927ebeebae07372d15135b82afda0885e2ee80b354b24e4862f8e02e",
+   "afterSha256": "876facedcc8e66dc3f91d1a8ac145c4e0a7f5fce42b9609a74899af9ce6ad339",
    "edits": [
     [
      764,
@@ -7205,13 +7206,13 @@
     [
      68621,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-balatonszemes.html": {
    "beforeSha256": "8c80723ada42e7b997a8aae041c24f87f5cb2a9d77b3dbb656cc807bd07e2a71",
-   "afterSha256": "e3d29ea64a73b4054700e91821eb5e9bbf250576c36d9fbb269a8df4e615785d",
+   "afterSha256": "f26f9084705908ba4d7aab91854dab48c11ddf0382c63ae680a1d9df76072fcf",
    "edits": [
     [
      770,
@@ -7551,7 +7552,7 @@
     [
      68226,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -7608,7 +7609,7 @@
   },
   "en/mattress-cleaning-fonyod.html": {
    "beforeSha256": "bf3991539ec0f4747a9fad00090ea878b48dd72ccfdd064309a376a876db05e3",
-   "afterSha256": "aab364f8493d06901fa00381b010643e78b429a2f2d405f62cb6069225f39680",
+   "afterSha256": "72bfb068052798002601be2b7a30b1be4b58be0e5ed2e3b351a09fc9237b1e0c",
    "edits": [
     [
      750,
@@ -7948,13 +7949,13 @@
     [
      68152,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-gyor.html": {
    "beforeSha256": "8c669422ae07ad10d0f0c6eb00447de51d78ff1ddf233d291a961bff4e99c351",
-   "afterSha256": "0c146b87f8f77fe141816e4750899e1d9f9ca4e078870e236d1dfaa9ba684edd",
+   "afterSha256": "4d23f916e36a0c580820dda442ff4289de5976ce60468f75d01d0089011ca7c1",
    "edits": [
     [
      518,
@@ -8139,13 +8140,13 @@
     [
      34370,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-heviz.html": {
    "beforeSha256": "83c5e8c1ebfee9632e4c597e5ef953034116ba2d6d41efb3caaba6b3b85f6ee2",
-   "afterSha256": "3122c3d7467acc732f5a1060d20647ef84e4f7ee0da1a5717c00e31507995e0e",
+   "afterSha256": "ed9c37ef57710e7577b8a725c98f72f9c5b89c56f579af4b21be6925e51cbd13",
    "edits": [
     [
      747,
@@ -8485,7 +8486,7 @@
     [
      68073,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -8547,7 +8548,7 @@
   },
   "en/mattress-cleaning-keszthely.html": {
    "beforeSha256": "74bf2da7278fef239d46594e105a1a21bd5eadfb0aa988f47e44aecaa54af86c",
-   "afterSha256": "32cfd8aa8cf2ec02dd6ba39e942570fd4437402365f8d5df6d1f869ffedc4aff",
+   "afterSha256": "341e2b878a471f6840dc9685bc18cf984349ae352e19b09f01ae126557a1ce85",
    "edits": [
     [
      755,
@@ -8887,7 +8888,7 @@
     [
      68349,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -8944,7 +8945,7 @@
   },
   "en/mattress-cleaning-komarom.html": {
    "beforeSha256": "87f134d9d84fb746c7fab76563a74062349c7ff1a8c08bf3b2ea38bf708afc38",
-   "afterSha256": "bf2e9cd78a12f58453efc9869a14ff827beb24bf5532f794870f4b36d71f6ceb",
+   "afterSha256": "698efbe482f33a358d6c5d0bae1ec772efb068f956598402adc6352ef9e13314",
    "edits": [
     [
      591,
@@ -9114,13 +9115,13 @@
     [
      35551,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-mosonmagyarovar.html": {
    "beforeSha256": "2bf7be89d828a8f1313f9f5ace0992da19b1a96b013297da41161d674c77ac6c",
-   "afterSha256": "c4904d517f3b5c92e4f6424314cb2f8ae8067081f7c6953d2b194df8b7db9046",
+   "afterSha256": "5b28123feaabc462f19c57b155c974433fabf924511ea1c18b17b46021b64f05",
    "edits": [
     [
      615,
@@ -9305,7 +9306,7 @@
     [
      36078,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -9372,7 +9373,7 @@
   },
   "en/mattress-cleaning-papa.html": {
    "beforeSha256": "e20b7d909d0c7a25f86c6948d0ad114572dc2afb252d1dc52391aafcee4b8832",
-   "afterSha256": "fe5659cc78119273e228610346b57a7cd2f24525c77d9b0c7fcfec6729667ce5",
+   "afterSha256": "4270ab30a570573593478594ed0ffbffc1a90c73662e01bae72c0396e97cdbcc",
    "edits": [
     [
      573,
@@ -9542,13 +9543,13 @@
     [
      35212,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-revfulop.html": {
    "beforeSha256": "452844f4b483ccd905bba5adf2bdd32ddb107b9e304e887d24f5ce74091441c2",
-   "afterSha256": "c0e7ef65f5ce4be4f980b9c981f7a6c9d4bda89d5c9ad8edc3b235adae25315e",
+   "afterSha256": "1ad8fe4ba9777d0005f12044e0d801913a960d4eda86d699e1555665a78ab06b",
    "edits": [
     [
      752,
@@ -9888,13 +9889,13 @@
     [
      68274,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-siofok.html": {
    "beforeSha256": "475ac753a486c5b0042e48570104bd911ab95fd0b46c4c47ab2c3964d07e17b4",
-   "afterSha256": "47c4562a1631e7079c7a2bd5b5ea26b5bf39399fdd280f8167b2d93ff291734e",
+   "afterSha256": "1b9811daf8b73d3b562b3f568c1f03eecbc429974c990f0075edd42728fe79eb",
    "edits": [
     [
      750,
@@ -10234,7 +10235,7 @@
     [
      68126,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -10291,7 +10292,7 @@
   },
   "en/mattress-cleaning-sopron.html": {
    "beforeSha256": "d51115400793d1509c8899443a8bbeafcb0df76983c0a794437eeb44cb0577ba",
-   "afterSha256": "52d1bdb301742f8f6eb084ca95105a41e811142fd43fd40c3513a7dc09fbd611",
+   "afterSha256": "ec633da86f54c45a4a27dbe6da10082386cedcb11e69ea8da5b84c1148b3729b",
    "edits": [
     [
      584,
@@ -10466,7 +10467,7 @@
     [
      35670,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -10523,7 +10524,7 @@
   },
   "en/mattress-cleaning-szombathely.html": {
    "beforeSha256": "b0eb5c5d2a601b8eaaf6ef9f8e8bf11bf336029010c4061aa4657d42f62fde77",
-   "afterSha256": "6a7c34cdbd9405d9da77ff825aa7f93d1caaf15cba4952e2542ac28f7b6d24ae",
+   "afterSha256": "9dcc20093cc802cc952f0dcbd18f231c2f76a5fc4513ec8ec2296a893e9b2945",
    "edits": [
     [
      603,
@@ -10733,13 +10734,13 @@
     [
      35826,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-tapolca.html": {
    "beforeSha256": "0ffb57400d1f4827bc52c70dd127bb750f7734ad86c34aadb2b3f45a71ad80b2",
-   "afterSha256": "27bf082c06d89ae681974f84ad66cc8d305946ea31d4125d6b2114c67563a315",
+   "afterSha256": "7104817f82fc32bb7e6a960df793103b561aaa4adca4a8174e8f1d7c1696fff6",
    "edits": [
     [
      753,
@@ -11079,13 +11080,13 @@
     [
      68167,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-tata.html": {
    "beforeSha256": "832130735d24c5ee842d1d15b317a5e75174057b9f3b44ac884200bce7e56e0c",
-   "afterSha256": "80e8396d9902fc57f9563aa81373cb074741642ad247fbddad9f5d263c40da65",
+   "afterSha256": "68a6cbc4fb2083ab66315f5f92a9b466df6ca5325dbfd87861a740e586d6b795",
    "edits": [
     [
      573,
@@ -11275,13 +11276,13 @@
     [
      35043,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-tatabanya.html": {
    "beforeSha256": "874c3d0b122bbe1d1e63341b2341c036cba85479a5f246c5bda5d51817ca3a87",
-   "afterSha256": "960e453a9fdfd8fce3b000b7311291090edc0b03e7ded67cc2cf8a49e5112f93",
+   "afterSha256": "2e57b1c3f8aebabe666cd468a87f3256a514528a23b1b3f54ebba2fc26b89c66",
    "edits": [
     [
      588,
@@ -11466,13 +11467,13 @@
     [
      35740,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-tihany.html": {
    "beforeSha256": "8e1957e7a502a9d579127b24558616b59a29bdfe512806c212789ef2cfeee0f9",
-   "afterSha256": "118d293d188b56b5f185140bf0486dfbb132423d02a9c245a579fc6ad03c1e7f",
+   "afterSha256": "889511f7efe21d990b8a4914e54e2e992ed14cabdf1e99c6c31468ff507140a7",
    "edits": [
     [
      750,
@@ -11812,13 +11813,13 @@
     [
      68119,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-veszprem.html": {
    "beforeSha256": "c9416ceec8ab6831c5872bafaa41da3b2f5c377fa6e2690f048ffd13506671ca",
-   "afterSha256": "d1ddae50877a94502c67cdb15dddb1c77ad2043794ba5b808b001dd19a556b75",
+   "afterSha256": "fc55b89e891336360f502c1bcddeed3e3eee2b58f86700e5e1d61bd118558450",
    "edits": [
     [
      594,
@@ -12003,13 +12004,13 @@
     [
      35644,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "en/mattress-cleaning-zamardi.html": {
    "beforeSha256": "46f9ab67762b44e5fc6ec9b3e64ddc5da60b69339bdf1530ccfc398168c599fc",
-   "afterSha256": "b3affde2c441d6a619e6cb03a70b88a8085921785a0e43b7086b56ec50d9ad71",
+   "afterSha256": "6d06ead9c57bd610141d798c03774bf50818fce396e50aaa81b65baf401d9ee0",
    "edits": [
     [
      753,
@@ -12349,7 +12350,7 @@
     [
      68177,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -36327,7 +36328,7 @@
   },
   "matractisztitas-badacsony.html": {
    "beforeSha256": "1865d29f96472813f328819a117047f0d0f3c8ef8376b3a1c97dfa5989fa534b",
-   "afterSha256": "621e068995a34012e9c6ad258b85819265b04981381d82298a985ae83380a6e2",
+   "afterSha256": "e767c3fe05d12db0e91c552638781133a1959f6ada65f00d9e93f58f953a135b",
    "edits": [
     [
      611,
@@ -36737,7 +36738,7 @@
     [
      70889,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -36814,7 +36815,7 @@
   },
   "matractisztitas-balatonalmadi.html": {
    "beforeSha256": "ddcf22a291dbdd4027a456609adc526a36a8499463b2d1bd0c01061bfa41f48e",
-   "afterSha256": "87a5520879317b51da72db561bc3e947c69eb19ed1915821a63f52bc389e28ab",
+   "afterSha256": "41be3c10b10cc2f2bcf57f5de041efbd8381c1c64b9b55beb60cbc9a7d4786c0",
    "edits": [
     [
      623,
@@ -37224,13 +37225,13 @@
     [
      70115,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-balatonboglar.html": {
    "beforeSha256": "087e507fe8cd4822229be4501efd4c2836e9489655d7f7d1a1a5bbc65abdd48b",
-   "afterSha256": "7ebc1d284f1fedb14c02b537a7cdf3de73cac21fc3ef20a8fa41f4304f55d11a",
+   "afterSha256": "e1b463179088c0c8ae25fe79f836fad862d3767cdde61ba1333aca6d8fd7ac75",
    "edits": [
     [
      623,
@@ -37640,13 +37641,13 @@
     [
      69636,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-balatonfoldvar.html": {
    "beforeSha256": "7c82420de21c43f4b8333ee4154e6197b9e33a4c0c5bb2f047e58c8c3702b9b9",
-   "afterSha256": "b9ce2f0df8eabbe0123473874cf782f34573c643f2e261ebe03ce7f891cb1757",
+   "afterSha256": "beec8c00c4eca25a4f0426b0f457b0d60f0dc8e3d53c0915216bda0b26d8af1c",
    "edits": [
     [
      626,
@@ -38056,13 +38057,13 @@
     [
      70179,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-balatonfured.html": {
    "beforeSha256": "e7adbb53901aaff519d655a36797fb7b4db4a9ef712df15c64f70a58f49db84a",
-   "afterSha256": "cab0e6e4699dc0422f60533a03189528ad34a062a95a76a6acc977e447fca84c",
+   "afterSha256": "ea9cf0fa5b545f42bfc91c2d864dc6ae22449b44de64f706e7d473399bd64d88",
    "edits": [
     [
      620,
@@ -38487,13 +38488,13 @@
     [
      70026,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-balatonfuzfo.html": {
    "beforeSha256": "f5ee7482b06444a22eccf5d664fc89ac1e96a26d93fc4a56ba00387fec5dd1a5",
-   "afterSha256": "678c145d90b386959436d440b47c57d98e800922f69aa212960ddd7e178de53d",
+   "afterSha256": "73deca60cb1a40cfa9dfd8b3ee31a7be7f3dfd322acc4ede2203db7d640dd03d",
    "edits": [
     [
      620,
@@ -38903,13 +38904,13 @@
     [
      69510,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-balatonkenese.html": {
    "beforeSha256": "69dda40656e247abf08c99078b0874f9923004982ef09f76fa96b501afffc316",
-   "afterSha256": "545032f2a3301bf80cca1d658d7a112c6aca243bb99f909aa0e76904871c5d74",
+   "afterSha256": "cab1e0991275333b104556a284976a01282730f4fd3086c43011ce54e42fb7de",
    "edits": [
     [
      623,
@@ -39319,13 +39320,13 @@
     [
      69590,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-balatonlelle.html": {
    "beforeSha256": "0969b962966472a989d0c4159c94ae9d252be63e67c574b8a9cec786fbe30249",
-   "afterSha256": "072f6c0ad73673e52941f3b7c740b8d333b2870b9cd22ac6bd2a564dadfa60dc",
+   "afterSha256": "c7c3e79574f1c79004f3e6259b4a3e60c30bc657ae47e165b0c1f5ce7054d909",
    "edits": [
     [
      620,
@@ -39735,13 +39736,13 @@
     [
      70030,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-balatonszemes.html": {
    "beforeSha256": "06ccbf3abcb1587edcdd84bd332b998a977b0f4248886144e2b498943e460726",
-   "afterSha256": "8f36895014964a8e3f981db9dd34bf00a2e5588517653bee83a341cc931f6728",
+   "afterSha256": "61c71567d360d98eb2be111b2c49379f071c0a4e20f495a39fe5d00e5942b8cd",
    "edits": [
     [
      623,
@@ -40151,7 +40152,7 @@
     [
      69620,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -41739,7 +41740,7 @@
   },
   "matractisztitas-fonyod.html": {
    "beforeSha256": "97e63a56e783e4e857eebb48cbc90073beada973c48c44ff941619faca4bf025",
-   "afterSha256": "ca6917d6a2834d7e6c68cb0521b3b414c14b9874f660cad14e7783f54c42512f",
+   "afterSha256": "2abb59e07ccca0ecf2e0e588acb7def14929337fd23407793ee6bcc570296eda",
    "edits": [
     [
      602,
@@ -42149,13 +42150,13 @@
     [
      69564,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-gyor.html": {
    "beforeSha256": "1219a952966e519ec5e0bdd880f7d07655e89a4bdaf22c53b391b0a0c46aa2c9",
-   "afterSha256": "b4eb4585e865e07dd79c60867faf168f28b089ac07bb3dd04c4f5b9caf6383b2",
+   "afterSha256": "35e932ed9342dac36485dc0ea7131852195a45bdf1a91ce93a48d27e2a4148ce",
    "edits": [
     [
      366,
@@ -42360,13 +42361,13 @@
     [
      37821,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-heviz.html": {
    "beforeSha256": "ab2b5b648a4d891950133626d4b0c9be2842298316fea6cc3940ba61604d4312",
-   "afterSha256": "5e8421f9e3a55cc03c4155fd3fa83af1c57a1e4d37b325e855159a6f6ab21746",
+   "afterSha256": "b546f722d303399d72480c9aa4b25e0f06e87016ee668c2eccb2af7de35313bb",
    "edits": [
     [
      599,
@@ -42776,7 +42777,7 @@
     [
      69473,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -42858,7 +42859,7 @@
   },
   "matractisztitas-keszthely.html": {
    "beforeSha256": "3c1121bfdbe2fbf891fe297bb124a75175297a441ef5138e12d995b5a43cb800",
-   "afterSha256": "60f9f77c249e18ed8531028a30c4c2a41dcff628ab533d3d82070b6bdf4374ba",
+   "afterSha256": "fb0becd093ca183ee97c010a5731784c552a1ce5c3d403595d5cfcde39fe1217",
    "edits": [
     [
      611,
@@ -43268,7 +43269,7 @@
     [
      69792,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -43340,7 +43341,7 @@
   },
   "matractisztitas-komarom.html": {
    "beforeSha256": "cf78d4bfc50aa5f2f3f7708be10cb43f10671238c682741eee3ee29f444fdc98",
-   "afterSha256": "f793346e325b0f9ef19f028fbb030c3aeda2c90fee481f02d46b8ffbfcf2c0d8",
+   "afterSha256": "eae7fa2cf59e57ca33909dda2e438a75cc45edaab0da616853f983eb2e3ab51c",
    "edits": [
     [
      567,
@@ -43540,13 +43541,13 @@
     [
      39043,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-mosonmagyarovar.html": {
    "beforeSha256": "37105cb0f94759fba300b43610af144c2b3cc9d6d02d0d718e6a8d658bfc92c7",
-   "afterSha256": "b98adb5888dc9818a2a50f68e40e75f1732fb69b059d35e20731dfdafe5114ff",
+   "afterSha256": "454f8e35ed4f0424ce4c320934420731e054b4f593e838cb69ca6f5ba736fffd",
    "edits": [
     [
      591,
@@ -43761,7 +43762,7 @@
     [
      39451,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -43848,7 +43849,7 @@
   },
   "matractisztitas-papa.html": {
    "beforeSha256": "e4fc2d3c8683036ec7daff8633cb9234df3c6bffd347160346600c6c059bc89f",
-   "afterSha256": "20bf9869de8837b4eca428d7b40da55dad10c63c96b68e13bef494066b03fe79",
+   "afterSha256": "46494c59de58bbe9367076cc9958a2c4d57b4f6d0c3e65a93b123d7360426da5",
    "edits": [
     [
      558,
@@ -44048,13 +44049,13 @@
     [
      38681,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-revfulop.html": {
    "beforeSha256": "9feb8f44f9d95cbdc4649b3c763369cf24332ee526eb20cf8b3aaf250d459b14",
-   "afterSha256": "39504e58825e93b188e2e98c2c2110e1c26a4d6eefed15232d42a3092c109f70",
+   "afterSha256": "5572eb60bfed011aef4888fa2601361fa8c25ef1e60df86a9c901afd74faa28f",
    "edits": [
     [
      608,
@@ -44464,13 +44465,13 @@
     [
      69756,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-siofok.html": {
    "beforeSha256": "eb2bbdcf6e28fd171ad3d979029eeb6e5cf770213119378c0ffc19aa31e05006",
-   "afterSha256": "4c6882bdecbb0d417cbf312c5791b327fd1fc3f587b6f556f300e97728bdbab3",
+   "afterSha256": "323cc762de9951f3170b56ac471c556fdaf903a66f3d9718d25baa73cce27fcf",
    "edits": [
     [
      602,
@@ -44885,7 +44886,7 @@
     [
      69565,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -44957,7 +44958,7 @@
   },
   "matractisztitas-sopron.html": {
    "beforeSha256": "d35b3e6f5c69b63403eb2d73a29fae04facde391c8ce9f3dc5b9ff7583396331",
-   "afterSha256": "1b66f926dc839b5c7c55f523051a3fc673846dbf4937740e04d33c95d0f9af56",
+   "afterSha256": "1895fcb94040587d9e1125390beb5d6844f62357fb42a0d2e9cbb49b13e44669",
    "edits": [
     [
      564,
@@ -45162,7 +45163,7 @@
     [
      39120,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -45234,7 +45235,7 @@
   },
   "matractisztitas-szombathely.html": {
    "beforeSha256": "01ea17b7dc3592605a3267d85b07b286249394f44a34a673d16aa8e885940229",
-   "afterSha256": "704564ff24f20f9b847f714a95868d2133428c2aedc2c7a7f1507f0f2286dc7d",
+   "afterSha256": "c04aaf346318574e1ce1e682422657a3086283699f2e58af38746dca39bf5188",
    "edits": [
     [
      579,
@@ -45479,13 +45480,13 @@
     [
      39263,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-tapolca.html": {
    "beforeSha256": "ca3f43d2982cbe1b65a42840b2dc2f6875a53de7d6f14cdb603fb321c45151c9",
-   "afterSha256": "543215901a07034c7eb97febc3f8806d6e26843c9c57612f715274292f95a48c",
+   "afterSha256": "c1e750e8a91198274354c9a2006eae84a2d7eb935774bd9aca2094dc1f4eba39",
    "edits": [
     [
      605,
@@ -45895,13 +45896,13 @@
     [
      69613,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-tata.html": {
    "beforeSha256": "26719adac5b6436eb6e70e163d6edbc2863a06e264a9fdefe9cb027dcd449234",
-   "afterSha256": "53be7ad1ee93ded39743adae635863f113dedbb7488ce2da2b942d83172c088b",
+   "afterSha256": "7dedb4b365e0d0728caaacc9129da5bf413d22a128d21e828e5058bd149b0fc9",
    "edits": [
     [
      558,
@@ -46121,13 +46122,13 @@
     [
      38546,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-tatabanya.html": {
    "beforeSha256": "7833068ecf87b5ee8360302798890dcf32f23684462d2871063f8d84eb1e13dc",
-   "afterSha256": "699f18cb2ee0f39d614e81df204eaaf4c2d2b8636d215c614004d1f6267c056e",
+   "afterSha256": "64c36c3f3247f384fd452b95b5122241326eee98a4aec4ede288032107ecec18",
    "edits": [
     [
      573,
@@ -46342,13 +46343,13 @@
     [
      39179,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-tihany.html": {
    "beforeSha256": "c28f57fad68f421b4080b6444655d3126d90040169bee29394a885e879e6efc0",
-   "afterSha256": "68b98cf7b7d742de249db0efc386be94ea48bffc2c551a9990c78314ddbc5a69",
+   "afterSha256": "48209a7c05608f8ee5a8cc2223fe549431a44cd9bdb5a8ddbf108711e41d5bb8",
    "edits": [
     [
      602,
@@ -46758,13 +46759,13 @@
     [
      69538,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-veszprem.html": {
    "beforeSha256": "9785ca5e79840c06f5f27b39838962afd6c1dd73be58e20609e9f9d667733258",
-   "afterSha256": "c068dbf2608fea6fff69f531514bab0fc6e5c443cdd9f985e588ce4c19421676",
+   "afterSha256": "d7658950312fd655d7f3b79e674a6aaf9adf98c8b5bee0b2f9b8c665c8a7fcd4",
    "edits": [
     [
      570,
@@ -46974,13 +46975,13 @@
     [
      39068,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
   "matractisztitas-zamardi.html": {
    "beforeSha256": "bf7fb839596a9a2c180e71b6c20ce8511e6dad0aab9cdd835f85b208573ba659",
-   "afterSha256": "e66cf4383c79762c3738a15683443a10d3b677c3c54d7c5183b0ee15ee85f726",
+   "afterSha256": "4b305f4289bb7ab89fde146ccabfe4d759ab4ae992e93782be28e9f1fa40ecf1",
    "edits": [
     [
      605,
@@ -47390,7 +47391,7 @@
     [
      69636,
      "ui/mattress-calculator.js?v=d2f21d36cfa4",
-     "ui/mattress-calculator.js?v=53dd4e4383f3"
+     "ui/mattress-calculator.js?v=1173702bbc68"
     ]
    ]
   },
@@ -55193,12 +55194,17 @@
   },
   "ui/mattress-calculator.js": {
    "beforeSha256": "d2f21d36cfa4b0eae3301119b4f93e9820b7d096a946a43bb86084ea3049865f",
-   "afterSha256": "53dd4e4383f38492fb22850dab736ee27f06d00001736a4ccdb26c7277123ffd",
+   "afterSha256": "1173702bbc68e60713ffee42fd866861062eb45fcc85fee2121fda511ff466cb",
    "edits": [
     [
      1032,
      "'40km':t('A város 20 km-es körzetében','Within 20 km of the city')",
      "'40km':t('A város 20 km-es körzetében','Within 20 km of the city'),'80km':t('A város 40 km-es körzetében','Within 40 km of the city')"
+    ],
+    [
+     4085,
+     "Nedves tisztítás után általában 6–12 óra száradás szükséges.",
+     "Nedves kezelés után általában 4–12 órával, speciális matracmélymosás után körülbelül 24 órával számolj. Csak teljes száradás után használd."
     ],
     [
      4563,

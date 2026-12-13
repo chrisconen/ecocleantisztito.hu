@@ -74,7 +74,7 @@
  {
   "glob": "**/*.html",
   "old": "ui/mattress-calculator.js?v=d2f21d36cfa4",
-  "new": "ui/mattress-calculator.js?v=53dd4e4383f3",
+  "new": "ui/mattress-calculator.js?v=1173702bbc68",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
