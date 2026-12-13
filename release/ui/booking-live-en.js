@@ -192,6 +192,7 @@ function handleServiceType(button) {
 }
 
 function handleCityChange(select) {
+    window.EcoStudioConfig?.changeTown(State,select.value);
     State.city = select.value;
     if (!State.city) {
         document.getElementById('travelZoneWrap').style.display = 'none';
@@ -1082,6 +1083,8 @@ async function submitBooking(event) {
         return false;
     }
 
+    const areaError=window.EcoStudioConfig?.townError(city,plz,State.city,State.travelZone,true);
+    if(areaError){alert(areaError);document.getElementById('citySelect').focus();return false;}
     // Validation: PLZ format (4 digits)
     if (!/^\d{4}$/.test(plz)) {
         alert('❌ The postcode must contain 4 digits!');

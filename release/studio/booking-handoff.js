@@ -26,7 +26,7 @@
     ].sort((a,b)=>b[0].length-a[0].length):[];
     result.lines.forEach(line=>{const li=document.createElement('li');li.textContent=labels.reduce((label,[hu,english])=>label.split(hu).join(english),line.label)+': '+money(line.amount);list.append(li);});
     window.EcoQuantity?.review(list,selection,result.lines,render);
-    if(selection.sourcePage==='karpittisztitas-szombathely.html' && ['koszeg','sarvar'].includes(selection.city)){
+    if(api.localOnly(selection) || (selection.sourcePage==='karpittisztitas-szombathely.html' && ['koszeg','sarvar'].includes(selection.city))){
       list.querySelectorAll('[data-travel="review"] option').forEach(o=>{if(o.value&&!['belvaros','kulso'].includes(o.value))o.remove()});
     }
     };
@@ -58,6 +58,8 @@
           State.vasCityOnly=selection.sourcePage==='karpittisztitas-szombathely.html'&&['koszeg','sarvar'].includes(selection.city)?selection.city:null;
           ecoVasLimitZones(State.vasCityOnly);
         }
+        State.townOnly=api.localOnly(selection)?selection.city:null;
+        if(State.townOnly || !State.vasCityOnly)api.restrictTravel(!!State.townOnly);
         updateSummary();citySelect.value=selection.city;handleCityChange(citySelect);updateSummary();
         cleanup();actions.remove();warning.remove();list.remove();text.remove();
         status.textContent=State.isLargeOrder?t('A tételeket átvettük. Ez nagyobb összeállítás: az egyedi ajánlatkérőben egyeztetünk időpontot.','Your items have been imported. This is a large order: we will arrange an appointment through the tailored quote request.'):t('A tételeket átvettük. Ellenőrizd az összeállítást, majd válassz időpontot és add meg az adataidat.','Your items have been imported. Review your selection, then choose an appointment and enter your details.');

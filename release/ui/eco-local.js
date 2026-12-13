@@ -50,6 +50,8 @@
   input.addEventListener('focus', () => { load().catch(() => {}); }, {once: true});
 
   const cityName = id => data.c[id][0];
+  const townGroup=['tata','tatabanya','komarom'];
+  const linked=townGroup.includes(city);
   const zoneOf = km => km <= 10 ? '20km' : km <= 20 ? '40km' : '80km';
   const track = (result) => { try { if (localStorage.getItem('eco_consent_v1') === 'granted' && typeof window.gtag === 'function') window.gtag('event', 'eco_zip_check', {city, result}); } catch (e) {} };
 
@@ -100,9 +102,17 @@
   function render(s) {
     const own = s[2].find(x => x[0] === city), near = s[2][0];
     const vas=['koszeg','sarvar'].includes(norm(s[0])) ? norm(s[0]) : '';
-    const dest=city==='szombathely'&&vas ? vas : city;
+    const town=linked && townGroup.includes(s.n) ? s.n : '';
+    const dest=town || (city==='szombathely'&&vas ? vas : city);
     const calc=document.querySelector('[data-studio-configurator]')?.ecoStudioConfigurator;
     if(city==='szombathely')calc?.setVasCity?.(dest);
+    if(town){
+      if(!calc?.setTown){
+        out.innerHTML='A városi díjhoz frissítsd az oldalt, vagy hívj minket: '+PHONE+'.';
+        return;
+      }
+      calc.setTown(town);
+    }
     let html, result;
     if (vas && city!=='szombathely') {
       result='other';
@@ -110,7 +120,7 @@
     } else if (vas && !calc?.setVasCity) {
       result='other';
       html='Kérjük, frissítsd az oldalt a saját városi díjhoz, vagy hívj minket: '+PHONE+'.';
-    } else if (vas || norm(s[0]) === norm(data.c[city][1])) {
+    } else if (vas || town || norm(s[0]) === norm(data.c[city][1])) {
       result = 'own';
       html = '<strong>' + esc(s[0]) + '</strong> városán belül a kiszállás <strong>' + money(ZONES.belvaros) + '</strong> (belváros) vagy <strong>' + money(ZONES.kulso) + '</strong> (külváros).' + '<span data-slot></span>' + (booking ? '<div style="display:flex;flex-wrap:wrap;gap:0 18px">' + goLink('belvaros','Belváros · ' + money(ZONES.belvaros)) + goLink('kulso','Külváros · ' + money(ZONES.kulso)) + '</div>' : goLink(''));
     } else if (own && (own[1] <= 20 || (own[1] <= 40 && !(near && near[0] !== city && near[1] <= 20)))) {
@@ -161,6 +171,7 @@
   // A new search invalidates the previous destination, even when the new result is ambiguous.
   function clearDestination() {
     out.textContent = '';
+    if(linked)document.querySelector('[data-studio-configurator]')?.ecoStudioConfigurator?.setTown?.('');
     if(city==='szombathely')document.querySelector('[data-studio-configurator]')?.ecoStudioConfigurator?.setVasCity?.(city);
     const sel = document.querySelector(booking ? '#studio-kalkulator [data-zone]' : '#arak [data-med-configurator] [data-zone]');
     if (sel && sel.value) {

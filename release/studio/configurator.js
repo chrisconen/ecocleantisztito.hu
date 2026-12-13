@@ -330,11 +330,51 @@
   const escape=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   function assert(ok,message){if(!ok)throw new TypeError(message);}
   function keys(value,allowed){assert(value&&typeof value==='object'&&!Array.isArray(value),'Hibás adatformátum.');assert(Object.keys(value).every(k=>allowed.includes(k)),'Ismeretlen adatmező.');}
+
+  // Only these three upholstery pages can hand a basket to one another.
+  const townCodes = {tata:['2835','2890'],tatabanya:['2800'],komarom:['2900','2903','2921']};
+  const isTown = key => Object.hasOwn(townCodes,key);
+  const ownPage = city => 'karpittisztitas-'+city+'.html';
+  const townPages = Object.keys(townCodes).map(ownPage);
+  const townZone = zone => ['','belvaros','kulso'].includes(zone);
+  const localOnly = s => isTown(s.city) && townPages.includes(s.sourcePage) &&
+    (s.sourcePage!==ownPage(s.city) || ['belvaros','kulso'].includes(s.travelZone));
+  function townError(name,zip,region,zone,en){
+    const text=name.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+    const byName=isTown(text)?text:null;
+    const byZip=Object.keys(townCodes).find(k=>townCodes[k].includes(zip));
+    if(!byName&&!byZip)return '';
+    if(byName&&/^\d{4}$/.test(zip)&&byName!==byZip)
+      return en?'The postcode and town do not match. Please check the address.':'Az irányítószám és a település eltér. Ellenőrizd a címet.';
+    const id=byName||byZip;
+    if(id!==region||!zone||!townZone(zone))
+      return en?'Select '+cityNames[id]+' and its city centre or outskirts rate, then check the appointment.':'A címhez válaszd '+cityNames[id]+' saját régióját és a belvárosi vagy külvárosi díjat, majd ellenőrizd az időpontot.';
+    return '';
+  }
+  function restrictTravel(only){
+    document.querySelectorAll('[name="travelZone"]').forEach(r=>{
+      if(!townZone(r.value)){
+        r.disabled=only;
+        const label=r.closest('label');
+        if(label)label.style.display=only?'none':'';
+      }
+    });
+    document.querySelectorAll('[data-travel="booking"] option').forEach(o=>{
+      if(!townZone(o.value))o.hidden=o.disabled=only;
+    });
+  }
+  function changeTown(state,next){
+    if(state.townOnly && state.townOnly!==next){state.townOnly=null;restrictTravel(false);}
+    if(state.city && state.city!==next && (isTown(state.city)||isTown(next))){
+      state.travelZone=null;
+      document.querySelectorAll('input[name="travelZone"]').forEach(r=>r.checked=false);
+    }
+  }
   function validate(input, allowEmpty=false){
     keys(input,['version','sourcePage','city','travelZone','items','extras']);
     assert(input.version===1,'Ismeretlen összeállítás-verzió.');
     assert(Object.hasOwn(cityNames,input.city)&&!excluded.includes(input.city),'Ehhez a városhoz nem tartozik online foglalás.');
-    assert((['koszeg','sarvar'].includes(input.city) ? input.sourcePage==='karpittisztitas-szombathely.html' && ['','belvaros','kulso'].includes(input.travelZone) : ['karpittisztitas-'+input.city+'.html','matractisztitas-'+input.city+'.html'].includes(input.sourcePage)),'A forrásoldal és a város nem egyezik.');
+    assert(((['koszeg','sarvar'].includes(input.city) ? input.sourcePage==='karpittisztitas-szombathely.html' && ['','belvaros','kulso'].includes(input.travelZone) : ['karpittisztitas-'+input.city+'.html','matractisztitas-'+input.city+'.html'].includes(input.sourcePage)) || (isTown(input.city) && townPages.includes(input.sourcePage) && townZone(input.travelZone))),'A forrásoldal és a város nem egyezik.');
     assert(input.travelZone===''||Object.hasOwn(zones,input.travelZone),'Ismeretlen kiszállási körzet.');
     assert(Array.isArray(input.items)&&input.items.length<=20&&(allowEmpty||input.items.length>0),'Válassz legalább egy bútort.');
     const seen=new Set();
@@ -424,11 +464,40 @@
       };
       select.addEventListener('change',()=>{controller.setVasCity(select.value);const out=document.querySelector('.eco-zip-out'),input=document.querySelector('form[data-eco-zip] input');if(out)out.textContent='';if(input)input.value='';});
     }
+
+    if(townPages.includes(state.sourcePage)){
+      const home=city,zone=root.querySelector('[data-zone]'),field=zone.closest('label');
+      const picker=document.createElement('label');
+      picker.className=field.className;
+      picker.innerHTML='<span>Kiszállás helye</span><select data-town-choice></select>';
+      const select=picker.querySelector('select');
+      select.add(new Option(cityNames[home]+' és környéke',''));
+      for(const id of Object.keys(townCodes))select.add(new Option(cityNames[id]+' város',id));
+      field.before(picker);
+      controller.setTown=id=>{
+        if(id && !isTown(id))return;
+        select.value=id;
+        state.city=city=id||home;
+        state.travelZone='';
+        field.querySelector('span').textContent='Kiszállás · '+cityNames[city]+(id?'':' és környéke');
+        for(const control of [zone,...document.querySelectorAll('[data-travel="summary"],[data-travel="cart"]')]){
+          control.value='';
+          for(const o of control.options)if(!townZone(o.value))o.hidden=o.disabled=!!id;
+        }
+        update();
+      };
+      select.addEventListener('change',()=>{
+        controller.setTown(select.value);
+        const input=document.querySelector('form[data-eco-zip] input'),out=document.querySelector('.eco-zip-out');
+        if(input)input.value='';
+        if(out)out.textContent='';
+      });
+    }
     update();return root.ecoStudioConfigurator=controller;
   }
   function freeze(v){Object.values(v).forEach(x=>{if(x&&typeof x==='object')freeze(x);});return Object.freeze(v);}
   [catalog,groups,extras,zones,cityNames,excluded].forEach(freeze);
-  global.EcoStudioConfig={catalog,groups,extras,zones,cities:cityNames,excluded,validate,calculate,assertTariff,encode,decode,mount,money};
+  global.EcoStudioConfig={townError,restrictTravel,changeTown,localOnly,catalog,groups,extras,zones,cities:cityNames,excluded,validate,calculate,assertTariff,encode,decode,mount,money};
   if(typeof document!=='undefined'){const start=()=>document.querySelectorAll('[data-studio-configurator]').forEach(root=>{try{mount(root);}catch{root.textContent=tr('Az árkalkuláció jelenleg nem tölthető be. Egyeztetés: 06 70 240 8141.');}});if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start,{once:true});else start();}
 })(typeof window!=='undefined'?window:globalThis);
 

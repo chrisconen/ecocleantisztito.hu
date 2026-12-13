@@ -1,0 +1,26 @@
+[
+ {
+  "glob": "studio/configurator.js",
+  "old": "  function validate(input, allowEmpty=false){",
+  "new": "\n  // Only these three upholstery pages can hand a basket to one another.\n  const townCodes = {tata:['2835','2890'],tatabanya:['2800'],komarom:['2900','2903','2921']};\n  const isTown = key => Object.hasOwn(townCodes,key);\n  const ownPage = city => 'karpittisztitas-'+city+'.html';\n  const townPages = Object.keys(townCodes).map(ownPage);\n  const townZone = zone => ['','belvaros','kulso'].includes(zone);\n  const localOnly = s => isTown(s.city) && townPages.includes(s.sourcePage) &&\n    (s.sourcePage!==ownPage(s.city) || ['belvaros','kulso'].includes(s.travelZone));\n  function townError(name,zip,region,zone,en){\n    const text=name.trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim();\n    const byName=isTown(text)?text:null;\n    const byZip=Object.keys(townCodes).find(k=>townCodes[k].includes(zip));\n    if(!byName&&!byZip)return '';\n    if(byName&&/^\\d{4}$/.test(zip)&&byName!==byZip)\n      return en?'The postcode and town do not match. Please check the address.':'Az irányítószám és a település eltér. Ellenőrizd a címet.';\n    const id=byName||byZip;\n    if(id!==region||!zone||!townZone(zone))\n      return en?'Select '+cityNames[id]+' and its city centre or outskirts rate, then check the appointment.':'A címhez válaszd '+cityNames[id]+' saját régióját és a belvárosi vagy külvárosi díjat, majd ellenőrizd az időpontot.';\n    return '';\n  }\n  function restrictTravel(only){\n    document.querySelectorAll('[name=\"travelZone\"]').forEach(r=>{\n      if(!townZone(r.value)){\n        r.disabled=only;\n        const label=r.closest('label');\n        if(label)label.style.display=only?'none':'';\n      }\n    });\n    document.querySelectorAll('[data-travel=\"booking\"] option').forEach(o=>{\n      if(!townZone(o.value))o.hidden=o.disabled=only;\n    });\n  }\n  function changeTown(state,next){\n    if(state.townOnly && state.townOnly!==next){state.townOnly=null;restrictTravel(false);}\n    if(state.city && state.city!==next && (isTown(state.city)||isTown(next))){\n      state.travelZone=null;\n      document.querySelectorAll('input[name=\"travelZone\"]').forEach(r=>r.checked=false);\n    }\n  }\n  function validate(input, allowEmpty=false){",
+  "why": "F41: Tata, Tatabánya és Komárom saját városi körzete"
+ },
+ {
+  "glob": "studio/configurator.js",
+  "old": "global.EcoStudioConfig={catalog,",
+  "new": "global.EcoStudioConfig={townError,restrictTravel,changeTown,localOnly,catalog,",
+  "why": "F41: Tata, Tatabánya és Komárom saját városi körzete"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "function handleCityChange(select) {",
+  "new": "function handleCityChange(select) {\n    window.EcoStudioConfig?.changeTown(State,select.value);",
+  "why": "F41: Tata, Tatabánya és Komárom saját városi körzete"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "    // Validation: PLZ format (4 digits)",
+  "new": "    const areaError=window.EcoStudioConfig?.townError(city,plz,State.city,State.travelZone,true);\n    if(areaError){alert(areaError);document.getElementById('citySelect').focus();return false;}\n    // Validation: PLZ format (4 digits)",
+  "why": "F41: Tata, Tatabánya és Komárom saját városi körzete"
+ }
+]

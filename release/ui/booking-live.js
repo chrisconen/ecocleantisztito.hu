@@ -355,6 +355,7 @@ function ecoVasLimitZones(city) {
     });
 }
 function handleCityChange(select) {
+    window.EcoStudioConfig?.changeTown(State,select.value);
     if(State.vasCityOnly && State.vasCityOnly!==select.value){State.vasCityOnly=null;ecoVasLimitZones('');}
     if(State.city && State.city!==select.value && [State.city,select.value].some(c=>['szombathely','koszeg','sarvar'].includes(c))){
         State.travelZone=null;
@@ -1253,7 +1254,7 @@ async function submitBooking(event) {
         return false;
     }
 
-    const areaError=ecoVasAreaError(city,plz,State.city,State.travelZone);
+    const areaError=window.EcoStudioConfig?.townError(city,plz,State.city,State.travelZone,false)||ecoVasAreaError(city,plz,State.city,State.travelZone);
     if(areaError){
         alert(areaError);document.getElementById('citySelect').focus();return false;
     }
