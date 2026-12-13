@@ -152,6 +152,131 @@ const State = {
 // HANDLERS
 // ═══════════════════════════════════════════════════════════════════════════════
 
+// Explicit HU bundle only. A matching custom basket keeps its original tariff.
+const ecoGyor = (() => {
+    const offers = [
+        {key:'nappali',name:'Nappali csomag',price:20500,minutes:80,service:'Kárpit',
+         items:{karpit_szofa:1,karpit_fotel:2},contents:'1 kétszemélyes kanapé és 2 fotel'},
+        {key:'kanape-matrac',name:'Kanapé és matrac csomag',price:16500,minutes:65,service:'Mindkettő',
+         items:{karpit_szofa:1,matrac_egyagyas_a:1},contents:'1 kétszemélyes kanapé és 1 egyágyas matrac (90 × 200 cm) egyik oldala, száraz matractisztítással'}
+    ];
+    const fees = {belvaros:3500,kulso:4000};
+    const byId = id => document.getElementById(id);
+    const money = n => n.toLocaleString('hu-HU')+' Ft';
+    const inCity = () => /^gy[oő]r$/i.test(byId('cityInput').value.trim().normalize('NFC'));
+    let selected=null, current=null, previous='', status, notice, check, statement;
+    function applicable(subtotal,minutes) {
+        const s=State, p=selected;
+        if(!p || s.city!=='gyor'|| !Object.hasOwn(fees,s.travelZone) || !inCity() ||
+           s.serviceType!==p.service || Object.keys(s.globalUpsells).length ||
+           minutes!==p.minutes || subtotal!==p.price+fees[s.travelZone] ||
+           Object.keys(s.selectedItems).length!==2) return null;
+        return Object.entries(p.items).every(([id,n])=>{
+            const item=s.selectedItems[id];
+            return item?.count===n && item.upsells.length===0 && !item.pillowCount;
+        }) ? p : null;
+    }
+    function sync(bundle) {
+        current=bundle;
+        if(!selected)return;
+        const s=State, total=money(s.totalPrice);
+        const key=JSON.stringify([s.city,s.travelZone,s.serviceType,s.selectedItems,s.globalUpsells,s.totalPrice,inCity()]);
+        if(key!==previous)check.checked=false;
+        previous=key;
+        notice.hidden=!!bundle || !s.totalPrice || s.isLargeOrder;
+        if(bundle){
+            status.textContent=bundle.name+' · '+total+' győri kiszállással együtt. Ellenőrizd a tételeket és válassz időpontot.';
+            for(const v of Object.keys(fees)){
+                const tag=document.querySelector('[name="travelZone"][value="'+v+'"]')?.closest('label')?.querySelector('.zone-price');
+                if(tag)tag.textContent='Az árban';
+            }
+        }else{
+            status.textContent='A módosítás miatt a csomagár most nem érvényes. '+(s.totalPrice?'Egyedi összeg · '+total+'. ':'')+'Az eredeti tételekkel, extrák nélkül, győri címmel és városi körzettel újra a csomagár érvényes.';
+            statement.textContent='A csomag helyett az egyedi összeállítást kérem '+total+' összeggel.';
+        }
+    }
+    function confirmChange(){
+        if(!selected)return true;
+        updateSummary();
+        if(current||State.isLargeOrder||check.checked)return true;
+        check.focus();notice.scrollIntoView({block:'center'});
+        return false;
+    }
+    function title(id){return offers.find(x=>x.key===id)?.name;}
+    function start(){
+        const prefix='#booking?eco-package=';
+        if(!location.hash.startsWith(prefix)||!byId('booking')||byId('ecoPackagePanel'))return;
+        const offer=offers.find(p=>location.hash===prefix+p.key);
+        const panel=document.createElement('section');
+        panel.id='ecoPackagePanel';panel.className='studio-handoff med-config';
+        panel.setAttribute('aria-labelledby','ecoPackageTitle');
+        panel.innerHTML='<h2 id="ecoPackageTitle" tabindex="-1"></h2><p id="ecoPackageInfo"></p><p role="status"></p>';
+        byId('booking').prepend(panel);
+        const heading=byId('ecoPackageTitle'),info=byId('ecoPackageInfo');
+        status=panel.querySelector('[role=status]');
+        heading.focus();panel.scrollIntoView({block:'start'});
+        if(!offer){
+            heading.textContent='Érvénytelen csomaghivatkozás';
+            info.innerHTML='<a href="karpittisztitas-gyor.html#csomagok">Válassz a győri csomagok közül</a>';
+            return;
+        }
+        heading.textContent=offer.name+' · '+money(offer.price);
+        info.textContent=offer.contents+'. A kiszállás Győr bel- és külvárosában benne van az árban. Az átvétel lecseréli az esetleges korábbi kosarat és időpontot. Még nem küldesz foglalást.';
+        const fields=document.createElement('div');
+        fields.innerHTML='<label for="ecoPackageZone" style="display:block;font-weight:700;margin:14px 0 6px">Hol tisztítsunk Győrön belül?</label><select class="config-input" style="max-width:100%;font-size:16px;padding:12px;border:1px solid #688876;border-radius:10px;background:white;color:#193e31" id="ecoPackageZone"><option value="">Válassz körzetet</option><option value="belvaros">Belváros</option><option value="kulso">Külváros</option></select><div class="med-config-actions" style="margin-top:14px"><button type="button" class="med-config-button" data-studio-import>Átveszem a csomagot</button><button type="button" class="med-config-button med-config-button-secondary" data-skip-package>Inkább egyedi összeállítást kérek</button></div>';
+        panel.insertBefore(fields,status);
+        const zone=byId('ecoPackageZone'),accept=fields.querySelector('[data-studio-import]');
+        const cleanup=()=>{try{history.replaceState(history.state,'',location.pathname+location.search+'#booking')}catch{}};
+        fields.querySelector('[data-skip-package]').onclick=()=>{cleanup();panel.remove();byId('booking').scrollIntoView({block:'start'})};
+        accept.onclick=()=>{
+            if(selected||BookingTransport.pending||BookingTransport.bookingSent)return;
+            if(!Object.hasOwn(fees,zone.value)){status.textContent='Válaszd ki a belvárost vagy a külvárost.';zone.focus();return;}
+            const city=byId('citySelect'),address=byId('cityInput');
+            const service=[...document.querySelectorAll('#serviceType [data-value]')].find(x=>x.dataset.value===offer.service);
+            const radio=document.querySelector('[name="travelZone"][value="'+zone.value+'"]');
+            const pricing=activePricing('gyor',zone.value);
+            const sums=Object.entries(offer.items).reduce(([price,time],[id,n])=>{
+                const i=id.indexOf('_'),v=pricing[id.slice(0,i)]?.[id.slice(i+1)];
+                return [price+n*v?.price,time+n*v?.duration];
+            },[0,0]);
+            if(!service||!radio||!city?.querySelector('option[value="gyor"]')||!address||
+               sums[0]!==offer.price||sums[1]!==offer.minutes||pricing.travelZones[zone.value]?.fee!==fees[zone.value]){
+                status.textContent='A csomag nem vehető át. Egyeztessünk telefonon a 06 70 240 8141 számon.';return;
+            }
+            if(address.value.trim()&&!inCity()){
+                status.textContent='A megadott település nem Győr. A csomag csak győri címre kérhető. Ellenőrizd a címet vagy válassz egyedi összeállítást.';return;
+            }
+            accept.disabled=true;
+            State.city=null;State.travelZone=null;city.value='';
+            BookingCalendar.resetSelection();BookingCalendar.setCity(null);
+            handleServiceType(service);
+            for(const [id,n] of Object.entries(offer.items)){
+                for(let j=0;j<n;j++)incrementItem(id,id.split('_')[0]);
+            }
+            notice=document.createElement('div');
+            notice.style.cssText='padding:16px;margin:12px 0;background:#fff2d6;color:#423718;border-radius:12px';
+            notice.innerHTML='<strong>Az összeállítás módosult. A győri csomagár most nem érvényes.</strong><label style="display:flex;align-items:flex-start;gap:10px;margin-top:8px;cursor:pointer"><input id="ecoPackageConfirm" type="checkbox" style="width:20px;height:20px;flex-shrink:0"><span></span></label>';
+            byId('bookingForm').before(notice);
+            check=byId('ecoPackageConfirm');statement=notice.querySelector('span');
+            address.value='Győr';
+            let wasLocal=true;
+            const reprice=()=>{const local=inCity();if(wasLocal!==local){wasLocal=local;updateSummary();}};
+            address.addEventListener('input',reprice);
+            address.addEventListener('change',reprice);
+            selected=offer;
+            city.value='gyor';radio.checked=true;State.travelZone=zone.value;
+            handleCityChange(city);
+            heading.textContent='A választott összeállítás';
+            info.textContent='A tételek, az extrák vagy a körzet módosításakor az ár változhat.';
+            fields.remove();cleanup();
+            status.tabIndex=-1;status.focus();
+            byId('calendarWrapper').scrollIntoView({block:'start'});
+        };
+    }
+    document.addEventListener('DOMContentLoaded',start,{once:true});
+    return {applicable,sync,confirmChange,title,id:()=>current?.key};
+})();
+
 function handleCustomerType(button) {
     document.querySelectorAll('#customerType .config-btn').forEach(btn => btn.classList.remove('active'));
     button.classList.add('active');
@@ -719,8 +844,11 @@ function updateSummary() {
     // Calculate discounts
     let originalPrice = subtotal;
 
-    // Combo discount
-    if (hasKarpit && hasMatrac) {
+    const bundle = ecoGyor.applicable(subtotal,totalDuration);
+    if (bundle) {
+        discount = subtotal - bundle.price;
+        details.push({text:bundle.name+' · kiszállási díj levonása',price:-discount,isDiscount:true});
+    } else if (hasKarpit && hasMatrac) {
         discount = Math.round(subtotal * DISCOUNTS.combo.percent / 100);
         details.push({
             text: `🎉 ${DISCOUNTS.combo.label}`,
@@ -744,6 +872,7 @@ function updateSummary() {
     State.totalPrice = finalTotal;
     State.totalDuration = totalDuration;
     State.discount = discount;
+    ecoGyor.sync(bundle);
 
     document.getElementById('totalPrice').textContent = `${finalTotal.toLocaleString('hu-HU')} Ft`;
 
@@ -1111,6 +1240,7 @@ async function submitBooking(event) {
         return false;
     }
 
+    if (!ecoGyor.confirmChange()) return false;
     const fullAddress = `${street}, ${plz} ${city}, Magyarország`;
 
     // Get selected calendar slot data
@@ -1147,6 +1277,7 @@ async function submitBooking(event) {
         timestamp: new Date().toISOString()
     };
 
+    if (ecoGyor.id()) bookingData.gyorPackage=ecoGyor.id();
     return sendBookingRequest(bookingData);
 }
 
@@ -1198,6 +1329,7 @@ function bookingFailure(result) {
     if (['FULLY_BOOKED', 'DAY_FULL', 'SLOT_CONFLICT', 'SLOT_TAKEN_ON_RECHECK'].includes(code)) {
         return 'Ez az időpont időközben betelt. Kérjük válassz másik időpontot a frissített naptárból.';
     }
+    if (code === 'GYOR_PACKAGE_INVALID') return 'A győri csomag adatai megváltoztak. Ellenőrizd a tételeket és a győri címet, vagy hívj a 06 70 240 8141 számon.';
     if (code === 'INVALID_DATE') return 'A kiválasztott dátum nem érvényes. Kérjük válassz jövőbeli időpontot.';
     return 'A kérés feldolgozása nem sikerült. Kérjük egyeztess velünk a 06 70 240 8141 telefonszámon.';
 }
@@ -1222,6 +1354,7 @@ function ecoTurnstileToken(button) {
 
 async function transmitBookingRequest(url, payload, button, kind) {
     if (BookingTransport.pending || BookingTransport[kind + 'Sent']) return false;
+    if (payload.gyorPackage) payload=JSON.parse(JSON.stringify(payload));
     BookingTransport.pending = true;
     const previous = button.innerHTML;
     button.disabled = true;
@@ -1255,7 +1388,7 @@ async function transmitBookingRequest(url, payload, button, kind) {
                 title: 'Foglalási kérelmed elküldve.',
                 message: 'Köszönjük! Hamarosan felvesszük veled a kapcsolatot a megadott elérhetőségeiden.',
                 detail: `Kért időpont: ${payload.date} · ${payload.slotStartTime}${payload.isFirstSlot ? '' : ' (±30 perc)'}. ${payload.isKarpitBooking ? 'ANDANTE vagy vízre érzékeny szövet esetén kérjük, még a kiszállás előtt egyeztess: 06 70 240 8141.' : ''}`,
-                total: `Kalkulált összeg: ${payload.totalPrice.toLocaleString('hu-HU')} Ft`
+                total: payload.gyorPackage ? ecoGyor.title(payload.gyorPackage)+' · '+payload.totalPrice.toLocaleString('hu-HU')+' Ft kiszállással együtt' : `Kalkulált összeg: ${payload.totalPrice.toLocaleString('hu-HU')} Ft`
             });
             document.getElementById('bookingForm').reset();
             BookingCalendar.resetSelection();

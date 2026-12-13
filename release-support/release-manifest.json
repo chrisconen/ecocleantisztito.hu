@@ -16854,8 +16854,8 @@
       "source": "demo/karpittisztitas-fonyod.html"
     },
     "karpittisztitas-gyor.html": {
-      "sha256": "ef6d048096742754a2e112201395dba82e2418b814fcbb7e511a07bee1f4470c",
-      "bytes": 132415,
+      "sha256": "85e5022a730cd19d9ec957ceba4c7bc51c0644db43fed774224cf060e674869f",
+      "bytes": 133534,
       "source": "demo/karpittisztitas-gyor.html"
     },
     "karpittisztitas-heviz.html": {
@@ -17356,7 +17356,7 @@
     "megrendeles.html": {
       "source": "release-support/homepage-booking/booking-hu.html",
       "bytes": 29624,
-      "sha256": "1c6efaf6a45209c13cbc7ebb62985a77125ecad70a8b5fa5c8707b4bc23e90bb"
+      "sha256": "166315203a97ac13465121c866a86a4d405d730604f4bde6f65b8f585468842a"
     },
     "mobile-menu.js": {
       "sha256": "5d683e7cd1f00f95fafe243588d4ebe7d5036ed200e22511181b0f3b5b082a0f",
@@ -17799,8 +17799,8 @@
       "source": "release/ui/booking-live.js"
     },
     "ui/booking-live.js": {
-      "sha256": "9f30c3a8a52764862d5b85a42c0b5b6c348d1653ff53638d47ffb7819fa21c23",
-      "bytes": 61789,
+      "sha256": "3369c14935caa396c98299cde15cc6cb89a47ed40188ab362636b8745c8bf8c4",
+      "bytes": 71406,
       "source": "release-support/booking-live.js"
     },
     "ui/booking-page.css": {
@@ -18563,6 +18563,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "46b925bfaef364e73afc2c58e10f1446acf7f14fa09c77dd47a683a1b6479a20"
+    "sha256": "aafe57e6078686d9012230d415b32784c0125c65cce01de14d06bb72a5a9d188"
   }
 }
