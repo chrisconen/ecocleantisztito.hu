@@ -46,12 +46,12 @@
     d.s.forEach(x => { x.n = norm(x[0]); });
     if (list && !list.children.length) list.innerHTML = d.s.map(x => '<option value="' + esc(x[0]) + '"></option>').join('');
     return d;
-  }));
+  }).catch(err => { loading = null; throw err; }));
   input.addEventListener('focus', () => { load().catch(() => {}); }, {once: true});
 
   const cityName = id => data.c[id][0];
   const zoneOf = km => km <= 10 ? '20km' : km <= 20 ? '40km' : '80km';
-  const track = (result) => { try { if (typeof window.gtag === 'function') window.gtag('event', 'eco_zip_check', {city, result}); } catch (e) {} };
+  const track = (result) => { try { if (localStorage.getItem('eco_consent_v1') === 'granted' && typeof window.gtag === 'function') window.gtag('event', 'eco_zip_check', {city, result}); } catch (e) {} };
 
   function nextFree(id) {
     const fmt = d => d.toISOString().slice(0, 10);
@@ -74,14 +74,14 @@
     if (!booking) return;
     el.innerHTML = ' <span class="eco-zip-slot">Szabad napok betöltése…</span>';
     nextFree(city).then(d => {
-      el.innerHTML = d ? '<span class="eco-zip-slot">Legközelebbi szabad nap: <strong>' + esc(dayText(d)) + '</strong> (a pontos időpontot a megrendelőben választod).</span>'
-        : '<span class="eco-zip-slot">A következő hetekben kevés a szabad hely, hívj minket: ' + PHONE + '.</span>';
+      el.innerHTML = d ? '<span class="eco-zip-slot">60 perces munkára talált szabad nap · <strong>' + esc(dayText(d)) + '</strong> (a pontos időpontot a megrendelőben választod).</span>'
+        : '<span class="eco-zip-slot">60 perces munkára most nem találtunk szabad napot. Más időtartamhoz válassz tételeket a kalkulátorban, vagy hívj minket a következő számon ' + PHONE + '.</span>';
     }).catch(() => { el.innerHTML = ''; });
   }
 
-  function goLink(zone) {
+  function goLink(zone, label) {
     if (!booking) return ' <a class="eco-zip-go" href="tel:+36702408141">Ajánlatot telefonon adunk: 06 70 240 8141 →</a>';
-    return ' <a class="eco-zip-go" href="#studio-kalkulator" data-zone-set="' + (zone || '') + '">Ár és szabad időpont ezzel a kiszállással →</a>';
+    return ' <a class="eco-zip-go" href="#studio-kalkulator" data-zone-set="' + (zone || '') + '">' + (label || 'Ezzel a díjjal számolok') + ' →</a>';
   }
 
   const tierFee = km => { const t = data.t.find(x => km <= x[0]); return t ? t[1] : null; };
@@ -92,7 +92,7 @@
     let html, result;
     if (norm(s[0]) === norm(data.c[city][1])) {
       result = 'own';
-      html = '<strong>' + esc(s[0]) + '</strong> városán belül a kiszállás <strong>' + money(ZONES.belvaros) + '</strong> (belváros) vagy <strong>' + money(ZONES.kulso) + '</strong> (külváros).' + '<span data-slot></span>' + goLink('');
+      html = '<strong>' + esc(s[0]) + '</strong> városán belül a kiszállás <strong>' + money(ZONES.belvaros) + '</strong> (belváros) vagy <strong>' + money(ZONES.kulso) + '</strong> (külváros).' + '<span data-slot></span>' + (booking ? '<div style="display:flex;flex-wrap:wrap;gap:0 18px">' + goLink('belvaros','Belváros · ' + money(ZONES.belvaros)) + goLink('kulso','Külváros · ' + money(ZONES.kulso)) + '</div>' : goLink(''));
     } else if (own && (own[1] <= 20 || (own[1] <= 40 && !(near && near[0] !== city && near[1] <= 20)))) {
       const z = zoneOf(own[1]);
       result = z;
@@ -130,16 +130,26 @@
       return;
     }
     if (hits.length > 1) {
-      const mine = hits.find(x => x[2].some(y => y[0] === city)) || hits.find(x => x[2].length);
-      if (digits || hits.length > 6) { render(mine || hits[0]); return; }
-      out.innerHTML = 'Melyikre gondolsz? ' + hits.map((x, i) => '<button type="button" class="eco-zip-pick" data-i="' + i + '" style="all:unset;cursor:pointer;text-decoration:underline;margin-right:10px;font-weight:700">' + esc(x[0]) + '</button>').join('');
+      if (!digits && hits.length > 6) { out.textContent = 'Több települést is találtunk. Írj be még néhány betűt.'; return; }
+      out.innerHTML = 'Melyikre gondolsz? ' + hits.map((x, i) => '<button type="button" class="eco-zip-pick" data-i="' + i + '" style="font:inherit;font-weight:700;color:inherit;background:white;border:1px solid currentColor;border-radius:8px;cursor:pointer;padding:9px 12px;min-height:44px;margin:4px">' + esc(x[0]) + '</button>').join('');
       out.querySelectorAll('.eco-zip-pick').forEach(b => b.addEventListener('click', () => { input.value = hits[b.dataset.i][0]; render(hits[b.dataset.i]); }));
       return;
     }
     render(hits[0]);
   }
 
+  // A new search invalidates the previous destination, even when the new result is ambiguous.
+  function clearDestination() {
+    out.textContent = '';
+    const sel = document.querySelector(booking ? '#studio-kalkulator [data-zone]' : '#arak [data-med-configurator] [data-zone]');
+    if (sel && sel.value) {
+      sel.value = '';
+      sel.dispatchEvent(new Event('change', {bubbles: true}));
+    }
+  }
+  input.addEventListener('input', clearDestination);
   form.addEventListener('submit', e => {
+    clearDestination();
     e.preventDefault();
     out.textContent = 'Keresés…';
     load().then(() => lookup(input.value)).catch(() => { out.innerHTML = 'A körzetkereső most nem érhető el. Hívj minket: ' + PHONE + '.'; });

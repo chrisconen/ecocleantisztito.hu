@@ -1,0 +1,303 @@
+[
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Az összeállított tételeket a főoldali űrlapon ellenőrizheted[.]",
+  "new": "Az összeállítást a megrendelőoldalon nézheted át és veheted át.",
+  "why": "F34: megrendelő helye",
+  "exclude": [
+   "karpittisztitas-elotte-utana.html",
+   "karpittisztitas-matractisztitas.html",
+   "karpittisztitas-mosonmagyarovar.html",
+   "karpittisztitas-baja.html",
+   "karpittisztitas-dunafoldvar.html",
+   "karpittisztitas-kalocsa.html",
+   "karpittisztitas-kiskoros.html",
+   "karpittisztitas-paks.html",
+   "karpittisztitas-solt.html",
+   "karpittisztitas-szekszard.html"
+  ]
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "a főoldali űrlapra visz",
+  "new": "a megrendelőoldalra visz",
+  "why": "F34: megrendelő helye a gyakori kérdésekben",
+  "exclude": [
+   "karpittisztitas-elotte-utana.html",
+   "karpittisztitas-matractisztitas.html",
+   "karpittisztitas-mosonmagyarovar.html",
+   "karpittisztitas-baja.html",
+   "karpittisztitas-dunafoldvar.html",
+   "karpittisztitas-kalocsa.html",
+   "karpittisztitas-kiskoros.html",
+   "karpittisztitas-paks.html",
+   "karpittisztitas-solt.html",
+   "karpittisztitas-szekszard.html"
+  ]
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "(?<=Kiszállási területek és díjak</h3>)\\s*<p><strong>[^<]+belváros:</strong>.*?azonos számítás alapján kerül felszámolásra a kiszállási díj[.]</p>",
+  "new": "\n                    <p>A belvárosi kiszállás 3 500 Ft, a külvárosi 4 000 Ft. A környéken a központtól légvonalban mért távolság számít. 10 km-ig 4 500 Ft, 10 km felett 20 km-ig 5 500 Ft, 20 km felett 40 km-ig 6 500 Ft a díj.</p><p><a href=\"#kiszallasi-korzetek\">Kiszállási körzetek és települések</a></p>",
+  "why": "F34: nyugati oldalak, mind az öt díjsáv",
+  "exclude": [
+   "karpittisztitas-elotte-utana.html",
+   "karpittisztitas-matractisztitas.html",
+   "karpittisztitas-mosonmagyarovar.html",
+   "karpittisztitas-baja.html",
+   "karpittisztitas-dunafoldvar.html",
+   "karpittisztitas-kalocsa.html",
+   "karpittisztitas-kiskoros.html",
+   "karpittisztitas-paks.html",
+   "karpittisztitas-solt.html",
+   "karpittisztitas-szekszard.html",
+   "karpittisztitas-badacsony.html",
+   "karpittisztitas-balatonalmadi.html",
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfoldvar.html",
+   "karpittisztitas-balatonfured.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonlelle.html",
+   "karpittisztitas-balatonszemes.html",
+   "karpittisztitas-fonyod.html",
+   "karpittisztitas-heviz.html",
+   "karpittisztitas-keszthely.html",
+   "karpittisztitas-revfulop.html",
+   "karpittisztitas-siofok.html",
+   "karpittisztitas-tapolca.html",
+   "karpittisztitas-tihany.html",
+   "karpittisztitas-zamardi.html"
+  ]
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "<p>[^<]{0,40}(?:<wbr>)?[^<]{0,40}központi területén és a közeli településeken [(]Badacsonytomaj,[^<]+</p>",
+  "new": "<p>A belvárosi kiszállás 3 500 Ft, a külvárosi 4 000 Ft. A környéken a központtól légvonalban mért távolság számít. 10 km-ig 4 500 Ft, 10 km felett 20 km-ig 5 500 Ft, 20 km felett 40 km-ig 6 500 Ft a díj.</p><p><a href=\"#kiszallasi-korzetek\">Kiszállási körzetek és települések</a></p>",
+  "why": "F34: balatoni körzetek díjai",
+  "exclude": [
+   "karpittisztitas-elotte-utana.html",
+   "karpittisztitas-matractisztitas.html",
+   "karpittisztitas-mosonmagyarovar.html",
+   "karpittisztitas-baja.html",
+   "karpittisztitas-dunafoldvar.html",
+   "karpittisztitas-kalocsa.html",
+   "karpittisztitas-kiskoros.html",
+   "karpittisztitas-paks.html",
+   "karpittisztitas-solt.html",
+   "karpittisztitas-szekszard.html",
+   "karpittisztitas-gyor.html",
+   "karpittisztitas-komarom.html",
+   "karpittisztitas-papa.html",
+   "karpittisztitas-sopron.html",
+   "karpittisztitas-szombathely.html",
+   "karpittisztitas-tata.html",
+   "karpittisztitas-tatabanya.html",
+   "karpittisztitas-veszprem.html"
+  ]
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Badacsonytomaj\"},{\"@type\":\"Place\",\"name\":\"Badacsonytördemic\"},{\"@type\":\"Place\",\"name\":\"Ábrahámhegy\"},{\"@type\":\"Place\",\"name\":\"Nemesgulács\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Badacsony és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Badacsonytördemic</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Ábrahámhegy</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Nemesgulács</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Balatonalmádi\"},{\"@type\":\"Place\",\"name\":\"Szentkirályszabadja\"},{\"@type\":\"Place\",\"name\":\"Felsőörs\"},{\"@type\":\"Place\",\"name\":\"Alsóörs\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Balatonalmádi és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Szentkirályszabadja</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Felsőörs</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Alsóörs</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Balatonboglár\"},{\"@type\":\"Place\",\"name\":\"Szőlősgyörök\"},{\"@type\":\"Place\",\"name\":\"Gyugy\"},{\"@type\":\"Place\",\"name\":\"Hács\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Balatonboglár és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Szőlősgyörök</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Gyugy</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Hács</h4><span>5 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Balatonföldvár\"},{\"@type\":\"Place\",\"name\":\"Szántód\"},{\"@type\":\"Place\",\"name\":\"Kőröshegy\"},{\"@type\":\"Place\",\"name\":\"Kereki\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Balatonföldvár és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Szántód</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Kőröshegy</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Kereki</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Balatonfüred\"},{\"@type\":\"Place\",\"name\":\"Balatonszőlős\"},{\"@type\":\"Place\",\"name\":\"Csopak\"},{\"@type\":\"Place\",\"name\":\"Hidegkút\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Balatonfüred és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Balatonszőlős</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Csopak</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Hidegkút</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Balatonfűzfő\"},{\"@type\":\"Place\",\"name\":\"Papkeszi\"},{\"@type\":\"Place\",\"name\":\"Királyszentistván\"},{\"@type\":\"Place\",\"name\":\"Vilonya\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Balatonfűzfő és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Papkeszi</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Királyszentistván</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Vilonya</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Balatonkenese\"},{\"@type\":\"Place\",\"name\":\"Balatonakarattya\"},{\"@type\":\"Place\",\"name\":\"Csajág\"},{\"@type\":\"Place\",\"name\":\"Küngös\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Balatonkenese és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Balatonakarattya</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Csajág</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Küngös</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Balatonlelle\"},{\"@type\":\"Place\",\"name\":\"Látrány\"},{\"@type\":\"Place\",\"name\":\"Visz\"},{\"@type\":\"Place\",\"name\":\"Somogytúr\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Balatonlelle és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Látrány</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Visz</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Somogytúr</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Balatonszemes\"},{\"@type\":\"Place\",\"name\":\"Balatonőszöd\"},{\"@type\":\"Place\",\"name\":\"Balatonszárszó\"},{\"@type\":\"Place\",\"name\":\"Szólád\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Balatonszemes és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Balatonőszöd</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Balatonszárszó</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Szólád</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Fonyód\"},{\"@type\":\"Place\",\"name\":\"Ordacsehi\"},{\"@type\":\"Place\",\"name\":\"Balatonfenyves\"},{\"@type\":\"Place\",\"name\":\"Lengyeltóti\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Fonyód és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Ordacsehi</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Balatonfenyves</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Lengyeltóti</h4><span>5 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Hévíz\"},{\"@type\":\"Place\",\"name\":\"Felsőpáhok\"},{\"@type\":\"Place\",\"name\":\"Alsópáhok\"},{\"@type\":\"Place\",\"name\":\"Cserszegtomaj\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Hévíz és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Felsőpáhok</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Alsópáhok</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Cserszegtomaj</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-keszthely.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Keszthely\"},{\"@type\":\"Place\",\"name\":\"Gyenesdiás\"},{\"@type\":\"Place\",\"name\":\"Vonyarcvashegy\"},{\"@type\":\"Place\",\"name\":\"Sármellék\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-keszthely.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Keszthely és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Gyenesdiás</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Vonyarcvashegy</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Sármellék</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Révfülöp\"},{\"@type\":\"Place\",\"name\":\"Kővágóörs\"},{\"@type\":\"Place\",\"name\":\"Balatonrendes\"},{\"@type\":\"Place\",\"name\":\"Balatonszepezd\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Révfülöp és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Kővágóörs</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Balatonrendes</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Balatonszepezd</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Siófok\"},{\"@type\":\"Place\",\"name\":\"Balatonszabadi\"},{\"@type\":\"Place\",\"name\":\"Siójut\"},{\"@type\":\"Place\",\"name\":\"Ságvár\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Siófok és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Balatonszabadi</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Siójut</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Ságvár</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Tapolca\"},{\"@type\":\"Place\",\"name\":\"Gyulakeszi\"},{\"@type\":\"Place\",\"name\":\"Raposka\"},{\"@type\":\"Place\",\"name\":\"Zalahaláp\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Tapolca és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Gyulakeszi</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Raposka</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Zalahaláp</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Tihany\"},{\"@type\":\"Place\",\"name\":\"Aszófő\"},{\"@type\":\"Place\",\"name\":\"Örvényes\"},{\"@type\":\"Place\",\"name\":\"Balatonudvari\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Tihany és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Aszófő</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Örvényes</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Balatonudvari</h4><span>4 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "\"areaServed\":\\s*\\[[^\\]]*\"Badacsonyörs\"[^\\]]*\\]",
+  "new": "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Zamárdi\"},{\"@type\":\"Place\",\"name\":\"Balatonendréd\"},{\"@type\":\"Place\",\"name\":\"Lulla\"},{\"@type\":\"Place\",\"name\":\"Torvaj\"}]",
+  "why": "F34: helyi körzetpéldák a strukturált adatokban"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "<section class=\"coverage-section\">.*?</section>",
+  "new": "<section class=\"coverage-section\"><div class=\"section-container\"><div class=\"section-header\"><div class=\"section-label\">Zamárdi és környéke</div><h2 class=\"section-title\">Mennyibe kerül a kiszállás a környező településekre?</h2><p class=\"section-description\">A díjat a települések központjai közötti légvonalbeli távolság alapján számoljuk.</p></div><div class=\"coverage-grid\"><div class=\"coverage-item\"><h4>Balatonendréd</h4><span>4 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Lulla</h4><span>5 500 Ft kiszállás</span></div><div class=\"coverage-item\"><h4>Torvaj</h4><span>5 500 Ft kiszállás</span></div></div><p><a href=\"#kiszallasi-korzetek\">Megnézem a további településeket és díjakat</a></p></div></section>",
+  "why": "F34: helyi díjpéldák a közös távolságlista helyén"
+ }
+]
