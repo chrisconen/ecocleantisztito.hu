@@ -50,7 +50,7 @@
  {
   "glob": "**/*.html",
   "old": "ui/booking-live.js?v=008af1fdde24",
-  "new": "ui/booking-live.js?v=750281052e01",
+  "new": "ui/booking-live.js?v=9f30c3a8a527",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {

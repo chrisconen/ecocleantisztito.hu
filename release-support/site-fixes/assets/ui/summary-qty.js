@@ -213,7 +213,6 @@
       if(!granted)return false;
       window.gtag('event',event,{
         page_location:location.origin+location.pathname,
-        page_referrer:location.origin+'/',
         site_language:document.documentElement.lang==='en'?'en':'hu',
         ...fields
       });
@@ -236,9 +235,9 @@
       if(!['armchair','cushion','mattress'].includes(key)||!['seen','opened','added','dismissed'].includes(action))return false;
       return send('eco_suggestion',{suggestion:key,action});
     },
-    accepted(kind,value){
+    accepted(kind,value,gyor){
       if(!Number.isFinite(value)||value<0)return;
-      if(kind==='booking')send('generate_lead',{currency:'HUF',value,lead_type:'booking_request'});
+      if(kind==='booking'){send('generate_lead',{currency:'HUF',value,lead_type:'booking_request'});if(gyor===true)send('eco_gyor_confirmed');}
       else if(kind==='largeOrder')send('eco_quote_sent',{currency:'HUF',value});
     }
   };
@@ -266,13 +265,14 @@
         for(const [event,items] of Object.entries(deltas))if(items.length){
           const value=items.reduce((sum,i)=>sum+i.price*i.quantity,0);
           send(event,{currency:'HUF',value,items,tour_quality:mode()});
+          if(event==='add_to_cart'&&location.pathname==='/karpittisztitas-gyor.html')send('eco_gyor_cart');
         }
         if(state.extras.length>previous.extras.length)send('eco_extra_added',{tour_quality:mode()});
         previous=state;
       }).observe(root.querySelector('.med-config-breakdown'),{childList:true});
       root.addEventListener('click',e=>{
         if(e.target.closest('[data-booking-handoff][href]')&&calc.snapshot().items.length)
-          send('begin_checkout',cartFields());
+          {send('begin_checkout',cartFields());if(location.pathname==='/karpittisztitas-gyor.html')send('eco_gyor_checkout');}
       },true);
       document.querySelector('.ec-cart-tab')?.addEventListener('click',()=>send('view_cart',cartFields()));
     }

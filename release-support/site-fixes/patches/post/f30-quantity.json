@@ -2,13 +2,13 @@
  {
   "glob": "megrendeles.html",
   "pattern": "</head>",
-  "new": "<link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"ui/summary-qty.js?v=7b394c9658fb\" defer=\"\"></script></head>",
+  "new": "<link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"ui/summary-qty.js?v=b9d3c9dc79bd\" defer=\"\"></script></head>",
   "why": "F30: Mennyiségállítás az átvételi kártyán és a megrendelő összegzőjében"
  },
  {
   "glob": "en/booking.html",
   "pattern": "</head>",
-  "new": "<link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../ui/summary-qty.js?v=7b394c9658fb\" defer=\"\"></script></head>",
+  "new": "<link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../ui/summary-qty.js?v=b9d3c9dc79bd\" defer=\"\"></script></head>",
   "why": "F30: Mennyiségállítás az átvételi kártyán és a megrendelő összegzőjében"
  }
 ]

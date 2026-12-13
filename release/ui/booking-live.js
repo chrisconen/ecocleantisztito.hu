@@ -1248,7 +1248,7 @@ async function transmitBookingRequest(url, payload, button, kind) {
             return false;
         }
         BookingTransport[kind + 'Sent'] = true;
-        try { window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice); } catch {}
+        try { if (kind !== 'booking' || (result.eventCreated === true && !result.replayed && result.status !== 'ALREADY_CONFIRMED')) window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice, kind === 'booking' && payload.city === 'gyor'); } catch {}
         if (kind === 'booking') {
             showBookingResult({
                 success: true,
