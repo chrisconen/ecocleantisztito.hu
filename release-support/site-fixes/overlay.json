@@ -71,14 +71,15 @@
   "patches/post/f25-zone-40km.json": "7174804ff69f410e11c832ea0fb1dfe938be63763e335bf1fdea5414f0265289",
   "patches/post/f26-room.json": "8f63c042e1748aa8f345b1ed1c10dfde115bbffa068e02b5ffb04b560b628cbc",
   "patches/post/f28-b2b-band-gyor.json": "4304ceb83416ec103aa035b128ea1fbfb65db876d045e013b23c6ade0aca7c70",
-  "patches/post/f29-city-menus.json": "8e8bf2805efb2543f4a947d5b6e12f1e6a122fb7c477606b9f76a67c960c194a",
+  "patches/post/f29-city-menus.json": "8cfa0d1ef7449a817b87180f3127d5fe8a893bd7e15414270f71873531e1a032",
   "patches/post/f30-quantity.json": "e98602dfb41f8e4f411dd90035984df72b0da8512fd10c03d2a8e4b036268f60",
   "patches/post/f33-movar.json": "06abae06684088f3d6dd88024f5f86447b2920ae7f5fc57aec4a422f503178a8",
   "patches/post/f34-local-zones.json": "a5908e066d0d1c27ed92606b6f59af68dd6f8765ddd5a7776286a9271732c77c",
   "patches/post/f35-terms.json": "d4f443e1b1b751eb3c7ec17959749d4abb94fcbc35cfe52fdc7131d5133b1227",
   "patches/post/f36-gyor-service.json": "e70b00d99467ed5f285ee523909f494184a1d93be8864664dddcd823a2cf9640",
   "patches/post/f37-vas.json": "600635f8d95e83f24c54b2fb3a42beb5b3d40a8d4da9c64d5c4eb29ed277286a",
-  "patches/post/f38-sopron.json": "3d0545733c64d4583b6d1c134e626a8f9663dc6c3e99b9392040b007705b9614"
+  "patches/post/f38-sopron.json": "3d0545733c64d4583b6d1c134e626a8f9663dc6c3e99b9392040b007705b9614",
+  "patches/post/f39-keszthely.json": "5f7cd2bff4a95682e25f055e0d718313af5e7542869047a4e39bfabc5bfe3e70"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -1190,8 +1191,8 @@
   "post/f26-room.json#2": 26,
   "post/f26-room.json#3": 26,
   "post/f28-b2b-band-gyor.json#0": 1,
-  "post/f29-city-menus.json#0": 119,
-  "post/f29-city-menus.json#1": 119,
+  "post/f29-city-menus.json#0": 115,
+  "post/f29-city-menus.json#1": 115,
   "post/f29-city-menus.json#2": 52,
   "post/f29-city-menus.json#3": 52,
   "post/f29-city-menus.json#4": 28,
@@ -1348,7 +1349,143 @@
   "post/f38-sopron.json#6": 1,
   "post/f38-sopron.json#7": 1,
   "post/f38-sopron.json#8": 1,
-  "post/f38-sopron.json#9": 1
+  "post/f38-sopron.json#9": 1,
+  "post/f39-keszthely.json#0": 1,
+  "post/f39-keszthely.json#1": 1,
+  "post/f39-keszthely.json#10": 1,
+  "post/f39-keszthely.json#100": 1,
+  "post/f39-keszthely.json#101": 2,
+  "post/f39-keszthely.json#102": 2,
+  "post/f39-keszthely.json#103": 2,
+  "post/f39-keszthely.json#104": 2,
+  "post/f39-keszthely.json#105": 2,
+  "post/f39-keszthely.json#106": 1,
+  "post/f39-keszthely.json#107": 1,
+  "post/f39-keszthely.json#108": 1,
+  "post/f39-keszthely.json#109": 1,
+  "post/f39-keszthely.json#11": 2,
+  "post/f39-keszthely.json#110": 1,
+  "post/f39-keszthely.json#111": 1,
+  "post/f39-keszthely.json#112": 1,
+  "post/f39-keszthely.json#113": 1,
+  "post/f39-keszthely.json#114": 1,
+  "post/f39-keszthely.json#115": 1,
+  "post/f39-keszthely.json#116": 1,
+  "post/f39-keszthely.json#117": 1,
+  "post/f39-keszthely.json#118": 2,
+  "post/f39-keszthely.json#119": 2,
+  "post/f39-keszthely.json#12": 1,
+  "post/f39-keszthely.json#120": 1,
+  "post/f39-keszthely.json#121": 1,
+  "post/f39-keszthely.json#122": 1,
+  "post/f39-keszthely.json#123": 2,
+  "post/f39-keszthely.json#124": 1,
+  "post/f39-keszthely.json#125": 2,
+  "post/f39-keszthely.json#126": 2,
+  "post/f39-keszthely.json#127": 2,
+  "post/f39-keszthely.json#128": 1,
+  "post/f39-keszthely.json#129": 1,
+  "post/f39-keszthely.json#13": 1,
+  "post/f39-keszthely.json#130": 1,
+  "post/f39-keszthely.json#131": 1,
+  "post/f39-keszthely.json#132": 1,
+  "post/f39-keszthely.json#133": 1,
+  "post/f39-keszthely.json#134": 1,
+  "post/f39-keszthely.json#135": 2,
+  "post/f39-keszthely.json#14": 1,
+  "post/f39-keszthely.json#15": 1,
+  "post/f39-keszthely.json#16": 1,
+  "post/f39-keszthely.json#17": 1,
+  "post/f39-keszthely.json#18": 1,
+  "post/f39-keszthely.json#19": 1,
+  "post/f39-keszthely.json#2": 1,
+  "post/f39-keszthely.json#20": 1,
+  "post/f39-keszthely.json#21": 1,
+  "post/f39-keszthely.json#22": 1,
+  "post/f39-keszthely.json#23": 1,
+  "post/f39-keszthely.json#24": 2,
+  "post/f39-keszthely.json#25": 1,
+  "post/f39-keszthely.json#26": 1,
+  "post/f39-keszthely.json#27": 1,
+  "post/f39-keszthely.json#28": 1,
+  "post/f39-keszthely.json#29": 1,
+  "post/f39-keszthely.json#3": 1,
+  "post/f39-keszthely.json#30": 1,
+  "post/f39-keszthely.json#31": 1,
+  "post/f39-keszthely.json#32": 1,
+  "post/f39-keszthely.json#33": 1,
+  "post/f39-keszthely.json#34": 1,
+  "post/f39-keszthely.json#35": 1,
+  "post/f39-keszthely.json#36": 1,
+  "post/f39-keszthely.json#37": 1,
+  "post/f39-keszthely.json#38": 1,
+  "post/f39-keszthely.json#39": 1,
+  "post/f39-keszthely.json#4": 1,
+  "post/f39-keszthely.json#40": 1,
+  "post/f39-keszthely.json#41": 1,
+  "post/f39-keszthely.json#42": 2,
+  "post/f39-keszthely.json#43": 1,
+  "post/f39-keszthely.json#44": 1,
+  "post/f39-keszthely.json#45": 1,
+  "post/f39-keszthely.json#46": 1,
+  "post/f39-keszthely.json#47": 1,
+  "post/f39-keszthely.json#48": 1,
+  "post/f39-keszthely.json#49": 1,
+  "post/f39-keszthely.json#5": 1,
+  "post/f39-keszthely.json#50": 1,
+  "post/f39-keszthely.json#51": 1,
+  "post/f39-keszthely.json#52": 1,
+  "post/f39-keszthely.json#53": 1,
+  "post/f39-keszthely.json#54": 1,
+  "post/f39-keszthely.json#55": 1,
+  "post/f39-keszthely.json#56": 1,
+  "post/f39-keszthely.json#57": 1,
+  "post/f39-keszthely.json#58": 1,
+  "post/f39-keszthely.json#59": 1,
+  "post/f39-keszthely.json#6": 1,
+  "post/f39-keszthely.json#60": 2,
+  "post/f39-keszthely.json#61": 1,
+  "post/f39-keszthely.json#62": 1,
+  "post/f39-keszthely.json#63": 1,
+  "post/f39-keszthely.json#64": 1,
+  "post/f39-keszthely.json#65": 1,
+  "post/f39-keszthely.json#66": 1,
+  "post/f39-keszthely.json#67": 1,
+  "post/f39-keszthely.json#68": 2,
+  "post/f39-keszthely.json#69": 2,
+  "post/f39-keszthely.json#7": 1,
+  "post/f39-keszthely.json#70": 1,
+  "post/f39-keszthely.json#71": 1,
+  "post/f39-keszthely.json#72": 1,
+  "post/f39-keszthely.json#73": 3,
+  "post/f39-keszthely.json#74": 1,
+  "post/f39-keszthely.json#75": 1,
+  "post/f39-keszthely.json#76": 1,
+  "post/f39-keszthely.json#77": 1,
+  "post/f39-keszthely.json#78": 2,
+  "post/f39-keszthely.json#79": 2,
+  "post/f39-keszthely.json#8": 1,
+  "post/f39-keszthely.json#80": 2,
+  "post/f39-keszthely.json#81": 2,
+  "post/f39-keszthely.json#82": 1,
+  "post/f39-keszthely.json#83": 1,
+  "post/f39-keszthely.json#84": 1,
+  "post/f39-keszthely.json#85": 1,
+  "post/f39-keszthely.json#86": 1,
+  "post/f39-keszthely.json#87": 1,
+  "post/f39-keszthely.json#88": 1,
+  "post/f39-keszthely.json#89": 1,
+  "post/f39-keszthely.json#9": 1,
+  "post/f39-keszthely.json#90": 1,
+  "post/f39-keszthely.json#91": 1,
+  "post/f39-keszthely.json#92": 1,
+  "post/f39-keszthely.json#93": 1,
+  "post/f39-keszthely.json#94": 1,
+  "post/f39-keszthely.json#95": 2,
+  "post/f39-keszthely.json#96": 2,
+  "post/f39-keszthely.json#97": 1,
+  "post/f39-keszthely.json#98": 1,
+  "post/f39-keszthely.json#99": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -2561,12 +2698,37 @@
   },
   "ablaktisztitas-keszthely.html": {
    "beforeSha256": "8e73aef48d2dbbf391f06018b084772f2b1a213d21871983bae9d13db10b40ea",
-   "afterSha256": "9b42e285438c2b297258290ac4760c1288b0460ea772cb29f009b294f468d2b9",
+   "afterSha256": "65951ed264ce68ac95de28850e602473df5667518e1c0175386636b318074bcf",
    "edits": [
+    [
+     366,
+     "<title>Prémium Professzionális Ablaktisztítás Keszthely | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
+     "<title>Céges ablaktisztítás Keszthelyen – kirakat és iroda | ECO Clean</title>"
+    ],
+    [
+     483,
+     "<meta name=\"description\" content=\"ECO Clean Keszthely ☎06702408141 ⭐ Prémium ablaktisztítás Keszthelyen. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával. 15+ év tapasztalat, 191+ elégedett ügyfél. INGYENES helyszíni felmérés!\">",
+     "<meta name=\"description\" content=\"Céges ablaktisztítás Keszthelyen. Kirakatok, irodaablakok és üveghomlokzatok tisztítása 20 000 Ft-tól induló rendelési minimummal. Kérj írásos ajánlatot!\">"
+    ],
+    [
+     1099,
+     "<meta property=\"og:title\" content=\"Prémium Ablaktisztítás Keszthely | ECO Clean - ⭐ 5.0 Értékelés\">",
+     "<meta property=\"og:title\" content=\"Céges ablaktisztítás Keszthelyen – kirakat és iroda | ECO Clean\">"
+    ],
+    [
+     1203,
+     "<meta property=\"og:description\" content=\"Professzionális ablaktisztítás Keszthelyen. 15+ év tapasztalat, vegyszermentes technológia.\">",
+     "<meta property=\"og:description\" content=\"Céges ablaktisztítás Keszthelyen. Kirakatok, irodaablakok és üveghomlokzatok tisztítása 20 000 Ft-tól induló rendelési minimummal. Kérj írásos ajánlatot!\">"
+    ],
     [
      1521,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/window-storefront.webp\"",
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/window-storefront.jpg\""
+    ],
+    [
+     2040,
+     "\"description\": \"Vegyszermentes prémium ablaktisztítás Keszthelyen és a Keszthely környékén. Professzionális ablak- és kirakattisztítás Keszthelyen és a Festetics-kastély és a Balaton Múzeum környékén. Üzletek, éttermek, szállodák, irodaházak \"",
+     "\"description\": \"Céges ablaktisztítás Keszthelyen. Kirakatok, irodaablakok és üveghomlokzatok tisztítása 20 000 Ft-tól induló rendelési minimummal. Kérj írásos ajánlatot!\""
     ],
     [
      3451,
@@ -2584,9 +2746,34 @@
      "\"reviewCount\": \"219\""
     ],
     [
+     5136,
+     "Hogyan tudok időpontot foglalni ablaktisztításra Keszthelyen?",
+     "Hogyan kérhetek ajánlatot céges ablaktisztításra Keszthelyen?"
+    ],
+    [
      5270,
-     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is.",
-     "Telefonon a 06 70 240 8141-es számon vagy online, élő naptárunk szabad időpontjai közül választva foglalhatsz."
+     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is. Keszthelyen szezonban ajánlott 1-2 héttel előre foglalni.",
+     "A levélmintát kitöltve küldd el a kérést az info@ecocleantisztito.hu címre. Írd meg a kirakat vagy ablak méretét, darabszámát és magasságát. Jelezd, hogy melyik oldalról hozzáférhető, és egy vagy mindkét oldalt kérnéd tisztítani. Az árat és a vállalható időpontot írásban egyeztetjük. Az ajánlatkérés még nem foglalás."
+    ],
+    [
+     6712,
+     "A keszthelyi turisztikai szezonban heti vagy kétheti rendszeresség az ideális. Eső utáni expressz szolgáltatás is elérhető. A rendszeres tisztítás biztosítja a mindig vonzó megjelenést.",
+     "A szükséges gyakoriság a forgalomtól, az időjárástól és a kirakat elhelyezkedésétől függ. Egyszeri és rendszeres tisztításra is kérhetsz ajánlatot."
+    ],
+    [
+     7212,
+     "Rendszeres szerződéssel kedvezményes árazás.",
+     "Rendszeres tisztításra egyedi írásos ajánlatot adunk."
+    ],
+    [
+     7445,
+     "Igen! Hétvégi munkavégzés felár nélkül elérhető Keszthelyen. Ez különösen fontos üzletek és irodaházak számára, ahol hétközben nem szeretnék zavarni a működést.",
+     "A hétvégi és éjszakai munkavégzés lehetőségét és díját a helyszín, a feladat és a kívánt időpont alapján írásban egyeztetjük."
+    ],
+    [
+     7791,
+     "Havi vagy negyedéves rendszeres tisztítást biztosítunk fix díjjal és kedvezményes árazással. A keszthelyi szállodák, üzletek és irodaházak számára ez a legjobb megoldás.",
+     "A felületeket, a tisztítás gyakoriságát és az időpontokat együtt határozzuk meg. Ezek alapján írásban adunk ajánlatot a rendszeres munkára."
     ],
     [
      8474,
@@ -2611,12 +2798,22 @@
     [
      12806,
      "<ul class=\"nav-mobile-menu eco-local-nav\" aria-label=\"Keszthely és környéke\"><li class=\"eco-local-area\">Keszthely és környéke</li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"karpittisztitas-keszthely.html\">Kárpittisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-keszthely.html\">Matractisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"szonyegtisztitas-keszthely.html\">Szőnyegtisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"takaritas-keszthely.html\">Takarítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"ablaktisztitas-keszthely.html\" aria-current=\"page\">Ablaktisztítás</a></li><li class=\"eco-local-nav-item eco-b2b-local\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>",
-     "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
+     "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>"
+    ],
+    [
+     13880,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary\">🗓️ Online foglalás</a>",
+     "<a href=\"#ceges-ajanlat\" class=\"btn btn-primary\">Ajánlatkérés</a>"
     ],
     [
      14655,
      "<ul class=\"nav-main eco-local-nav\" aria-label=\"Keszthely és környéke\"><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"karpittisztitas-keszthely.html\">Kárpittisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-keszthely.html\">Matractisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"szonyegtisztitas-keszthely.html\">Szőnyegtisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"takaritas-keszthely.html\">Takarítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"ablaktisztitas-keszthely.html\" aria-current=\"page\">Ablaktisztítás</a></li><li class=\"eco-local-nav-item eco-b2b-local\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>",
-     "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
+     "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>"
+    ],
+    [
+     15661,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary\">🗓️ Online foglalás</a>",
+     "<a href=\"#ceges-ajanlat\" class=\"btn btn-primary\">Ajánlatkérés</a>"
     ],
     [
      17070,
@@ -2624,9 +2821,69 @@
      "5.0 (200+ Google-vélemény)"
     ],
     [
-     29526,
-     "Precíz érkezés, hamarosan elérhető online foglalási rendszerrel a nap 24 órájában.",
-     "Precíz érkezés, online foglalás élő naptárral a nap 24 órájában."
+     17129,
+     "<h1 class=\"subpage-hero-title\">Prémium Ablaktisztítás <span class=\"eco-gradient\">Keszthely</span></h1>",
+     "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges ablaktisztítás <span class=\"eco-gradient\">Keszthelyen</span></h1>"
+    ],
+    [
+     17244,
+     "<p class=\"subpage-hero-desc\">\n                Professzionális ablak- és kirakattisztítás Keszthelyen és a Festetics-kastély és a Balaton Múzeum környékén. Üzletek, éttermek, szállodák, irodaházak ablakainak és kirakatainak vegyszermentes tisztítása. 15+ év tapasztalat, 191+ elégedett üzleti partner.\n            </p>",
+     "<p class=\"subpage-hero-desc\">Kirakatot, ablakot és üveghomlokzatot tisztítunk. Az ajánlathoz fontos, hány üvegfelületről van szó, és hogyan lehet hozzájuk férni. <strong>A rendelési minimum 20 000 Ft-tól indul.</strong> Az árat és az időpontot írásban egyeztetjük.</p>"
+    ],
+    [
+     17621,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary btn-lg\">\n                    🗓️ Online foglalás\n                </a>",
+     "<a href=\"#ceges-ajanlat\" class=\"btn btn-primary btn-lg\" style=\"white-space:normal\">Írásos ajánlatot kérek</a>"
+    ],
+    [
+     17939,
+     "<div class=\"trust-badges\" data-legacy-style=\"2\">",
+     "<div style=\"font-size:15px;margin-top:12px\"><a class=\"eco-ke-route\" href=\"karpittisztitas-keszthely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:6px;max-width:100%;overflow-wrap:anywhere\">Kanapé és fotel tisztítása Keszthelyen</a></div><div class=\"trust-badges\" data-legacy-style=\"2\">"
+    ],
+    [
+     18411,
+     "<span class=\"number\">100%</span>\n                    <span class=\"label\">vegyszermentes</span>",
+     "<span class=\"number\" style=\"font-size:1.15rem\">Céges</span><span class=\"label\">szolgáltatás</span>"
+    ],
+    [
+     18591,
+     "<span class=\"number\">4-6</span>\n                    <span class=\"label\">óra száradás</span>",
+     "<span class=\"number\" style=\"font-size:1.15rem\">Írásos</span><span class=\"label\">ajánlat</span>"
+    ],
+    [
+     20144,
+     "Eső utáni expressz szolgáltatás",
+     "Eső utáni tisztítás egyeztetéssel"
+    ],
+    [
+     21784,
+     "Hétvégi munkavégzés felár nélkül",
+     "Hétvégi munkavégzés külön egyeztetéssel"
+    ],
+    [
+     21966,
+     "Hétvégi munkavégzés felár nélkül",
+     "Hétvégi munkavégzés külön egyeztetéssel"
+    ],
+    [
+     24398,
+     "<span>Kedvezmény</span>",
+     "<span>Egyedi ár</span>"
+    ],
+    [
+     27569,
+     "<p>Részletes ajánlat 24 órán belül. Időpont-egyeztetés a zavartalan üzletmenet érdekében.</p>",
+     "<p>A feladatok, a helyszín és az ütemezés alapján írásban adunk egyedi ajánlatot.</p>"
+    ],
+    [
+     28448,
+     "Minden felület vizuális ellenőrzése. Szükség esetén azonnali utánpótlás.",
+     "Átadáskor ellenőrizzük a felületeket és egyeztetjük az esetleges javításokat."
+    ],
+    [
+     29487,
+     "Nem kell egész nap várnod a \"szemlét\". Precíz érkezés, hamarosan elérhető online foglalási rendszerrel a nap 24 órájában.",
+     "Írd meg, mikor tudsz beengedni minket, és milyen munkarendhez kell igazodnunk. Az időpontot írásban egyeztetjük."
     ],
     [
      30032,
@@ -2642,6 +2899,16 @@
      30585,
      "<h3>Prémium Minőség Garancia</h3>\n                    <p>Nem ismerünk kompromisszumot. Ha nem vagy elégedett az eredménnyel, ingyen visszajövünk és újra megcsináljuk.</p>",
      "<h3>Prémium minőség</h3>\n                    <p>Nem ismerünk kompromisszumot: az első alkalommal mindent megteszünk, amit az anyag elbír.</p>"
+    ],
+    [
+     34126,
+     "Kutatások szerint a vásárlók 70%-a a kirakat alapján dönt, hogy betér-e egy üzletbe.",
+     "A tisztítás ütemezését a nyitvatartáshoz igazítjuk."
+    ],
+    [
+     34214,
+     "<p>Rendszeres szerződéssel <strong>kedvezményes árazást</strong> biztosítunk, és eső utáni expressz szolgáltatás is elérhető. A keszthelyi üzletek, éttermek és szállodák számára ez a legjobb befektetés.</p>",
+     "<p>Rendszeres kirakattisztításhoz írd meg, hány üzletről van szó, és milyen gyakran kérnéd a munkát. A díjat és az időpontot írásban egyeztetjük.</p>"
     ],
     [
      34703,
@@ -2674,14 +2941,79 @@
      "<h3>Felületkímélő munka</h3>"
     ],
     [
+     38165,
+     "💡 Szezon előtti komplex üvegtisztítás: -10%!",
+     "Nyitás előtt kérj ajánlatot a teljes üvegfelületre."
+    ],
+    [
+     38474,
+     "A keszthelyi por és a nyári viharok után expressz szolgáltatás.",
+     "Nyári vihar után a következő tisztítás időpontját külön egyeztetjük."
+    ],
+    [
+     38588,
+     "💡 Eső utáni expressz tisztítás elérhető!",
+     "Eső után külön tisztításra is kérhetsz ajánlatot."
+    ],
+    [
+     39404,
+     "💡 -15% téli kedvezmény januárban!",
+     "Januári munkára kérj egyedi írásos ajánlatot."
+    ],
+    [
+     45949,
+     "<h2>Készen állsz a tisztaságra?</h2>",
+     "<h2>Céges ablaktisztítás Keszthelyen</h2>"
+    ],
+    [
+     46001,
+     "Kérj ingyenes helyszíni felmérést és árajánlatot Keszthelyen!",
+     "A helyszíni felmérésről telefonon is egyeztethetsz. <a class=\"eco-ke-route\" href=\"#ceges-ajanlat\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:6px;max-width:100%;overflow-wrap:anywhere\">Írásos ajánlatot kérek</a>"
+    ],
+    [
+     50408,
+     "Hogyan tudok időpontot foglalni ablaktisztításra Keszthelyen?",
+     "Hogyan kérhetek ajánlatot céges ablaktisztításra Keszthelyen?"
+    ],
+    [
      50531,
-     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is.",
-     "Telefonon a 06 70 240 8141-es számon vagy online, élő naptárunk szabad időpontjai közül választva foglalhatsz."
+     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is. Keszthelyen szezonban ajánlott 1-2 héttel előre foglalni.",
+     "A levélmintát kitöltve küldd el a kérést az info@ecocleantisztito.hu címre. Írd meg a kirakat vagy ablak méretét, darabszámát és magasságát. Jelezd, hogy melyik oldalról hozzáférhető, és egy vagy mindkét oldalt kérnéd tisztítani. Az árat és a vállalható időpontot írásban egyeztetjük. Az ajánlatkérés még nem foglalás."
+    ],
+    [
+     52317,
+     "A keszthelyi turisztikai szezonban heti vagy kétheti rendszeresség az ideális. Eső utáni expressz szolgáltatás is elérhető. A rendszeres tisztítás biztosítja a mindig vonzó megjelenést.",
+     "A szükséges gyakoriság a forgalomtól, az időjárástól és a kirakat elhelyezkedésétől függ. Egyszeri és rendszeres tisztításra is kérhetsz ajánlatot."
+    ],
+    [
+     52903,
+     "Rendszeres szerződéssel kedvezményes árazás.",
+     "Rendszeres tisztításra egyedi írásos ajánlatot adunk."
+    ],
+    [
+     53222,
+     "Igen! Hétvégi munkavégzés felár nélkül elérhető Keszthelyen. Ez különösen fontos üzletek és irodaházak számára, ahol hétközben nem szeretnék zavarni a működést.",
+     "A hétvégi és éjszakai munkavégzés lehetőségét és díját a helyszín, a feladat és a kívánt időpont alapján írásban egyeztetjük."
+    ],
+    [
+     53654,
+     "Havi vagy negyedéves rendszeres tisztítást biztosítunk fix díjjal és kedvezményes árazással. A keszthelyi szállodák, üzletek és irodaházak számára ez a legjobb megoldás.",
+     "A felületeket, a tisztítás gyakoriságát és az időpontokat együtt határozzuk meg. Ezek alapján írásban adunk ajánlatot a rendszeres munkára."
     ],
     [
      54509,
      "100% elégedettségi garanciát vállalunk! Ha bármilyen okból nem vagy elégedett, ingyen visszajövünk és újra elvégezzük a munkát. 15+ év alatt egyszer sem kellett élnünk ezzel a garanciával.",
      "Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszíni felméréskor megmondjuk, így előre tudod, mire számíthatsz."
+    ],
+    [
+     54891,
+     "<div class=\"cta-banner\" data-legacy-style=\"15\">\n            <h2 data-legacy-style=\"16\">Foglalj időpontot most!</h2>\n            <p data-legacy-style=\"17\">Keszthelyi ablaktisztítás – professzionális minőség, vegyszermentes biztonság.</p>\n            <div data-legacy-style=\"18\">\n                <a href=\"tel:+36702408141\" class=\"btn\" data-legacy-style=\"19\">📞 06 70 240 8141</a>\n                <a href=\"megrendeles.html#booking\" class=\"btn\" data-legacy-style=\"20\">🗓️ Online foglalás</a>\n            </div>\n        </div>",
+     "<div class=\"cta-banner\" id=\"ceges-ajanlat\" data-legacy-style=\"15\" style=\"scroll-margin-top:110px;overflow-wrap:anywhere\"><h2 data-legacy-style=\"16\" style=\"font-size:clamp(28px,4vw,48px)\">Kérj írásos ajánlatot</h2><p data-legacy-style=\"17\">Írd meg a kirakat vagy ablak méretét, darabszámát és magasságát. Jelezd, hogy melyik oldalról hozzáférhető, és egy vagy mindkét oldalt kérnéd tisztítani.</p><div data-legacy-style=\"18\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:12px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20ablaktiszt%C3%ADt%C3%A1s%20%E2%80%93%20Keszthely%20%C3%A9s%20k%C3%B6rny%C3%A9ke&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0AC%C3%A9gn%C3%A9v%3A%20%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0AAblak%20vagy%20kirakat%20t%C3%ADpusa%2C%20darabsz%C3%A1ma%2C%20m%C3%A9rete%20(m%C2%B2)%3A%20%0D%0AMagass%C3%A1g%20%C3%A9s%20hozz%C3%A1f%C3%A9r%C3%A9s%3A%20%0D%0ATiszt%C3%ADtand%C3%B3%20oldalak%20sz%C3%A1ma%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91pont%20vagy%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" class=\"btn\" data-legacy-style=\"20\" style=\"white-space:normal;max-width:100%\">Levélminta megnyitása</a><a href=\"tel:+36702408141\" class=\"btn\" data-legacy-style=\"19\">06 70 240 8141</a></div><p style=\"color:inherit;margin:18px auto 0;max-width:60ch\">A mintát a leveleződben szerkesztheted és küldheted el. Ha nem nyílik meg, írj közvetlenül az <strong>info@ecocleantisztito.hu</strong> címre. Az ajánlatkérés még nem foglalás.</p></div>"
+    ],
+    [
+     56174,
+     ">Céges ajánlatkérés ",
+     ">Matracra kérek ajánlatot "
     ],
     [
      56786,
@@ -29090,27 +29422,37 @@
   },
   "karpittisztitas-keszthely.html": {
    "beforeSha256": "29803240f410915e5e80d9ee4c240692e63150f49d1d42ecc966c2f493fc1a39",
-   "afterSha256": "44285e7f5e1f89144d6ae7a4623f27494f26a8bdc2a57c1786cea87fd19b42a6",
+   "afterSha256": "11239244f3b956c0e445f03f6c7163b47ca1563390e15d7d394a55e51ff891af",
    "edits": [
     [
-     398,
-     " – 18 000 Ft-tól | ECO Clean",
-     " – 10 500 Ft-tól | ECO Clean"
+     366,
+     "<title>Kárpittisztítás Keszthely – 18 000 Ft-tól | ECO Clean</title>",
+     "<title>Kárpittisztítás Keszthelyen – árkalkulátor és foglalás | ECO Clean</title>"
     ],
     [
-     502,
-     "szófa 18 000 Ft, L kanapé 20 000 Ft alap",
-     "szófa 10 500 Ft, L kanapé 15 000 Ft alap"
+     439,
+     "<meta name=\"description\" content=\"Kárpittisztítás Keszthelyen: szófa 18 000 Ft, L kanapé 20 000 Ft alapártól. Kiszállás körzet szerint, külön díjjal. Saját referenciafotók és online árkalkulátor.\">",
+     "<meta name=\"description\" content=\"Kárpittisztítás Keszthelyen. Egy kétszemélyes szófa tisztítása kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számolj árat és válassz időpontot!\">"
     ],
     [
-     1748,
-     "szófa 18 000 Ft, L kanapé 20 000 Ft alap",
-     "szófa 10 500 Ft, L kanapé 15 000 Ft alap"
+     1573,
+     "<meta property=\"og:title\" content=\"Prémium Kárpittisztítás Keszthely | ECO Clean - ⭐ 5.0 Értékelés\">",
+     "<meta property=\"og:title\" content=\"Kárpittisztítás Keszthelyen – árkalkulátor és foglalás | ECO Clean\">"
+    ],
+    [
+     1678,
+     "<meta property=\"og:description\" content=\"Kárpittisztítás Keszthelyen: szófa 18 000 Ft, L kanapé 20 000 Ft alapártól. Kiszállás körzet szerint, külön díjjal. Saját referenciafotók és online árkalkulátor.\">",
+     "<meta property=\"og:description\" content=\"Kárpittisztítás Keszthelyen. Egy kétszemélyes szófa tisztítása kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számolj árat és válassz időpontot!\">"
     ],
     [
      2067,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/img/karpittisztitas-utan-2.webp\"",
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/img/karpittisztitas-utan-2.jpg\""
+    ],
+    [
+     2756,
+     "\"description\": \"Vegyszermentes prémium kárpittisztítás Keszthelyen és a Keszthely környékén. Kanapék, fotelek, étkező székek, szállodai bútorok professzionális mélytisztítása ipari extrakciós technológiával. Atkaírtás tanúsítvánnyal! Borászatok, turistaházak, szállások, éttermek kiszolgálása.\"",
+     "\"description\": \"Kárpittisztítás Keszthelyen. Egy kétszemélyes szófa tisztítása kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számolj árat és válassz időpontot!\""
     ],
     [
      3697,
@@ -29121,6 +29463,11 @@
      3746,
      "\"areaServed\": [\n    {\n      \"@type\": \"City\",\n      \"name\": \"Keszthely\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Badacsonytomaj\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Badacsonytördemic\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Badacsonyörs\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Ábrahámhegy\"\n    },\n    {\n      \"@type\": \"City\",\n      \"name\": \"Tapolca\"\n    }\n  ]",
      "\"areaServed\": [{\"@type\":\"Place\",\"name\":\"Keszthely\"},{\"@type\":\"Place\",\"name\":\"Gyenesdiás\"},{\"@type\":\"Place\",\"name\":\"Vonyarcvashegy\"},{\"@type\":\"Place\",\"name\":\"Sármellék\"}]"
+    ],
+    [
+     4246,
+     "\"Szőnyegtisztítás\",",
+     "\"Foteltisztítás\","
     ],
     [
      4270,
@@ -29190,17 +29537,32 @@
     [
      11908,
      "<ul class=\"nav-mobile-menu eco-local-nav\" aria-label=\"Keszthely és környéke\"><li class=\"eco-local-area\">Keszthely és környéke</li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"karpittisztitas-keszthely.html\" aria-current=\"page\">Kárpittisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-keszthely.html\">Matractisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"szonyegtisztitas-keszthely.html\">Szőnyegtisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"takaritas-keszthely.html\">Takarítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"ablaktisztitas-keszthely.html\">Ablaktisztítás</a></li><li class=\"eco-local-nav-item eco-b2b-local\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>",
-     "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
+     "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>"
+    ],
+    [
+     13050,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Online foglalás</a>",
+     "<a href=\"#studio-kalkulator\" class=\"btn btn-primary\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Ár és foglalás</a>"
     ],
     [
      13859,
      "<ul class=\"nav-main eco-local-nav\" aria-label=\"Keszthely és környéke\"><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"karpittisztitas-keszthely.html\" aria-current=\"page\">Kárpittisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-keszthely.html\">Matractisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"szonyegtisztitas-keszthely.html\">Szőnyegtisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"takaritas-keszthely.html\">Takarítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"ablaktisztitas-keszthely.html\">Ablaktisztítás</a></li><li class=\"eco-local-nav-item eco-b2b-local\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>",
-     "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
+     "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>"
+    ],
+    [
+     14933,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Online foglalás</a>",
+     "<a href=\"#studio-kalkulator\" class=\"btn btn-primary\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Ár és foglalás</a>"
     ],
     [
      15199,
      "lang=\"en\" title=\"English version\" aria-label=\"English version\">EN</a>",
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
+    ],
+    [
+     15902,
+     "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
+     "<p class=\"gyor-lead\">Keszthelyen egy kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14 000 Ft</strong>, a külvárosban <strong>14 500 Ft</strong>, extrák nélkül.<br><a class=\"eco-ke-route\" href=\"szonyegtisztitas-keszthely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:6px;max-width:100%;overflow-wrap:anywhere\">Szőnyegtisztítás kizárólag cégeknek →</a></p>"
     ],
     [
      16420,
@@ -29231,6 +29593,11 @@
      17199,
      "<div class=\"gyor-actions\">",
      "<form class=\"eco-zip\" data-eco-zip data-city=\"keszthely\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-keszthely\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-keszthely\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-keszthely\" placeholder=\"pl. Keszthely vagy 8360\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-keszthely\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
+    ],
+    [
+     17414,
+     "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
+     "<p class=\"gyor-scope\">A kártyákon a tisztítás alapárát látod. A kalkulátorban válassz bútort és körzetet, majd a megrendelőben vedd át a tételeket és válassz időpontot.</p>"
     ],
     [
      17727,
@@ -29598,6 +29965,16 @@
      "<p>A belvárosi kiszállás 3 500 Ft, a külvárosi 4 000 Ft. A környéken a központtól légvonalban mért távolság számít. 10 km-ig 4 500 Ft, 10 km felett 20 km-ig 5 500 Ft, 20 km felett 40 km-ig 6 500 Ft a díj.</p><p><a href=\"#kiszallasi-korzetek\">Kiszállási körzetek és települések</a></p>"
     ],
     [
+     116496,
+     "Foglalj időpontot most!",
+     "Számold ki a tisztítás árát!"
+    ],
+    [
+     116892,
+     "<a href=\"megrendeles.html#booking\" class=\"btn\" data-legacy-style=\"20\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Online\n                    foglalás</a>",
+     "<a href=\"#studio-kalkulator\" class=\"btn\" data-legacy-style=\"20\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Ár és foglalás</a>"
+    ],
+    [
      117201,
      "<section class=\"med-section med-faq\"",
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-keszthely\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Keszthely és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-keszthely\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Keszthely központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával ellenőrizheted a díjat és a 60 perces munkára elérhető szabad napot. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Keszthely</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Gyenesdiás, Cserszegtomaj, Hévíz, Vonyarcvashegy, Alsópáhok, Felsőpáhok, Sármellék, Balatongyörök, Rezi, Szentgyörgyvár, Nemesbük, Karmacs, Vállus.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Bókaháza, Zalaapáti, Vindornyafok, Zalacsány, Nemesvita, Balatonederics, Lesencefalu, Zalaköveskút, Várvölgy, Esztergályhorváti, Zalavár, Gétye, Zalaszántó, Vindornyalak, Lesencetomaj, Kehidakustány, Lesenceistvánd, Szigliget, Ligetfalva, Szentpéterúr, Zalaszentmárton, Tilaj, Uzsa, Zalaszentlászló, Hegymagas, Vindornyaszőlős, Egeraracsa, Sénye, Raposka, Almásháza, Zalaszabar, Dióskál, Kallósd, Zalaigrice, Badacsonytördemic, Pacsa, Bazsi, Nagygörbő, Nemesrádó, Döbröce, Kisapáti, Nagyrada, Sümegprága, Padár, Tapolca, Nagykapornak, Nemesgulács, Balatonmagyaród, Kisgörbő, Sümegcsehi.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Alibánfa, Alsónemesapáti, Alsórajk, Apácatorna, Babosdöbréte, Bagod, Bak, Baktüttös, Batyk, Bocfölde, Bocska, Bodorfa, Bucsuta, Bérbaltavár, Bögöte, Börzönce, Csapi, Csatár, Csehi, Csehimindszent, Csipkerek, Dabronc, Dobronhegy, Dötk, Egervár, Fűzvölgy, Galambok, Garabonc, Gellénháza, Gelse, Gelsesziget, Gombosszeg, Győrvár, Gógánfa, Gősfa, Hahót, Hetyefő, Homokkomárom, Hosszúvölgy, Hosztót, Hottó, Iborfia, Jánosháza, Kacorlak, Karakó, Keléd, Kemendollár, Kerecseny, Kilimán, Kisberzseny, Kiskutas, Kispáli, Kisrécse, Kisvásárhely, Kolontár, Káptalanfa, Lakhegy, Lickóvadamos, Magyarszentmiklós, Magyarszerdahely, Megyer, Miháld, Mihályfa, Mikosszéplak, Milejszeg, Nagybakónak, Nagykanizsa, Nagykutas, Nagylengyel, Nagypáli, Nagyrécse, Nagytilaj, Nemeshany, Nemeshetés, Nemeskeresztúr, Olaszfa, Ormándlak, Orosztony, Pakod, Pat, Pethőhenye, Petrikeresztúr, Pusztaederics, Pusztamagyaród, Pusztaszentlászló, Pálfiszeg, Pókaszepetk, Pölöske, Pölöskefő, Pötréte, Rigács, Sand, Szalapa, Szentimrefalva, Szentkozmadombja, Szentliszló, Sárhida, Söjtör, Tekenye, Teskánd, Tófej, Türje, Tüskevár, Ukk, Vasboldogasszony, Veszprémgalsa, Vöckönd, Zalaboldogfa, Zalabér, Zalaegerszeg, Zalaerdőd, Zalagyömörő, Zalaistvánd, Zalakaros, Zalakomár, Zalameggyes, Zalamerenye, Zalaszegvár, Zalaszentbalázs, Zalaszentiván, Zalaszentjakab, Zalaszentlőrinc, Zalasárszeg, Zalatárnok, Zalavég, Zalaújlak, Újudvar.</p><p class=\"eco-local-src\">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-heviz.html\">Kárpittisztítás Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Kárpittisztítás Tapolca</a><a href=\"karpittisztitas-badacsony.html\">Kárpittisztítás Badacsony</a><a href=\"karpittisztitas-fonyod.html\">Kárpittisztítás Fonyód</a><a href=\"karpittisztitas-revfulop.html\">Kárpittisztítás Révfülöp</a><a href=\"karpittisztitas-balatonboglar.html\">Kárpittisztítás Balatonboglár</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
@@ -29606,6 +29983,11 @@
      122003,
      "a főoldali űrlapra visz",
      "a megrendelőoldalra visz"
+    ],
+    [
+     124083,
+     ">Céges ajánlatkérés ",
+     ">Matracra kérek ajánlatot "
     ],
     [
      124684,
@@ -49857,12 +50239,37 @@
   },
   "szonyegtisztitas-keszthely.html": {
    "beforeSha256": "02d5f2135994db9976b4958f400cb12da5307b2ae95547298ef5826ef143082c",
-   "afterSha256": "d9e7ac64a65ce4a75a994ff71319a188f8bba841c90c1f9d37f4ac9bae0bce1e",
+   "afterSha256": "d2bd6887c404e11721e5a456f5c672626fd9a614d3963c13e569bc7ca095cb2b",
    "edits": [
+    [
+     366,
+     "<title>Prémium Ipari Szőnyegtisztítás Keszthely | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
+     "<title>Céges szőnyegtisztítás Keszthelyen – ajánlatkérés | ECO Clean</title>"
+    ],
+    [
+     475,
+     "<meta name=\"description\" content=\"ECO Clean Keszthely ☎06702408141 ⭐ Prémium szőnyegtisztítás Keszthelyen. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával. 15+ év tapasztalat, 191+ elégedett ügyfél. INGYENES helyszíni felmérés!\">",
+     "<meta name=\"description\" content=\"Céges szőnyegtisztítás Keszthelyen irodáknak és szálláshelyeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\">"
+    ],
+    [
+     1101,
+     "<meta property=\"og:title\" content=\"Prémium Szőnyegtisztítás Keszthely | ECO Clean - ⭐ 5.0 Értékelés\">",
+     "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Keszthelyen – ajánlatkérés | ECO Clean\">"
+    ],
+    [
+     1207,
+     "<meta property=\"og:description\" content=\"Professzionális szőnyegtisztítás Keszthelyen. 15+ év tapasztalat, vegyszermentes technológia.\">",
+     "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Keszthelyen irodáknak és szálláshelyeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\">"
+    ],
     [
      1529,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/business-lounge.webp\"",
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/business-lounge.jpg\""
+    ],
+    [
+     2052,
+     "\"description\": \"Vegyszermentes prémium szőnyegtisztítás Keszthelyen és a Keszthely környékén. Professzionális ipari szőnyegtisztítás Keszthelyen és a Festetics-kastély és a Balaton Múzeum környékén. Szállodák, éttermek, irodák, üzletek szőnyegp\"",
+     "\"description\": \"Céges szőnyegtisztítás Keszthelyen irodáknak és szálláshelyeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\""
     ],
     [
      3467,
@@ -49880,9 +50287,34 @@
      "\"reviewCount\": \"219\""
     ],
     [
+     5179,
+     "Hogyan tudok időpontot foglalni ipari szőnyegtisztításra Keszthelyen?",
+     "Hogyan kérhetek ajánlatot céges szőnyegtisztításra Keszthelyen?"
+    ],
+    [
      5321,
-     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is.",
-     "Telefonon a 06 70 240 8141-es számon vagy online, élő naptárunk szabad időpontjai közül választva foglalhatsz."
+     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is. Keszthelyen szezonban ajánlott 1-2 héttel előre foglalni.",
+     "A levélmintát kitöltve küldd el a kérést az info@ecocleantisztito.hu címre. Írd meg, milyen és mennyire szennyezett a szőnyeg. Szőnyegpadlónál a becsült felületet négyzetméterben, futószőnyegnél a hosszt folyóméterben add meg. Az árat és a vállalható időpontot írásban egyeztetjük. Az ajánlatkérés még nem foglalás."
+    ],
+    [
+     6123,
+     "Az ipari elszívó technológiánknak köszönhetően 4-8 óra a száradási idő. Irodák, szállodák másnap reggel már használhatják a szőnyeget. Nyáron a keszthelyi meleg időben még gyorsabb.",
+     "A száradást a szőnyeg anyaga, a szellőzés és a páratartalom is befolyásolja. Ha fontos, mikor lehet újra használni a helyiséget, jelezd az ajánlatkérésben."
+    ],
+    [
+     6885,
+     "Igen, kifejezetten specializálódtunk üzleti ügyfelekre Keszthelyen! Éves karbantartási szerződéseket kínálunk kedvezményes árakkal. Szállodáknak szezon előtti és utáni nagytisztítást is vállalunk.",
+     "Igen. A helyiségek, a felület és a gyakoriság alapján egyedi írásos ajánlatot adunk. Szezon előtti és utáni nagytisztítást is kérhetsz."
+    ],
+    [
+     7607,
+     "Négyzetméter alapon számolunk. Szőnyegpadló 800 Ft/m²-től, irodaszőnyeg 900 Ft/m²-től, hotelszőnyeg 750 Ft/m²-től. Rendszeres szerződés esetén kedvezményes árazás érhető el.",
+     "A szőnyegpadló tisztítása 800 Ft/m²-től, az irodaszőnyegé 900 Ft/m²-től, a hotelszőnyegé 750 Ft/m²-től indul. A pontos árat írásos ajánlatban adjuk meg."
+    ],
+    [
+     7971,
+     "Igen! Hétvégi és éjszakai munkavégzés felár nélkül elérhető Keszthelyen. Ez különösen fontos irodaházak, szállodák és éttermek számára, ahol a munkaidő alatt nem szeretnék zavarni a működést.",
+     "A hétvégi és éjszakai munkavégzés lehetőségét és díját a helyszín, a feladat és a kívánt időpont alapján írásban egyeztetjük."
     ],
     [
      8676,
@@ -49907,12 +50339,22 @@
     [
      13018,
      "<ul class=\"nav-mobile-menu eco-local-nav\" aria-label=\"Keszthely és környéke\"><li class=\"eco-local-area\">Keszthely és környéke</li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"karpittisztitas-keszthely.html\">Kárpittisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-keszthely.html\">Matractisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"szonyegtisztitas-keszthely.html\" aria-current=\"page\">Szőnyegtisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"takaritas-keszthely.html\">Takarítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"ablaktisztitas-keszthely.html\">Ablaktisztítás</a></li><li class=\"eco-local-nav-item eco-b2b-local\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>",
-     "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
+     "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>"
+    ],
+    [
+     14092,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary\">🗓️ Online foglalás</a>",
+     "<a href=\"#ceges-ajanlat\" class=\"btn btn-primary\">Ajánlatkérés</a>"
     ],
     [
      14867,
      "<ul class=\"nav-main eco-local-nav\" aria-label=\"Keszthely és környéke\"><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"karpittisztitas-keszthely.html\">Kárpittisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-keszthely.html\">Matractisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"szonyegtisztitas-keszthely.html\" aria-current=\"page\">Szőnyegtisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"takaritas-keszthely.html\">Takarítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"ablaktisztitas-keszthely.html\">Ablaktisztítás</a></li><li class=\"eco-local-nav-item eco-b2b-local\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>",
-     "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
+     "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>"
+    ],
+    [
+     15873,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary\">🗓️ Online foglalás</a>",
+     "<a href=\"#ceges-ajanlat\" class=\"btn btn-primary\">Ajánlatkérés</a>"
     ],
     [
      17286,
@@ -49920,9 +50362,109 @@
      "5.0 (200+ Google-vélemény)"
     ],
     [
-     29663,
-     "Precíz érkezés, hamarosan elérhető online foglalási rendszerrel a nap 24 órájában.",
-     "Precíz érkezés, online foglalás élő naptárral a nap 24 órájában."
+     17345,
+     "<h1 class=\"subpage-hero-title\">Prémium Szőnyegtisztítás <span class=\"eco-gradient\">Keszthely</span></h1>",
+     "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Keszthelyen</span></h1>"
+    ],
+    [
+     17462,
+     "<p class=\"subpage-hero-desc\">\n                Professzionális ipari szőnyegtisztítás Keszthelyen és a Festetics-kastély és a Balaton Múzeum környékén. Szállodák, éttermek, irodák, üzletek szőnyegpadlóinak vegyszermentes mélytisztítása ipari extrakciós technológiával. 15+ év tapasztalat, 191+ elégedett üzleti partner.\n            </p>",
+     "<p class=\"subpage-hero-desc\">Szállodák, irodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. <strong>A rendelési minimum 25 000 Ft-tól indul.</strong> Az árat és az időpontot írásban egyeztetjük.</p>"
+    ],
+    [
+     17857,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary btn-lg\">\n                    🗓️ Online foglalás\n                </a>",
+     "<a href=\"#ceges-ajanlat\" class=\"btn btn-primary btn-lg\" style=\"white-space:normal\">Írásos ajánlatot kérek</a>"
+    ],
+    [
+     18175,
+     "<div class=\"trust-badges\" data-legacy-style=\"2\">",
+     "<div style=\"font-size:15px;margin-top:12px\"><a class=\"eco-ke-route\" href=\"karpittisztitas-keszthely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:6px;max-width:100%;overflow-wrap:anywhere\">Kanapé és fotel tisztítása Keszthelyen</a></div><div class=\"trust-badges\" data-legacy-style=\"2\">"
+    ],
+    [
+     18647,
+     "<span class=\"number\">100%</span>\n                    <span class=\"label\">vegyszermentes</span>",
+     "<span class=\"number\" style=\"font-size:1.15rem\">Céges</span><span class=\"label\">szolgáltatás</span>"
+    ],
+    [
+     18827,
+     "<span class=\"number\">4-6</span>\n                    <span class=\"label\">óra száradás</span>",
+     "<span class=\"number\" style=\"font-size:1.15rem\">Írásos</span><span class=\"label\">ajánlat</span>"
+    ],
+    [
+     20097,
+     "Vendégváltás közötti expressz szolgáltatás.",
+     "A vendégváltás időkeretét előre egyeztetjük."
+    ],
+    [
+     20285,
+     "Expressz vendégváltás közötti tisztítás",
+     "Tisztítás két vendég között"
+    ],
+    [
+     21373,
+     "Hétvégi munkavégzés felár nélkül",
+     "Hétvégi munkavégzés külön egyeztetéssel"
+    ],
+    [
+     21490,
+     "Hétvégi munkavégzés felár nélkül",
+     "Hétvégi munkavégzés külön egyeztetéssel"
+    ],
+    [
+     21556,
+     "Nagy területek kedvezményesen",
+     "Nagy területekre egyedi ajánlat"
+    ],
+    [
+     22168,
+     "Expressz vendégváltás",
+     "Egyeztetett vendégváltás"
+    ],
+    [
+     22297,
+     "Kedvezményes csomag több egységre",
+     "Közös ajánlat több egységre"
+    ],
+    [
+     24637,
+     "<span>Kedvezmény</span>",
+     "<span>Egyedi ár</span>"
+    ],
+    [
+     25425,
+     "Éves szerződés: -20%",
+     "Éves szerződés egyedi ajánlattal"
+    ],
+    [
+     26312,
+     "500m²+ kedvezmény",
+     "500 m² felett is egyedi ajánlat"
+    ],
+    [
+     26401,
+     "Hétvégi munkavégzés felár nélkül",
+     "Hétvégi munkavégzés külön egyeztetéssel"
+    ],
+    [
+     26676,
+     "💡 Tipp: Hétvégi és éjszakai munkavégzés felár nélkül!",
+     "A hétvégi vagy éjszakai munkarendet jelezd az ajánlatkérésben."
+    ],
+    [
+     27761,
+     "<p>Részletes írásos ajánlat 24 órán belül. Pontos m² alapú kalkuláció.</p>",
+     "<p>A feladatok, a helyszín és az ütemezés alapján írásban adunk egyedi ajánlatot.</p>"
+    ],
+    [
+     28578,
+     "Ipari elszívó technológiával 4-8 óra száradási idő. Irodák másnap használhatók.",
+     "A száradási idő az anyagtól és a szellőzéstől függ. A helyiségek használatát is figyelembe vesszük az ütemezésnél."
+    ],
+    [
+     29624,
+     "Nem kell egész nap várnod a \"szemlét\". Precíz érkezés, hamarosan elérhető online foglalási rendszerrel a nap 24 órájában.",
+     "Írd meg, mikor tudsz beengedni minket, és milyen munkarendhez kell igazodnunk. Az időpontot írásban egyeztetjük."
     ],
     [
      30169,
@@ -49955,6 +50497,16 @@
      "ez a megoldás frissebb, tisztább szőnyegeket ad a vendégeknek és a dolgozóknak."
     ],
     [
+     33998,
+     "Gyorsan szárad (4-8 óra alatt járható)",
+     "A használatot a teljes száradás után javasoljuk"
+    ],
+    [
+     34592,
+     "Éves karbantartási szerződéssel <strong>-20% kedvezményt</strong> biztosítunk, és hétvégi/éjszakai munkavégzést is vállalunk felár nélkül.",
+     "Éves karbantartásra, hétvégi vagy éjszakai munkára kérj <strong>egyedi írásos ajánlatot</strong>."
+    ],
+    [
      35017,
      "<div class=\"section-label\">Garanciáink</div>",
      "<div class=\"section-label\">Amit vállalunk</div>"
@@ -49985,14 +50537,89 @@
      "<h3>Szálkímélő tisztítás</h3>"
     ],
     [
+     38529,
+     "💡 Foglalj 2-3 héttel előre - nagy a kereslet!",
+     "A tervezett nyitás dátumát is írd meg az ajánlatkérésben."
+    ],
+    [
+     38771,
+     "Főszezon - szállodák vendégváltás közötti expressz szőnyegtisztítása. A keszthelyi meleg időnek köszönhetően 4-6 óra száradás.",
+     "Főszezonban a következő vendég érkezése előtt a szőnyeg teljes száradására is időt kell hagyni."
+    ],
+    [
+     38948,
+     "💡 Expressz szolgáltatás elérhető szállodáknak!",
+     "Add meg a távozás és az érkezés időpontját is."
+    ],
+    [
+     39373,
+     "💡 Éves karbantartási szerződés: -20% kedvezmény!",
+     "Éves karbantartáshoz írd meg a tervezett gyakoriságot."
+    ],
+    [
+     39741,
+     "kedvezményes áron.</p>",
+     "egyedi ajánlat alapján.</p>"
+    ],
+    [
+     39810,
+     "💡 -15% téli kedvezmény januárban!",
+     "Januári munkára kérj egyedi írásos ajánlatot."
+    ],
+    [
+     46412,
+     "<h2>Készen állsz a tisztaságra?</h2>",
+     "<h2>Céges szőnyegtisztítás Keszthelyen</h2>"
+    ],
+    [
+     46464,
+     "Kérj ingyenes helyszíni felmérést és árajánlatot Keszthelyen!",
+     "A helyszíni felmérésről telefonon is egyeztethetsz. <a class=\"eco-ke-route\" href=\"#ceges-ajanlat\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:6px;max-width:100%;overflow-wrap:anywhere\">Írásos ajánlatot kérek</a>"
+    ],
+    [
+     50877,
+     "Hogyan tudok időpontot foglalni ipari szőnyegtisztításra Keszthelyen?",
+     "Hogyan kérhetek ajánlatot céges szőnyegtisztításra Keszthelyen?"
+    ],
+    [
      51008,
-     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is.",
-     "Telefonon a 06 70 240 8141-es számon vagy online, élő naptárunk szabad időpontjai közül választva foglalhatsz."
+     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is. Keszthelyen szezonban ajánlott 1-2 héttel előre foglalni.",
+     "A levélmintát kitöltve küldd el a kérést az info@ecocleantisztito.hu címre. Írd meg, milyen és mennyire szennyezett a szőnyeg. Szőnyegpadlónál a becsült felületet négyzetméterben, futószőnyegnél a hosszt folyóméterben add meg. Az árat és a vállalható időpontot írásban egyeztetjük. Az ajánlatkérés még nem foglalás."
+    ],
+    [
+     51982,
+     "Az ipari elszívó technológiánknak köszönhetően 4-8 óra a száradási idő. Irodák, szállodák másnap reggel már használhatják a szőnyeget. Nyáron a keszthelyi meleg időben még gyorsabb.",
+     "A száradást a szőnyeg anyaga, a szellőzés és a páratartalom is befolyásolja. Ha fontos, mikor lehet újra használni a helyiséget, jelezd az ajánlatkérésben."
+    ],
+    [
+     52916,
+     "Igen, kifejezetten specializálódtunk üzleti ügyfelekre Keszthelyen! Éves karbantartási szerződéseket kínálunk kedvezményes árakkal. Szállodáknak szezon előtti és utáni nagytisztítást is vállalunk.",
+     "Igen. A helyiségek, a felület és a gyakoriság alapján egyedi írásos ajánlatot adunk. Szezon előtti és utáni nagytisztítást is kérhetsz."
+    ],
+    [
+     53810,
+     "Négyzetméter alapon számolunk. Szőnyegpadló 800 Ft/m²-től, irodaszőnyeg 900 Ft/m²-től, hotelszőnyeg 750 Ft/m²-től. Rendszeres szerződés esetén kedvezményes árazás érhető el.",
+     "A szőnyegpadló tisztítása 800 Ft/m²-től, az irodaszőnyegé 900 Ft/m²-től, a hotelszőnyegé 750 Ft/m²-től indul. A pontos árat írásos ajánlatban adjuk meg."
+    ],
+    [
+     54260,
+     "Igen! Hétvégi és éjszakai munkavégzés felár nélkül elérhető Keszthelyen. Ez különösen fontos irodaházak, szállodák és éttermek számára, ahol a munkaidő alatt nem szeretnék zavarni a működést.",
+     "A hétvégi és éjszakai munkavégzés lehetőségét és díját a helyszín, a feladat és a kívánt időpont alapján írásban egyeztetjük."
     ],
     [
      55137,
      "100% elégedettségi garanciát vállalunk! Ha bármilyen okból nem vagy elégedett, ingyen visszajövünk és újra elvégezzük a munkát. 15+ év alatt egyszer sem kellett élnünk ezzel a garanciával.",
      "Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszíni felméréskor megmondjuk, így előre tudod, mire számíthatsz."
+    ],
+    [
+     55519,
+     "<div class=\"cta-banner\" data-legacy-style=\"15\">\n            <h2 data-legacy-style=\"16\">Foglalj időpontot most!</h2>\n            <p data-legacy-style=\"17\">Keszthelyi szőnyegtisztítás – professzionális minőség, vegyszermentes biztonság.</p>\n            <div data-legacy-style=\"18\">\n                <a href=\"tel:+36702408141\" class=\"btn\" data-legacy-style=\"19\">📞 06 70 240 8141</a>\n                <a href=\"megrendeles.html#booking\" class=\"btn\" data-legacy-style=\"20\">🗓️ Online foglalás</a>\n            </div>\n        </div>",
+     "<div class=\"cta-banner\" id=\"ceges-ajanlat\" data-legacy-style=\"15\" style=\"scroll-margin-top:110px;overflow-wrap:anywhere\"><h2 data-legacy-style=\"16\" style=\"font-size:clamp(28px,4vw,48px)\">Kérj írásos ajánlatot</h2><p data-legacy-style=\"17\">Írd meg, milyen és mennyire szennyezett a szőnyeg. Szőnyegpadlónál a becsült felületet négyzetméterben, futószőnyegnél a hosszt folyóméterben add meg.</p><div data-legacy-style=\"18\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:12px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Keszthely%20%C3%A9s%20k%C3%B6rny%C3%A9ke&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0AC%C3%A9gn%C3%A9v%3A%20%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20fel%C3%BClet%20(m%C2%B2)%20vagy%20hossz%20(fm)%3A%20%0D%0AFoltok%2C%20b%C3%BAtorok%2C%20hozz%C3%A1f%C3%A9r%C3%A9s%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91pont%20vagy%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" class=\"btn\" data-legacy-style=\"20\" style=\"white-space:normal;max-width:100%\">Levélminta megnyitása</a><a href=\"tel:+36702408141\" class=\"btn\" data-legacy-style=\"19\">06 70 240 8141</a></div><p style=\"color:inherit;margin:18px auto 0;max-width:60ch\">A mintát a leveleződben szerkesztheted és küldheted el. Ha nem nyílik meg, írj közvetlenül az <strong>info@ecocleantisztito.hu</strong> címre. Az ajánlatkérés még nem foglalás.</p></div>"
+    ],
+    [
+     56804,
+     ">Céges ajánlatkérés ",
+     ">Matracra kérek ajánlatot "
     ],
     [
      57416,
@@ -52884,12 +53511,37 @@
   },
   "takaritas-keszthely.html": {
    "beforeSha256": "f4dc7ab09e45847ca25380d63ccf2135a5a3930756e4fab94ba59a4644bade46",
-   "afterSha256": "a82af633c145518fef1665f3b0d6dad5ee65b34828bce01a7d429e886144ff3c",
+   "afterSha256": "5886897f3d89c28fada09581134109189985e7de99483b329cc4ef393eb8923d",
    "edits": [
+    [
+     366,
+     "<title>Prémium Professzionális Takarítás Keszthely | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
+     "<title>Céges takarítás Keszthelyen – árak és ajánlatkérés | ECO Clean</title>"
+    ],
+    [
+     478,
+     "<meta name=\"description\" content=\"ECO Clean Keszthely ☎06702408141 ⭐ Prémium takarítás Keszthelyen. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával. 15+ év tapasztalat, 191+ elégedett ügyfél. INGYENES helyszíni felmérés!\">",
+     "<meta name=\"description\" content=\"Céges takarítás Keszthelyen irodáknak, üzleteknek és szálláshelyeknek. A rendelési minimum 30 000 Ft-tól indul. Kérj ajánlatot alkalmi vagy rendszeres munkára!\">"
+    ],
+    [
+     1069,
+     "<meta property=\"og:title\" content=\"Prémium Takarítás Keszthely | ECO Clean - ⭐ 5.0 Értékelés\">",
+     "<meta property=\"og:title\" content=\"Céges takarítás Keszthelyen – árak és ajánlatkérés | ECO Clean\">"
+    ],
+    [
+     1168,
+     "<meta property=\"og:description\" content=\"Professzionális takarítás Keszthelyen. 15+ év tapasztalat, vegyszermentes technológia.\">",
+     "<meta property=\"og:description\" content=\"Céges takarítás Keszthelyen irodáknak, üzleteknek és szálláshelyeknek. A rendelési minimum 30 000 Ft-tól indul. Kérj ajánlatot alkalmi vagy rendszeres munkára!\">"
+    ],
     [
      1476,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/cleaning-atrium.webp\"",
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/cleaning-atrium.jpg\""
+    ],
+    [
+     1978,
+     "\"description\": \"Vegyszermentes prémium takarítás Keszthelyen és a Keszthely környékén. Professzionális ipari takarítás Keszthelyen és a Festetics-kastély és a Balaton Múzeum környékén. Irodák, szállodák, éttermek, üzletek komplex takarít\"",
+     "\"description\": \"Céges takarítás Keszthelyen irodáknak, üzleteknek és szálláshelyeknek. A rendelési minimum 30 000 Ft-tól indul. Kérj ajánlatot alkalmi vagy rendszeres munkára!\""
     ],
     [
      3379,
@@ -52907,9 +53559,39 @@
      "\"reviewCount\": \"219\""
     ],
     [
+     5083,
+     "Hogyan tudok időpontot foglalni professzionális takarításra Keszthelyen?",
+     "Hogyan kérhetek ajánlatot céges takarításra Keszthelyen?"
+    ],
+    [
      5228,
-     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is.",
-     "Telefonon a 06 70 240 8141-es számon vagy online, élő naptárunk szabad időpontjai közül választva foglalhatsz."
+     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is. Keszthelyen szezonban ajánlott 1-2 héttel előre foglalni.",
+     "A levélmintát kitöltve küldd el a kérést az info@ecocleantisztito.hu címre. Írd meg a helyiség típusát, alapterületét, az elvégzendő feladatokat és a kívánt gyakoriságot. Szálláshely esetén jelezd a vendégváltás időkeretét is. Az árat és a vállalható időpontot írásban egyeztetjük. Az ajánlatkérés még nem foglalás."
+    ],
+    [
+     5888,
+     "Vállaltok vendégváltás közötti expressz takarítást szálláshelyeknek?",
+     "Kérhetek takarítást vendégváltáskor?"
+    ],
+    [
+     6029,
+     "Igen! Az Airbnb és Booking szállásadók számára expressz vendégváltás közötti takarítást kínálunk Keszthelyen. 2-4 óra alatt elvégezzük a teljes takarítást, ágynemű- és törölközőcserével együtt.",
+     "Igen, a vendégek távozása és a következő érkezés közötti időre is kérhetsz ajánlatot. A helyiségek és a feladatok alapján írásban jelezzük, hogy vállalható-e a munka a megadott időkeretben."
+    ],
+    [
+     6799,
+     "Igen! Napi, heti vagy havi rendszeres irodatakarítást is vállalunk Keszthelyen. Fix havi díjas szerződéssel kedvezményes árazást biztosítunk. Portaszolgálattal kombinált csomagok is elérhetők.",
+     "Igen, napi, heti vagy havi takarításra is kérhetsz ajánlatot. A feladatlistát, az ütemezést és az elszámolást írásban rögzítjük."
+    ],
+    [
+     7178,
+     "A minimális rendelési összeg 30 000 Ft. Rendszeres megbízás esetén kedvezményes árazás érhető el. Irodatakarítás 150 Ft/m²-től, nagytakarítás 350 Ft/m²-től.",
+     "A rendelési minimum 30 000 Ft-tól indul. Az irodatakarítás 150 Ft/m²-től, a nagytakarítás 350 Ft/m²-től kérhető. A pontos díjat írásos ajánlatban adjuk meg."
+    ],
+    [
+     7519,
+     "Igen! Éjszakai és hajnali munkavégzés lehetséges Keszthelyen. Ez különösen fontos éttermek, szállodák és irodaházak számára, ahol nappal nem szeretnék zavarni a működést.",
+     "A nyitvatartáson kívüli munkára is kérhetsz ajánlatot. A vállalható időpontot és a díjat írásban egyeztetjük."
     ],
     [
      8552,
@@ -52934,12 +53616,22 @@
     [
      12852,
      "<ul class=\"nav-mobile-menu eco-local-nav\" aria-label=\"Keszthely és környéke\"><li class=\"eco-local-area\">Keszthely és környéke</li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"karpittisztitas-keszthely.html\">Kárpittisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-keszthely.html\">Matractisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"szonyegtisztitas-keszthely.html\">Szőnyegtisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"takaritas-keszthely.html\" aria-current=\"page\">Takarítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"ablaktisztitas-keszthely.html\">Ablaktisztítás</a></li><li class=\"eco-local-nav-item eco-b2b-local\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>",
-     "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
+     "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>"
+    ],
+    [
+     13926,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary\">🗓️ Online foglalás</a>",
+     "<a href=\"#ceges-ajanlat\" class=\"btn btn-primary\">Ajánlatkérés</a>"
     ],
     [
      14701,
      "<ul class=\"nav-main eco-local-nav\" aria-label=\"Keszthely és környéke\"><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"karpittisztitas-keszthely.html\">Kárpittisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-keszthely.html\">Matractisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"szonyegtisztitas-keszthely.html\">Szőnyegtisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"takaritas-keszthely.html\" aria-current=\"page\">Takarítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"ablaktisztitas-keszthely.html\">Ablaktisztítás</a></li><li class=\"eco-local-nav-item eco-b2b-local\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>",
-     "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
+     "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>"
+    ],
+    [
+     15707,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary\">🗓️ Online foglalás</a>",
+     "<a href=\"#ceges-ajanlat\" class=\"btn btn-primary\">Ajánlatkérés</a>"
     ],
     [
      17106,
@@ -52947,9 +53639,74 @@
      "5.0 (200+ Google-vélemény)"
     ],
     [
-     29572,
-     "Precíz érkezés, hamarosan elérhető online foglalási rendszerrel a nap 24 órájában.",
-     "Precíz érkezés, online foglalás élő naptárral a nap 24 órájában."
+     17165,
+     "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Keszthely</span></h1>",
+     "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Keszthelyen</span></h1>"
+    ],
+    [
+     17275,
+     "<p class=\"subpage-hero-desc\">\n                Professzionális ipari takarítás Keszthelyen és a Festetics-kastély és a Balaton Múzeum környékén. Irodák, szállodák, éttermek, üzletek komplex takarítása vegyszermentes technológiával. 15+ év tapasztalat, 191+ elégedett üzleti partner.\n            </p>",
+     "<p class=\"subpage-hero-desc\">Irodák, üzletek és szálláshelyek egyszeri vagy rendszeres takarítását vállaljuk. Vendégváltásnál írd meg, mikor távoznak és érkeznek a vendégek. <strong>A rendelési minimum 30 000 Ft-tól indul.</strong> Az árat és az időpontot írásban egyeztetjük.</p>"
+    ],
+    [
+     17633,
+     "<a href=\"megrendeles.html#booking\" class=\"btn btn-primary btn-lg\">\n                    🗓️ Online foglalás\n                </a>",
+     "<a href=\"#ceges-ajanlat\" class=\"btn btn-primary btn-lg\" style=\"white-space:normal\">Írásos ajánlatot kérek</a>"
+    ],
+    [
+     17951,
+     "<div class=\"trust-badges\" data-legacy-style=\"2\">",
+     "<div style=\"font-size:15px;margin-top:12px\"><a class=\"eco-ke-route\" href=\"karpittisztitas-keszthely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:6px;max-width:100%;overflow-wrap:anywhere\">Kanapé és fotel tisztítása Keszthelyen</a></div><div class=\"trust-badges\" data-legacy-style=\"2\">"
+    ],
+    [
+     18423,
+     "<span class=\"number\">100%</span>\n                    <span class=\"label\">vegyszermentes</span>",
+     "<span class=\"number\" style=\"font-size:1.15rem\">Céges</span><span class=\"label\">szolgáltatás</span>"
+    ],
+    [
+     18603,
+     "<span class=\"number\">4-6</span>\n                    <span class=\"label\">óra száradás</span>",
+     "<span class=\"number\" style=\"font-size:1.15rem\">Írásos</span><span class=\"label\">ajánlat</span>"
+    ],
+    [
+     19823,
+     "Vendégváltás közötti expressz takarítás,",
+     "Takarítás két vendég között,"
+    ],
+    [
+     20025,
+     "Expressz vendégváltás 2-4 óra alatt",
+     "Vendégváltás előre egyeztetett időben"
+    ],
+    [
+     24542,
+     "rendszeres megbízás kedvezmény",
+     "rendszeres megbízás egyedi áron"
+    ],
+    [
+     25176,
+     "Vendégváltás expresszben",
+     "Takarítás vendégváltáskor"
+    ],
+    [
+     25271,
+     "Szezonális szerződés: -15%",
+     "Szezonális szerződés egyedi ajánlattal"
+    ],
+    [
+     26265,
+     "Havi fix díjas szerződés",
+     "Havi elszámolás megállapodás szerint"
+    ],
+    [
+     27648,
+     "<p>Részletes írásos ajánlat 24 órán belül. Fix havi díj vagy alkalmankénti elszámolás.</p>",
+     "<p>A feladatok, a helyszín és az ütemezés alapján írásban adunk egyedi ajánlatot.</p>"
+    ],
+    [
+     29533,
+     "Nem kell egész nap várnod a \"szemlét\". Precíz érkezés, hamarosan elérhető online foglalási rendszerrel a nap 24 órájában.",
+     "Írd meg, mikor tudsz beengedni minket, és milyen munkarendhez kell igazodnunk. Az időpontot írásban egyeztetjük."
     ],
     [
      30078,
@@ -52970,6 +53727,16 @@
      33121,
      "éttermi felületek <strong>fertőtlenítése</strong>",
      "éttermi felületek <strong>higiénikus tisztítása</strong>"
+    ],
+    [
+     33569,
+     "<strong>vendégváltás közötti expressz takarítást</strong> kínálunk. 2-4 óra alatt teljes körű takarítás.",
+     "<strong>takarítást vállalunk két vendég között</strong>. Az időigény a szobák számától és a feladatoktól függ."
+    ],
+    [
+     33847,
+     "Több egységre kedvezményes csomag",
+     "Több egységre közös ajánlat"
     ],
     [
      34655,
@@ -52997,19 +53764,99 @@
      "<h3>Pontos érkezés</h3>\n                    <p>Precízen érkezünk a megbeszélt időpontra, és ha mégis közbejön valami, előre telefonálunk.</p>"
     ],
     [
+     38133,
+     "💡 Szezon előtti csomag ajánlat kérése: -10%!",
+     "Szezon előtt írd meg a tervezett nyitás napját."
+    ],
+    [
+     38374,
+     "Főszezon Keszthelyen - vendégváltás közötti expressz takarítás szálláshelyeknek.",
+     "Főszezonban szálláshelyeknek is vállalunk takarítást vendégváltáskor."
+    ],
+    [
+     38560,
+     "💡 Vendégváltás expressz: 2-4 óra alatt kész!",
+     "A vendégváltás időkeretét előre egyeztetjük."
+    ],
+    [
+     38977,
+     "💡 Szezonzáró csomag: kedvezményes árazás!",
+     "Szezonzáró munkára kérj írásos ajánlatot."
+    ],
+    [
+     39338,
+     "kedvezményes áron.</p>",
+     "egyedi ajánlat alapján.</p>"
+    ],
+    [
+     39407,
+     "💡 -15% téli kedvezmény januárban!",
+     "Januári munkára kérj egyedi írásos ajánlatot."
+    ],
+    [
+     45949,
+     "<h2>Készen állsz a tisztaságra?</h2>",
+     "<h2>Céges takarítás Keszthelyen</h2>"
+    ],
+    [
+     46001,
+     "Kérj ingyenes helyszíni felmérést és árajánlatot Keszthelyen!",
+     "A helyszíni felmérésről telefonon is egyeztethetsz. <a class=\"eco-ke-route\" href=\"#ceges-ajanlat\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:6px;max-width:100%;overflow-wrap:anywhere\">Írásos ajánlatot kérek</a>"
+    ],
+    [
      47910,
      "Fürdőszobák fertőtlenítése",
      "Fürdőszobák higiénikus tisztítása"
     ],
     [
+     50444,
+     "Hogyan tudok időpontot foglalni professzionális takarításra Keszthelyen?",
+     "Hogyan kérhetek ajánlatot céges takarításra Keszthelyen?"
+    ],
+    [
      50578,
-     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is.",
-     "Telefonon a 06 70 240 8141-es számon vagy online, élő naptárunk szabad időpontjai közül választva foglalhatsz."
+     "Telefonon a 06 70 240 8141-es számon tudunk egyeztetni, de hamarosan elérhető lesz AI-vezérelt Online Foglalási Rendszerünk is. Keszthelyen szezonban ajánlott 1-2 héttel előre foglalni.",
+     "A levélmintát kitöltve küldd el a kérést az info@ecocleantisztito.hu címre. Írd meg a helyiség típusát, alapterületét, az elvégzendő feladatokat és a kívánt gyakoriságot. Szálláshely esetén jelezd a vendégváltás időkeretét is. Az árat és a vállalható időpontot írásban egyeztetjük. Az ajánlatkérés még nem foglalás."
+    ],
+    [
+     51421,
+     "Vállaltok vendégváltás közötti expressz takarítást szálláshelyeknek?",
+     "Kérhetek takarítást vendégváltáskor?"
+    ],
+    [
+     51551,
+     "Igen! Az Airbnb és Booking szállásadók számára expressz vendégváltás közötti takarítást kínálunk Keszthelyen. 2-4 óra alatt elvégezzük a teljes takarítást, ágynemű- és törölközőcserével együtt.",
+     "Igen, a vendégek távozása és a következő érkezés közötti időre is kérhetsz ajánlatot. A helyiségek és a feladatok alapján írásban jelezzük, hogy vállalható-e a munka a megadott időkeretben."
+    ],
+    [
+     52493,
+     "Igen! Napi, heti vagy havi rendszeres irodatakarítást is vállalunk Keszthelyen. Fix havi díjas szerződéssel kedvezményes árazást biztosítunk. Portaszolgálattal kombinált csomagok is elérhetők.",
+     "Igen, napi, heti vagy havi takarításra is kérhetsz ajánlatot. A feladatlistát, az ütemezést és az elszámolást írásban rögzítjük."
+    ],
+    [
+     52958,
+     "A minimális rendelési összeg 30 000 Ft. Rendszeres megbízás esetén kedvezményes árazás érhető el. Irodatakarítás 150 Ft/m²-től, nagytakarítás 350 Ft/m²-től.",
+     "A rendelési minimum 30 000 Ft-tól indul. Az irodatakarítás 150 Ft/m²-től, a nagytakarítás 350 Ft/m²-től kérhető. A pontos díjat írásos ajánlatban adjuk meg."
+    ],
+    [
+     53385,
+     "Igen! Éjszakai és hajnali munkavégzés lehetséges Keszthelyen. Ez különösen fontos éttermek, szállodák és irodaházak számára, ahol nappal nem szeretnék zavarni a működést.",
+     "A nyitvatartáson kívüli munkára is kérhetsz ajánlatot. A vállalható időpontot és a díjat írásban egyeztetjük."
     ],
     [
      54676,
      "100% elégedettségi garanciát vállalunk! Ha bármilyen okból nem vagy elégedett, ingyen visszajövünk és újra elvégezzük a munkát. 15+ év alatt egyszer sem kellett élnünk ezzel a garanciával.",
      "Az első alkalommal mindent megteszünk, amit az anyag elbír. Ha egy folt vagy elszíneződés tisztítással nem távolítható el, azt már a helyszíni felméréskor megmondjuk, így előre tudod, mire számíthatsz."
+    ],
+    [
+     55058,
+     "<div class=\"cta-banner\" data-legacy-style=\"15\">\n            <h2 data-legacy-style=\"16\">Foglalj időpontot most!</h2>\n            <p data-legacy-style=\"17\">Keszthelyi takarítás – professzionális minőség, vegyszermentes biztonság.</p>\n            <div data-legacy-style=\"18\">\n                <a href=\"tel:+36702408141\" class=\"btn\" data-legacy-style=\"19\">📞 06 70 240 8141</a>\n                <a href=\"megrendeles.html#booking\" class=\"btn\" data-legacy-style=\"20\">🗓️ Online foglalás</a>\n            </div>\n        </div>",
+     "<div class=\"cta-banner\" id=\"ceges-ajanlat\" data-legacy-style=\"15\" style=\"scroll-margin-top:110px;overflow-wrap:anywhere\"><h2 data-legacy-style=\"16\" style=\"font-size:clamp(28px,4vw,48px)\">Kérj írásos ajánlatot</h2><p data-legacy-style=\"17\">Írd meg a helyiség típusát, alapterületét, az elvégzendő feladatokat és a kívánt gyakoriságot. Szálláshely esetén jelezd a vendégváltás időkeretét is.</p><div data-legacy-style=\"18\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:12px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20takar%C3%ADt%C3%A1s%20%E2%80%93%20Keszthely%20%C3%A9s%20k%C3%B6rny%C3%A9ke&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0AC%C3%A9gn%C3%A9v%3A%20%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0AHelyis%C3%A9g%20t%C3%ADpusa%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AFeladatok%20%C3%A9s%20gyakoris%C3%A1g%3A%20%0D%0AVend%C3%A9gv%C3%A1lt%C3%A1s%20id%C5%91kerete%2C%20ha%20van%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91pont%20vagy%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" class=\"btn\" data-legacy-style=\"20\" style=\"white-space:normal;max-width:100%\">Levélminta megnyitása</a><a href=\"tel:+36702408141\" class=\"btn\" data-legacy-style=\"19\">06 70 240 8141</a></div><p style=\"color:inherit;margin:18px auto 0;max-width:60ch\">A mintát a leveleződben szerkesztheted és küldheted el. Ha nem nyílik meg, írj közvetlenül az <strong>info@ecocleantisztito.hu</strong> címre. Az ajánlatkérés még nem foglalás.</p></div>"
+    ],
+    [
+     56336,
+     ">Céges ajánlatkérés ",
+     ">Matracra kérek ajánlatot "
     ],
     [
      56948,

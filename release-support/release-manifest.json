@@ -15484,8 +15484,8 @@
       "source": "demo/ablaktisztitas-heviz.html"
     },
     "ablaktisztitas-keszthely.html": {
-      "sha256": "9b42e285438c2b297258290ac4760c1288b0460ea772cb29f009b294f468d2b9",
-      "bytes": 75058,
+      "sha256": "65951ed264ce68ac95de28850e602473df5667518e1c0175386636b318074bcf",
+      "bytes": 76704,
       "source": "demo/ablaktisztitas-keszthely.html"
     },
     "ablaktisztitas-komarom.html": {
@@ -16869,8 +16869,8 @@
       "source": "demo/karpittisztitas-kalocsa.html"
     },
     "karpittisztitas-keszthely.html": {
-      "sha256": "44285e7f5e1f89144d6ae7a4623f27494f26a8bdc2a57c1786cea87fd19b42a6",
-      "bytes": 154348,
+      "sha256": "11239244f3b956c0e445f03f6c7163b47ca1563390e15d7d394a55e51ff891af",
+      "bytes": 154469,
       "source": "demo/karpittisztitas-keszthely.html"
     },
     "karpittisztitas-kiskoros.html": {
@@ -17584,8 +17584,8 @@
       "source": "demo/szonyegtisztitas-heviz.html"
     },
     "szonyegtisztitas-keszthely.html": {
-      "sha256": "d9e7ac64a65ce4a75a994ff71319a188f8bba841c90c1f9d37f4ac9bae0bce1e",
-      "bytes": 75953,
+      "sha256": "d2bd6887c404e11721e5a456f5c672626fd9a614d3963c13e569bc7ca095cb2b",
+      "bytes": 77370,
       "source": "demo/szonyegtisztitas-keszthely.html"
     },
     "szonyegtisztitas-komarom.html": {
@@ -17694,8 +17694,8 @@
       "source": "demo/takaritas-heviz.html"
     },
     "takaritas-keszthely.html": {
-      "sha256": "a82af633c145518fef1665f3b0d6dad5ee65b34828bce01a7d429e886144ff3c",
-      "bytes": 75511,
+      "sha256": "5886897f3d89c28fada09581134109189985e7de99483b329cc4ef393eb8923d",
+      "bytes": 77083,
       "source": "demo/takaritas-keszthely.html"
     },
     "takaritas-komarom.html": {
@@ -18568,6 +18568,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "9f98a046ed5e682e47dcd2bdec34f631c539e7fb1e28d551f69af477dee85136"
+    "sha256": "7fd27c76697442f4250b5e4696a1a22f2b7d35c476deab884d6087ab74622eb2"
   }
 }
