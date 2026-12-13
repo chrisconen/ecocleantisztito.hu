@@ -316,7 +316,50 @@ function handleServiceType(button) {
     updateSummary();
 }
 
+function ecoVasStep(eventName) {
+    try {
+        if (document.documentElement.lang !== 'hu' || !['eco_szombathely_import','eco_szombathely_confirmed','eco_szombathely_quote'].includes(eventName)) return;
+        if (typeof window.gtag !== 'function' || localStorage.getItem('eco_consent_v1') !== 'granted') return;
+        const log = window.dataLayer;
+        if (!Array.isArray(log)) return;
+        for (let n=log.length-1;n>=0;n--) {
+            const c=log[n];
+            if (c?.[0] !== 'consent' || !c[2]?.analytics_storage) continue;
+            if (c[2].analytics_storage === 'granted') window.gtag('event',eventName,{page_location:location.origin+location.pathname});
+            break;
+        }
+    } catch {}
+}
+function ecoVasAreaError(city,plz,area,zone) {
+    const key=city.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim();
+    const names={koszeg:'Kőszeg',sarvar:'Sárvár',szombathely:'Szombathely'};
+    const zipArea=({'9730':'koszeg','9600':'sarvar','9608':'sarvar','9609':'sarvar','9700':'szombathely','9707':'szombathely'})[plz];
+    const byName=Object.hasOwn(names,key)?key:null;
+    if(byName&&zipArea&&byName!==zipArea)return 'Az irányítószám és a település eltér. Ellenőrizd a címet.';
+    const required=byName||zipArea;
+    if(!required)return '';
+    if(required!==area||!['belvaros','kulso'].includes(zone))return 'A címhez válaszd '+names[required]+' saját régióját és a belvárosi vagy külvárosi díjat, majd ellenőrizd az időpontot.';
+    return '';
+}
+function ecoVasLimitZones(city) {
+    const local=city==='koszeg'||city==='sarvar';
+    document.querySelectorAll('[name="travelZone"]').forEach(r=>{
+        if(['20km','40km','80km'].includes(r.value)){
+            r.disabled=local;
+            const label=r.closest('label');
+            if(label)label.style.display=local?'none':'';
+        }
+    });
+    document.querySelectorAll('[data-travel="booking"] option').forEach(o=>{
+        if(['20km','40km','80km'].includes(o.value))o.hidden=o.disabled=local;
+    });
+}
 function handleCityChange(select) {
+    if(State.vasCityOnly && State.vasCityOnly!==select.value){State.vasCityOnly=null;ecoVasLimitZones('');}
+    if(State.city && State.city!==select.value && [State.city,select.value].some(c=>['szombathely','koszeg','sarvar'].includes(c))){
+        State.travelZone=null;
+        document.querySelectorAll('input[name="travelZone"]').forEach(r=>r.checked=false);
+    }
     State.city = select.value;
     if (!State.city) {
         document.getElementById('travelZoneWrap').style.display = 'none';
@@ -1210,6 +1253,10 @@ async function submitBooking(event) {
         return false;
     }
 
+    const areaError=ecoVasAreaError(city,plz,State.city,State.travelZone);
+    if(areaError){
+        alert(areaError);document.getElementById('citySelect').focus();return false;
+    }
     // Validation: PLZ format (4 digits)
     if (!/^\d{4}$/.test(plz)) {
         alert('❌ Az irányítószám 4 számjegyből kell álljon!');
@@ -1382,6 +1429,8 @@ async function transmitBookingRequest(url, payload, button, kind) {
         }
         BookingTransport[kind + 'Sent'] = true;
         try { if (kind !== 'booking' || (result.eventCreated === true && !result.replayed && result.status !== 'ALREADY_CONFIRMED')) window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice, kind === 'booking' && payload.city === 'gyor'); } catch {}
+        if (kind==='booking' && result.eventCreated===true && !result.replayed && result.status!=='ALREADY_CONFIRMED' && ['szombathely','koszeg','sarvar'].includes(payload.city)) ecoVasStep('eco_szombathely_confirmed');
+        if (kind==='largeOrder' && !result.replayed && ['szombathely','koszeg','sarvar'].includes(payload.location?.city)) ecoVasStep('eco_szombathely_quote');
         if (kind === 'booking') {
             showBookingResult({
                 success: true,

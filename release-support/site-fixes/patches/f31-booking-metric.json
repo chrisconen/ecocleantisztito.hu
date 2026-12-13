@@ -2,7 +2,7 @@
  {
   "glob": "ui/booking-live.js",
   "old": "BookingTransport[kind + 'Sent'] = true;",
-  "new": "BookingTransport[kind + 'Sent'] = true;\n        try { if (kind !== 'booking' || (result.eventCreated === true && !result.replayed && result.status !== 'ALREADY_CONFIRMED')) window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice, kind === 'booking' && payload.city === 'gyor'); } catch {}",
+  "new": "BookingTransport[kind + 'Sent'] = true;\n        try { if (kind !== 'booking' || (result.eventCreated === true && !result.replayed && result.status !== 'ALREADY_CONFIRMED')) window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice, kind === 'booking' && payload.city === 'gyor'); } catch {}\n        if (kind==='booking' && result.eventCreated===true && !result.replayed && result.status!=='ALREADY_CONFIRMED' && ['szombathely','koszeg','sarvar'].includes(payload.city)) ecoVasStep('eco_szombathely_confirmed');\n        if (kind==='largeOrder' && !result.replayed && ['szombathely','koszeg','sarvar'].includes(payload.location?.city)) ecoVasStep('eco_szombathely_quote');",
   "why": "F31: Csak az új, igazolt naptári foglalás számít. Az ajánlatkérés külön esemény."
  },
  {

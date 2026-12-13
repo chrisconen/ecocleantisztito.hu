@@ -54,19 +54,20 @@
   "patches/f27-en-calculator.json": "ea3bbc026865b5e9f64be7d3d69f6023af45b9cbe1c74aa2edd17ecd59d34e11",
   "patches/f29-navigation.json": "e8d4c3ff359c40b6c0f1bd1176816b6381b6bcb20bac82a001b5d948ba0db0e5",
   "patches/f3-turnstile.json": "a3ee9b2eec3436081ed95be75f03fd7b3dda36516bc827288b63cff26faf9380",
-  "patches/f30-quantity.json": "a9bafdc81475c32e4ff2a1a5173cf7cbe309c284d8b3d74d3930572029fdadc6",
-  "patches/f31-booking-metric.json": "dcf022796bdb41a01bb2a2db32cdf8215904afb22d51c23baa947eb3f0891197",
+  "patches/f30-quantity.json": "5fa4f2995c00e2869231b6647a0d9ee8540f69d4838a9fdaa3e97eafe9663f3e",
+  "patches/f31-booking-metric.json": "8f0f5a447612a3a19108c8fead135a4fd8209d80f166eb6779eefcd67b629a4f",
   "patches/f32-gyor-package-booking.json": "06c84403cdc9d4aad0f53fa06c553554272c284ca6d871ff7b7b26b0ebe27bcb",
   "patches/f35-terms.json": "d842547b1247a845688720c8b9ad5a042ed290738c14d1d90767d15c8f481ef8",
+  "patches/f37-vas.json": "01af174dcadacb17290125063ddd1b751f582dd5f18468ccdee48c1bd61f5306",
   "patches/f4-f5.json": "41e1566b03837d1f8977c540638200af25835ef667e8fe5da4d06c8576109099",
   "patches/f6-booking-live.json": "bbf5f4c791c6f4945795f052e1c97a00a635e4ea618dd5ac92702014873e31f0",
-  "patches/f8-cachebust.json": "02e4bac8d30196efa206eeeec9dd4b581e0fc32eecec81da4355bea4185b56d8",
+  "patches/f8-cachebust.json": "3bb413e64f7a812dc746d584c67faff4ba3fe00f061a34a7a0312fd59ca3415f",
   "patches/f9-schema.json": "0eb149c004618b176a62cfac011f4f9b6731e073b22f7c4ad8677fad5a4f615e",
   "patches/post/f20-no-guarantee-hours.json": "5313f81d3959929db73ab78f884692746185358306aea142935b8dc05e4a48ce",
   "patches/post/f21-szonyeg-gyor.json": "f6ee7b4ce310d8f990e4eef75023c2eb9e634f49408078e25545db1eb7a0a9d9",
   "patches/post/f22-matrac-gyor.json": "80d08d90a02d5590517277e4d1bed1df46d8667094d685d43cfaf52a543025df",
   "patches/post/f23-takaritas-gyor.json": "0a6e29e2536ae0f3103b127f3b09edf4bb7be60a047540a3f176b674352a24fd",
-  "patches/post/f24-zr-local.json": "5c003bd8d9e905ffbc5176e25cdc92ac6d72d7c228d4fcc0efc33890a48189e0",
+  "patches/post/f24-zr-local.json": "f9e52a35848b456024c452ce6da6c6957717682000480d143bc448fd113c2d1c",
   "patches/post/f25-zone-40km.json": "7174804ff69f410e11c832ea0fb1dfe938be63763e335bf1fdea5414f0265289",
   "patches/post/f26-room.json": "8f63c042e1748aa8f345b1ed1c10dfde115bbffa068e02b5ffb04b560b628cbc",
   "patches/post/f28-b2b-band-gyor.json": "4304ceb83416ec103aa035b128ea1fbfb65db876d045e013b23c6ade0aca7c70",
@@ -75,7 +76,8 @@
   "patches/post/f33-movar.json": "06abae06684088f3d6dd88024f5f86447b2920ae7f5fc57aec4a422f503178a8",
   "patches/post/f34-local-zones.json": "a5908e066d0d1c27ed92606b6f59af68dd6f8765ddd5a7776286a9271732c77c",
   "patches/post/f35-terms.json": "d4f443e1b1b751eb3c7ec17959749d4abb94fcbc35cfe52fdc7131d5133b1227",
-  "patches/post/f36-gyor-service.json": "e70b00d99467ed5f285ee523909f494184a1d93be8864664dddcd823a2cf9640"
+  "patches/post/f36-gyor-service.json": "e70b00d99467ed5f285ee523909f494184a1d93be8864664dddcd823a2cf9640",
+  "patches/post/f37-vas.json": "600635f8d95e83f24c54b2fb3a42beb5b3d40a8d4da9c64d5c4eb29ed277286a"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -932,6 +934,14 @@
   "f35-terms.json#1": 1,
   "f35-terms.json#2": 1,
   "f35-terms.json#3": 1,
+  "f37-vas.json#0": 1,
+  "f37-vas.json#1": 1,
+  "f37-vas.json#2": 1,
+  "f37-vas.json#3": 1,
+  "f37-vas.json#4": 1,
+  "f37-vas.json#5": 1,
+  "f37-vas.json#6": 1,
+  "f37-vas.json#7": 1,
   "f4-f5.json#0": 1,
   "f4-f5.json#1": 1,
   "f4-f5.json#2": 3,
@@ -1306,7 +1316,11 @@
   "post/f36-gyor-service.json#6": 1,
   "post/f36-gyor-service.json#7": 1,
   "post/f36-gyor-service.json#8": 1,
-  "post/f36-gyor-service.json#9": 1
+  "post/f36-gyor-service.json#9": 1,
+  "post/f37-vas.json#0": 2,
+  "post/f37-vas.json#1": 2,
+  "post/f37-vas.json#2": 1,
+  "post/f37-vas.json#3": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -4176,7 +4190,7 @@
   },
   "en/booking.html": {
    "beforeSha256": "66e828584aa4f839550a18fceb9efa6c2b2b9d51db64fae088dc732a8de0487b",
-   "afterSha256": "fddf9e3c8a8d2cccb59fef462cd4987b39cee1703d4a1776a3b08b8e567fce89",
+   "afterSha256": "169af27488c3e5b8781675e907118157f3ff24da163efadd6ca7add11bd177bf",
    "edits": [
     [
      756,
@@ -4266,12 +4280,12 @@
     [
      22237,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      22301,
      "studio/booking-handoff.js?v=16a249cdcabe",
-     "studio/booking-handoff.js?v=f28afddd6e10"
+     "studio/booking-handoff.js?v=b146e08c0a91"
     ],
     [
      22368,
@@ -4403,7 +4417,7 @@
   },
   "en/mattress-cleaning-badacsony.html": {
    "beforeSha256": "d1c7bb581cf16725dfe656f7089700266eae06cf1466e2fc46868a4a7f6e8e8c",
-   "afterSha256": "c51bd272794f45e3c2232877dc398647d9a19d2c962270e0a213026c103a388f",
+   "afterSha256": "d4672d9e32bd5379247696844d710efef181b2a72b9aa31b86bca115115351bc",
    "edits": [
     [
      755,
@@ -4738,7 +4752,7 @@
     [
      69372,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69442,
@@ -4800,7 +4814,7 @@
   },
   "en/mattress-cleaning-balatonalmadi.html": {
    "beforeSha256": "d4e39f37c89aa8b84139929be9db093fcf3a116c912b340a46b1795c7991263f",
-   "afterSha256": "15392f694dbf56575c4d7421cbdd7278b21052a25998a0afa3941393e55c93b9",
+   "afterSha256": "7318df348d9004491e484829736ab958b502c4cca525c31e712762dbf9890d95",
    "edits": [
     [
      770,
@@ -5135,7 +5149,7 @@
     [
      68648,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68718,
@@ -5146,7 +5160,7 @@
   },
   "en/mattress-cleaning-balatonboglar.html": {
    "beforeSha256": "a338e6de01422711f566006f70a7a1c3ae35bea6ca3dccfc7d264f16e94eafd2",
-   "afterSha256": "2d79371097fa3e782511ebed019ee2d55fd6dc99b6b55ef4a39752d8d2a99c01",
+   "afterSha256": "804893fabbfef8a545c61356dba9a48f2ef7ea9dfd6d334cbc5bc445e9caba46",
    "edits": [
     [
      770,
@@ -5481,7 +5495,7 @@
     [
      68174,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68244,
@@ -5492,7 +5506,7 @@
   },
   "en/mattress-cleaning-balatonfoldvar.html": {
    "beforeSha256": "a256432e6273a5690e27e8cfd7e3626c47d875feee2b392741b0c4aef1dc138e",
-   "afterSha256": "08ba15a3dbd880a4a7f44fa771705593da91247c8eec268d8784ce118d68b573",
+   "afterSha256": "bc6fcf7049a1c5b2625067fb06bc774b9c15cf695113dc7e57b1ab6b1fd60edb",
    "edits": [
     [
      773,
@@ -5827,7 +5841,7 @@
     [
      68676,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68746,
@@ -5838,7 +5852,7 @@
   },
   "en/mattress-cleaning-balatonfured.html": {
    "beforeSha256": "22e2eeb44d2c8e37f88f4c4de86ca5f99a2e7a364989817152fb814bd8724449",
-   "afterSha256": "8035893e953578f0fc35b40b67d7d9086819dd3a2a4d5c68b4c45311e51e06ee",
+   "afterSha256": "34b1fde9100a55cbf782445ef1e04ea5b37366f7bda426c67104dc4e7ee5167c",
    "edits": [
     [
      764,
@@ -6188,7 +6202,7 @@
     [
      68503,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68573,
@@ -6199,7 +6213,7 @@
   },
   "en/mattress-cleaning-balatonfuzfo.html": {
    "beforeSha256": "436bbe0243ab1dfd028efaae3389225548c1263c74c6ab5e1f5c100ac2e2c989",
-   "afterSha256": "e43e517359432a1367ec445397795a1dbf0778a3914e2b9a0ade88a9e3da73ca",
+   "afterSha256": "2ada49e7e083704d6b2035e629734deda099c4550abdb137cdef263215b25dea",
    "edits": [
     [
      764,
@@ -6534,7 +6548,7 @@
     [
      68046,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68116,
@@ -6545,7 +6559,7 @@
   },
   "en/mattress-cleaning-balatonkenese.html": {
    "beforeSha256": "451e693707687ad90bc767f6e594c0c0cccfbda0443dd2cfe7f873e6024b5f9c",
-   "afterSha256": "48a90eebeb728089dfc908b515fb7a443772a0ff3b8448f465594386d2792a46",
+   "afterSha256": "8a76a3b5d975f73844ccd987ffe2f0019d5a67bcc54aa301c10ee44e3b8b9fa4",
    "edits": [
     [
      770,
@@ -6880,7 +6894,7 @@
     [
      68126,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68196,
@@ -6891,7 +6905,7 @@
   },
   "en/mattress-cleaning-balatonlelle.html": {
    "beforeSha256": "737974808902187dfabefff311776f10b70ffda6c095418ead8c02f80dd2b964",
-   "afterSha256": "876facedcc8e66dc3f91d1a8ac145c4e0a7f5fce42b9609a74899af9ce6ad339",
+   "afterSha256": "08d8b10fb3f80fc7086b24097dec5493440f62cf4c810c4a93578cf1a05dbe7d",
    "edits": [
     [
      764,
@@ -7226,7 +7240,7 @@
     [
      68551,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68621,
@@ -7237,7 +7251,7 @@
   },
   "en/mattress-cleaning-balatonszemes.html": {
    "beforeSha256": "8c80723ada42e7b997a8aae041c24f87f5cb2a9d77b3dbb656cc807bd07e2a71",
-   "afterSha256": "f26f9084705908ba4d7aab91854dab48c11ddf0382c63ae680a1d9df76072fcf",
+   "afterSha256": "28e5a2d495b388d00dfb389adb874c3401c668114f1fc32c75b63313c3738779",
    "edits": [
     [
      770,
@@ -7572,7 +7586,7 @@
     [
      68156,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68226,
@@ -7634,7 +7648,7 @@
   },
   "en/mattress-cleaning-fonyod.html": {
    "beforeSha256": "bf3991539ec0f4747a9fad00090ea878b48dd72ccfdd064309a376a876db05e3",
-   "afterSha256": "72bfb068052798002601be2b7a30b1be4b58be0e5ed2e3b351a09fc9237b1e0c",
+   "afterSha256": "77bb3c07b84f4985f8d33dc853576872ae46e663e14e3229daab16df7653543a",
    "edits": [
     [
      750,
@@ -7969,7 +7983,7 @@
     [
      68082,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68152,
@@ -7980,7 +7994,7 @@
   },
   "en/mattress-cleaning-gyor.html": {
    "beforeSha256": "8c669422ae07ad10d0f0c6eb00447de51d78ff1ddf233d291a961bff4e99c351",
-   "afterSha256": "4d23f916e36a0c580820dda442ff4289de5976ce60468f75d01d0089011ca7c1",
+   "afterSha256": "919f04eaddfa95c940d3e90809e986f87f4881bcf088ec0c6850eed8c6ca9266",
    "edits": [
     [
      518,
@@ -8160,7 +8174,7 @@
     [
      34300,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      34370,
@@ -8171,7 +8185,7 @@
   },
   "en/mattress-cleaning-heviz.html": {
    "beforeSha256": "83c5e8c1ebfee9632e4c597e5ef953034116ba2d6d41efb3caaba6b3b85f6ee2",
-   "afterSha256": "ed9c37ef57710e7577b8a725c98f72f9c5b89c56f579af4b21be6925e51cbd13",
+   "afterSha256": "23193619397ca1cc63194bc2d88177d687a0c4f184470273453fa7f6d8ea7f45",
    "edits": [
     [
      747,
@@ -8506,7 +8520,7 @@
     [
      68003,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68073,
@@ -8573,7 +8587,7 @@
   },
   "en/mattress-cleaning-keszthely.html": {
    "beforeSha256": "74bf2da7278fef239d46594e105a1a21bd5eadfb0aa988f47e44aecaa54af86c",
-   "afterSha256": "341e2b878a471f6840dc9685bc18cf984349ae352e19b09f01ae126557a1ce85",
+   "afterSha256": "e0dec2e3354d2ef4dfa994ec22977d229832ffa2078097ef2666309750f5112a",
    "edits": [
     [
      755,
@@ -8908,7 +8922,7 @@
     [
      68279,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68349,
@@ -8970,7 +8984,7 @@
   },
   "en/mattress-cleaning-komarom.html": {
    "beforeSha256": "87f134d9d84fb746c7fab76563a74062349c7ff1a8c08bf3b2ea38bf708afc38",
-   "afterSha256": "698efbe482f33a358d6c5d0bae1ec772efb068f956598402adc6352ef9e13314",
+   "afterSha256": "56f35388369ca6c65680aa92525147ae57ddcb98abbf913a8cb23b0cd15818a8",
    "edits": [
     [
      591,
@@ -9135,7 +9149,7 @@
     [
      35481,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      35551,
@@ -9146,7 +9160,7 @@
   },
   "en/mattress-cleaning-mosonmagyarovar.html": {
    "beforeSha256": "2bf7be89d828a8f1313f9f5ace0992da19b1a96b013297da41161d674c77ac6c",
-   "afterSha256": "5b28123feaabc462f19c57b155c974433fabf924511ea1c18b17b46021b64f05",
+   "afterSha256": "3e695902115242d6c50c17785a1fbfb43e5c48006eb9b642b5ead37e51673949",
    "edits": [
     [
      615,
@@ -9326,7 +9340,7 @@
     [
      36008,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      36078,
@@ -9398,7 +9412,7 @@
   },
   "en/mattress-cleaning-papa.html": {
    "beforeSha256": "e20b7d909d0c7a25f86c6948d0ad114572dc2afb252d1dc52391aafcee4b8832",
-   "afterSha256": "4270ab30a570573593478594ed0ffbffc1a90c73662e01bae72c0396e97cdbcc",
+   "afterSha256": "fe07e3b8ec39176715e573322ad17914d05e7cd447006044a8d6d7b42ad8ef43",
    "edits": [
     [
      573,
@@ -9563,7 +9577,7 @@
     [
      35142,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      35212,
@@ -9574,7 +9588,7 @@
   },
   "en/mattress-cleaning-revfulop.html": {
    "beforeSha256": "452844f4b483ccd905bba5adf2bdd32ddb107b9e304e887d24f5ce74091441c2",
-   "afterSha256": "1ad8fe4ba9777d0005f12044e0d801913a960d4eda86d699e1555665a78ab06b",
+   "afterSha256": "d46a79dcd21efd05c54132ba6e6e25ab0b3aea179aa8c9912e7ce63055eb581b",
    "edits": [
     [
      752,
@@ -9909,7 +9923,7 @@
     [
      68204,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68274,
@@ -9920,7 +9934,7 @@
   },
   "en/mattress-cleaning-siofok.html": {
    "beforeSha256": "475ac753a486c5b0042e48570104bd911ab95fd0b46c4c47ab2c3964d07e17b4",
-   "afterSha256": "1b9811daf8b73d3b562b3f568c1f03eecbc429974c990f0075edd42728fe79eb",
+   "afterSha256": "0ce403e4b5de16be505aa79a4bde1597183012fadde608318590b3d51d6fe360",
    "edits": [
     [
      750,
@@ -10255,7 +10269,7 @@
     [
      68056,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68126,
@@ -10317,7 +10331,7 @@
   },
   "en/mattress-cleaning-sopron.html": {
    "beforeSha256": "d51115400793d1509c8899443a8bbeafcb0df76983c0a794437eeb44cb0577ba",
-   "afterSha256": "ec633da86f54c45a4a27dbe6da10082386cedcb11e69ea8da5b84c1148b3729b",
+   "afterSha256": "47c582f13377929b768e3e64f69f0459e948d3296b644c73eb351e853b7b2ca3",
    "edits": [
     [
      584,
@@ -10487,7 +10501,7 @@
     [
      35600,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      35670,
@@ -10549,7 +10563,7 @@
   },
   "en/mattress-cleaning-szombathely.html": {
    "beforeSha256": "b0eb5c5d2a601b8eaaf6ef9f8e8bf11bf336029010c4061aa4657d42f62fde77",
-   "afterSha256": "9dcc20093cc802cc952f0dcbd18f231c2f76a5fc4513ec8ec2296a893e9b2945",
+   "afterSha256": "2a8486f14751d130a6d079c661989764b5bd584a975210543b57dbda9ddaa66f",
    "edits": [
     [
      603,
@@ -10754,7 +10768,7 @@
     [
      35756,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      35826,
@@ -10765,7 +10779,7 @@
   },
   "en/mattress-cleaning-tapolca.html": {
    "beforeSha256": "0ffb57400d1f4827bc52c70dd127bb750f7734ad86c34aadb2b3f45a71ad80b2",
-   "afterSha256": "7104817f82fc32bb7e6a960df793103b561aaa4adca4a8174e8f1d7c1696fff6",
+   "afterSha256": "d4a08919de4431c0bbdb5ef58b2986c79baa429d3fdc4ca924f430ac2ace534e",
    "edits": [
     [
      753,
@@ -11100,7 +11114,7 @@
     [
      68097,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68167,
@@ -11111,7 +11125,7 @@
   },
   "en/mattress-cleaning-tata.html": {
    "beforeSha256": "832130735d24c5ee842d1d15b317a5e75174057b9f3b44ac884200bce7e56e0c",
-   "afterSha256": "68a6cbc4fb2083ab66315f5f92a9b466df6ca5325dbfd87861a740e586d6b795",
+   "afterSha256": "a116775598aaf31699b0e243bc48a5de727835262d45353e6ca0c19ede9ea450",
    "edits": [
     [
      573,
@@ -11296,7 +11310,7 @@
     [
      34973,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      35043,
@@ -11307,7 +11321,7 @@
   },
   "en/mattress-cleaning-tatabanya.html": {
    "beforeSha256": "874c3d0b122bbe1d1e63341b2341c036cba85479a5f246c5bda5d51817ca3a87",
-   "afterSha256": "2e57b1c3f8aebabe666cd468a87f3256a514528a23b1b3f54ebba2fc26b89c66",
+   "afterSha256": "140f0f9d8229ebd6f1b5e8eabbafe024b4bab8acfe5c2df2caf0bf9a0f1e97b5",
    "edits": [
     [
      588,
@@ -11487,7 +11501,7 @@
     [
      35670,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      35740,
@@ -11498,7 +11512,7 @@
   },
   "en/mattress-cleaning-tihany.html": {
    "beforeSha256": "8e1957e7a502a9d579127b24558616b59a29bdfe512806c212789ef2cfeee0f9",
-   "afterSha256": "889511f7efe21d990b8a4914e54e2e992ed14cabdf1e99c6c31468ff507140a7",
+   "afterSha256": "be5d51491a80b5ca1c8fd51c7c38d3a34874a5dbbe43b5d9d601dc4e44e38af0",
    "edits": [
     [
      750,
@@ -11833,7 +11847,7 @@
     [
      68049,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68119,
@@ -11844,7 +11858,7 @@
   },
   "en/mattress-cleaning-veszprem.html": {
    "beforeSha256": "c9416ceec8ab6831c5872bafaa41da3b2f5c377fa6e2690f048ffd13506671ca",
-   "afterSha256": "fc55b89e891336360f502c1bcddeed3e3eee2b58f86700e5e1d61bd118558450",
+   "afterSha256": "16d91ce5b21589ffa0a4f4a9762ae70262cb1fb84c4d843c67f8a4c20ec0bd45",
    "edits": [
     [
      594,
@@ -12024,7 +12038,7 @@
     [
      35574,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      35644,
@@ -12035,7 +12049,7 @@
   },
   "en/mattress-cleaning-zamardi.html": {
    "beforeSha256": "46f9ab67762b44e5fc6ec9b3e64ddc5da60b69339bdf1530ccfc398168c599fc",
-   "afterSha256": "6d06ead9c57bd610141d798c03774bf50818fce396e50aaa81b65baf401d9ee0",
+   "afterSha256": "15ebae5a70b33feed78e3448a626cf7e6cceb56c4aae6c2b083e2ed6dcf32d40",
    "edits": [
     [
      753,
@@ -12370,7 +12384,7 @@
     [
      68107,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      68177,
@@ -12427,7 +12441,7 @@
   },
   "en/upholstery-cleaning-badacsony.html": {
    "beforeSha256": "2da19013d61d186f8d10e008bc026a92303ddd0e87bb21e5538838d864fa9f07",
-   "afterSha256": "36bc28075d7742b783010c0dea03a728f2bc7d3572ca94c684f9cefd0ca0becd",
+   "afterSha256": "19ca5db9043c89b473003edf28e9f7e9f77941136fdcc5da5627c433ffd8542b",
    "edits": [
     [
      402,
@@ -12747,7 +12761,7 @@
     [
      126482,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126555,
@@ -12859,7 +12873,7 @@
   },
   "en/upholstery-cleaning-balatonalmadi.html": {
    "beforeSha256": "0e4e0d13f8a099615200cc6145f9e0f86a388fc0d549fd8e53c6e66594ea0e1b",
-   "afterSha256": "a8c8580b8d3bbd446b297aab58c780f6ae89d2da59dd3cb9eda122187b8bce17",
+   "afterSha256": "d72993f1d9b5fe14d6e1a6dfcd35634f25eed7ec67855f0deefe423a06ecabd6",
    "edits": [
     [
      406,
@@ -13194,7 +13208,7 @@
     [
      127009,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      127082,
@@ -13205,7 +13219,7 @@
   },
   "en/upholstery-cleaning-balatonboglar.html": {
    "beforeSha256": "ff94a8e3217d972e20377a0f709603147e1b1e3ff503015169263dfc5ce986e6",
-   "afterSha256": "cf4ee5b6b8f9f53c8e7216b12aaa9e1ccf6a0f9f9753aef9c4e0a201411fb4d5",
+   "afterSha256": "14da68a5a1c4d6e0e468d2fd57e229167824f69061624270d755991f11592be0",
    "edits": [
     [
      406,
@@ -13535,7 +13549,7 @@
     [
      126372,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126445,
@@ -13546,7 +13560,7 @@
   },
   "en/upholstery-cleaning-balatonfoldvar.html": {
    "beforeSha256": "e1ce1d0f36f9c0d65ea0431c686aad1b1d148d37d21e52c7fb13b3bd49887106",
-   "afterSha256": "1e770a742a1b861bdc3f193a042d0e765cddd40899224c3c9774990907c86e3e",
+   "afterSha256": "e0dab738a422432e29260256196663b0f7d702403f02fc67c1e0e66b26c662b1",
    "edits": [
     [
      407,
@@ -13886,7 +13900,7 @@
     [
      127068,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      127141,
@@ -13897,7 +13911,7 @@
   },
   "en/upholstery-cleaning-balatonfured.html": {
    "beforeSha256": "fe8eb1281c659c33a127ff1df86849f82c704038546da19a6d26dd67d1e7ea19",
-   "afterSha256": "90164fa812afc60dd6710b73d22c1921caca264b6f5ba57af75a788e5779ad80",
+   "afterSha256": "b22dbfcf0332e011c675531f37659964b6bb069d5fe966222b2d273bbc4b556a",
    "edits": [
     [
      405,
@@ -14232,7 +14246,7 @@
     [
      126812,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126885,
@@ -14243,7 +14257,7 @@
   },
   "en/upholstery-cleaning-balatonfuzfo.html": {
    "beforeSha256": "0c3ad229dfabaf8d555f14824c0387b5b982705dc68c9833bfe64dd0313a333f",
-   "afterSha256": "c2ab028bdc54cc9394eb91c83d4e7671d10d2329f508e664b427d69a3feb744f",
+   "afterSha256": "28b97f3c9b52b1b533d48c21b188357ef93e2a44456880ff85c628854ad300b9",
    "edits": [
     [
      405,
@@ -14563,7 +14577,7 @@
     [
      126097,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126170,
@@ -14574,7 +14588,7 @@
   },
   "en/upholstery-cleaning-balatonkenese.html": {
    "beforeSha256": "c8d421fbf1f4848adcbb9f83f517660aa47d3a6349cc37af5385eb87e575e268",
-   "afterSha256": "e39a52fc67bc6e83994efba664e3ae7f36dbc394814db2f81c965dbbc18d5b5d",
+   "afterSha256": "89573130adf75117f331eca887498d152a51234e3049d785757d691df3520843",
    "edits": [
     [
      406,
@@ -14909,7 +14923,7 @@
     [
      126390,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126463,
@@ -14920,7 +14934,7 @@
   },
   "en/upholstery-cleaning-balatonlelle.html": {
    "beforeSha256": "4998ccbca34f8924a136a7bb01ca46f2f133a8d9bd299a847814702fa083001e",
-   "afterSha256": "3e93e21a90dbe3bae0faa6d47aeb67618599912f66262ca86dc16c04bb58b9c0",
+   "afterSha256": "ba3269e81f3f3b6db47ed65bccffa19859b072b9d872a42eb9fbd84fc488dc4d",
    "edits": [
     [
      405,
@@ -15260,7 +15274,7 @@
     [
      126868,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126941,
@@ -15271,7 +15285,7 @@
   },
   "en/upholstery-cleaning-balatonszemes.html": {
    "beforeSha256": "a41c2b2068255b8ef4657c0c6974dcbd6d438b598c88361cf0b30bc620a5d2df",
-   "afterSha256": "c62f78b6d37df46fba99b50494687153c761a9442023874e717566e1e4f8dcc4",
+   "afterSha256": "b505c55d7bb92bff7dd854216ee4843084341a3847d20fc9a5270c61e8ad651b",
    "edits": [
     [
      406,
@@ -15596,7 +15610,7 @@
     [
      126268,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126341,
@@ -15774,7 +15788,7 @@
   },
   "en/upholstery-cleaning-fonyod.html": {
    "beforeSha256": "ea26202135d8ad2fd3a8a57af375deb8c842cb34af9c035ea5b717388720e9e2",
-   "afterSha256": "c02b60c7c21e35563caca5f1c76cd79295d8a7437d69fc10633f2975bc8ca85a",
+   "afterSha256": "d29c2f79b5e3349bd44186f8dc730d6400d41ddb6393eeda2731a3e171c57a00",
    "edits": [
     [
      399,
@@ -16114,7 +16128,7 @@
     [
      126213,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126286,
@@ -16125,7 +16139,7 @@
   },
   "en/upholstery-cleaning-gyor.html": {
    "beforeSha256": "10d03307510b23a70c6ba31491827305bae502a9e086597b995afe7f31a0c16d",
-   "afterSha256": "269e3c908cdcf933d52977324bf0947deccaf66dc2a6f53244488d02cb6ef018",
+   "afterSha256": "5868e08e811f4eb8a7cc5dc375d5e89c9ef8355f0c6bface7f5aecdfccb8e6db",
    "edits": [
     [
      397,
@@ -16415,7 +16429,7 @@
     [
      98960,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      99033,
@@ -16426,7 +16440,7 @@
   },
   "en/upholstery-cleaning-heviz.html": {
    "beforeSha256": "67ebf780de62aa8e269db263802af7645ec1bd9a47aa9eb729b5fe5aa7037704",
-   "afterSha256": "2ad6a4baeb3f620d3c0f88bd2519ccd5e9e188b4d4855553fcebe63f5533cdae",
+   "afterSha256": "465127d49e77a2a4a0561d4886752f378d2b5580ef9510b2c2cd49fe254362a6",
    "edits": [
     [
      398,
@@ -16766,7 +16780,7 @@
     [
      126097,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126170,
@@ -16878,7 +16892,7 @@
   },
   "en/upholstery-cleaning-keszthely.html": {
    "beforeSha256": "99a87610ef9c507cda413eef84a4075d22f783e6572486433e96ea0466b3ebec",
-   "afterSha256": "8db875579e3fb6b72809479824c6fd558161c3207bff13bda58c2fb08ddbdf2e",
+   "afterSha256": "cc28b3d0dc20b1c9f3f069666cb8fc2e4d0da7187336d4d40b267c2906f7ae3a",
    "edits": [
     [
      402,
@@ -17218,7 +17232,7 @@
     [
      126330,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126403,
@@ -17335,7 +17349,7 @@
   },
   "en/upholstery-cleaning-komarom.html": {
    "beforeSha256": "6e680857401244e4449a84651055c581b8f8b54f35abb815f297e901452a9e30",
-   "afterSha256": "3399cd8d000941e27458fb95933ef134bd6241ad361331e7ad79a0f96f497703",
+   "afterSha256": "5139a6f0a49233eda7225f2b2870a5321d188fa1d4917c304e06b9d705bf6bee",
    "edits": [
     [
      400,
@@ -17620,7 +17634,7 @@
     [
      97431,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      97504,
@@ -17631,7 +17645,7 @@
   },
   "en/upholstery-cleaning-mosonmagyarovar.html": {
    "beforeSha256": "a6667d07613fbd3955f5b9df33e8919c50f85476278a3b5c6cf6dc51711481fe",
-   "afterSha256": "c78d3b26e354bcce351638dceb88ab970a99e139f5c9ad4a22c752aa1c515c04",
+   "afterSha256": "77c4ae0647396ff650c04f82f3df0bbd6514602f53f966279354467311a61d36",
    "edits": [
     [
      408,
@@ -17916,7 +17930,7 @@
     [
      98018,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      98091,
@@ -18028,7 +18042,7 @@
   },
   "en/upholstery-cleaning-papa.html": {
    "beforeSha256": "7d0107c34959c4d9db7be67f16cb8aa40cadf91e6e84f96239144e4b0ba7ca79",
-   "afterSha256": "fe7c8cdc2c1a4ef6b085e86317a9b95d8759a9a1419c86086e70c63d2411502f",
+   "afterSha256": "ba6d0f88949abeef9c9cc79b833e608292ca33662cf21a45d865e4ef9da25970",
    "edits": [
     [
      397,
@@ -18303,7 +18317,7 @@
     [
      96964,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      97037,
@@ -18314,7 +18328,7 @@
   },
   "en/upholstery-cleaning-revfulop.html": {
    "beforeSha256": "d273554342d05dfa4951d46fedaf39c599b6dbec2439de81daf7829e20500033",
-   "afterSha256": "7c028391009c6e3ca038142746ebeb9960ace3bdeb2333656257c91bcadb486b",
+   "afterSha256": "48b9fda6b5c7550f7f5277f2d3c22e2cce711026971bdd26d66840d2c4fb7522",
    "edits": [
     [
      401,
@@ -18639,7 +18653,7 @@
     [
      126351,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126424,
@@ -18650,7 +18664,7 @@
   },
   "en/upholstery-cleaning-siofok.html": {
    "beforeSha256": "61fe556ebaff8b04533ed70b8beedb4bc1e28a02cc8fdea335b5a2e1552f96cd",
-   "afterSha256": "84dfbf2c0719ffe27abbccf3eb5959a399ba3259814263d48d2edc35566bc79a",
+   "afterSha256": "ac608a0c212a46f16ef7ed38efd590d7143015e266fb4d3689599b5ded2b0675",
    "edits": [
     [
      399,
@@ -18990,7 +19004,7 @@
     [
      126313,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126386,
@@ -19107,7 +19121,7 @@
   },
   "en/upholstery-cleaning-sopron.html": {
    "beforeSha256": "c4707aa9b60f75d3a4c379cef6de8d71c72d03dea48b9f13ce8c8cddb4090f47",
-   "afterSha256": "09f7f3284a8c3d08b236f08b9deed5f98f886782d863728fc535930bbcdbd9cf",
+   "afterSha256": "58bd0eb38c92a4e9a6fd3f75bd967b58486028d108e48c924ad454243251420d",
    "edits": [
     [
      399,
@@ -19382,7 +19396,7 @@
     [
      97314,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      97387,
@@ -19494,7 +19508,7 @@
   },
   "en/upholstery-cleaning-szombathely.html": {
    "beforeSha256": "2c7aa02c8310d4014324c31d2b2ec3349599aadbe4a5719dd2f259e25e82ece0",
-   "afterSha256": "34d0f9995072a31fb96672542bf9dfa705b08fce9409cf7020388a8a36a59879",
+   "afterSha256": "79559445d5461ecc5647c610fc17ec9bf23cdf6869843a6848f1cd8dbf8a83bd",
    "edits": [
     [
      404,
@@ -19759,7 +19773,7 @@
     [
      97674,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      97747,
@@ -19770,7 +19784,7 @@
   },
   "en/upholstery-cleaning-tapolca.html": {
    "beforeSha256": "87dd87eead409e616833ab59375ad7257405e34dd55740001d4b0a5145389ddb",
-   "afterSha256": "c13cf7f4a39eef7536422f7baa9d08f03793f3458a4576d8bbf84e789a51548b",
+   "afterSha256": "9c4336ef989b5cf927d3d4942e087a0a6a9367dada7cbe54461afc8eb655eba2",
    "edits": [
     [
      400,
@@ -20095,7 +20109,7 @@
     [
      126256,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126329,
@@ -20106,7 +20120,7 @@
   },
   "en/upholstery-cleaning-tata.html": {
    "beforeSha256": "45da8106ca93cc55b5a69595987a3ca29f0812bebdb7abc508ce5639733a6309",
-   "afterSha256": "ed6fb4b97b97f4010de85bfc3fd4332cb29006a802f6a1c1869379e65fb6975a",
+   "afterSha256": "4318e955de8cb97c2335ff099253233de53122e2e28ed35cdd3ba046e7141e9e",
    "edits": [
     [
      397,
@@ -20376,7 +20390,7 @@
     [
      97026,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      97099,
@@ -20387,7 +20401,7 @@
   },
   "en/upholstery-cleaning-tatabanya.html": {
    "beforeSha256": "3e81bac18b848235b4f8922258fc655d5224a858bcf2497fdef159775171a84d",
-   "afterSha256": "243fa79bf42c37a8f9724e3ed3ab94c6cf32f212b4ff8c5c2a68358d614a1f6c",
+   "afterSha256": "39543c9adf1245a9162fa1ec539d4bc22f7b451dd811a426e89bbf562d814063",
    "edits": [
     [
      402,
@@ -20672,7 +20686,7 @@
     [
      97383,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      97456,
@@ -20683,7 +20697,7 @@
   },
   "en/upholstery-cleaning-tihany.html": {
    "beforeSha256": "e97c99535391590bcc8c18e9298dea0a12fc212658003fd8e6feac66912a633d",
-   "afterSha256": "056c2f72f7b826a6a862717308af33aeb0916dc3a91352ffd4f6845723e6178b",
+   "afterSha256": "ee643f83671c19210cdd2c65692f5efc5626fb0b15bb1c930e9a626a5c5de1aa",
    "edits": [
     [
      399,
@@ -21013,7 +21027,7 @@
     [
      125988,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126061,
@@ -21024,7 +21038,7 @@
   },
   "en/upholstery-cleaning-veszprem.html": {
    "beforeSha256": "949f861cb73bf7c9b158cb35d5cbb0290ab729f2b4cc4fc21c4e3576231d31c2",
-   "afterSha256": "094612ada40d86c8cbcd0935b30b8e4d4b81e48d741c051099506e7852073ae6",
+   "afterSha256": "1daccde336e1e83fd96b38220c330f8bba6ee1ae266ff79b8837671f4bdc742a",
    "edits": [
     [
      401,
@@ -21299,7 +21313,7 @@
     [
      97232,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      97305,
@@ -21310,7 +21324,7 @@
   },
   "en/upholstery-cleaning-zamardi.html": {
    "beforeSha256": "2c538dd519a09b9dcbdab8331f58ca6e78a6be6205f470cefb93e7efb844a639",
-   "afterSha256": "7192126eee306a860107793f620a8b0e0e083d58aca625aea97fbeaa8faec1e0",
+   "afterSha256": "ef122d66c08773432d8a72fc194ba305b9f8953aef3b95d7995e3d079075fdde",
    "edits": [
     [
      400,
@@ -21635,7 +21649,7 @@
     [
      126206,
      "<script src=\"../studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"../ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"../eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"../ui/summary-qty.css?v=90259f84a84d\"><script src=\"../studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      126279,
@@ -21827,7 +21841,7 @@
   },
   "karpittisztitas-badacsony.html": {
    "beforeSha256": "b49774de4d469f1b56d3116561206e873206b74357812028fb4e78de952d3c18",
-   "afterSha256": "4323d52cef880444c4cb4a9736b5bfb152d2350b959472ec7fba5239017ba54d",
+   "afterSha256": "107406262f1547ca84789c3deb14ef1c2da47bb2294b1e375d7fc77db9fd1c35",
    "edits": [
     [
      398,
@@ -22367,7 +22381,7 @@
     [
      129533,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129603,
@@ -22377,13 +22391,13 @@
     [
      130620,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-baja.html": {
    "beforeSha256": "58964f5af0460cac542f5d13d4f9addfd9944d5609aaed6972846183b20683d6",
-   "afterSha256": "375b985f55bd7df52b7fdce666160cdb37bab6a7ef01a700a98c7ebee8eea8f2",
+   "afterSha256": "f94feead6114c83c19aef4e2e7fb4a7de8cad0aca6afef40a2bf5086b1120861",
    "edits": [
     [
      375,
@@ -22528,13 +22542,13 @@
     [
      90220,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-balatonalmadi.html": {
    "beforeSha256": "6e8c2b9065132e52778de0830adfc40a9bc0549b4c21c1751996d549b45f97b6",
-   "afterSha256": "9e415bc1769530c9dd394d77b7bd6320690accd1578388fdea98490d64a65dad",
+   "afterSha256": "61faa1f8bc66d2a411ac03e1038617ac98aeae4759630497cec469a9d7e68557",
    "edits": [
     [
      402,
@@ -23089,7 +23103,7 @@
     [
      129995,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      130065,
@@ -23099,13 +23113,13 @@
     [
      131082,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-balatonboglar.html": {
    "beforeSha256": "aedc3c42170fbb58cc80577024425d866ffc2ae369db16224af79e24c1ddc882",
-   "afterSha256": "21ffd44d6c9fa311fb71a430ed3f55f88fc2150615cf6c0c0e67588059b1edb0",
+   "afterSha256": "276e19139a45f90cf90ad731661f8c2e483ded524329843de6ae0b9001491f3a",
    "edits": [
     [
      402,
@@ -23660,7 +23674,7 @@
     [
      129394,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129464,
@@ -23670,13 +23684,13 @@
     [
      130481,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-balatonfoldvar.html": {
    "beforeSha256": "675773059aea86f0328501189089fe93dbd531e1ac88886db6be815f7a260529",
-   "afterSha256": "e8cb1b1424ef1a73f244d89fca805578979c5d14d1bc6cc18183c6011fc746d2",
+   "afterSha256": "eb3eb84aa0590588cc01bddb8466c218fc3f9ca3fb00a3977248637209dff092",
    "edits": [
     [
      403,
@@ -24236,7 +24250,7 @@
     [
      130098,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      130168,
@@ -24246,13 +24260,13 @@
     [
      131185,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-balatonfured.html": {
    "beforeSha256": "66fae771c5ef0e4f5fb753a7f6548a545e52dca5ae7999f74d353275b900ee5b",
-   "afterSha256": "7e8f81a5e05aa3d698ba47de85ffd7323fae516bbf791072933062fe1f219d8e",
+   "afterSha256": "b09d29ec82a9c4bb68a8050ce1fb6cbbd4b7c1cc828f5c8ff195a78014f6437f",
    "edits": [
     [
      401,
@@ -24807,7 +24821,7 @@
     [
      129927,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129997,
@@ -24817,13 +24831,13 @@
     [
      131014,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-balatonfuzfo.html": {
    "beforeSha256": "6ab81e52f00a011e35605d44576f3e8608b739b672c4b015b117bfd720af1b0c",
-   "afterSha256": "4c80bc20901ee15cb94a42fed0492bf0e75961a62f8b4529f96aba73525f3832",
+   "afterSha256": "3bea9f06566545dd9e116f8cdec1c441b678f66d28d33680eb11136e8037665b",
    "edits": [
     [
      401,
@@ -25358,7 +25372,7 @@
     [
      129194,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129264,
@@ -25368,13 +25382,13 @@
     [
      130281,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-balatonkenese.html": {
    "beforeSha256": "dd3517b788ee3a39a2d17ca777d691addc608796d8b366f9cc362356bdbdb1ef",
-   "afterSha256": "d577e4aa28ab72af334244e641f3ec55cefe60e6d7919b9169427479327f6590",
+   "afterSha256": "8a84363c570ba08870d34f9914be0ba957c81db618f69bc242f6eaac03f7221f",
    "edits": [
     [
      402,
@@ -25924,7 +25938,7 @@
     [
      129355,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129425,
@@ -25934,13 +25948,13 @@
     [
      130442,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-balatonlelle.html": {
    "beforeSha256": "a9ac9bf22fe78fe40558e768bcdeb56d31ec41edd14da3731bed2f7192207bd8",
-   "afterSha256": "f4d835383d3167ae0b0ed8eaafb5e7072eaa3e09582428dc453f6fe1e73763b3",
+   "afterSha256": "c458b7b8f28ee2a00eead30a91134b8e6b56c23ddc162583ef19ff83b2985420",
    "edits": [
     [
      401,
@@ -26495,7 +26509,7 @@
     [
      129911,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129981,
@@ -26505,13 +26519,13 @@
     [
      130998,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-balatonszemes.html": {
    "beforeSha256": "baa18a5573acbfe8e3c5dbbd2158c770ea22495e8e1023674e91b5182f0e62a5",
-   "afterSha256": "632e48351c5a1a8dbc60f32505332cd864106dc7d498e6388988774d7c3f1f87",
+   "afterSha256": "43751aae82c27929d6cdb490f5f3d5150f53d85a0f0b83001ea8833c4feaef05",
    "edits": [
     [
      402,
@@ -27061,7 +27075,7 @@
     [
      129365,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129435,
@@ -27071,13 +27085,13 @@
     [
      130452,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-dunafoldvar.html": {
    "beforeSha256": "3f17a3b79d85dacf4ee17d2d03ded8265e5b5204c42d3efe62db6a790a73048c",
-   "afterSha256": "d72f04a4698989c1bf598cb740351f7f27634f50df2007e0c246333246137490",
+   "afterSha256": "c49efa5bc8ce7a907a1cd09c3024c0f2efb20f14cd962ed6934d074676dbb592",
    "edits": [
     [
      382,
@@ -27222,7 +27236,7 @@
     [
      90281,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
@@ -27304,7 +27318,7 @@
   },
   "karpittisztitas-fonyod.html": {
    "beforeSha256": "11c8ac50a4bfcb1200635094ee530447300f610039c33d1a5cd3a2fe0372e98e",
-   "afterSha256": "a6342d646778b130da236f27d3aeb2bfacd35496b656847650008d11f427691e",
+   "afterSha256": "70525823ba2256fac73ae1f3b65ebd6ea2fcd59339c68b7d48818d401ba731d7",
    "edits": [
     [
      395,
@@ -27869,7 +27883,7 @@
     [
      129162,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129232,
@@ -27879,13 +27893,13 @@
     [
      130249,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-gyor.html": {
    "beforeSha256": "01711e9219fc24976160f71c489fcdb4f6c418215ee0b672d410521b4261c2b1",
-   "afterSha256": "80ad814699081905f6d6344ad84e0ac46c8680f60201c6b94c6707d4abee1cab",
+   "afterSha256": "aef63fab661a58fd4d1a6716f4f593962003e0e2fc5f3afa58f3f9a5f32b31cf",
    "edits": [
     [
      366,
@@ -28305,7 +28319,7 @@
     [
      102043,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      102113,
@@ -28315,13 +28329,13 @@
     [
      103135,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-heviz.html": {
    "beforeSha256": "4f48046bfe78c69b9a9b22f7a1f49d73f9670221aa1c1be4742340eca152f66b",
-   "afterSha256": "cf51a4a0413daf7870a614ca24faaab11599aae0dadf8f43ba396b285bab8442",
+   "afterSha256": "465b60ddeeaf740f33ba9ae56f9ffcfcf7667eaa9aa24e864dea4b79285ad106",
    "edits": [
     [
      394,
@@ -28881,7 +28895,7 @@
     [
      129034,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129104,
@@ -28891,13 +28905,13 @@
     [
      130121,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-kalocsa.html": {
    "beforeSha256": "c38999abc61805ce74bdcdf347a4925d551d82156570dda9cda627ec043d8ab3",
-   "afterSha256": "cbf62e0a91ea0d95c8c36a03c0a01064fea16daa165a84eb586a3dc07a350576",
+   "afterSha256": "43c9a0906545b1e5a10618332fb48ad5c18260bb3858f01e44ac5e2f7f2f4a59",
    "edits": [
     [
      378,
@@ -29042,13 +29056,13 @@
     [
      90558,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-keszthely.html": {
    "beforeSha256": "29803240f410915e5e80d9ee4c240692e63150f49d1d42ecc966c2f493fc1a39",
-   "afterSha256": "c532edeb4a9c2bc7a4f8e44edd72ef6c660cea9045dbda7508407f5ea99c5875",
+   "afterSha256": "44285e7f5e1f89144d6ae7a4623f27494f26a8bdc2a57c1786cea87fd19b42a6",
    "edits": [
     [
      398,
@@ -29603,7 +29617,7 @@
     [
      129360,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129430,
@@ -29613,13 +29627,13 @@
     [
      130447,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-kiskoros.html": {
    "beforeSha256": "f35fc12122163627724c2cf3ddb1dfb2f9a6d95d172cd1955f0494131a311741",
-   "afterSha256": "6bb75e1e6fa5cda64088cb49b26d9e1f5b5aca7ded7500fee8113d327e22e411",
+   "afterSha256": "f8938c90749841b3d1967c5cbc9a7c3cfdcbf3123238cc3615f7d5286be2ab1f",
    "edits": [
     [
      379,
@@ -29769,13 +29783,13 @@
     [
      90180,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-komarom.html": {
    "beforeSha256": "0a826055dc8815e4e3285fd7f2b4ecdbeccd758c17695897d545139a6114d694",
-   "afterSha256": "63fc5acef1d3c5902c5bd23b261b1812efa158876eee12f753372cbb7d265fd9",
+   "afterSha256": "f835da907bcd6de5727e9734aed0526007efd77ffe279924e51c36e3726edb88",
    "edits": [
     [
      396,
@@ -30140,7 +30154,7 @@
     [
      100059,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      100129,
@@ -30150,7 +30164,7 @@
     [
      101146,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
@@ -30212,7 +30226,7 @@
   },
   "karpittisztitas-mosonmagyarovar.html": {
    "beforeSha256": "083d027a16cd38531e3dc84c9727fe9f8477bd8c575f2e0a647da48c6ae8410d",
-   "afterSha256": "c7d2a84ebf6a5013f73228dc62aa71186eaa708ed56f2ef9f0b437884c776704",
+   "afterSha256": "811aab85e4c0f0c9c5cdf759282866d7b6ee12ffa992f23ae051f645172896bc",
    "edits": [
     [
      366,
@@ -30582,7 +30596,7 @@
     [
      100826,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      100896,
@@ -30598,7 +30612,7 @@
   },
   "karpittisztitas-paks.html": {
    "beforeSha256": "51bf03d317b14de0f4ef537a6901c8a1246b88359ec91df7654786d0916d1882",
-   "afterSha256": "f778298d2f36ec1471cb24a7506b540017df0e9d935bcf20c76e21357217323d",
+   "afterSha256": "f7b39e9c3bc570760484e62974ede238ac2cd5cf412cb0d0dca6080eb8fcfe6d",
    "edits": [
     [
      375,
@@ -30743,13 +30757,13 @@
     [
      90057,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-papa.html": {
    "beforeSha256": "0e5d06db45cc7f23c0be1ebeb2dd6853485ce670983934153ed346ddf88df42e",
-   "afterSha256": "49d7b79811473b26913f892f43e5942fcdeafcf42af1b2af44f87a58763a636b",
+   "afterSha256": "2522f840894b78e6f1a87fb2525c57ec57004b2863f6c0579937798933c2ecf0",
    "edits": [
     [
      393,
@@ -31089,7 +31103,7 @@
     [
      99708,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      99778,
@@ -31099,13 +31113,13 @@
     [
      100795,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-revfulop.html": {
    "beforeSha256": "48bc692b7d387515511188ebe323278fb7f01bffdddb44bd0f01be17721bcf01",
-   "afterSha256": "0b394556e39b6bfc6d8d938c09317f3240bc7b1b7c9e8bb83fa0d132b5f53b75",
+   "afterSha256": "45eddf237328cc85b39f1c03d862c3bde29825aed4253e2e4853e66c19a08c43",
    "edits": [
     [
      397,
@@ -31645,7 +31659,7 @@
     [
      129303,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129373,
@@ -31655,13 +31669,13 @@
     [
      130390,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-siofok.html": {
    "beforeSha256": "e02aada0a7a3897430c23ba2d985dfa00f437198f86f94cdc54ab68b1bd7217e",
-   "afterSha256": "ff4e1beebb1feb601b5c571a8cd25dfd4e26d4ee1b82a292cb459edf31586a62",
+   "afterSha256": "57066df16e6857382e0426f3b40de3eeee39d76ccf3c115e70bc582921117605",
    "edits": [
     [
      395,
@@ -32216,7 +32230,7 @@
     [
      129265,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129335,
@@ -32226,13 +32240,13 @@
     [
      130352,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-solt.html": {
    "beforeSha256": "98dbaa458e82f429731d379d87b0b47c3090d723be81d302598abb5c341f5c41",
-   "afterSha256": "f608d28579948310560a7220a7f97d13e3ec085932e291a624f2398ebd74ded6",
+   "afterSha256": "02e78bf1a8824d46e6aa2a887aa39d73698af0178aea974388b2d0743e6e0631",
    "edits": [
     [
      375,
@@ -32382,13 +32396,13 @@
     [
      90066,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-sopron.html": {
    "beforeSha256": "5c0a907c91321644313084602d5b0c589134f58b3c01243db233e6eaeae97928",
-   "afterSha256": "5c0e4270ff7d90218c0a5a5ed06c515187b908817c7206722faad468e2802f1d",
+   "afterSha256": "5f9a735a9ae5ca766b08c601f2f058d3a356f14a2bc21dbbe7acbcdd195df48e",
    "edits": [
     [
      395,
@@ -32738,7 +32752,7 @@
     [
      100082,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      100152,
@@ -32748,13 +32762,13 @@
     [
      101169,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-szekszard.html": {
    "beforeSha256": "e9f79eb035ead8f75c607c5dfcc7d97289bfb112b581d32e4349ea1c8a003809",
-   "afterSha256": "8a2b7e84a93d14e7d8ac32ed60e1455f777b94caa87a91c775534bf4756d313f",
+   "afterSha256": "f4d4c1b6425aaffb87dfe9fa67035e0aa4ed1ebfd8cfc44e76621f12e5689d6f",
    "edits": [
     [
      380,
@@ -32899,13 +32913,13 @@
     [
      90270,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-szombathely.html": {
    "beforeSha256": "059e0991de2999a8ff51e93360c21ef523580f8a7785a7207ea333a62e4f688f",
-   "afterSha256": "ea542c8cabc65c4ac9d0e54a4ea4f7685c1ae6fd27de301f5c0e760c01ccc999",
+   "afterSha256": "b1c22106c49c46c63e67339814c357c4b7c4ebbc5763b948f233181e1731a0fd",
    "edits": [
     [
      400,
@@ -32993,14 +33007,39 @@
      "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
     ],
     [
+     10815,
+     "href=\"megrendeles.html#booking\" class=\"btn btn-primary\"",
+     "href=\"#studio-kalkulator\" class=\"btn btn-primary\""
+    ],
+    [
+     10944,
+     " Online foglalás</a>",
+     " Ár és foglalás</a>"
+    ],
+    [
      11627,
      "<ul class=\"nav-main eco-local-nav\" aria-label=\"Szombathely és környéke\"><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"karpittisztitas-szombathely.html\" aria-current=\"page\">Kárpittisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-szombathely.html\">Matractisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"szonyegtisztitas-szombathely.html\">Szőnyegtisztítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"takaritas-szombathely.html\">Takarítás</a></li><li class=\"eco-local-nav-item\"><a class=\"nav-link eco-local-link\" href=\"ablaktisztitas-szombathely.html\">Ablaktisztítás</a></li><li class=\"eco-local-nav-item eco-b2b-local\"><a class=\"nav-link eco-local-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>",
      "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Cégeknek</a></li></ul>"
     ],
     [
+     12716,
+     "href=\"megrendeles.html#booking\" class=\"btn btn-primary\"",
+     "href=\"#studio-kalkulator\" class=\"btn btn-primary\""
+    ],
+    [
+     12845,
+     " Online foglalás</a>",
+     " Ár és foglalás</a>"
+    ],
+    [
      12981,
      "lang=\"en\" title=\"English version\" aria-label=\"English version\">EN</a>",
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
+    ],
+    [
+     13651,
+     "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
+     "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt Szombathely belvárosában <strong>14 000 Ft</strong>, külvárosában <strong>14 500 Ft</strong>. Az ár egy szófára, extrák nélkül értendő.</p>"
     ],
     [
      14169,
@@ -33031,6 +33070,11 @@
      14948,
      "<div class=\"gyor-actions\">",
      "<form class=\"eco-zip\" data-eco-zip data-city=\"szombathely\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-szombathely\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-szombathely\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-szombathely\" placeholder=\"pl. Szombathely vagy 9700\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-szombathely\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
+    ],
+    [
+     15163,
+     "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
+     "<p class=\"gyor-scope\">A kártyákon a tisztítás alapárát látod. A kalkulátorban válassz bútort és körzetet, majd a megrendelőben vedd át a tételeket. Ezután választhatsz időpontot.</p>"
     ],
     [
      15476,
@@ -33200,7 +33244,7 @@
     [
      88599,
      "<section class=\"med-section med-faq\"",
-     "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-szombathely\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Szombathely és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-szombathely\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Szombathely központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával ellenőrizheted a díjat és a 60 perces munkára elérhető szabad napot. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Szombathely</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Sé, Gencsapáti, Torony, Nárai, Söpte, Táplánszentkereszt, Perenye, Vép, Balogunyom, Dozmat, Vassurány, Salköveskút, Gyöngyösfalu, Kisunyom, Nemesbőd, Vasasszonyfa.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Tanakajd, Ják, Bucsu, Kőszegpaty, Bozzai, Sorokpolány, Pusztacsó, Sorkikápolna, Narda, Vasszécseny, Vasszilvágy, Meszlen, Kenéz, Vát, Lukácsháza, Horvátlövő, Nemescsó, Acsád, Felsőcsatár, Vaskeresztes, Kőszegdoroszló, Bozsok, Sorkifalud, Pornóapáti, Kőszegszerdahely, Nemeskolta, Pecöl, Tömörd, Egyházasrádóc, Nemesrempehollós, Velem, Cák, Csempeszkopács, Gyanógeregye, Megyehíd, Rádóckölked, Rábatöttös, Szeleste, Kőszeg, Szentpéterfa, Csénye, Nagykölked, Zsennye, Bük, Ölbő, Egyházashollós, Gór, Meggyeskovácsi, Rábahídvég, Csepreg, Kiszsidány.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Alsóújlak, Andrásfa, Bejcgyertyános, Borgáta, Bérbaltavár, Bögöt, Bögöte, Bő, Chernelházadamonya, Csapod, Csehi, Csehimindszent, Csipkerek, Csáfordjánosfa, Csákánydoroszló, Csánig, Csér, Csönge, Csörötnek, Daraboshegy, Dénesfa, Döbörhegy, Döröske, Ebergőc, Egervár, Egervölgy, Egyházasfalu, Egyházashetye, Felsőmarác, Gasztony, Gersekarát, Gyalóka, Győrvár, Gérce, Gősfa, Hagyárosbörönd, Halastó, Halogy, Harasztifalu, Hegyfalu, Hegyháthodász, Hegyhátszentmárton, Hegyhátszentpéter, Hegyhátsál, Horvátzsidány, Hosszúpereszteg, Ikervár, Iklanberény, Iván, Ivánc, Jákfa, Katafa, Kemeneskápolna, Kemenesmihályfa, Kemenessömjén, Kemestaródfa, Kenyeri, Kiskutas, Kispáli, Kissomlyó, Káld, Kám, Köcsk, Körmend, Lakhegy, Lócs, Lövő, Magyarlak, Magyarnádalja, Magyarszecsőd, Mesterháza, Mesteri, Mikosszéplak, Molnaszecsőd, Nagygeresd, Nagykutas, Nagymizdó, Nagypáli, Nagysimonyi, Nagytilaj, Nemeskér, Nemesládony, Nemesmedves, Nick, Nyőgér, Nádasd, Olaszfa, Ostffyasszonyfa, Oszkó, Ozmánbük, Peresznye, Petőmihályfa, Pinkamindszent, Porpác, Pusztacsalád, Pácsony, Pósfa, Püspökmolnári, Rum, Rábagyarmat, Rábapaty, Rátót, Répcelak, Répceszemere, Répceszentgyörgy, Répcevis, Röjtökmuzsaj, Rönök, Sajtoskál, Simaság, Sitke, Sopronhorpács, Szakony, Szarvaskend, Szemenye, Szőce, Sárfimizdó, Sárvár, Sótony, Telekes, Tokorcs, Tompaládony, Tormásliget, Und, Uraiújfalu, Vasalja, Vasboldogasszony, Vasegerszeg, Vashosszúfalu, Vaspör, Vasszentmihály, Vasvár, Vámoscsalád, Vásárosmiske, Völcsej, Zalaboldogfa, Zalaháshágy, Zalavég, Zsira, Zsédeny, Ólmod, Újkér, Őrimagyarósd.</p><p class=\"eco-local-src\">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
+     "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-szombathely\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Szombathely és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-szombathely\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">Szombathelyen, Kőszegen és Sárváron a saját városi díj érvényes. A többi felsorolt település díja a Szombathely központjától mért légvonalbeli távolságtól függ. Fent, a kereső mezőben a településed nevével vagy irányítószámával ellenőrizheted a díjat és a 60 perces munkára elérhető szabad napot. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Szombathely, Kőszeg és Sárvár</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Sé, Gencsapáti, Torony, Nárai, Söpte, Táplánszentkereszt, Perenye, Vép, Balogunyom, Dozmat, Vassurány, Salköveskút, Gyöngyösfalu, Kisunyom, Nemesbőd, Vasasszonyfa.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Tanakajd, Ják, Bucsu, Kőszegpaty, Bozzai, Sorokpolány, Pusztacsó, Sorkikápolna, Narda, Vasszécseny, Vasszilvágy, Meszlen, Kenéz, Vát, Lukácsháza, Horvátlövő, Nemescsó, Acsád, Felsőcsatár, Vaskeresztes, Kőszegdoroszló, Bozsok, Sorkifalud, Pornóapáti, Kőszegszerdahely, Nemeskolta, Pecöl, Tömörd, Egyházasrádóc, Nemesrempehollós, Velem, Cák, Csempeszkopács, Gyanógeregye, Megyehíd, Rádóckölked, Rábatöttös, Szeleste, Szentpéterfa, Csénye, Nagykölked, Zsennye, Bük, Ölbő, Egyházashollós, Gór, Meggyeskovácsi, Rábahídvég, Csepreg, Kiszsidány.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Alsóújlak, Andrásfa, Bejcgyertyános, Borgáta, Bérbaltavár, Bögöt, Bögöte, Bő, Chernelházadamonya, Csapod, Csehi, Csehimindszent, Csipkerek, Csáfordjánosfa, Csákánydoroszló, Csánig, Csér, Csönge, Csörötnek, Daraboshegy, Dénesfa, Döbörhegy, Döröske, Ebergőc, Egervár, Egervölgy, Egyházasfalu, Egyházashetye, Felsőmarác, Gasztony, Gersekarát, Gyalóka, Győrvár, Gérce, Gősfa, Hagyárosbörönd, Halastó, Halogy, Harasztifalu, Hegyfalu, Hegyháthodász, Hegyhátszentmárton, Hegyhátszentpéter, Hegyhátsál, Horvátzsidány, Hosszúpereszteg, Ikervár, Iklanberény, Iván, Ivánc, Jákfa, Katafa, Kemeneskápolna, Kemenesmihályfa, Kemenessömjén, Kemestaródfa, Kenyeri, Kiskutas, Kispáli, Kissomlyó, Káld, Kám, Köcsk, Körmend, Lakhegy, Lócs, Lövő, Magyarlak, Magyarnádalja, Magyarszecsőd, Mesterháza, Mesteri, Mikosszéplak, Molnaszecsőd, Nagygeresd, Nagykutas, Nagymizdó, Nagypáli, Nagysimonyi, Nagytilaj, Nemeskér, Nemesládony, Nemesmedves, Nick, Nyőgér, Nádasd, Olaszfa, Ostffyasszonyfa, Oszkó, Ozmánbük, Peresznye, Petőmihályfa, Pinkamindszent, Porpác, Pusztacsalád, Pácsony, Pósfa, Püspökmolnári, Rum, Rábagyarmat, Rábapaty, Rátót, Répcelak, Répceszemere, Répceszentgyörgy, Répcevis, Röjtökmuzsaj, Rönök, Sajtoskál, Simaság, Sitke, Sopronhorpács, Szakony, Szarvaskend, Szemenye, Szőce, Sárfimizdó, Sótony, Telekes, Tokorcs, Tompaládony, Tormásliget, Und, Uraiújfalu, Vasalja, Vasboldogasszony, Vasegerszeg, Vashosszúfalu, Vaspör, Vasszentmihály, Vasvár, Vámoscsalád, Vásárosmiske, Völcsej, Zalaboldogfa, Zalaháshágy, Zalavég, Zsira, Zsédeny, Ólmod, Újkér, Őrimagyarósd.</p><p class=\"eco-local-src\">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
     ],
     [
      93403,
@@ -33240,7 +33284,7 @@
     [
      100385,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      100455,
@@ -33250,13 +33294,13 @@
     [
      101472,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-tapolca.html": {
    "beforeSha256": "8bbfec48a23eb5b302e313709e2023d93185babf4a8f9ca45d1f03886fc8e326",
-   "afterSha256": "852c23e9138e869a1bbbea75cb8c32e6fda135e1fa36d6a6cbfb57edb520a4cd",
+   "afterSha256": "8d2d7cc57acd6bd9ad28d2dd16c83c0c2c1bfb53e919297a23ddd2943de21b9d",
    "edits": [
     [
      396,
@@ -33801,7 +33845,7 @@
     [
      129258,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129328,
@@ -33811,13 +33855,13 @@
     [
      130345,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-tata.html": {
    "beforeSha256": "58383af8a7d7de85b3e542de3b2e98785b102df1c8372ae44b4c83671637b0f0",
-   "afterSha256": "0f6f4be8a350e4566bc20a4c9d11d3ee3085719a1d75c324152390ef5bfdcd80",
+   "afterSha256": "465dc95665dc74f8a0292cdbcd2f836c666077f2b43d034c350d0c2016cd1686",
    "edits": [
     [
      393,
@@ -34157,7 +34201,7 @@
     [
      99723,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      99793,
@@ -34167,13 +34211,13 @@
     [
      100810,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-tatabanya.html": {
    "beforeSha256": "f1f0520a994c99ca214788e63f66e5c0d250e27dbe02218ae154292e95b0a817",
-   "afterSha256": "43986552aaa46e43a045b4e71aaa54bd5274578c1d1e4519ef0547b7b7517326",
+   "afterSha256": "0fe0694bc6a6e061607c90ef92a6712ff9100d25563c67f0f18609ffa8fe30c3",
    "edits": [
     [
      398,
@@ -34533,7 +34577,7 @@
     [
      100009,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      100079,
@@ -34543,13 +34587,13 @@
     [
      101096,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-tihany.html": {
    "beforeSha256": "a65cec64eda53956df68e2ce9491a4a2b471408cbce8491c8ab672641036e459",
-   "afterSha256": "c4dc26e97050d96f1fe7a5da41a3b1b4191a7d8727570c5e034eeb76a188848d",
+   "afterSha256": "f7e57a12a0aa16cd3b61355eb76a963ef6f22ee0e295e352ee822b3487e44990",
    "edits": [
     [
      395,
@@ -35094,7 +35138,7 @@
     [
      129006,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129076,
@@ -35104,13 +35148,13 @@
     [
      130093,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-veszprem.html": {
    "beforeSha256": "b0c6e296ae3af2c3ecd5925ba9d48e2e84db0cb02808ed61d5a5da5d3a80117c",
-   "afterSha256": "06d4bfec5710df0abcdab7daf9c9d21e62cf0093435919cd70a0c79cb741657d",
+   "afterSha256": "c5eae3c0dbb3c14f70e4669f1a895660a6749efa873270f39102734358f3c9d4",
    "edits": [
     [
      397,
@@ -35455,7 +35499,7 @@
     [
      100022,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      100092,
@@ -35465,13 +35509,13 @@
     [
      101109,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
   "karpittisztitas-zamardi.html": {
    "beforeSha256": "522841a40b7d07210cd964645028093870af2ec15af7753ff53707a2df9503f0",
-   "afterSha256": "5741deab173ff0631b18e7cf0c1606d48f51c8e336fcb0382f2357137492f20f",
+   "afterSha256": "98ecf574668d6aa0fe8c06f8760086eec7cc5214d6865b0239d692826669dc6e",
    "edits": [
     [
      396,
@@ -36011,7 +36055,7 @@
     [
      129150,
      "<script src=\"studio/configurator.js?v=ba92db48993e\" defer=\"\">",
-     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=0df868efba65\" defer=\"\">"
+     "<link rel=\"stylesheet\" href=\"ui/eco-room.css?v=812111d7217f\"><link rel=\"stylesheet\" href=\"eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b\"><link rel=\"stylesheet\" href=\"ui/summary-qty.css?v=90259f84a84d\"><script src=\"studio/configurator.js?v=e018dfe1ed1a\" defer=\"\">"
     ],
     [
      129220,
@@ -36021,7 +36065,7 @@
     [
      130237,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=99f194a9fc91\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local.js?v=a63e6103b8ca\" defer></script>\n</body>"
     ]
    ]
   },
@@ -36403,7 +36447,7 @@
   },
   "matractisztitas-badacsony.html": {
    "beforeSha256": "1865d29f96472813f328819a117047f0d0f3c8ef8376b3a1c97dfa5989fa534b",
-   "afterSha256": "e767c3fe05d12db0e91c552638781133a1959f6ada65f00d9e93f58f953a135b",
+   "afterSha256": "9d3580285cd18e9f83de3ed8ece8ae2ba50963e18dd7f422c5fb2732cbac5240",
    "edits": [
     [
      611,
@@ -36808,7 +36852,7 @@
     [
      70822,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      70889,
@@ -36890,7 +36934,7 @@
   },
   "matractisztitas-balatonalmadi.html": {
    "beforeSha256": "ddcf22a291dbdd4027a456609adc526a36a8499463b2d1bd0c01061bfa41f48e",
-   "afterSha256": "41be3c10b10cc2f2bcf57f5de041efbd8381c1c64b9b55beb60cbc9a7d4786c0",
+   "afterSha256": "203b79e3ab5adb281b2ea2e6fb280f5d1c1c708d09d301f5b39fba7e393bfcd7",
    "edits": [
     [
      623,
@@ -37295,7 +37339,7 @@
     [
      70048,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      70115,
@@ -37306,7 +37350,7 @@
   },
   "matractisztitas-balatonboglar.html": {
    "beforeSha256": "087e507fe8cd4822229be4501efd4c2836e9489655d7f7d1a1a5bbc65abdd48b",
-   "afterSha256": "e1b463179088c0c8ae25fe79f836fad862d3767cdde61ba1333aca6d8fd7ac75",
+   "afterSha256": "cbfc5366565e55b218040a20990f84c55dbf2ec2b9307deb1e9a5391815e40a9",
    "edits": [
     [
      623,
@@ -37711,7 +37755,7 @@
     [
      69569,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69636,
@@ -37722,7 +37766,7 @@
   },
   "matractisztitas-balatonfoldvar.html": {
    "beforeSha256": "7c82420de21c43f4b8333ee4154e6197b9e33a4c0c5bb2f047e58c8c3702b9b9",
-   "afterSha256": "beec8c00c4eca25a4f0426b0f457b0d60f0dc8e3d53c0915216bda0b26d8af1c",
+   "afterSha256": "6209f734374ffdc38c82570b3511f4f17f23dcffd747ed346caa2ebb2f3fa665",
    "edits": [
     [
      626,
@@ -38127,7 +38171,7 @@
     [
      70112,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      70179,
@@ -38138,7 +38182,7 @@
   },
   "matractisztitas-balatonfured.html": {
    "beforeSha256": "e7adbb53901aaff519d655a36797fb7b4db4a9ef712df15c64f70a58f49db84a",
-   "afterSha256": "ea9cf0fa5b545f42bfc91c2d864dc6ae22449b44de64f706e7d473399bd64d88",
+   "afterSha256": "443394397b682dce40ec804f9dc3e9c9fb0a743b4925df5e61fbe563033f618e",
    "edits": [
     [
      620,
@@ -38558,7 +38602,7 @@
     [
      69959,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      70026,
@@ -38569,7 +38613,7 @@
   },
   "matractisztitas-balatonfuzfo.html": {
    "beforeSha256": "f5ee7482b06444a22eccf5d664fc89ac1e96a26d93fc4a56ba00387fec5dd1a5",
-   "afterSha256": "73deca60cb1a40cfa9dfd8b3ee31a7be7f3dfd322acc4ede2203db7d640dd03d",
+   "afterSha256": "9cdda5567427602df4ce2f2795c6fbb7bfe7d0ff18bf3078fa6eb646a5fed9a6",
    "edits": [
     [
      620,
@@ -38974,7 +39018,7 @@
     [
      69443,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69510,
@@ -38985,7 +39029,7 @@
   },
   "matractisztitas-balatonkenese.html": {
    "beforeSha256": "69dda40656e247abf08c99078b0874f9923004982ef09f76fa96b501afffc316",
-   "afterSha256": "cab1e0991275333b104556a284976a01282730f4fd3086c43011ce54e42fb7de",
+   "afterSha256": "4e3b84fd48ab6df7621dafbf0799f6dcd225849314d42941fec67a98e5e77b0b",
    "edits": [
     [
      623,
@@ -39390,7 +39434,7 @@
     [
      69523,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69590,
@@ -39401,7 +39445,7 @@
   },
   "matractisztitas-balatonlelle.html": {
    "beforeSha256": "0969b962966472a989d0c4159c94ae9d252be63e67c574b8a9cec786fbe30249",
-   "afterSha256": "c7c3e79574f1c79004f3e6259b4a3e60c30bc657ae47e165b0c1f5ce7054d909",
+   "afterSha256": "b056586ed02c77b122f57de9a830f4d9c5c6c3abfd416895f88ef0075ecc1413",
    "edits": [
     [
      620,
@@ -39806,7 +39850,7 @@
     [
      69963,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      70030,
@@ -39817,7 +39861,7 @@
   },
   "matractisztitas-balatonszemes.html": {
    "beforeSha256": "06ccbf3abcb1587edcdd84bd332b998a977b0f4248886144e2b498943e460726",
-   "afterSha256": "61c71567d360d98eb2be111b2c49379f071c0a4e20f495a39fe5d00e5942b8cd",
+   "afterSha256": "f7f76c1ad2fbb90dbbf5fd86ac770cdda45382d1b26b8e6911cc56e927bf4c94",
    "edits": [
     [
      623,
@@ -40222,7 +40266,7 @@
     [
      69553,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69620,
@@ -41815,7 +41859,7 @@
   },
   "matractisztitas-fonyod.html": {
    "beforeSha256": "97e63a56e783e4e857eebb48cbc90073beada973c48c44ff941619faca4bf025",
-   "afterSha256": "2abb59e07ccca0ecf2e0e588acb7def14929337fd23407793ee6bcc570296eda",
+   "afterSha256": "eb488ab22858d0cf598a52eaf82ce09815a09985167fdda000361c5828df0010",
    "edits": [
     [
      602,
@@ -42220,7 +42264,7 @@
     [
      69497,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69564,
@@ -42231,7 +42275,7 @@
   },
   "matractisztitas-gyor.html": {
    "beforeSha256": "1219a952966e519ec5e0bdd880f7d07655e89a4bdaf22c53b391b0a0c46aa2c9",
-   "afterSha256": "35e932ed9342dac36485dc0ea7131852195a45bdf1a91ce93a48d27e2a4148ce",
+   "afterSha256": "3a0c9b02f2f7cc06d1cb01a8335547ea15b297642cff06b29e1fd386cf0e9644",
    "edits": [
     [
      366,
@@ -42431,7 +42475,7 @@
     [
      37754,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      37821,
@@ -42442,7 +42486,7 @@
   },
   "matractisztitas-heviz.html": {
    "beforeSha256": "ab2b5b648a4d891950133626d4b0c9be2842298316fea6cc3940ba61604d4312",
-   "afterSha256": "b546f722d303399d72480c9aa4b25e0f06e87016ee668c2eccb2af7de35313bb",
+   "afterSha256": "f2fdd2069bbe6e655b494e862e1acb66ffa5d3d12117b5a3cb2258fe320b2d5e",
    "edits": [
     [
      599,
@@ -42847,7 +42891,7 @@
     [
      69406,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69473,
@@ -42934,7 +42978,7 @@
   },
   "matractisztitas-keszthely.html": {
    "beforeSha256": "3c1121bfdbe2fbf891fe297bb124a75175297a441ef5138e12d995b5a43cb800",
-   "afterSha256": "fb0becd093ca183ee97c010a5731784c552a1ce5c3d403595d5cfcde39fe1217",
+   "afterSha256": "ba0504129d56a82007627cadaf157af47441b51e8912008cc73f7512b5adcaaa",
    "edits": [
     [
      611,
@@ -43339,7 +43383,7 @@
     [
      69725,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69792,
@@ -43416,7 +43460,7 @@
   },
   "matractisztitas-komarom.html": {
    "beforeSha256": "cf78d4bfc50aa5f2f3f7708be10cb43f10671238c682741eee3ee29f444fdc98",
-   "afterSha256": "eae7fa2cf59e57ca33909dda2e438a75cc45edaab0da616853f983eb2e3ab51c",
+   "afterSha256": "33251a3d91918ab0205e4e8da1d875e2343c57ccce34e40adf75a2390ea161e0",
    "edits": [
     [
      567,
@@ -43611,7 +43655,7 @@
     [
      38976,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      39043,
@@ -43622,7 +43666,7 @@
   },
   "matractisztitas-mosonmagyarovar.html": {
    "beforeSha256": "37105cb0f94759fba300b43610af144c2b3cc9d6d02d0d718e6a8d658bfc92c7",
-   "afterSha256": "454f8e35ed4f0424ce4c320934420731e054b4f593e838cb69ca6f5ba736fffd",
+   "afterSha256": "21b6aa45a325b62f1823113898c53100b01374cbd61f5902bb85abd0ca4c685a",
    "edits": [
     [
      591,
@@ -43832,7 +43876,7 @@
     [
      39384,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      39451,
@@ -43924,7 +43968,7 @@
   },
   "matractisztitas-papa.html": {
    "beforeSha256": "e4fc2d3c8683036ec7daff8633cb9234df3c6bffd347160346600c6c059bc89f",
-   "afterSha256": "46494c59de58bbe9367076cc9958a2c4d57b4f6d0c3e65a93b123d7360426da5",
+   "afterSha256": "bc7e528809c7b26da7c58613ea23b771abdde5bf2d35b3b5dcf8b0c0deb8a105",
    "edits": [
     [
      558,
@@ -44119,7 +44163,7 @@
     [
      38614,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      38681,
@@ -44130,7 +44174,7 @@
   },
   "matractisztitas-revfulop.html": {
    "beforeSha256": "9feb8f44f9d95cbdc4649b3c763369cf24332ee526eb20cf8b3aaf250d459b14",
-   "afterSha256": "5572eb60bfed011aef4888fa2601361fa8c25ef1e60df86a9c901afd74faa28f",
+   "afterSha256": "e5e73fe1f39637fb7909d3584c56b0454fc115fa1c3c5489b5ea6370a4ce34d9",
    "edits": [
     [
      608,
@@ -44535,7 +44579,7 @@
     [
      69689,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69756,
@@ -44546,7 +44590,7 @@
   },
   "matractisztitas-siofok.html": {
    "beforeSha256": "eb2bbdcf6e28fd171ad3d979029eeb6e5cf770213119378c0ffc19aa31e05006",
-   "afterSha256": "323cc762de9951f3170b56ac471c556fdaf903a66f3d9718d25baa73cce27fcf",
+   "afterSha256": "6ea0045013935c615f958ff8d676b93d830d3cbd766381eb18bd9c6d66274aaf",
    "edits": [
     [
      602,
@@ -44956,7 +45000,7 @@
     [
      69498,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69565,
@@ -45033,7 +45077,7 @@
   },
   "matractisztitas-sopron.html": {
    "beforeSha256": "d35b3e6f5c69b63403eb2d73a29fae04facde391c8ce9f3dc5b9ff7583396331",
-   "afterSha256": "1895fcb94040587d9e1125390beb5d6844f62357fb42a0d2e9cbb49b13e44669",
+   "afterSha256": "3c412d978c9f50960fb2b883f96e0f7df0406263890c05af041d69b0aa065b1b",
    "edits": [
     [
      564,
@@ -45233,7 +45277,7 @@
     [
      39053,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      39120,
@@ -45310,7 +45354,7 @@
   },
   "matractisztitas-szombathely.html": {
    "beforeSha256": "01ea17b7dc3592605a3267d85b07b286249394f44a34a673d16aa8e885940229",
-   "afterSha256": "c04aaf346318574e1ce1e682422657a3086283699f2e58af38746dca39bf5188",
+   "afterSha256": "94cac4a5332b389eb2c32b1fc8457218f402e2f688ca1100703678dda013a1ac",
    "edits": [
     [
      579,
@@ -45550,7 +45594,7 @@
     [
      39196,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      39263,
@@ -45561,7 +45605,7 @@
   },
   "matractisztitas-tapolca.html": {
    "beforeSha256": "ca3f43d2982cbe1b65a42840b2dc2f6875a53de7d6f14cdb603fb321c45151c9",
-   "afterSha256": "c1e750e8a91198274354c9a2006eae84a2d7eb935774bd9aca2094dc1f4eba39",
+   "afterSha256": "ee016a9fc4119b88546bfee617392584abdad1404ef1a33b57f83e44bd7ce8a0",
    "edits": [
     [
      605,
@@ -45966,7 +46010,7 @@
     [
      69546,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69613,
@@ -45977,7 +46021,7 @@
   },
   "matractisztitas-tata.html": {
    "beforeSha256": "26719adac5b6436eb6e70e163d6edbc2863a06e264a9fdefe9cb027dcd449234",
-   "afterSha256": "7dedb4b365e0d0728caaacc9129da5bf413d22a128d21e828e5058bd149b0fc9",
+   "afterSha256": "a0c60d55203beffae094d038db14bb0b34af21d2bc8df01f8e61efb26219da6e",
    "edits": [
     [
      558,
@@ -46192,7 +46236,7 @@
     [
      38479,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      38546,
@@ -46203,7 +46247,7 @@
   },
   "matractisztitas-tatabanya.html": {
    "beforeSha256": "7833068ecf87b5ee8360302798890dcf32f23684462d2871063f8d84eb1e13dc",
-   "afterSha256": "64c36c3f3247f384fd452b95b5122241326eee98a4aec4ede288032107ecec18",
+   "afterSha256": "59f58aa17f6be712b9569245145ef59e5fea5ab60c68d2d4bb0c077ffa126376",
    "edits": [
     [
      573,
@@ -46413,7 +46457,7 @@
     [
      39112,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      39179,
@@ -46424,7 +46468,7 @@
   },
   "matractisztitas-tihany.html": {
    "beforeSha256": "c28f57fad68f421b4080b6444655d3126d90040169bee29394a885e879e6efc0",
-   "afterSha256": "48209a7c05608f8ee5a8cc2223fe549431a44cd9bdb5a8ddbf108711e41d5bb8",
+   "afterSha256": "db875b94879a8aa104adce2d7ad80ce3865c638c102772ca16a94bebb7441c6a",
    "edits": [
     [
      602,
@@ -46829,7 +46873,7 @@
     [
      69471,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69538,
@@ -46840,7 +46884,7 @@
   },
   "matractisztitas-veszprem.html": {
    "beforeSha256": "9785ca5e79840c06f5f27b39838962afd6c1dd73be58e20609e9f9d667733258",
-   "afterSha256": "d7658950312fd655d7f3b79e674a6aaf9adf98c8b5bee0b2f9b8c665c8a7fcd4",
+   "afterSha256": "fd4ec7e785abe5c47f08f31aebbeefe9871d4978fd0d1a51b778c2e056aa7353",
    "edits": [
     [
      570,
@@ -47045,7 +47089,7 @@
     [
      39001,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      39068,
@@ -47056,7 +47100,7 @@
   },
   "matractisztitas-zamardi.html": {
    "beforeSha256": "bf7fb839596a9a2c180e71b6c20ce8511e6dad0aab9cdd835f85b208573ba659",
-   "afterSha256": "4b305f4289bb7ab89fde146ccabfe4d759ab4ae992e93782be28e9f1fa40ecf1",
+   "afterSha256": "b0dc066d37bf2c9e41c8cd113579f48cd2405a8e3f94003ad8e81909d886f096",
    "edits": [
     [
      605,
@@ -47461,7 +47505,7 @@
     [
      69569,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      69636,
@@ -47604,7 +47648,7 @@
   },
   "megrendeles.html": {
    "beforeSha256": "e58d8fc281e056b14f6ffb30711bfa18f3d486c87e761146d01966cfdb045395",
-   "afterSha256": "e6002d347aec1afd5ba1f5f2739fd4e4478507f256e777f98c94ea29ab7872c1",
+   "afterSha256": "a602bc5c271c17b15b94c77a969edbd3c80f6a316d5a255b30809ec50d3d7a89",
    "edits": [
     [
      755,
@@ -47639,7 +47683,7 @@
     [
      22655,
      "ui/booking-live.js?v=008af1fdde24",
-     "ui/booking-live.js?v=3c7e8efaead1"
+     "ui/booking-live.js?v=7017794f099f"
     ],
     [
      22712,
@@ -47654,12 +47698,12 @@
     [
      22827,
      "studio/configurator.js?v=ba92db48993e",
-     "studio/configurator.js?v=0df868efba65"
+     "studio/configurator.js?v=e018dfe1ed1a"
     ],
     [
      22888,
      "studio/booking-handoff.js?v=16a249cdcabe",
-     "studio/booking-handoff.js?v=f28afddd6e10"
+     "studio/booking-handoff.js?v=b146e08c0a91"
     ],
     [
      22952,
@@ -47681,7 +47725,7 @@
   },
   "studio/booking-handoff.js": {
    "beforeSha256": "16a249cdcabe846b2093de1020927a9f4e945bd8677cec8cc577519a6ae9ac2b",
-   "afterSha256": "f28afddd6e108a086a8cd2fe1ca09542e0084ac58cb994fe2010f77abe57360a",
+   "afterSha256": "b146e08c0a91f3e53af8d360b10d57275b18a401d1e5b009dace9deec2750304",
    "edits": [
     [
      243,
@@ -47741,7 +47785,7 @@
     [
      1822,
      "const accept=document.createElement('button');",
-     "window.EcoQuantity?.review(list,selection,result.lines,render);\n    };\n    render();\n    const accept=document.createElement('button');"
+     "window.EcoQuantity?.review(list,selection,result.lines,render);\n    if(selection.sourcePage==='karpittisztitas-szombathely.html' && ['koszeg','sarvar'].includes(selection.city)){\n      list.querySelectorAll('[data-travel=\"review\"] option').forEach(o=>{if(o.value&&!['belvaros','kulso'].includes(o.value))o.remove()});\n    }\n    };\n    render();\n    const accept=document.createElement('button');"
     ],
     [
      2117,
@@ -47764,6 +47808,11 @@
      "t('Az átvétel lecseréli a megrendelőben esetleg már kiválasztott bútorokat, extrákat és időpontot. A kapcsolati adataid megmaradnak.','Importing replaces any furniture, extras and appointment already selected in the booking. Your contact details are kept.')"
     ],
     [
+     5558,
+     "updateSummary();citySelect.value=selection.city;handleCityChange(citySelect);updateSummary();",
+     "if(!en&&typeof ecoVasLimitZones==='function'){\n          State.vasCityOnly=selection.sourcePage==='karpittisztitas-szombathely.html'&&['koszeg','sarvar'].includes(selection.city)?selection.city:null;\n          ecoVasLimitZones(State.vasCityOnly);\n        }\n        updateSummary();citySelect.value=selection.city;handleCityChange(citySelect);updateSummary();"
+    ],
+    [
      5660,
      "cleanup();actions.remove();warning.remove();",
      "cleanup();actions.remove();warning.remove();list.remove();text.remove();"
@@ -47779,6 +47828,11 @@
      "t('A tételeket átvettük. Ellenőrizd az összeállítást, majd válassz időpontot és add meg az adataidat.','Your items have been imported. Review your selection, then choose an appointment and enter your details.')"
     ],
     [
+     5958,
+     "status.tabIndex=-1;status.focus();",
+     "status.tabIndex=-1;status.focus();\n        if(!en && selection.sourcePage==='karpittisztitas-szombathely.html' && typeof ecoVasStep==='function')ecoVasStep('eco_szombathely_import');"
+    ],
+    [
      6013,
      "status.textContent=error.message||'Az átvétel nem sikerült. Kérjük, ellenőrizd a megrendelő tételeit.';",
      "status.textContent=en?'Import failed. Please review the booking items and prices, or call 06 70 240 8141.':error.message||'Az átvétel nem sikerült. Kérjük, ellenőrizd a megrendelő tételeit.';"
@@ -47787,12 +47841,17 @@
   },
   "studio/configurator.js": {
    "beforeSha256": "ba92db48993ee3366756acf570a4b8f954c2fd9f251690e0445ed25c1392c491",
-   "afterSha256": "0df868efba650d7848c4838c2aa84adec5848189d7456bec3e1af9c07bc025a3",
+   "afterSha256": "e018dfe1ed1a78206b0aa0c3fc306cc5b92ae7f2972801fb385e7e4ad9474f32",
    "edits": [
     [
      126,
      "const english=typeof document!=='undefined'&&document.documentElement.lang==='en';",
      "const english=typeof document!=='undefined'&&document.documentElement.lang==='en';\n  // magyar -> angol, a hosszabb kifejezés elöl; a smoke.py jelzi, ha egy szöveg kimarad\n  const EN=[\n    ['Tájékoztató kalkuláció. Az anyagot, a méretet és az állapotot a munka előtt egyeztetjük. A következő oldalon átnézheted és átveheted az összeállítást, majd megadhatod az adataidat és kiválaszthatod az időpontot.','This is an estimate. We agree on the fabric, size and condition with you before work begins. On the next page you can review and import your selection, then enter your details and choose an appointment.'],\n    ['A kiegészítést minden érintett bútorra számoljuk. A foltkezelés ülőhelyszámai: szófa 3, L kanapé 4, U kanapé 6, szófa-ágy 3, garnitúra 6, fotel és szék 1.','Extras are charged for every piece of furniture they apply to. Seats counted for stain treatment: sofa 3, L-shaped sofa 4, U-shaped sofa 6, sofa bed 3, suite 6, armchair and chair 1.'],\n    ['Folteltávolítást és higiénikus nedves tisztítást is kérsz? A matrac hozzáadása után válaszd lent, a kiegészítőknél.','Would you like stain removal and hygienic wet cleaning too? Add the mattress, then choose it below under the extras.'],\n    ['Többféle kanapé vagy matrac? A típusváltás után a korábban hozzáadott tételek megmaradnak az összesítőben.','Different sofas or mattresses? Items you have already added stay in the summary when you change the type.'],\n    ['Poratkák, bőrhulladék, atkatojások és atkaürülék eltávolítása száraz kezeléssel.','Dry removal of dust mites, skin flakes, mite eggs and mite droppings.'],\n    ['Az atkairtás nem jelent garantált teljes atka- vagy allergénmentességet.','Dust-mite treatment cannot guarantee the removal of every mite or allergen.'],\n    [' egy gondosan berendezett, világos enteriőrben – generált illusztráció',' in a bright, carefully furnished interior – generated illustration'],\n    ['Az árkalkuláció jelenleg nem tölthető be. Egyeztetés: 06 70 240 8141.','The price calculator is unavailable right now. Please call us: 06 70 240 8141.'],\n    ['Folteltávolítás és higiénikus nedves matractisztítás','Stain removal and hygienic wet mattress cleaning'],\n    ['Nagyobb összeállítás · egyedi időpontegyeztetés','Larger order · we will arrange an appointment with you'],\n    ['Az alapár atka- és allergénkezelést tartalmaz','The base price includes dust-mite and allergen treatment'],\n    ['Kiszállással együtt · tájékoztató összeg','Including travel · estimate'],\n    ['Kiszállás nélkül · válassz körzetet','Excluding travel · choose a zone'],\n    ['Ágykeret, fejtámla tisztítása','Bed frame and headboard cleaning'],\n    [': tétel törlése, minden darab',': remove item, all pieces'],\n    ['Ágyazható felület tisztítása','Sofa bed surface cleaning'],\n    ['Legalább 3 bútor kedvezménye','3 or more items discount'],\n    ['Típus és tisztítandó felület','Type and surface to clean'],\n    [' törölve az összeállításból.',' removed from your selection.'],\n    ['Szófa, szófa-ágy, garnitúra','Sofa, sofa bed, suite'],\n    ['A város 10 km-es körzetében','Up to 10 km from town'],\n    ['A város 20 km-es körzetében','Up to 20 km from town'],\n    ['A város 40 km-es körzetében','Up to 40 km from town'],\n    ['Kárpit + matrac kedvezmény','Upholstery + mattress discount'],\n    ['Atka- és allergénkezelés','Dust-mite and allergen treatment'],\n    [': kiválasztott darabszám',': selected quantity'],\n    ['Kárpitozott irodai szék','Upholstered office chair'],\n    [': darabszám csökkentése',': decrease quantity'],\n    ['Az összeállítás szövege','Your selection as text'],\n    ['Válaszd ki a bútorokat.','Choose your furniture.'],\n    ['Tájékoztató végösszeg: ','Estimated total: '],\n    ['Kárpitozott ebédlőszék','Upholstered dining chair'],\n    ['Kiegészítő gondoskodás','Optional extras'],\n    ['Árkalkuláció összesítő','Price summary'],\n    ['Tovább a megrendelőhöz','Continue to booking'],\n    ['Másolható összeállítás','Copy your selection'],\n    ['Extra folteltávolítás','Extra stain removal'],\n    [': darabszám növelése',': increase quantity'],\n    ['Egyeztetek telefonon','Discuss by phone'],\n    ['Összeállítás törlése','Clear selection'],\n    ['Szófa (2 személyes)','Sofa (2-seater)'],\n    ['Kárpitozott bárszék','Upholstered bar stool'],\n    ['Kárpitozott fotel','Upholstered armchair'],\n    ['Franciaágy matrac','Double mattress'],\n    ['Az összeállításod','Your selection'],\n    ['Válassz körzetet','Choose a zone'],\n    ['3+2+1 garnitúra','3+2+1 living-room suite'],\n    ['Egyágyas matrac','Single mattress'],\n    ['L alakú kanapé','L-shaped sofa'],\n    ['U alakú kanapé','U-shaped sofa'],\n    ['Kiságy matrac','Cot mattress'],\n    ['Szagtalanítás','Odour removal'],\n    ['Tétel törlése','Remove item'],\n    ['Gyerekmatrac','Children’s mattress'],\n    [' · egy oldal',' · one side'],\n    [' · két oldal',' · both sides'],\n    ['Kiszállás · ','Travel · '],\n    [' és környéke',' and surrounding areas'],\n    ['Sarokkanapé','Corner sofa'],\n    ['Irodai szék','Office chair'],\n    ['Impregnálás','Fabric protection'],\n    ['Ebédlőszék','Dining chair'],\n    ['Szófa-ágy','Sofa bed'],\n    ['Díszpárna','Decorative cushion'],\n    ['/ ülőhely','/ seat'],\n    ['Atkairtás','Dust-mite treatment'],\n    ['/ matrac','/ mattress'],\n    ['Belváros','Town centre'],\n    ['Külváros','Outskirts'],\n    ['Bárszék','Bar stool'],\n    ['/ bútor','/ piece of furniture'],\n    ['/ oldal','/ side'],\n    ['Matrac','Mattress'],\n    ['Fotel','Armchair'],\n    ['Puff','Pouf'],\n    ['/ db','/ item']\n  ];\n  const tr=s=>english?EN.reduce((x,[hu,en])=>x.split(hu).join(en),s).replace(/ · (\\d+) db\\b/g,' × $1').replace(/(\\d) db\\b/g,'$1'):s;"
+    ],
+    [
+     1152,
+     "'sopron','szombathely','tapolca'",
+     "'sopron','szombathely','koszeg','sarvar','tapolca'"
     ],
     [
      1668,
@@ -47950,6 +48009,11 @@
      "new Intl.NumberFormat(english?'en-GB':'hu-HU').format(n)+(english?' HUF':' Ft')"
     ],
     [
+     7032,
+     "['karpittisztitas-'+input.city+'.html','matractisztitas-'+input.city+'.html'].includes(input.sourcePage)",
+     "(['koszeg','sarvar'].includes(input.city) ? input.sourcePage==='karpittisztitas-szombathely.html' && ['','belvaros','kulso'].includes(input.travelZone) : ['karpittisztitas-'+input.city+'.html','matractisztitas-'+input.city+'.html'].includes(input.sourcePage))"
+    ],
+    [
      7326,
      "input.items.length<=14",
      "input.items.length<=20"
@@ -47973,6 +48037,11 @@
      12167,
      "alt:entry?.alt||(item.image==='u-sofa'?'Sarokkanapé':item.label)+' egy gondosan berendezett, világos enteriőrben – generált illusztráció'",
      "alt:!english&&entry?.alt||tr((item.image==='u-sofa'?'Sarokkanapé':item.label)+' egy gondosan berendezett, világos enteriőrben – generált illusztráció')"
+    ],
+    [
+     12574,
+     "const prefix='studio-config-'+(++counter),city=root.dataset.city;",
+     "const prefix='studio-config-'+(++counter);let city=root.dataset.city;"
     ],
     [
      12934,
@@ -48088,6 +48157,11 @@
      21129,
      "textContent=byId[id].label+' törölve az összeállításból.';",
      "textContent=tr(byId[id].label+' törölve az összeállításból.');"
+    ],
+    [
+     22539,
+     "update();return root.ecoStudioConfigurator={snapshot:()=>validate(state,true),calculate:()=>calculate(state)};",
+     "const controller={snapshot:()=>validate(state,true),calculate:()=>calculate(state)};\n    if(state.sourcePage==='karpittisztitas-szombathely.html'){\n      const zone=root.querySelector('[data-zone]'),field=zone.closest('label'),label=field.querySelector('span');\n      const picker=document.createElement('label');\n      picker.className=field.className;\n      picker.innerHTML='<span>Kiszállási régió</span><select data-vas-city><option value=\"szombathely\">Szombathely és környéke</option><option value=\"koszeg\">Kőszeg</option><option value=\"sarvar\">Sárvár</option></select>';\n      const select=picker.querySelector('select');\n      field.before(picker);\n      controller.setVasCity=next=>{\n        if(!['szombathely','koszeg','sarvar'].includes(next))return;\n        select.value=next;\n        if(city===next)return;\n        state.city=city=next;zone.value=state.travelZone='';\n        label.textContent='Kiszállás · '+cityNames[next]+(next==='szombathely'?' és környéke':'');\n        for(const control of [zone,...document.querySelectorAll('[data-travel=\"summary\"],[data-travel=\"cart\"]')]){\n          control.value='';\n          for(const o of control.options)if(o.value&&!['belvaros','kulso'].includes(o.value))o.hidden=o.disabled=next!=='szombathely';\n        }\n        update();\n      };\n      select.addEventListener('change',()=>{controller.setVasCity(select.value);const out=document.querySelector('.eco-zip-out'),input=document.querySelector('form[data-eco-zip] input');if(out)out.textContent='';if(input)input.value='';});\n    }\n    update();return root.ecoStudioConfigurator=controller;"
     ],
     [
      23128,
@@ -54775,7 +54849,7 @@
   },
   "ui/booking-live.js": {
    "beforeSha256": "008af1fdde24bf855de07b19437213369ef1921be556afef316aa0ba1938975d",
-   "afterSha256": "3c7e8efaead1557af743989a45eec3f296f1dfb3ab64d89406b1c974a7380f52",
+   "afterSha256": "7017794f099f4bed52a926054bcd6d145e97687c111479dee615f8bf872ac49a",
    "edits": [
     [
      484,
@@ -54883,6 +54957,11 @@
      "// Explicit HU bundle only. A matching custom basket keeps its original tariff.\nconst ecoGyor = (() => {\n    const offers = [\n        {key:'nappali',name:'Nappali csomag',price:20500,minutes:80,service:'Kárpit',\n         items:{karpit_szofa:1,karpit_fotel:2},contents:'1 kétszemélyes kanapé és 2 fotel'},\n        {key:'kanape-matrac',name:'Kanapé és matrac csomag',price:16500,minutes:65,service:'Mindkettő',\n         items:{karpit_szofa:1,matrac_egyagyas_a:1},contents:'1 kétszemélyes kanapé és 1 egyágyas matrac (90 × 200 cm) egyik oldala, száraz matractisztítással'}\n    ];\n    const fees = {belvaros:3500,kulso:4000};\n    const byId = id => document.getElementById(id);\n    const money = n => n.toLocaleString('hu-HU')+' Ft';\n    const inCity = () => /^gy[oő]r$/i.test(byId('cityInput').value.trim().normalize('NFC'));\n    let selected=null, current=null, previous='', status, notice, check, statement;\n    function applicable(subtotal,minutes) {\n        const s=State, p=selected;\n        if(!p || s.city!=='gyor'|| !Object.hasOwn(fees,s.travelZone) || !inCity() ||\n           s.serviceType!==p.service || Object.keys(s.globalUpsells).length ||\n           minutes!==p.minutes || subtotal!==p.price+fees[s.travelZone] ||\n           Object.keys(s.selectedItems).length!==2) return null;\n        return Object.entries(p.items).every(([id,n])=>{\n            const item=s.selectedItems[id];\n            return item?.count===n && item.upsells.length===0 && !item.pillowCount;\n        }) ? p : null;\n    }\n    function sync(bundle) {\n        current=bundle;\n        if(!selected)return;\n        const s=State, total=money(s.totalPrice);\n        const key=JSON.stringify([s.city,s.travelZone,s.serviceType,s.selectedItems,s.globalUpsells,s.totalPrice,inCity()]);\n        if(key!==previous)check.checked=false;\n        previous=key;\n        notice.hidden=!!bundle || !s.totalPrice || s.isLargeOrder;\n        if(bundle){\n            status.textContent=bundle.name+' · '+total+' győri kiszállással együtt. Ellenőrizd a tételeket és válassz időpontot.';\n            for(const v of Object.keys(fees)){\n                const tag=document.querySelector('[name=\"travelZone\"][value=\"'+v+'\"]')?.closest('label')?.querySelector('.zone-price');\n                if(tag)tag.textContent='Az árban';\n            }\n        }else{\n            status.textContent='A módosítás miatt a csomagár most nem érvényes. '+(s.totalPrice?'Egyedi összeg · '+total+'. ':'')+'Az eredeti tételekkel, extrák nélkül, győri címmel és városi körzettel újra a csomagár érvényes.';\n            statement.textContent='A csomag helyett az egyedi összeállítást kérem '+total+' összeggel.';\n        }\n    }\n    function confirmChange(){\n        if(!selected)return true;\n        updateSummary();\n        if(current||State.isLargeOrder||check.checked)return true;\n        check.focus();notice.scrollIntoView({block:'center'});\n        return false;\n    }\n    function title(id){return offers.find(x=>x.key===id)?.name;}\n    function start(){\n        const prefix='#booking?eco-package=';\n        if(!location.hash.startsWith(prefix)||!byId('booking')||byId('ecoPackagePanel'))return;\n        const offer=offers.find(p=>location.hash===prefix+p.key);\n        const panel=document.createElement('section');\n        panel.id='ecoPackagePanel';panel.className='studio-handoff med-config';\n        panel.setAttribute('aria-labelledby','ecoPackageTitle');\n        panel.innerHTML='<h2 id=\"ecoPackageTitle\" tabindex=\"-1\"></h2><p id=\"ecoPackageInfo\"></p><p role=\"status\"></p>';\n        byId('booking').prepend(panel);\n        const heading=byId('ecoPackageTitle'),info=byId('ecoPackageInfo');\n        status=panel.querySelector('[role=status]');\n        heading.focus();panel.scrollIntoView({block:'start'});\n        if(!offer){\n            heading.textContent='Érvénytelen csomaghivatkozás';\n            info.innerHTML='<a href=\"karpittisztitas-gyor.html#csomagok\">Válassz a győri csomagok közül</a>';\n            return;\n        }\n        heading.textContent=offer.name+' · '+money(offer.price);\n        info.textContent=offer.contents+'. A kiszállás Győr bel- és külvárosában benne van az árban. Az átvétel lecseréli az esetleges korábbi kosarat és időpontot. Még nem küldesz foglalást.';\n        const fields=document.createElement('div');\n        fields.innerHTML='<label for=\"ecoPackageZone\" style=\"display:block;font-weight:700;margin:14px 0 6px\">Hol tisztítsunk Győrön belül?</label><select class=\"config-input\" style=\"max-width:100%;font-size:16px;padding:12px;border:1px solid #688876;border-radius:10px;background:white;color:#193e31\" id=\"ecoPackageZone\"><option value=\"\">Válassz körzetet</option><option value=\"belvaros\">Belváros</option><option value=\"kulso\">Külváros</option></select><div class=\"med-config-actions\" style=\"margin-top:14px\"><button type=\"button\" class=\"med-config-button\" data-studio-import>Átveszem a csomagot</button><button type=\"button\" class=\"med-config-button med-config-button-secondary\" data-skip-package>Inkább egyedi összeállítást kérek</button></div>';\n        panel.insertBefore(fields,status);\n        const zone=byId('ecoPackageZone'),accept=fields.querySelector('[data-studio-import]');\n        const cleanup=()=>{try{history.replaceState(history.state,'',location.pathname+location.search+'#booking')}catch{}};\n        fields.querySelector('[data-skip-package]').onclick=()=>{cleanup();panel.remove();byId('booking').scrollIntoView({block:'start'})};\n        accept.onclick=()=>{\n            if(selected||BookingTransport.pending||BookingTransport.bookingSent)return;\n            if(!Object.hasOwn(fees,zone.value)){status.textContent='Válaszd ki a belvárost vagy a külvárost.';zone.focus();return;}\n            const city=byId('citySelect'),address=byId('cityInput');\n            const service=[...document.querySelectorAll('#serviceType [data-value]')].find(x=>x.dataset.value===offer.service);\n            const radio=document.querySelector('[name=\"travelZone\"][value=\"'+zone.value+'\"]');\n            const pricing=activePricing('gyor',zone.value);\n            const sums=Object.entries(offer.items).reduce(([price,time],[id,n])=>{\n                const i=id.indexOf('_'),v=pricing[id.slice(0,i)]?.[id.slice(i+1)];\n                return [price+n*v?.price,time+n*v?.duration];\n            },[0,0]);\n            if(!service||!radio||!city?.querySelector('option[value=\"gyor\"]')||!address||\n               sums[0]!==offer.price||sums[1]!==offer.minutes||pricing.travelZones[zone.value]?.fee!==fees[zone.value]){\n                status.textContent='A csomag nem vehető át. Egyeztessünk telefonon a 06 70 240 8141 számon.';return;\n            }\n            if(address.value.trim()&&!inCity()){\n                status.textContent='A megadott település nem Győr. A csomag csak győri címre kérhető. Ellenőrizd a címet vagy válassz egyedi összeállítást.';return;\n            }\n            accept.disabled=true;\n            State.city=null;State.travelZone=null;city.value='';\n            BookingCalendar.resetSelection();BookingCalendar.setCity(null);\n            handleServiceType(service);\n            for(const [id,n] of Object.entries(offer.items)){\n                for(let j=0;j<n;j++)incrementItem(id,id.split('_')[0]);\n            }\n            notice=document.createElement('div');\n            notice.style.cssText='padding:16px;margin:12px 0;background:#fff2d6;color:#423718;border-radius:12px';\n            notice.innerHTML='<strong>Az összeállítás módosult. A győri csomagár most nem érvényes.</strong><label style=\"display:flex;align-items:flex-start;gap:10px;margin-top:8px;cursor:pointer\"><input id=\"ecoPackageConfirm\" type=\"checkbox\" style=\"width:20px;height:20px;flex-shrink:0\"><span></span></label>';\n            byId('bookingForm').before(notice);\n            check=byId('ecoPackageConfirm');statement=notice.querySelector('span');\n            address.value='Győr';\n            let wasLocal=true;\n            const reprice=()=>{const local=inCity();if(wasLocal!==local){wasLocal=local;updateSummary();}};\n            address.addEventListener('input',reprice);\n            address.addEventListener('change',reprice);\n            selected=offer;\n            city.value='gyor';radio.checked=true;State.travelZone=zone.value;\n            handleCityChange(city);\n            heading.textContent='A választott összeállítás';\n            info.textContent='A tételek, az extrák vagy a körzet módosításakor az ár változhat.';\n            fields.remove();cleanup();\n            status.tabIndex=-1;status.focus();\n            byId('calendarWrapper').scrollIntoView({block:'start'});\n        };\n    }\n    document.addEventListener('DOMContentLoaded',start,{once:true});\n    return {applicable,sync,confirmChange,title,id:()=>current?.key};\n})();\n\nfunction handleCustomerType(button) {"
     ],
     [
+     7603,
+     "function handleCityChange(select) {",
+     "function ecoVasStep(eventName) {\n    try {\n        if (document.documentElement.lang !== 'hu' || !['eco_szombathely_import','eco_szombathely_confirmed','eco_szombathely_quote'].includes(eventName)) return;\n        if (typeof window.gtag !== 'function' || localStorage.getItem('eco_consent_v1') !== 'granted') return;\n        const log = window.dataLayer;\n        if (!Array.isArray(log)) return;\n        for (let n=log.length-1;n>=0;n--) {\n            const c=log[n];\n            if (c?.[0] !== 'consent' || !c[2]?.analytics_storage) continue;\n            if (c[2].analytics_storage === 'granted') window.gtag('event',eventName,{page_location:location.origin+location.pathname});\n            break;\n        }\n    } catch {}\n}\nfunction ecoVasAreaError(city,plz,area,zone) {\n    const key=city.trim().toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'').trim();\n    const names={koszeg:'Kőszeg',sarvar:'Sárvár',szombathely:'Szombathely'};\n    const zipArea=({'9730':'koszeg','9600':'sarvar','9608':'sarvar','9609':'sarvar','9700':'szombathely','9707':'szombathely'})[plz];\n    const byName=Object.hasOwn(names,key)?key:null;\n    if(byName&&zipArea&&byName!==zipArea)return 'Az irányítószám és a település eltér. Ellenőrizd a címet.';\n    const required=byName||zipArea;\n    if(!required)return '';\n    if(required!==area||!['belvaros','kulso'].includes(zone))return 'A címhez válaszd '+names[required]+' saját régióját és a belvárosi vagy külvárosi díjat, majd ellenőrizd az időpontot.';\n    return '';\n}\nfunction ecoVasLimitZones(city) {\n    const local=city==='koszeg'||city==='sarvar';\n    document.querySelectorAll('[name=\"travelZone\"]').forEach(r=>{\n        if(['20km','40km','80km'].includes(r.value)){\n            r.disabled=local;\n            const label=r.closest('label');\n            if(label)label.style.display=local?'none':'';\n        }\n    });\n    document.querySelectorAll('[data-travel=\"booking\"] option').forEach(o=>{\n        if(['20km','40km','80km'].includes(o.value))o.hidden=o.disabled=local;\n    });\n}\nfunction handleCityChange(select) {\n    if(State.vasCityOnly && State.vasCityOnly!==select.value){State.vasCityOnly=null;ecoVasLimitZones('');}\n    if(State.city && State.city!==select.value && [State.city,select.value].some(c=>['szombathely','koszeg','sarvar'].includes(c))){\n        State.travelZone=null;\n        document.querySelectorAll('input[name=\"travelZone\"]').forEach(r=>r.checked=false);\n    }"
+    ],
+    [
      9720,
      "Allergia esetén ajánljuk az atkairtást minden bútorra!",
      "Atka- és allergénkezelés minden bútorhoz kérhető!"
@@ -54963,6 +55042,11 @@
      "<p class=\"form-legal\" style=\"font-size:.82rem;line-height:1.5;opacity:.85;margin:10px 0 14px\">Az adataidat csak az árajánlat elkészítéséhez használjuk, az <a href=\"adatvedelem.html\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline\">adatkezelési tájékoztató</a> szerint.</p> <button type=\"button\" class=\"large-order-submit\" onclick=\"submitLargeOrder()\">"
     ],
     [
+     44362,
+     "    // Validation: PLZ format (4 digits)",
+     "    const areaError=ecoVasAreaError(city,plz,State.city,State.travelZone);\n    if(areaError){\n        alert(areaError);document.getElementById('citySelect').focus();return false;\n    }\n    // Validation: PLZ format (4 digits)"
+    ],
+    [
      45621,
      "    const fullAddress = ",
      "    if (!ecoGyor.confirmChange()) return false;\n    const fullAddress = "
@@ -54995,7 +55079,7 @@
     [
      51205,
      "BookingTransport[kind + 'Sent'] = true;",
-     "BookingTransport[kind + 'Sent'] = true;\n        try { if (kind !== 'booking' || (result.eventCreated === true && !result.replayed && result.status !== 'ALREADY_CONFIRMED')) window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice, kind === 'booking' && payload.city === 'gyor'); } catch {}"
+     "BookingTransport[kind + 'Sent'] = true;\n        try { if (kind !== 'booking' || (result.eventCreated === true && !result.replayed && result.status !== 'ALREADY_CONFIRMED')) window.ecoHome?.accepted(kind, kind === 'booking' ? payload.totalPrice : payload.totals?.estimatedPrice, kind === 'booking' && payload.city === 'gyor'); } catch {}\n        if (kind==='booking' && result.eventCreated===true && !result.replayed && result.status!=='ALREADY_CONFIRMED' && ['szombathely','koszeg','sarvar'].includes(payload.city)) ecoVasStep('eco_szombathely_confirmed');\n        if (kind==='largeOrder' && !result.replayed && ['szombathely','koszeg','sarvar'].includes(payload.location?.city)) ecoVasStep('eco_szombathely_quote');"
     ],
     [
      51785,
@@ -55731,8 +55815,8 @@
    "source": "release-support/site-fixes"
   },
   "ui/eco-local.js": {
-   "sha256": "99f194a9fc91c7786a18e0c6c92838928d6dd9f7434eef8800396a735fff9e20",
-   "bytes": 10404,
+   "sha256": "a63e6103b8ca672399134c35fb7bd476ccc4b07639e96f9b911db95f7a8b374f",
+   "bytes": 12500,
    "source": "release-support/site-fixes"
   },
   "ui/eco-room.css": {

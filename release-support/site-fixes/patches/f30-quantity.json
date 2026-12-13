@@ -32,7 +32,7 @@
  {
   "glob": "studio/booking-handoff.js",
   "old": "const accept=document.createElement('button');",
-  "new": "window.EcoQuantity?.review(list,selection,result.lines,render);\n    };\n    render();\n    const accept=document.createElement('button');",
+  "new": "window.EcoQuantity?.review(list,selection,result.lines,render);\n    if(selection.sourcePage==='karpittisztitas-szombathely.html' && ['koszeg','sarvar'].includes(selection.city)){\n      list.querySelectorAll('[data-travel=\"review\"] option').forEach(o=>{if(o.value&&!['belvaros','kulso'].includes(o.value))o.remove()});\n    }\n    };\n    render();\n    const accept=document.createElement('button');",
   "why": "F30: A függőben lévő összeállítás az átvételig külön marad"
  },
  {

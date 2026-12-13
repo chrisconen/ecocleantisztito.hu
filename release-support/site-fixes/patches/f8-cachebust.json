@@ -14,13 +14,13 @@
  {
   "glob": "**/*.html",
   "old": "studio/booking-handoff.js?v=16a249cdcabe",
-  "new": "studio/booking-handoff.js?v=f28afddd6e10",
+  "new": "studio/booking-handoff.js?v=b146e08c0a91",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
   "glob": "**/*.html",
   "old": "studio/configurator.js?v=ba92db48993e",
-  "new": "studio/configurator.js?v=0df868efba65",
+  "new": "studio/configurator.js?v=e018dfe1ed1a",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {
@@ -50,7 +50,7 @@
  {
   "glob": "**/*.html",
   "old": "ui/booking-live.js?v=008af1fdde24",
-  "new": "ui/booking-live.js?v=3c7e8efaead1",
+  "new": "ui/booking-live.js?v=7017794f099f",
   "why": "F8: a réteg módosította az assetet; új hash, különben az 1 éves cache a régit adná"
  },
  {

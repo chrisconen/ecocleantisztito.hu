@@ -83,7 +83,7 @@
   ];
   const tr=s=>english?EN.reduce((x,[hu,en])=>x.split(hu).join(en),s).replace(/ · (\d+) db\b/g,' × $1').replace(/(\d) db\b/g,'$1'):s;
   const cityNames = {gyor:'Győr',mosonmagyarovar:'Mosonmagyaróvár',csorna:'Csorna',kapuvar:'Kapuvár',sopron:'Sopron',fertod:'Fertőd',szombathely:'Szombathely',koszeg:'Kőszeg',sarvar:'Sárvár',veszprem:'Veszprém',papa:'Pápa',ajka:'Ajka',tata:'Tata',tatabanya:'Tatabánya',komarom:'Komárom',balatonfured:'Balatonfüred',tihany:'Tihany',balatonalmadi:'Balatonalmádi',balatonfuzfo:'Balatonfűzfő',balatonkenese:'Balatonkenese',revfulop:'Révfülöp',badacsony:'Badacsony',siofok:'Siófok',zamardi:'Zamárdi',balatonszemes:'Balatonszemes',balatonfoldvar:'Balatonföldvár',balatonlelle:'Balatonlelle',balatonboglar:'Balatonboglár',fonyod:'Fonyód',keszthely:'Keszthely',heviz:'Hévíz',tapolca:'Tapolca'};
-  const allowedCities = ['badacsony','balatonalmadi','balatonboglar','balatonfoldvar','balatonfured','balatonfuzfo','balatonkenese','balatonlelle','balatonszemes','fonyod','gyor','heviz','keszthely','komarom','mosonmagyarovar','papa','revfulop','siofok','sopron','szombathely','tapolca','tata','tatabanya','tihany','veszprem','zamardi'];
+  const allowedCities = ['badacsony','balatonalmadi','balatonboglar','balatonfoldvar','balatonfured','balatonfuzfo','balatonkenese','balatonlelle','balatonszemes','fonyod','gyor','heviz','keszthely','komarom','mosonmagyarovar','papa','revfulop','siofok','sopron','szombathely','koszeg','sarvar','tapolca','tata','tatabanya','tihany','veszprem','zamardi'];
   Object.keys(cityNames).forEach(id=>{if(!allowedCities.includes(id))delete cityNames[id];});
   const excluded = ['kalocsa','baja','kiskoros','szekszard','paks','solt','dunafoldvar'];
   const images = {sofa:'szofa-lenkarpit-varosi-nappali.webp','l-sofa':'l-alaku-kanape-vilagos-nappali.webp','u-sofa':'l-alaku-kanape-vilagos-nappali.webp',armchair:'fotel-bukle-olvasosarok.webp',dining:'karpitozott-ebedloszek-tolgy-etkezo.webp','sofa-bed':'szofa-agy-nyitott-vilagos-nappali.webp',suite:'garnitura-3-2-1-vilagos-nappali.webp',office:'karpitozott-irodai-szek-dolgozoszoba.webp',mattress:'matrac-karpitozott-agy-vilagos-haloszoba.webp',pouf:'puff-vilagos-nappali.webp',pillow:'diszparna-l-kanapen.webp',barstool:'karpitozott-barszek-konyhapult.webp'};
@@ -334,7 +334,7 @@
     keys(input,['version','sourcePage','city','travelZone','items','extras']);
     assert(input.version===1,'Ismeretlen összeállítás-verzió.');
     assert(Object.hasOwn(cityNames,input.city)&&!excluded.includes(input.city),'Ehhez a városhoz nem tartozik online foglalás.');
-    assert(['karpittisztitas-'+input.city+'.html','matractisztitas-'+input.city+'.html'].includes(input.sourcePage),'A forrásoldal és a város nem egyezik.');
+    assert((['koszeg','sarvar'].includes(input.city) ? input.sourcePage==='karpittisztitas-szombathely.html' && ['','belvaros','kulso'].includes(input.travelZone) : ['karpittisztitas-'+input.city+'.html','matractisztitas-'+input.city+'.html'].includes(input.sourcePage)),'A forrásoldal és a város nem egyezik.');
     assert(input.travelZone===''||Object.hasOwn(zones,input.travelZone),'Ismeretlen kiszállási körzet.');
     assert(Array.isArray(input.items)&&input.items.length<=20&&(allowEmpty||input.items.length>0),'Válassz legalább egy bútort.');
     const seen=new Set();
@@ -381,7 +381,7 @@
   let counter=0;
   function mount(root){
     if(root.ecoStudioConfigurator)return root.ecoStudioConfigurator;
-    const prefix='studio-config-'+(++counter),city=root.dataset.city;
+    const prefix='studio-config-'+(++counter);let city=root.dataset.city;
     const state=validate({version:1,sourcePage:root.dataset.sourcePage||location.pathname.split('/').pop(),city,travelZone:city==='gyor'?'belvaros':'',items:[],extras:[]},true);
     const choices=Object.fromEntries(groups.map(g=>[g.id,g.ids[0]]));
     root.classList.add('med-config');
@@ -402,7 +402,29 @@
     }
     root.addEventListener('click',e=>{const button=e.target.closest('button');if(button?.hasAttribute('data-remove-item')){const id=button.dataset.removeItem,index=state.items.findIndex(i=>i.id===id);if(index<0)return;state.items=state.items.filter(i=>i.id!==id);update();root.querySelector('.studio-removal-status').textContent=tr(byId[id].label+' törölve az összeállításból.');const remaining=root.querySelectorAll('[data-remove-item]');(remaining[Math.min(index,remaining.length-1)]||root.querySelector('[data-reset]')).focus({preventScroll:true});}else if(button?.hasAttribute('data-reset')){state.items=[];state.extras=[];state.travelZone='';root.querySelector('[data-zone]').value='';update();}else if(button?.hasAttribute('data-delta')){const id=choices[button.closest('[data-group]').dataset.group];let item=state.items.find(i=>i.id===id);if(!item){item={id,count:0,upsells:[]};state.items.push(item);}item.count=Math.max(0,Math.min(99,item.count+Number(button.dataset.delta)));state.items=state.items.filter(i=>i.count>0);update();}if(e.target.closest('[data-booking-handoff][aria-disabled="true"]'))e.preventDefault();});
     root.addEventListener('change',e=>{const c=e.target;if(c.hasAttribute('data-variant'))choices[c.closest('[data-group]').dataset.group]=c.value;else if(c.hasAttribute('data-item-extra')){const i=state.items.find(i=>i.id===choices[c.closest('[data-group]').dataset.group]);if(i)i.upsells=c.checked?[...i.upsells,c.dataset.itemExtra]:i.upsells.filter(x=>x!==c.dataset.itemExtra);}else if(c.hasAttribute('data-extra'))state.extras=c.checked?[...state.extras,c.dataset.extra]:state.extras.filter(x=>x!==c.dataset.extra);else if(c.hasAttribute('data-zone'))state.travelZone=c.value;update();});
-    update();return root.ecoStudioConfigurator={snapshot:()=>validate(state,true),calculate:()=>calculate(state)};
+    const controller={snapshot:()=>validate(state,true),calculate:()=>calculate(state)};
+    if(state.sourcePage==='karpittisztitas-szombathely.html'){
+      const zone=root.querySelector('[data-zone]'),field=zone.closest('label'),label=field.querySelector('span');
+      const picker=document.createElement('label');
+      picker.className=field.className;
+      picker.innerHTML='<span>Kiszállási régió</span><select data-vas-city><option value="szombathely">Szombathely és környéke</option><option value="koszeg">Kőszeg</option><option value="sarvar">Sárvár</option></select>';
+      const select=picker.querySelector('select');
+      field.before(picker);
+      controller.setVasCity=next=>{
+        if(!['szombathely','koszeg','sarvar'].includes(next))return;
+        select.value=next;
+        if(city===next)return;
+        state.city=city=next;zone.value=state.travelZone='';
+        label.textContent='Kiszállás · '+cityNames[next]+(next==='szombathely'?' és környéke':'');
+        for(const control of [zone,...document.querySelectorAll('[data-travel="summary"],[data-travel="cart"]')]){
+          control.value='';
+          for(const o of control.options)if(o.value&&!['belvaros','kulso'].includes(o.value))o.hidden=o.disabled=next!=='szombathely';
+        }
+        update();
+      };
+      select.addEventListener('change',()=>{controller.setVasCity(select.value);const out=document.querySelector('.eco-zip-out'),input=document.querySelector('form[data-eco-zip] input');if(out)out.textContent='';if(input)input.value='';});
+    }
+    update();return root.ecoStudioConfigurator=controller;
   }
   function freeze(v){Object.values(v).forEach(x=>{if(x&&typeof x==='object')freeze(x);});return Object.freeze(v);}
   [catalog,groups,extras,zones,cityNames,excluded].forEach(freeze);

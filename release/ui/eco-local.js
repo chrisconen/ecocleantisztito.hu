@@ -55,28 +55,38 @@
 
   function nextFree(id) {
     const fmt = d => d.toISOString().slice(0, 10);
-    const today = new Date(new Date().toLocaleString('en-US', {timeZone: 'Europe/Budapest'}));
-    const start = new Date(today); start.setDate(start.getDate() + 1);
-    const end = new Date(today); end.setDate(end.getDate() + 42);
+    const parts = new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Budapest',year:'numeric',month:'2-digit',day:'2-digit'}).formatToParts(new Date());
+    const num = k => Number(parts.find(x=>x.type===k).value);
+    const year=num('year'),month=num('month')-1;
+    const start = new Date(Date.UTC(year,month,num('day')+1));
+    const end = new Date(Date.UTC(year,month+2,1));
     const ctl = typeof AbortController === 'function' ? new AbortController() : null;
     if (ctl) setTimeout(() => ctl.abort(), 12000);
     return fetch('https://hub.centaur-lang.dev/webhook/check-availability', {
       method: 'POST', headers: {'Content-Type': 'application/json'}, signal: ctl ? ctl.signal : undefined,
       body: JSON.stringify({city: id, startDate: fmt(start), endDate: fmt(end), requiredDuration: 60})
     }).then(r => { if (!r.ok) throw Error('avail'); return r.json(); }).then(d => {
-      const day = (d.days || []).find(x => ['free', 'limited'].includes(x.status) && (x.slots || []).some(s => s.status !== 'booked' && s.fitsRequested));
-      return day ? day.date : null;
+      if (!d || d.success===false || !Array.isArray(d.days)) throw Error('avail');
+      const dates=[];
+      for(const day of d.days){
+        if(!day||!/^\d{4}-\d{2}-\d{2}$/.test(day.date)||!['free','limited','zone_blocked','full','unavailable','past','weekend','not_enough_time','unknown'].includes(day.status))throw Error('avail');
+        const dt=new Date(day.date+'T00:00:00Z');if(!Number.isFinite(dt.getTime())||fmt(dt)!==day.date)throw Error('avail');
+        if(day.date<fmt(start)||day.date>fmt(end)||!['free','limited'].includes(day.status))continue;
+        if(!Array.isArray(day.slots)||day.slots.some(s=>!s||typeof s.fitsRequested!=='boolean'||typeof s.isFirstSlot!=='boolean'||!Number.isFinite(s.startMinutes)||!/^([01]\d|2[0-3]):[0-5]\d$/.test(s.startTime)||(s.endTime!=null&&!/^([01]\d|2[0-3]):[0-5]\d$/.test(s.endTime))||(s.status!=='booked'&&(!Number.isFinite(s.maxDuration)||s.maxDuration<0))))throw Error('avail');
+        if(day.slots.some(s=>s.status!=='booked'&&s.fitsRequested===true&&s.maxDuration>=60))dates.push(day.date);
+      }
+      return dates.sort()[0]||null;
     });
   }
   const dayText = iso => new Date(iso + 'T12:00:00').toLocaleDateString('hu-HU', {month: 'short', day: 'numeric', weekday: 'long'});
 
-  function slots(el) {
+  function slots(el,id) {
     if (!booking) return;
     el.innerHTML = ' <span class="eco-zip-slot">Szabad napok betöltése…</span>';
-    nextFree(city).then(d => {
+    nextFree(id).then(d => {
       el.innerHTML = d ? '<span class="eco-zip-slot">60 perces munkára talált szabad nap · <strong>' + esc(dayText(d)) + '</strong> (a pontos időpontot a megrendelőben választod).</span>'
         : '<span class="eco-zip-slot">60 perces munkára most nem találtunk szabad napot. Más időtartamhoz válassz tételeket a kalkulátorban, vagy hívj minket a következő számon ' + PHONE + '.</span>';
-    }).catch(() => { el.innerHTML = ''; });
+    }).catch(() => { el.textContent = ' Az előzetes naptár most nem érhető el. A pontos időpontokat a megrendelőben ellenőrizheted.'; });
   }
 
   function goLink(zone, label) {
@@ -89,8 +99,18 @@
 
   function render(s) {
     const own = s[2].find(x => x[0] === city), near = s[2][0];
+    const vas=['koszeg','sarvar'].includes(norm(s[0])) ? norm(s[0]) : '';
+    const dest=city==='szombathely'&&vas ? vas : city;
+    const calc=document.querySelector('[data-studio-configurator]')?.ecoStudioConfigurator;
+    if(city==='szombathely')calc?.setVasCity?.(dest);
     let html, result;
-    if (norm(s[0]) === norm(data.c[city][1])) {
+    if (vas && city!=='szombathely') {
+      result='other';
+      html='<strong>'+esc(s[0])+'</strong> saját városi körzet. A kiszállás belvárosban '+money(ZONES.belvaros)+', külvárosban '+money(ZONES.kulso)+'. <a class="eco-zip-go" href="karpittisztitas-szombathely.html#eco-zip-szombathely">A szombathelyi oldalon válaszd ki a várost →</a>';
+    } else if (vas && !calc?.setVasCity) {
+      result='other';
+      html='Kérjük, frissítsd az oldalt a saját városi díjhoz, vagy hívj minket: '+PHONE+'.';
+    } else if (vas || norm(s[0]) === norm(data.c[city][1])) {
       result = 'own';
       html = '<strong>' + esc(s[0]) + '</strong> városán belül a kiszállás <strong>' + money(ZONES.belvaros) + '</strong> (belváros) vagy <strong>' + money(ZONES.kulso) + '</strong> (külváros).' + '<span data-slot></span>' + (booking ? '<div style="display:flex;flex-wrap:wrap;gap:0 18px">' + goLink('belvaros','Belváros · ' + money(ZONES.belvaros)) + goLink('kulso','Külváros · ' + money(ZONES.kulso)) + '</div>' : goLink(''));
     } else if (own && (own[1] <= 20 || (own[1] <= 40 && !(near && near[0] !== city && near[1] <= 20)))) {
@@ -112,7 +132,7 @@
     }
     out.innerHTML = html;
     const slot = out.querySelector('[data-slot]');
-    if (slot) slots(slot);
+    if (slot) slots(slot,dest);
     track(result);
   }
 
@@ -141,6 +161,7 @@
   // A new search invalidates the previous destination, even when the new result is ambiguous.
   function clearDestination() {
     out.textContent = '';
+    if(city==='szombathely')document.querySelector('[data-studio-configurator]')?.ecoStudioConfigurator?.setVasCity?.(city);
     const sel = document.querySelector(booking ? '#studio-kalkulator [data-zone]' : '#arak [data-med-configurator] [data-zone]');
     if (sel && sel.value) {
       sel.value = '';

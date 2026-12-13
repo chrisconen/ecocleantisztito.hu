@@ -26,6 +26,9 @@
     ].sort((a,b)=>b[0].length-a[0].length):[];
     result.lines.forEach(line=>{const li=document.createElement('li');li.textContent=labels.reduce((label,[hu,english])=>label.split(hu).join(english),line.label)+': '+money(line.amount);list.append(li);});
     window.EcoQuantity?.review(list,selection,result.lines,render);
+    if(selection.sourcePage==='karpittisztitas-szombathely.html' && ['koszeg','sarvar'].includes(selection.city)){
+      list.querySelectorAll('[data-travel="review"] option').forEach(o=>{if(o.value&&!['belvaros','kulso'].includes(o.value))o.remove()});
+    }
     };
     render();
     const accept=document.createElement('button');accept.type='button';accept.className='med-config-button';accept.dataset.studioImport='';
@@ -51,10 +54,15 @@
         selection.items.forEach(item=>{const category=item.id.split('_')[0];for(let n=0;n<item.count;n++)incrementItem(item.id,category);item.upsells.forEach(extra=>{toggleItemUpsell(item.id,extra);const wrap=document.getElementById('upsell-'+item.id);const box=[...wrap.querySelectorAll('input')].find(c=>(c.getAttribute('onchange')||'').includes("'"+extra+"'"));if(box)box.checked=true;});});
         selection.extras.forEach(fullId=>{const sep=fullId.indexOf('_'),category=fullId.slice(0,sep),id=fullId.slice(sep+1);if(category==='matrac'){selection.items.filter(i=>i.id.startsWith('matrac_')).forEach(item=>{toggleItemUpsell(item.id,id);const wrap=document.getElementById('upsell-'+item.id);const box=[...wrap.querySelectorAll('input')].find(c=>(c.getAttribute('onchange')||'').includes("'"+id+"'"));if(box)box.checked=true;});}else{toggleGlobalUpsell(fullId,category,id);const box=[...document.querySelectorAll('#upsellOptions input')].find(c=>(c.getAttribute('onchange')||'').includes("'"+fullId+"'"));if(box)box.checked=true;}});
         if(selection.travelZone){const radio=[...document.querySelectorAll('[name="travelZone"]')].find(r=>r.value===selection.travelZone);if(radio)radio.checked=true;State.travelZone=selection.travelZone;}
+        if(!en&&typeof ecoVasLimitZones==='function'){
+          State.vasCityOnly=selection.sourcePage==='karpittisztitas-szombathely.html'&&['koszeg','sarvar'].includes(selection.city)?selection.city:null;
+          ecoVasLimitZones(State.vasCityOnly);
+        }
         updateSummary();citySelect.value=selection.city;handleCityChange(citySelect);updateSummary();
         cleanup();actions.remove();warning.remove();list.remove();text.remove();
         status.textContent=State.isLargeOrder?t('A tételeket átvettük. Ez nagyobb összeállítás: az egyedi ajánlatkérőben egyeztetünk időpontot.','Your items have been imported. This is a large order: we will arrange an appointment through the tailored quote request.'):t('A tételeket átvettük. Ellenőrizd az összeállítást, majd válassz időpontot és add meg az adataidat.','Your items have been imported. Review your selection, then choose an appointment and enter your details.');
         status.tabIndex=-1;status.focus();
+        if(!en && selection.sourcePage==='karpittisztitas-szombathely.html' && typeof ecoVasStep==='function')ecoVasStep('eco_szombathely_import');
       }catch(error){status.textContent=en?'Import failed. Please review the booking items and prices, or call 06 70 240 8141.':error.message||'Az átvétel nem sikerült. Kérjük, ellenőrizd a megrendelő tételeit.';if(!imported)accept.disabled=false;}
     });
     title.focus();panel.scrollIntoView({block:'start'});
