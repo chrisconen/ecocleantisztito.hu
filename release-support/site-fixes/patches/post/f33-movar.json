@@ -1,0 +1,68 @@
+[
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "</body>(?=\\s*</html>)",
+  "new": "<script src=\"ui/eco-local-movar.js?v=bf2f55228da4\" defer></script>\n</body>",
+  "why": "F33: a mosonmagyaróvári körzetválasztó elkülönített változata"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "<title>Kárpittisztítás Mosonmagyaróvár [^<]+</title>",
+  "new": "<title>Kárpittisztítás Mosonmagyaróvár | Árak kiszállással – ECO Clean</title>",
+  "why": "F33: keresési cím az alapár és a végösszeg keverése nélkül"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "Kárpittisztítás Mosonmagyaróváron: szófa 10 500 Ft[^\"]+",
+  "new": "Kétszemélyes kanapé tisztítása Mosonmagyaróváron kiszállással együtt a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számold ki a saját áradat!",
+  "why": "F33: helyi példa a keresési leírásban és megosztáskor"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "Prémium Kárpittisztítás Mosonmagyaróvár [|] ECO Clean",
+  "new": "Kárpittisztítás Mosonmagyaróvár | Árak kiszállással – ECO Clean",
+  "why": "F33: megosztási cím"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "<p class=\"gyor-lead\">[^<]+</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes kanapé tisztítása kiszállással együtt a belvárosban <strong>14 000 Ft</strong>, a külvárosban <strong>14 500 Ft</strong>. Mindkét ár extrák nélkül értendő.</p>",
+  "why": "F33: városi végösszegek"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "<p class=\"gyor-scope\">[^<]+</p>",
+  "new": "<p class=\"gyor-scope\">A fenti alapárakhoz a kiszállás egyszer adódik hozzá. Az időpontot a megrendelőoldalon választhatod ki.</p>",
+  "why": "F33: a díj rendelésenként egyszer számít"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "Lásd a bútorokat.<br>Tervezd meg a tisztítást.</h2></div><p>Állítsd össze a tételeket,[^<]+</p>",
+  "new": "Mennyibe kerül a tisztítás kiszállással?</h2></div><p>Halásziban egy L alakú kanapé tisztítása <strong>19 500 Ft</strong> (15 000 + 4 500 Ft), Rajkán <strong>20 500 Ft</strong> (15 000 + 5 500 Ft) extrák nélkül. Válassz bútort és körzetet a saját összegedhez.</p>",
+  "why": "F33: helyi példák a kalkulátornál"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "Az összeállított tételeket a főoldali űrlapon ellenőrizheted[.]",
+  "new": "Az összeállítást a megrendelőoldalon nézheted át és veheted át.",
+  "why": "F33: helyes átadás"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "a főoldali űrlapra visz",
+  "new": "a megrendelőoldalra visz",
+  "why": "F33: helyes átadás a gyakori kérdésekben"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "<p><strong>Moson(?:<wbr>)?magyaróvár belváros:</strong> 3 500 Ft [|].*?azonos számítás alapján kerül felszámolásra a kiszállási díj[.]</p>",
+  "new": "<p>Mosonmagyaróvár belvárosában 3 500 Ft, külvárosában 4 000 Ft a kiszállás. A környéken a városközponttól légvonalban mért távolság számít.</p><p>10 km-ig 4 500 Ft, 10 km felett 20 km-ig 5 500 Ft, 20 km felett 40 km-ig 6 500 Ft. <a href=\"#kiszallasi-korzetek\">Megnézem a települések listáját</a></p>",
+  "why": "F33: mind az öt díjsáv szerepel"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "<p>Az ipari elszívó technológiánknak köszönhetően a száradási idő minimális[.][^<]+</p>",
+  "new": "<p>Nedves tisztítás után várd meg, amíg a kárpit teljesen megszárad. A száradás idejét a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja.</p>",
+  "why": "F33: a régi, rövidebb száradást ígérő mondat egyeztetése az anyagkalauzzal"
+ }
+]

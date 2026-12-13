@@ -16889,8 +16889,8 @@
       "source": "demo/karpittisztitas-matractisztitas.html"
     },
     "karpittisztitas-mosonmagyarovar.html": {
-      "sha256": "7af2e8ad7f0e893cf934698e50692d2ba5e6aa0e6c9e88c25509fd0665ed8586",
-      "bytes": 124201,
+      "sha256": "054eb81c50c076262cbe208778b3d0a582a4ba3b7289c3d965fa898ab4b02cbd",
+      "bytes": 123985,
       "source": "demo/karpittisztitas-mosonmagyarovar.html"
     },
     "karpittisztitas-paks.html": {
@@ -17838,6 +17838,11 @@
       "bytes": 42814,
       "source": "demo/design.css"
     },
+    "ui/eco-local-movar.js": {
+      "sha256": "bf2f55228da410fe1b3e8c15e0b99e5a911af86806398fead9881adcfd73c42a",
+      "bytes": 10255,
+      "source": "release-support/site-fixes"
+    },
     "ui/eco-local.css": {
       "sha256": "c09ce666b063ca888cebe106f1663d8348d47fcbe8c27ec7f2d7c613788c2fd1",
       "bytes": 3898,
@@ -18563,6 +18568,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "aafe57e6078686d9012230d415b32784c0125c65cce01de14d06bb72a5a9d188"
+    "sha256": "d7d3feda62e10819a08e5b6a68bcf565cc583dec8f1b5fd09380945758217add"
   }
 }

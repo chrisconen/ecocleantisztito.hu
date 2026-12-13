@@ -65,12 +65,13 @@
   "patches/post/f21-szonyeg-gyor.json": "d04ed1a2208874dd1a666e652e7f6e511aad342a65ade1af1933d8e9ec7549f4",
   "patches/post/f22-matrac-gyor.json": "4ae8c53e33b3bece6c7024e6726d5c0299a5a4ebaec181acc63d8171a8514fba",
   "patches/post/f23-takaritas-gyor.json": "0a6e29e2536ae0f3103b127f3b09edf4bb7be60a047540a3f176b674352a24fd",
-  "patches/post/f24-zr-local.json": "5dff3074cb7381397c78996437210c593c7fd3efa402e7e4f300277e68c309f1",
+  "patches/post/f24-zr-local.json": "9af34d448b40b7a79fe1f79bc04172644131ab613339a35cc086264e48905a9b",
   "patches/post/f25-zone-40km.json": "7174804ff69f410e11c832ea0fb1dfe938be63763e335bf1fdea5414f0265289",
   "patches/post/f26-room.json": "8f63c042e1748aa8f345b1ed1c10dfde115bbffa068e02b5ffb04b560b628cbc",
   "patches/post/f28-b2b-band-gyor.json": "4304ceb83416ec103aa035b128ea1fbfb65db876d045e013b23c6ade0aca7c70",
   "patches/post/f29-city-menus.json": "06d7723368791091ed2ed6db5ae7a8488ed1a2928b1b6eb5ffc33598a2417331",
-  "patches/post/f30-quantity.json": "e98602dfb41f8e4f411dd90035984df72b0da8512fd10c03d2a8e4b036268f60"
+  "patches/post/f30-quantity.json": "e98602dfb41f8e4f411dd90035984df72b0da8512fd10c03d2a8e4b036268f60",
+  "patches/post/f33-movar.json": "06abae06684088f3d6dd88024f5f86447b2920ae7f5fc57aec4a422f503178a8"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -1125,7 +1126,7 @@
   "post/f24-zr-local.json#37": 1,
   "post/f24-zr-local.json#38": 1,
   "post/f24-zr-local.json#39": 1,
-  "post/f24-zr-local.json#4": 33,
+  "post/f24-zr-local.json#4": 32,
   "post/f24-zr-local.json#40": 1,
   "post/f24-zr-local.json#41": 1,
   "post/f24-zr-local.json#42": 1,
@@ -1177,7 +1178,18 @@
   "post/f29-city-menus.json#4": 28,
   "post/f29-city-menus.json#5": 28,
   "post/f30-quantity.json#0": 1,
-  "post/f30-quantity.json#1": 1
+  "post/f30-quantity.json#1": 1,
+  "post/f33-movar.json#0": 1,
+  "post/f33-movar.json#1": 1,
+  "post/f33-movar.json#10": 1,
+  "post/f33-movar.json#2": 2,
+  "post/f33-movar.json#3": 1,
+  "post/f33-movar.json#4": 1,
+  "post/f33-movar.json#5": 1,
+  "post/f33-movar.json#6": 1,
+  "post/f33-movar.json#7": 1,
+  "post/f33-movar.json#8": 1,
+  "post/f33-movar.json#9": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -27903,22 +27915,27 @@
   },
   "karpittisztitas-mosonmagyarovar.html": {
    "beforeSha256": "083d027a16cd38531e3dc84c9727fe9f8477bd8c575f2e0a647da48c6ae8410d",
-   "afterSha256": "7af2e8ad7f0e893cf934698e50692d2ba5e6aa0e6c9e88c25509fd0665ed8586",
+   "afterSha256": "054eb81c50c076262cbe208778b3d0a582a4ba3b7289c3d965fa898ab4b02cbd",
    "edits": [
     [
-     404,
-     " – 18 000 Ft-tól | ECO Clean",
-     " – 10 500 Ft-tól | ECO Clean"
+     366,
+     "<title>Kárpittisztítás Mosonmagyaróvár – 18 000 Ft-tól | ECO Clean</title>",
+     "<title>Kárpittisztítás Mosonmagyaróvár | Árak kiszállással – ECO Clean</title>"
     ],
     [
-     514,
-     "szófa 18 000 Ft, L kanapé 20 000 Ft alap",
-     "szófa 10 500 Ft, L kanapé 15 000 Ft alap"
+     479,
+     "Kárpittisztítás Mosonmagyaróváron: szófa 18 000 Ft, L kanapé 20 000 Ft alapártól. Kiszállás körzet szerint, külön díjjal. Saját referenciafotók és online árkalkulátor.",
+     "Kétszemélyes kanapé tisztítása Mosonmagyaróváron kiszállással együtt a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számold ki a saját áradat!"
     ],
     [
-     1371,
-     "szófa 18 000 Ft, L kanapé 20 000 Ft alap",
-     "szófa 10 500 Ft, L kanapé 15 000 Ft alap"
+     1237,
+     "Prémium Kárpittisztítás Mosonmagyaróvár | ECO Clean",
+     "Kárpittisztítás Mosonmagyaróvár | Árak kiszállással – ECO Clean"
+    ],
+    [
+     1336,
+     "Kárpittisztítás Mosonmagyaróváron: szófa 18 000 Ft, L kanapé 20 000 Ft alapártól. Kiszállás körzet szerint, külön díjjal. Saját referenciafotók és online árkalkulátor.",
+     "Kétszemélyes kanapé tisztítása Mosonmagyaróváron kiszállással együtt a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számold ki a saját áradat!"
     ],
     [
      2841,
@@ -28001,6 +28018,11 @@
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
     ],
     [
+     13792,
+     "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
+     "<p class=\"gyor-lead\">Egy kétszemélyes kanapé tisztítása kiszállással együtt a belvárosban <strong>14 000 Ft</strong>, a külvárosban <strong>14 500 Ft</strong>. Mindkét ár extrák nélkül értendő.</p>"
+    ],
+    [
      14310,
      "<span data-gyor-rating=\"\">Google-vélemények · Kárpittisztítás ECO Clean</span>",
      "<span data-gyor-rating=\"\">5,0 / 5 · 219 Google-vélemény</span>"
@@ -28031,6 +28053,11 @@
      "<form class=\"eco-zip\" data-eco-zip data-city=\"mosonmagyarovar\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-mosonmagyarovar\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-mosonmagyarovar\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-mosonmagyarovar\" placeholder=\"pl. Mosonmagyaróvár vagy 9200\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-mosonmagyarovar\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
     ],
     [
+     15304,
+     "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
+     "<p class=\"gyor-scope\">A fenti alapárakhoz a kiszállás egyszer adódik hozzá. Az időpontot a megrendelőoldalon választhatod ki.</p>"
+    ],
+    [
      15617,
      "<span>Előtte → utána</span></div><div class=\"gyor-photo-pair\"><figure><img src=\"img/karpittisztitas-elott-2.webp\" alt=\"Világos sarokkanapé ülőfelülete az ECO Clean saját referenciafotóján – előtte\" width=\"550\" height=\"413\" fetchpriority=\"high\" decoding=\"async\"><figcaption>Előtte</figcaption></figure><figure><img src=\"img/karpittisztitas-utan-2.webp\" alt=\"Világos sarokkanapé ülőfelülete az ECO Clean saját referenciafotóján – utána\" width=\"550\" height=\"413\" fetchpriority=\"high\" decoding=\"async\"><figcaption>Utána</figcaption></figure></div><h2>Ugyanaz a kanapé.<br>Más összhatás.</h2><p>A foltos ülőfelület és a tisztítás utáni állapot egymás mellett. Nézd meg közelről, mit mutatnak a saját referenciafotóink.</p>",
      "<span>Előtte → utána</span></div><div class=\"eco-ba\" style=\"--pos:50%\"><img src=\"img/kanape-csuszka-utana.webp\" alt=\"Világos sarokkanapé az ECO Clean saját referenciafotóján – tisztítás után\" width=\"960\" height=\"720\" fetchpriority=\"high\" decoding=\"async\"><img class=\"eco-ba-before\" src=\"img/kanape-csuszka-elotte.webp\" alt=\"Ugyanaz a világos sarokkanapé foltos ülőfelülettel – tisztítás előtt\" width=\"960\" height=\"720\" fetchpriority=\"high\" decoding=\"async\"><span class=\"eco-ba-tag eco-ba-tag-before\">Előtte</span><span class=\"eco-ba-tag eco-ba-tag-after\">Utána</span><span class=\"eco-ba-line\" aria-hidden=\"true\"></span><input class=\"eco-ba-range\" type=\"range\" min=\"0\" max=\"100\" value=\"50\" aria-label=\"Előtte–utána összehasonlítás: húzd balra vagy jobbra\"><span class=\"eco-ba-knob\" aria-hidden=\"true\">↔</span></div><span class=\"eco-ba-hint\">Húzd a csúszkát. Saját munkánk, eredeti fotók; az utána-képet csak méretre és szögre igazítottuk.</span><h2>Ugyanaz a kanapé.<br>Előtte és utána.</h2><p>A foltos, világos sarokkanapé a tisztítás előtt, és ugyanez a kanapé utána. A többi munkánkat lent, eredeti fotókon mutatjuk.</p>"
@@ -28054,6 +28081,11 @@
      20777,
      "Ebédlőszék: <strong>4 000 Ft</strong>",
      "Ebédlőszék: <strong>2 500 Ft</strong>"
+    ],
+    [
+     21623,
+     "Lásd a bútorokat.<br>Tervezd meg a tisztítást.</h2></div><p>Állítsd össze a tételeket, nézd meg a tájékoztató összeget, majd ellenőrizd és vidd át a választásodat a megrendelő űrlapra. Az időpontot és az elérhetőségeket ott adhatod meg.</p>",
+     "Mennyibe kerül a tisztítás kiszállással?</h2></div><p>Halásziban egy L alakú kanapé tisztítása <strong>19 500 Ft</strong> (15 000 + 4 500 Ft), Rajkán <strong>20 500 Ft</strong> (15 000 + 5 500 Ft) extrák nélkül. Válassz bútort és körzetet a saját összegedhez.</p>"
     ],
     [
      38686,
@@ -28121,6 +28153,11 @@
      "<span>2 500</span> Ft-tól"
     ],
     [
+     64952,
+     "Az összeállított tételeket a főoldali űrlapon ellenőrizheted.",
+     "Az összeállítást a megrendelőoldalon nézheted át és veheted át."
+    ],
+    [
      66479,
      "Precíz érkezés, hamarosan elérhető online foglalási rendszerrel a nap 24 órájában.",
      "Precíz érkezés, online foglalás élő naptárral a nap 24 órájában."
@@ -28176,6 +28213,11 @@
      "a frissebb, tisztább kárpitért."
     ],
     [
+     78831,
+     "<p><strong>Moson<wbr>magyaróvár belváros:</strong> 3 500 Ft | Moson<wbr>magyaróvár külváros: 4 000 Ft | Moson<wbr>magyaróvár 10 km-ig: 4 500 Ft | Moson<wbr>magyaróvár 20 km-ig: 5 500 Ft</p>\n                    <p>Győr, Moson<wbr>magyaróvár, Komárom, Esztergom, Tata, Tatabánya, Veszprém, Pápa, Sopron, Szombathely\n                        és környékén azonos számítás alapján kerül felszámolásra a kiszállási díj.</p>",
+     "<p>Mosonmagyaróvár belvárosában 3 500 Ft, külvárosában 4 000 Ft a kiszállás. A környéken a városközponttól légvonalban mért távolság számít.</p><p>10 km-ig 4 500 Ft, 10 km felett 20 km-ig 5 500 Ft, 20 km felett 40 km-ig 6 500 Ft. <a href=\"#kiszallasi-korzetek\">Megnézem a települések listáját</a></p>"
+    ],
+    [
      84266,
      "tisztítása atkaírtással és fertőtlenítéssel.",
      "tisztítása atka- és allergénkezeléssel."
@@ -28191,9 +28233,19 @@
      "A tisztítás frissebb, tisztább kárpitot ad"
     ],
     [
+     88596,
+     "<p>Az ipari elszívó technológiánknak köszönhetően a száradási idő minimális. Normál körülmények\n                        között 4-6 óra, de fűtött lakásban ez az idő 3-4 órára is csökkenhet.</p>",
+     "<p>Nedves tisztítás után várd meg, amíg a kárpit teljesen megszárad. A száradás idejét a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja.</p>"
+    ],
+    [
      88914,
      "<section class=\"med-section med-faq\"",
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-mosonmagyarovar\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Mosonmagyaróvár és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-mosonmagyarovar\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Mosonmagyaróvár központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával azonnal látod a díjat és a legközelebbi szabad napot. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Mosonmagyaróvár</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Mosonudvar, Máriakálnok, Halászi, Levél, Mosonszolnok, Feketeerdő, Újrónafő, Kimle, Hegyeshalom.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Dunasziget, Püski, Dunakiliti, Bezenye, Kisbodak, Darnózseli, Dunaremete, Jánossomorja, Hédervár, Lipót, Rajka, Várbalog, Tárnokréti, Lébény, Mecsér, Ásványráró, Rábcakapi, Cakóháza, Mosonszentmiklós, Bősárkány.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Acsalag, Agyagosszergény, Babót, Barbacs, Bodonhely, Bogyoszló, Bágyogszovát, Csorna, Dör, Egyed, Farád, Fehértó, Fertőendréd, Győrsövényház, Hövej, Jobaháza, Kapuvár, Kisbabot, Kóny, Maglóca, Magyarkeresztúr, Markotabödöge, Osli, Potyond, Pásztori, Rábacsanak, Rábacsécsény, Rábapordány, Rábaszentmihály, Rábaszentmiklós, Rábatamási, Sopronnémeti, Szilsárkány, Szárföld, Veszkény, Vitnyéd.</p><p class=\"eco-local-src\">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-gyor.html\">Kárpittisztítás Győr</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
+    ],
+    [
+     93722,
+     "a főoldali űrlapra visz",
+     "a megrendelőoldalra visz"
     ],
     [
      97938,
@@ -28238,7 +28290,7 @@
     [
      101913,
      "</body>",
-     "<script src=\"ui/eco-local.js?v=190b72a68baa\" defer></script>\n</body>"
+     "<script src=\"ui/eco-local-movar.js?v=bf2f55228da4\" defer></script>\n</body>"
     ]
    ]
   },
@@ -50854,6 +50906,11 @@
   "studio/assets/szofa-agy-nyitott-vilagos-nappali.webp": {
    "sha256": "53787b47d4bd367d63cc0cda6365cfe84d3e436106f86130969f04f4f9f72774",
    "bytes": 190342,
+   "source": "release-support/site-fixes"
+  },
+  "ui/eco-local-movar.js": {
+   "sha256": "bf2f55228da410fe1b3e8c15e0b99e5a911af86806398fead9881adcfd73c42a",
+   "bytes": 10255,
    "source": "release-support/site-fixes"
   },
   "ui/eco-local.css": {
