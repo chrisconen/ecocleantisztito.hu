@@ -17659,33 +17659,33 @@
       "source": "demo/szonyegtisztitas-zamardi.html"
     },
     "takaritas-badacsony.html": {
-      "sha256": "e585c5487afa983a702388b0ccf58b30ebde440547e5ab65a58f383f5312b988",
-      "bytes": 79441,
+      "sha256": "c00b37e5d7a0710f92aabbd6044e1c695a04fbaa1d9eadff37b423d82e1b629d",
+      "bytes": 83133,
       "source": "demo/takaritas-badacsony.html"
     },
     "takaritas-balatonalmadi.html": {
-      "sha256": "acd8478ae5b117682fe90f51cd6d00e9e177a40f02ce5461350bd8f1267317f2",
-      "bytes": 79871,
+      "sha256": "35082850efe36f524a5b85c475d2ada8c565c0c88eb45112df5a6f21bba2073a",
+      "bytes": 83570,
       "source": "demo/takaritas-balatonalmadi.html"
     },
     "takaritas-balatonfoldvar.html": {
-      "sha256": "7a1bbc834886b0cbee84cecf27ee8eb7e5919dadc2ac0f66f1d1d825e7f30e88",
-      "bytes": 79881,
+      "sha256": "837d4588f22db6bcf59a05974ef19be24c4bdb469ed85b26713f9b6183087d96",
+      "bytes": 83625,
       "source": "demo/takaritas-balatonfoldvar.html"
     },
     "takaritas-balatonfured.html": {
-      "sha256": "2486e3c705396942384c6d0fdaabf21ff64a2b54618349bd18657075c269591f",
-      "bytes": 79667,
+      "sha256": "23856ee1cf2af48043ee8cf06d7129bf3a43eb0fa92aff66fa2def1d6f33ff65",
+      "bytes": 83427,
       "source": "demo/takaritas-balatonfured.html"
     },
     "takaritas-balatonlelle.html": {
-      "sha256": "d26e8dda21b3fb3b4816948cc214033d41b4de76a001754945af86dc2a55bc76",
-      "bytes": 79497,
+      "sha256": "059351b1160d08631a124ea49fa083bfb187b97d3db889f79a5dea56a63be140",
+      "bytes": 83214,
       "source": "demo/takaritas-balatonlelle.html"
     },
     "takaritas-fonyod.html": {
-      "sha256": "e1fb7d8970407a04108595f0b4fbd6a28f7000b402a663ccdde1f279caeca419",
-      "bytes": 79069,
+      "sha256": "95a26312f60505c72ed7d505809500ab9c7828589b71be3df7a8dada358c00b8",
+      "bytes": 82782,
       "source": "demo/takaritas-fonyod.html"
     },
     "takaritas-gyor.html": {
@@ -17694,13 +17694,13 @@
       "source": "demo/takaritas-gyor.html"
     },
     "takaritas-heviz.html": {
-      "sha256": "9d9e67c2d0e8e7f67a0d563ab4e1e2da1f0109c7968cb66e0014c6ca2a1f1e92",
-      "bytes": 79120,
+      "sha256": "90aae5098a182765e494667bf5b49468ab9cfb69211a64ad5a1a3d8d45865234",
+      "bytes": 82873,
       "source": "demo/takaritas-heviz.html"
     },
     "takaritas-keszthely.html": {
-      "sha256": "5886897f3d89c28fada09581134109189985e7de99483b329cc4ef393eb8923d",
-      "bytes": 77083,
+      "sha256": "11b67dea948913b64e19421c51ab69119e61b5d6e094d8ba0b67bcc848bbaf28",
+      "bytes": 80904,
       "source": "demo/takaritas-keszthely.html"
     },
     "takaritas-komarom.html": {
@@ -17719,8 +17719,8 @@
       "source": "demo/takaritas-papa.html"
     },
     "takaritas-revfulop.html": {
-      "sha256": "c3db0b4a77f012bd8e9a1325126f837def8f94a1d0a628d7f86b9d7114465384",
-      "bytes": 79162,
+      "sha256": "855fd695f9c3f15d5e81c449aa9afc1d42ac6eb913061524f6d96043c3dcc9c9",
+      "bytes": 82871,
       "source": "demo/takaritas-revfulop.html"
     },
     "takaritas-siofok.html": {
@@ -17739,8 +17739,8 @@
       "source": "demo/takaritas-szombathely.html"
     },
     "takaritas-tapolca.html": {
-      "sha256": "e7f1029abdab9c3f89639774d6460feb42d4260c4ea4e229db83250266fc2420",
-      "bytes": 79082,
+      "sha256": "4e4d710ba97ce2b3b5abca94f6aa5a9dd3e1366f74b731a8fea2cd35f9661fb4",
+      "bytes": 82749,
       "source": "demo/takaritas-tapolca.html"
     },
     "takaritas-tata.html": {
@@ -17754,8 +17754,8 @@
       "source": "demo/takaritas-tatabanya.html"
     },
     "takaritas-tihany.html": {
-      "sha256": "76f52a148ab30b30efaa417723a20cbd3cebf3617c7f1718e6a1b3eb309f6ebf",
-      "bytes": 79015,
+      "sha256": "8262ec1719eab07345ab40b0e2eee899a49b77e420cf745a57ce59062ae3fbaf",
+      "bytes": 82772,
       "source": "demo/takaritas-tihany.html"
     },
     "takaritas-veszprem.html": {
@@ -17764,8 +17764,8 @@
       "source": "demo/takaritas-veszprem.html"
     },
     "takaritas-zamardi.html": {
-      "sha256": "15a67c5f8895222a87a4063a32b620931281bac2492e8adfb715313690cdd69f",
-      "bytes": 79260,
+      "sha256": "57760634dc838decbc7737b8f64022c269d01cc4b5fb532aacda3ff31f9261e0",
+      "bytes": 83005,
       "source": "demo/takaritas-zamardi.html"
     },
     "ui/assets/dining-card.webp": {
@@ -18573,6 +18573,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "239b8b13090f546297ca6cc9125ccdcc5ce92028db0e27a3c42f776c3b61c25e"
+    "sha256": "e60a55b228faf31253eb975aea79b5597e40bd5cdab2ef835ab6bb5172b85cb6"
   }
 }

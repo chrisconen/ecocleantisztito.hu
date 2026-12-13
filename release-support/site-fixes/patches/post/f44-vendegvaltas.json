@@ -1,0 +1,302 @@
+[
+  {
+    "glob": "takaritas-balatonfured.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Apartmanok és vendégházak takarítása</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Ha az apartmanokhoz közös reggeliző tartozik, jelezd, mikortól lehet ott dolgozni, és melyik szobát kell elsőként átadni.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Balatonf%C3%BCred%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Balatonf%C3%BCred%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0AReggeliz%C5%91%20vagy%20m%C3%A1s%20k%C3%B6z%C3%B6s%20t%C3%A9r%2C%20%C3%A1tad%C3%A1si%20sorrend%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Balatonfüred – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Balatonfüred<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Reggeliző vagy más közös tér, átadási sorrend (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonfured.html",
+    "pattern": "Balatonfüred-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonfured.html",
+    "pattern": "Balatonfüred különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonfured.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-tapolca.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Takarítás vendégváltáskor</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Egy apartmanházban az azonos méretű lakásokban is eltérhet a feladat. Írd meg, melyikben kell a konyhát, a teraszt vagy a közös folyosót is takarítani.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Tapolca%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Tapolca%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0AKonyha%2C%20terasz%20%C3%A9s%20k%C3%B6z%C3%B6s%20folyos%C3%B3%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Tapolca – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Tapolca<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Konyha, terasz és közös folyosó (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-tapolca.html",
+    "pattern": "Tapolca-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-tapolca.html",
+    "pattern": "Tapolca különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-tapolca.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonlelle.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Szezonnyitás és vendégváltás</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. A szezon előtti nagytakarítást külön is kérheted a későbbi vendégváltásoktól. Jelezd a nyitás tervezett dátumát és a váltások várható gyakoriságát.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Balatonlelle%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Balatonlelle%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0ASzezonnyit%C3%A1s%20d%C3%A1tuma%20%C3%A9s%20k%C3%BCl%C3%B6n%20feladatai%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Balatonlelle – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Balatonlelle<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Szezonnyitás dátuma és külön feladatai (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonlelle.html",
+    "pattern": "Balatonlelle-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonlelle.html",
+    "pattern": "Balatonlelle különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonlelle.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonalmadi.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Apartmanházak és közös terek</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Ha a lépcsőház és a folyosó is része a munkának, add meg az emeletek számát. A közös terekre a lakásokétól eltérő gyakoriságot is megadhatsz.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Balatonalm%C3%A1di%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Balatonalm%C3%A1di%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0AEmeletek%2C%20l%C3%A9pcs%C5%91h%C3%A1z%20%C3%A9s%20folyos%C3%B3k%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Balatonalmádi – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Balatonalmádi<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Emeletek, lépcsőház és folyosók (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonalmadi.html",
+    "pattern": "Balatonalmádi-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonalmadi.html",
+    "pattern": "Balatonalmádi különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonalmadi.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-heviz.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Szobák és apartmanok takarítása</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Ha a szobákból eltérő időpontokban távoznak a vendégek, csoportosítsd őket átadási idő szerint. Jelezd, ha a közös helyiségeket is takarítani kell.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20H%C3%A9v%C3%ADz%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20H%C3%A9v%C3%ADz%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0ASzob%C3%A1k%20%C3%A1tad%C3%A1si%20sorrendje%20%C3%A9s%20k%C3%B6z%C3%B6s%20helyis%C3%A9gek%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Hévíz – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Hévíz<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Szobák átadási sorrendje és közös helyiségek (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-heviz.html",
+    "pattern": "Hévíz-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-heviz.html",
+    "pattern": "Hévíz különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-heviz.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-badacsony.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Vendégház és kóstolótér</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Ha a vendégház mellett kóstolóteret is üzemeltetsz, a két helyiségre külön írd meg, mikor lehet kezdeni és mikorra vártok vendégeket.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Badacsony%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Badacsony%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0AK%C3%B3stol%C3%B3t%C3%A9r%20%C3%A9s%20sz%C3%A1ll%C3%A1s%20k%C3%BCl%C3%B6n%20id%C5%91ablakai%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Badacsony – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Badacsony<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Kóstolótér és szállás külön időablakai (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-badacsony.html",
+    "pattern": "Badacsony-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-badacsony.html",
+    "pattern": "Badacsony különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-badacsony.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-fonyod.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Több apartman egy megbízásban</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Írd meg, hány külön épületben vannak az apartmanok, és melyikben mikor kezdődhet a munka. Az épületek közti utat is figyelembe vesszük az egyeztetésnél.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Fony%C3%B3d%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Fony%C3%B3d%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0A%C3%89p%C3%BCletek%20sz%C3%A1ma%20%C3%A9s%20a%20bejut%C3%A1s%20id%C5%91pontja%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Fonyód – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Fonyód<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Épületek száma és a bejutás időpontja (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-fonyod.html",
+    "pattern": "Fonyód-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-fonyod.html",
+    "pattern": "Fonyód különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-fonyod.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-zamardi.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Takarítás sűrű vendégváltásoknál</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Ha több apartmant adsz át ugyanazon a napon, írd meg a legkorábbi érkezést és az átadási sorrendet. A nagyobb események utáni többletfeladatokat külön sorold fel.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Zam%C3%A1rdi%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Zam%C3%A1rdi%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0A%C3%81tad%C3%A1si%20sorrend%20%C3%A9s%20t%C3%B6bbletfeladatok%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Zamárdi – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Zamárdi<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Átadási sorrend és többletfeladatok (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-zamardi.html",
+    "pattern": "Zamárdi-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-zamardi.html",
+    "pattern": "Zamárdi különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-zamardi.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-revfulop.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Vendégházi szobák és konyhák</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Ha a szobákhoz közös konyha tartozik, jelezd, mely gépek belső tisztítását kéred, és mikor használják újra a vendégek a konyhát.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20R%C3%A9vf%C3%BCl%C3%B6p%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20R%C3%A9vf%C3%BCl%C3%B6p%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0AK%C3%B6z%C3%B6s%20konyha%20%C3%A9s%20tiszt%C3%ADtand%C3%B3%20g%C3%A9pek%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Révfülöp – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Révfülöp<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Közös konyha és tisztítandó gépek (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-revfulop.html",
+    "pattern": "Révfülöp-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-revfulop.html",
+    "pattern": "Révfülöp különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-revfulop.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonfoldvar.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Szálláshelyek átadása több lépésben</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Ha a vendégek előbb a közös helyiségekbe érkeznek, mint az apartmanokba, külön add meg a két átadási időpontot.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Balatonf%C3%B6ldv%C3%A1r%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Balatonf%C3%B6ldv%C3%A1r%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0AK%C3%B6z%C3%B6s%20terek%20%C3%A9s%20apartmanok%20%C3%A1tad%C3%A1si%20ideje%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Balatonföldvár – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Balatonföldvár<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Közös terek és apartmanok átadási ideje (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonfoldvar.html",
+    "pattern": "Balatonföldvár-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonfoldvar.html",
+    "pattern": "Balatonföldvár különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-balatonfoldvar.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-tihany.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Apartmanok és külön bejáratú szobák</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Külön bejáratú szobáknál jelezd, hol és mikor tudja a helyszíni kapcsolattartó átadni a munkaterületet. A bejutást az időponttal együtt egyeztetjük.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Tihany%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Tihany%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0ABejut%C3%A1s%20tervezett%20id%C5%91pontja%20%C3%A9s%20%C3%A1tad%C3%A1si%20sorrend%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Tihany – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Tihany<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Bejutás tervezett időpontja és átadási sorrend (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-tihany.html",
+    "pattern": "Tihany-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-tihany.html",
+    "pattern": "Tihany különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-tihany.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-keszthely.html",
+    "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Keszthely \\| ECO Clean\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Keszthelyen | ECO Clean\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-keszthely.html",
+    "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Keszthelyen\\. 15\\+ év tapasztalat\\.\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Keszthelyen vendégváltáskor. Rendszeres takarítás vendégváltásokhoz egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-keszthely.html",
+    "pattern": "<div class=\"industry-grid\">",
+    "new": "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Rendszeres takarítás vendégváltásokhoz</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyszeri vagy rendszeres takarításhoz írd meg az apartmanok számát, méretét és a két vendég közötti időt. Ha hétköznap és hétvégén eltérő a váltások száma, mindkettőre írj egy jellemző példát. A szobák mellett a közös helyiségeket is felsorolhatod.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Keszthely%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%3A%20Keszthely%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0AH%C3%A9tk%C3%B6znapi%20%C3%A9s%20h%C3%A9tv%C3%A9gi%20v%C3%A1lt%C3%A1sok%20gyakoris%C3%A1ga%20(ha%20%C3%A9rintett)%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Keszthely – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek apartmantakarításra.<br><br>Település: Keszthely<br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br>Hétköznapi és hétvégi váltások gyakorisága (ha érintett): <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-keszthely.html",
+    "pattern": "Keszthely-specifikus takarítási megoldások",
+    "new": "Milyen helyszínre kérsz takarítást?",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-keszthely.html",
+    "pattern": "Keszthely különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt\\.",
+    "new": "Szálláshelyek, irodák és üzletek takarítására is kérhetsz egyedi írásos ajánlatot.",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  },
+  {
+    "glob": "takaritas-keszthely.html",
+    "pattern": "Takarítás árak",
+    "new": "Takarítási árak",
+    "why": "F44 · Szállásadói ajánlatkérés"
+  }
+]

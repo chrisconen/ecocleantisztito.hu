@@ -1052,43 +1052,43 @@
   {
     "glob": "takaritas-balatonfured.html",
     "pattern": "<title>Prémium Professzionális Takarítás Balatonfüred \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Balatonfüreden – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Balatonfüreden | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfured.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Balatonfüred ☎06702408141 ⭐ Prémium takarítás Balatonfüreden\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Balatonfüreden. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Balatonfüreden vendégváltáskor. Apartmanok és vendégházak takarítása egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfured.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Balatonfüred \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Balatonfüreden – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Balatonfüreden | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfured.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Balatonfüreden\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Balatonfüreden. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Balatonfüreden vendégváltáskor. Apartmanok és vendégházak takarítása egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfured.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Balatonfüred \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Balatonfüreden – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Balatonfüreden | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfured.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Balatonfüreden\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Balatonfüreden. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Balatonfüreden vendégváltáskor. Apartmanok és vendégházak takarítása egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfured.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Balatonfüreden és a Balatonfüred környékén\\. Professzionális ipari takarítás Balatonfüreden és a Tagore sétány és a gyógyfürdő környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítása v\"",
-    "new": "\"description\": \"Céges takarítás Balatonfüreden. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Balatonfüreden vendégváltáskor. Apartmanok és vendégházak takarítása egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -1112,7 +1112,7 @@
   {
     "glob": "takaritas-balatonfured.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Balatonfüred</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Balatonfüreden</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Balatonfüreden</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -1166,7 +1166,7 @@
   {
     "glob": "takaritas-balatonfured.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Balatonfüreden\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-balatonfured.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-balatonfured.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-balatonfured.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-balatonfured.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Balatonfüreden\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-balatonfured.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-balatonfured.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-balatonfured.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-balatonfured.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -1820,43 +1820,43 @@
   {
     "glob": "takaritas-tapolca.html",
     "pattern": "<title>Prémium Professzionális Takarítás Tapolca \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Tapolcán – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Tapolcán | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tapolca.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Tapolca ☎06702408141 ⭐ Prémium takarítás Tapolcán\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Tapolcán. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Tapolcán vendégváltáskor. Takarítás vendégváltáskor egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tapolca.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Tapolca \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Tapolcán – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Tapolcán | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tapolca.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Tapolcán\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Tapolcán. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Tapolcán vendégváltáskor. Takarítás vendégváltáskor egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tapolca.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Tapolca \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Tapolcán – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Tapolcán | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tapolca.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Tapolcán\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Tapolcán. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Tapolcán vendégváltáskor. Takarítás vendégváltáskor egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tapolca.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Tapolcán és a Tapolca környékén\\. Professzionális ipari takarítás Tapolcán és a Tavasbarlang és a Malom-tó környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítása vegyszerme\"",
-    "new": "\"description\": \"Céges takarítás Tapolcán. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Tapolcán vendégváltáskor. Takarítás vendégváltáskor egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -1880,7 +1880,7 @@
   {
     "glob": "takaritas-tapolca.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Tapolca</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Tapolcán</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Tapolcán</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -1934,7 +1934,7 @@
   {
     "glob": "takaritas-tapolca.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Tapolcán\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-tapolca.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-tapolca.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-tapolca.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-tapolca.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Tapolcán\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-tapolca.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-tapolca.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-tapolca.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-tapolca.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -2588,43 +2588,43 @@
   {
     "glob": "takaritas-balatonlelle.html",
     "pattern": "<title>Prémium Professzionális Takarítás Balatonlelle \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Balatonlellén – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Balatonlellén | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonlelle.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Balatonlelle ☎06702408141 ⭐ Prémium takarítás Balatonlellén\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Balatonlellén. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Balatonlellén vendégváltáskor. Szezonnyitás és vendégváltás egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonlelle.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Balatonlelle \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Balatonlellén – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Balatonlellén | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonlelle.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Balatonlellén\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Balatonlellén. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Balatonlellén vendégváltáskor. Szezonnyitás és vendégváltás egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonlelle.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Balatonlelle \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Balatonlellén – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Balatonlellén | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonlelle.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Balatonlellén\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Balatonlellén. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Balatonlellén vendégváltáskor. Szezonnyitás és vendégváltás egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonlelle.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Balatonlellén és a Balatonlelle környékén\\. Professzionális ipari takarítás Balatonlellén és a csillagvizsgáló és a szabadstrand környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítás\"",
-    "new": "\"description\": \"Céges takarítás Balatonlellén. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Balatonlellén vendégváltáskor. Szezonnyitás és vendégváltás egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -2648,7 +2648,7 @@
   {
     "glob": "takaritas-balatonlelle.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Balatonlelle</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Balatonlellén</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Balatonlellén</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -2702,7 +2702,7 @@
   {
     "glob": "takaritas-balatonlelle.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Balatonlellén\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-balatonlelle.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-balatonlelle.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-balatonlelle.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Balatonlellén\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-balatonlelle.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-balatonlelle.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-balatonlelle.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -3356,43 +3356,43 @@
   {
     "glob": "takaritas-balatonalmadi.html",
     "pattern": "<title>Prémium Professzionális Takarítás Balatonalmádi \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Balatonalmádiban – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Balatonalmádiban | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonalmadi.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Balatonalmádi ☎06702408141 ⭐ Prémium takarítás Balatonalmádiban\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Balatonalmádiban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Balatonalmádiban vendégváltáskor. Apartmanházak és közös terek egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonalmadi.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Balatonalmádi \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Balatonalmádiban – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Balatonalmádiban | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonalmadi.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Balatonalmádiban\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Balatonalmádiban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Balatonalmádiban vendégváltáskor. Apartmanházak és közös terek egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonalmadi.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Balatonalmádi \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Balatonalmádiban – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Balatonalmádiban | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonalmadi.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Balatonalmádiban\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Balatonalmádiban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Balatonalmádiban vendégváltáskor. Apartmanházak és közös terek egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonalmadi.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Balatonalmádiban és a Balatonalmádi környékén\\. Professzionális ipari takarítás Balatonalmádiban és a vörös homokkő partszakasz és a Wesselényi strand környékén\\. Irodák, szállodák, éttermek, üzletek\"",
-    "new": "\"description\": \"Céges takarítás Balatonalmádiban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Balatonalmádiban vendégváltáskor. Apartmanházak és közös terek egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -3416,7 +3416,7 @@
   {
     "glob": "takaritas-balatonalmadi.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Balatonalmádi</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Balatonalmádiban</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Balatonalmádiban</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -3470,7 +3470,7 @@
   {
     "glob": "takaritas-balatonalmadi.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Balatonalmádiban\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-balatonalmadi.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-balatonalmadi.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-balatonalmadi.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Balatonalmádiban\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-balatonalmadi.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-balatonalmadi.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-balatonalmadi.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -4124,43 +4124,43 @@
   {
     "glob": "takaritas-heviz.html",
     "pattern": "<title>Prémium Professzionális Takarítás Hévíz \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Hévízen – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Hévízen | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-heviz.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Hévíz ☎06702408141 ⭐ Prémium takarítás Hévízen\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Hévízen. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Hévízen vendégváltáskor. Szobák és apartmanok takarítása egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-heviz.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Hévíz \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Hévízen – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Hévízen | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-heviz.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Hévízen\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Hévízen. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Hévízen vendégváltáskor. Szobák és apartmanok takarítása egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-heviz.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Hévíz \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Hévízen – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Hévízen | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-heviz.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Hévízen\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Hévízen. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Hévízen vendégváltáskor. Szobák és apartmanok takarítása egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-heviz.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Hévízen és a Hévíz környékén\\. Professzionális ipari takarítás Hévízen és a világhírű termáltó és gyógyfürdő környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítása vegys\"",
-    "new": "\"description\": \"Céges takarítás Hévízen. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Hévízen vendégváltáskor. Szobák és apartmanok takarítása egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -4184,7 +4184,7 @@
   {
     "glob": "takaritas-heviz.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Hévíz</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Hévízen</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Hévízen</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -4238,7 +4238,7 @@
   {
     "glob": "takaritas-heviz.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Hévízen\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-heviz.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-heviz.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-heviz.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-heviz.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Hévízen\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-heviz.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-heviz.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-heviz.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-heviz.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -4892,43 +4892,43 @@
   {
     "glob": "takaritas-badacsony.html",
     "pattern": "<title>Prémium Professzionális Takarítás Badacsony \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Badacsonyban – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Badacsonyban | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-badacsony.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Badacsony ☎06702408141 ⭐ Prémium takarítás Badacsonyban\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Badacsonyban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Badacsonyban vendégváltáskor. Vendégház és kóstolótér egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-badacsony.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Badacsony \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Badacsonyban – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Badacsonyban | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-badacsony.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Badacsonyban\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Badacsonyban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Badacsonyban vendégváltáskor. Vendégház és kóstolótér egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-badacsony.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Badacsony \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Badacsonyban – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Badacsonyban | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-badacsony.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Badacsonyban\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Badacsonyban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Badacsonyban vendégváltáskor. Vendégház és kóstolótér egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-badacsony.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Badacsonyban és a Badacsony környékén\\. Professzionális ipari takarítás Badacsonyban és a Badacsony-hegy és a vulkanikus borvidék környékén\\. Irodák, szállodák, éttermek, üzletek komplex taka\"",
-    "new": "\"description\": \"Céges takarítás Badacsonyban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Badacsonyban vendégváltáskor. Vendégház és kóstolótér egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -4952,7 +4952,7 @@
   {
     "glob": "takaritas-badacsony.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Badacsony</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Badacsonyban</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Badacsonyban</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -5006,7 +5006,7 @@
   {
     "glob": "takaritas-badacsony.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Badacsonyban\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-badacsony.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-badacsony.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-badacsony.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-badacsony.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Badacsonyban\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-badacsony.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-badacsony.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-badacsony.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-badacsony.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -5660,43 +5660,43 @@
   {
     "glob": "takaritas-fonyod.html",
     "pattern": "<title>Prémium Professzionális Takarítás Fonyód \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Fonyódon – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Fonyódon | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-fonyod.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Fonyód ☎06702408141 ⭐ Prémium takarítás Fonyódon\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Fonyódon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Fonyódon vendégváltáskor. Több apartman egy megbízásban egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-fonyod.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Fonyód \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Fonyódon – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Fonyódon | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-fonyod.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Fonyódon\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Fonyódon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Fonyódon vendégváltáskor. Több apartman egy megbízásban egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-fonyod.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Fonyód \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Fonyódon – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Fonyódon | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-fonyod.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Fonyódon\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Fonyódon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Fonyódon vendégváltáskor. Több apartman egy megbízásban egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-fonyod.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Fonyódon és a Fonyód környékén\\. Professzionális ipari takarítás Fonyódon és a Fonyódi várhegy és a kikötő környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítása vegyszerm\"",
-    "new": "\"description\": \"Céges takarítás Fonyódon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Fonyódon vendégváltáskor. Több apartman egy megbízásban egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -5720,7 +5720,7 @@
   {
     "glob": "takaritas-fonyod.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Fonyód</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Fonyódon</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Fonyódon</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -5774,7 +5774,7 @@
   {
     "glob": "takaritas-fonyod.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Fonyódon\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-fonyod.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-fonyod.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-fonyod.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-fonyod.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Fonyódon\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-fonyod.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-fonyod.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-fonyod.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-fonyod.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -6428,43 +6428,43 @@
   {
     "glob": "takaritas-zamardi.html",
     "pattern": "<title>Prémium Professzionális Takarítás Zamárdi \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Zamárdiban – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Zamárdiban | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-zamardi.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Zamárdi ☎06702408141 ⭐ Prémium takarítás Zamárdiban\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Zamárdiban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Zamárdiban vendégváltáskor. Takarítás sűrű vendégváltásoknál egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-zamardi.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Zamárdi \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Zamárdiban – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Zamárdiban | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-zamardi.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Zamárdiban\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Zamárdiban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Zamárdiban vendégváltáskor. Takarítás sűrű vendégváltásoknál egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-zamardi.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Zamárdi \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Zamárdiban – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Zamárdiban | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-zamardi.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Zamárdiban\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Zamárdiban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Zamárdiban vendégváltáskor. Takarítás sűrű vendégváltásoknál egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-zamardi.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Zamárdiban és a Zamárdi környékén\\. Professzionális ipari takarítás Zamárdiban és a Zamárdi Szabadstrand és a Sound fesztivál helyszíne környékén\\. Irodák, szállodák, éttermek, üzletek ko\"",
-    "new": "\"description\": \"Céges takarítás Zamárdiban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Zamárdiban vendégváltáskor. Takarítás sűrű vendégváltásoknál egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -6488,7 +6488,7 @@
   {
     "glob": "takaritas-zamardi.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Zamárdi</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Zamárdiban</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Zamárdiban</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -6542,7 +6542,7 @@
   {
     "glob": "takaritas-zamardi.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Zamárdiban\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-zamardi.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-zamardi.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-zamardi.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-zamardi.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Zamárdiban\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-zamardi.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-zamardi.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-zamardi.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-zamardi.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -7196,43 +7196,43 @@
   {
     "glob": "takaritas-revfulop.html",
     "pattern": "<title>Prémium Professzionális Takarítás Révfülöp \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Révfülöpön – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Révfülöpön | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-revfulop.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Révfülöp ☎06702408141 ⭐ Prémium takarítás Révfülöpön\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Révfülöpön. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Révfülöpön vendégváltáskor. Vendégházi szobák és konyhák egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-revfulop.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Révfülöp \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Révfülöpön – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Révfülöpön | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-revfulop.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Révfülöpön\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Révfülöpön. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Révfülöpön vendégváltáskor. Vendégházi szobák és konyhák egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-revfulop.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Révfülöp \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Révfülöpön – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Révfülöpön | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-revfulop.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Révfülöpön\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Révfülöpön. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Révfülöpön vendégváltáskor. Vendégházi szobák és konyhák egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-revfulop.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Révfülöpön és a Révfülöp környékén\\. Professzionális ipari takarítás Révfülöpön és a kompkikötő és a Káli-medence bejárata környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítá\"",
-    "new": "\"description\": \"Céges takarítás Révfülöpön. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Révfülöpön vendégváltáskor. Vendégházi szobák és konyhák egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -7256,7 +7256,7 @@
   {
     "glob": "takaritas-revfulop.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Révfülöp</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Révfülöpön</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Révfülöpön</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -7310,7 +7310,7 @@
   {
     "glob": "takaritas-revfulop.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Révfülöpön\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-revfulop.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-revfulop.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-revfulop.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-revfulop.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Révfülöpön\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-revfulop.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-revfulop.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-revfulop.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-revfulop.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -7964,43 +7964,43 @@
   {
     "glob": "takaritas-balatonfoldvar.html",
     "pattern": "<title>Prémium Professzionális Takarítás Balatonföldvár \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Balatonföldváron – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Balatonföldváron | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfoldvar.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Balatonföldvár ☎06702408141 ⭐ Prémium takarítás Balatonföldváron\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Balatonföldváron. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Balatonföldváron vendégváltáskor. Szálláshelyek átadása több lépésben egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfoldvar.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Balatonföldvár \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Balatonföldváron – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Balatonföldváron | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfoldvar.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Balatonföldváron\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Balatonföldváron. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Balatonföldváron vendégváltáskor. Szálláshelyek átadása több lépésben egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfoldvar.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Balatonföldvár \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Balatonföldváron – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Balatonföldváron | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfoldvar.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Balatonföldváron\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Balatonföldváron. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Balatonföldváron vendégváltáskor. Szálláshelyek átadása több lépésben egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-balatonfoldvar.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Balatonföldváron és a Balatonföldvár környékén\\. Professzionális ipari takarítás Balatonföldváron és a kikötő és a magasparti panoráma környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítá\"",
-    "new": "\"description\": \"Céges takarítás Balatonföldváron. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Balatonföldváron vendégváltáskor. Szálláshelyek átadása több lépésben egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -8024,7 +8024,7 @@
   {
     "glob": "takaritas-balatonfoldvar.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Balatonföldvár</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Balatonföldváron</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Balatonföldváron</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -8078,7 +8078,7 @@
   {
     "glob": "takaritas-balatonfoldvar.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Balatonföldváron\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-balatonfoldvar.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-balatonfoldvar.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-balatonfoldvar.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-balatonfoldvar.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Balatonföldváron\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-balatonfoldvar.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-balatonfoldvar.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-balatonfoldvar.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-balatonfoldvar.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -8732,43 +8732,43 @@
   {
     "glob": "takaritas-tihany.html",
     "pattern": "<title>Prémium Professzionális Takarítás Tihany \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Tihanyban – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Tihanyban | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tihany.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Tihany ☎06702408141 ⭐ Prémium takarítás Tihanyban\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Tihanyban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Tihanyban vendégváltáskor. Apartmanok és külön bejáratú szobák egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tihany.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Tihany \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Tihanyban – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Tihanyban | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tihany.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Tihanyban\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Tihanyban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Tihanyban vendégváltáskor. Apartmanok és külön bejáratú szobák egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tihany.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Tihany \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Tihanyban – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Tihanyban | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tihany.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Tihanyban\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Tihanyban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Tihanyban vendégváltáskor. Apartmanok és külön bejáratú szobák egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-tihany.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Tihanyban és a Tihany környékén\\. Professzionális ipari takarítás Tihanyban és a Tihanyi Apátság és a Belső-tó környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítása vegysz\"",
-    "new": "\"description\": \"Céges takarítás Tihanyban. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Tihanyban vendégváltáskor. Apartmanok és külön bejáratú szobák egyszeri vagy rendszeres megbízással. Rendelési minimum 30 000 Ft-tól.\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -8792,7 +8792,7 @@
   {
     "glob": "takaritas-tihany.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Tihany</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Tihanyban</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Tihanyban</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -8846,7 +8846,7 @@
   {
     "glob": "takaritas-tihany.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Tihanyban\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-tihany.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-tihany.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-tihany.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-tihany.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Tihanyban\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-tihany.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-tihany.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-tihany.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-tihany.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
