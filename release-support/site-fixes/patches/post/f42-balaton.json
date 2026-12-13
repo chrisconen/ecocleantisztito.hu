@@ -284,43 +284,43 @@
   {
     "glob": "takaritas-siofok.html",
     "pattern": "<title>Prémium Professzionális Takarítás Siófok \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges takarítás Siófokon – 30 000 Ft-tól</title>",
+    "new": "<title>Apartmantakarítás és céges takarítás Siófokon | ECO Clean</title>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-siofok.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Siófok ☎06702408141 ⭐ Prémium takarítás Siófokon\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges takarítás Siófokon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"description\" content=\"Apartmantakarítás Siófokon vendégváltáskor, egyszeri vagy rendszeres céges takarítás. Rendelési minimum 30 000 Ft-tól. Kérj egyedi írásos ajánlatot!\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-siofok.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Takarítás Siófok \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges takarítás Siófokon – 30 000 Ft-tól\">",
+    "new": "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Siófokon | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-siofok.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális takarítás Siófokon\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges takarítás Siófokon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta property=\"og:description\" content=\"Apartmantakarítás Siófokon vendégváltáskor, egyszeri vagy rendszeres céges takarítás. Rendelési minimum 30 000 Ft-tól. Kérj egyedi írásos ajánlatot!\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-siofok.html",
     "pattern": "<meta name=\"twitter:title\" content=\"Prémium Takarítás Siófok \\| ECO Clean\">",
-    "new": "<meta name=\"twitter:title\" content=\"Céges takarítás Siófokon – 30 000 Ft-tól\">",
+    "new": "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Siófokon | ECO Clean\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-siofok.html",
     "pattern": "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Siófokon\\. 15\\+ év tapasztalat\\.\">",
-    "new": "<meta name=\"twitter:description\" content=\"Céges takarítás Siófokon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">",
+    "new": "<meta name=\"twitter:description\" content=\"Apartmantakarítás Siófokon vendégváltáskor, egyszeri vagy rendszeres céges takarítás. Rendelési minimum 30 000 Ft-tól. Kérj egyedi írásos ajánlatot!\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-siofok.html",
     "pattern": "\"description\": \"Vegyszermentes prémium takarítás Siófokon és a Siófok környékén\\. Professzionális ipari takarítás Siófokon és a Petőfi sétány és a víztorony környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítása vegyszer\"",
-    "new": "\"description\": \"Céges takarítás Siófokon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\"",
+    "new": "\"description\": \"Apartmantakarítás Siófokon vendégváltáskor, egyszeri vagy rendszeres céges takarítás. Rendelési minimum 30 000 Ft-tól. Kérj egyedi írásos ajánlatot!\"",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -344,13 +344,13 @@
   {
     "glob": "takaritas-siofok.html",
     "pattern": "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Siófok</span></h1>",
-    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Siófokon</span></h1>",
+    "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Siófokon</span></h1>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
     "glob": "takaritas-siofok.html",
     "pattern": "<p class=\"subpage-hero-desc\">\n                Professzionális ipari takarítás Siófokon és a Petőfi sétány és a víztorony környékén\\. Irodák, szállodák, éttermek, üzletek komplex takarítása vegyszermentes technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett üzleti partner\\.\n            </p>",
-    "new": "<p class=\"subpage-hero-desc\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> Vendégváltásnál írd meg, hány apartman készül el egyszerre, és mikor érkeznek az új vendégek. Az árat és az időpontot írásban egyeztetjük.</p>",
+    "new": "<p class=\"subpage-hero-desc\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> Szálláshelyek, irodák és üzletek egyszeri vagy rendszeres takarítására kérhetsz írásos ajánlatot.</p>",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {
@@ -398,7 +398,7 @@
   {
     "glob": "takaritas-siofok.html",
     "pattern": "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-    "new": "<nav aria-label=\"További szolgáltatásaink Siófokon\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-siofok.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-siofok.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-siofok.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
+    "new": "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Siófokon\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-siofok.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-siofok.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-siofok.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">",
     "why": "F42 · Balatoni céges ajánlatkérés"
   },
   {

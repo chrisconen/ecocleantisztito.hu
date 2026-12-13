@@ -16784,8 +16784,8 @@
       "source": "img/vegyszermentes-karpittisztito.webp"
     },
     "index.html": {
-      "sha256": "892d030c9208910149273f8041ae746275001581b71d509841b51ef46964eafe",
-      "bytes": 102376,
+      "sha256": "cb6573275873ccd0c04834ad3f0953921f810bc10ba2c96e62d4e2bcef6b18aa",
+      "bytes": 102680,
       "source": "demo/index.html"
     },
     "karpittisztitas-badacsony.html": {
@@ -16972,6 +16972,11 @@
       "sha256": "1386012706011064edde4627833403e9bb25f9b0f2318d156853a8fd272ec9b7",
       "bytes": 57209,
       "source": "demo/karpittisztito-gep-berles.html"
+    },
+    "karrier.html": {
+      "sha256": "290ab68b8d4e4f5437899beaff0f599f09a0eddd44c7f84fb6195636aff4e0c6",
+      "bytes": 11533,
+      "source": "release-support/site-fixes"
     },
     "komarom.html": {
       "sha256": "16d0fc3c7d4ec73de2bb035fdccfb5a1eb09b1a134c709a7560964a092076117",
@@ -17389,8 +17394,8 @@
       "source": "site.webmanifest (existing icons and approved palette)"
     },
     "sitemap.xml": {
-      "sha256": "57890e4c0c31624345c0889a55e9fc92c90db9f9b848d21bb1cb475ca78d0fcf",
-      "bytes": 21949,
+      "sha256": "a34da1aee1ded12032ab8c07e1a1271b909cba0bbb99fddd3ce9f7f17c5df8b3",
+      "bytes": 22014,
       "source": "generated from active inventory"
     },
     "studio/assets/diszparna-l-kanapen.webp": {
@@ -17719,8 +17724,8 @@
       "source": "demo/takaritas-revfulop.html"
     },
     "takaritas-siofok.html": {
-      "sha256": "12c4080ea81b82ec59ef041ca9710fee7d2ef26f9191a9a2e964181a90972cba",
-      "bytes": 79133,
+      "sha256": "4c913243ed1b49af76bc095ff8c21155a7f81f4da00783bc9bdfe34640151cc6",
+      "bytes": 82766,
       "source": "demo/takaritas-siofok.html"
     },
     "takaritas-sopron.html": {
@@ -18568,6 +18573,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "5d9a71626c4db0f491b3bbdebd4d5738ed9455ba155479a976ff8c2ef25985d1"
+    "sha256": "239b8b13090f546297ca6cc9125ccdcc5ce92028db0e27a3c42f776c3b61c25e"
   }
 }

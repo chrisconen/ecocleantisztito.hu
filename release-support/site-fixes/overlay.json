@@ -27,6 +27,7 @@
   "assets/eco-loft/7b10adb7623b/wood_floor.webp": "9a4cb7c62d23f4faebc1068bb2bb9c9f539f9dfaa3a12970a5ded0b58366a399",
   "assets/img/kanape-csuszka-elotte.webp": "64b85374bb856967062318f1bf4e39e519fc9f62c27849010166bee8f61dbdc8",
   "assets/img/kanape-csuszka-utana.webp": "63a352ba4fb254b68ccf9e25100c2f3f2cca90e38edab2592edb7f20704e47bf",
+  "assets/karrier.html": "290ab68b8d4e4f5437899beaff0f599f09a0eddd44c7f84fb6195636aff4e0c6",
   "assets/studio/assets/diszparna-l-kanapen.webp": "2db7596f740d90702f8f2709106ace105414e8f386e6e75ca8de65cc37578ea0",
   "assets/studio/assets/garnitura-3-2-1-vilagos-nappali.webp": "d72fcc8513329126514878b9543d8c48d9c2ba1aa1b499c5ed27893cdaeea911",
   "assets/studio/assets/karpitozott-barszek-konyhapult.webp": "9750951767a26d56a9d8aca1f05c0bc16d204e30841beef3f700f75730919a41",
@@ -82,7 +83,8 @@
   "patches/post/f38-sopron.json": "3d0545733c64d4583b6d1c134e626a8f9663dc6c3e99b9392040b007705b9614",
   "patches/post/f39-keszthely.json": "5f7cd2bff4a95682e25f055e0d718313af5e7542869047a4e39bfabc5bfe3e70",
   "patches/post/f40-papa.json": "b8d78355b017525c44ebfb8d2b9323fa6d243aa269ab9124c2ca4779b06a398a",
-  "patches/post/f42-balaton.json": "0a103c0c4adccc4da88e7c343ec662ebf4709da12b180a727d1d9e5090ee677c"
+  "patches/post/f42-balaton.json": "fe074538da993b88f3134e4d090143e7c3f7d59f25a7fb2cdf3f80f35340dfe6",
+  "patches/post/f43-karrier.json": "e4a51428c694d870b362e49c6a13d0ba36669c1dd16241e282eba0d55fb586c6"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -3299,7 +3301,15 @@
   "post/f42-balaton.json#996": 1,
   "post/f42-balaton.json#997": 1,
   "post/f42-balaton.json#998": 2,
-  "post/f42-balaton.json#999": 1
+  "post/f42-balaton.json#999": 1,
+  "post/f43-karrier.json#0": 1,
+  "post/f43-karrier.json#1": 1,
+  "post/f43-karrier.json#2": 1,
+  "post/f43-karrier.json#3": 1,
+  "post/f43-karrier.json#4": 1,
+  "post/f43-karrier.json#5": 1,
+  "post/f43-karrier.json#6": 1,
+  "post/f43-karrier.json#7": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -27539,8 +27549,13 @@
   },
   "index.html": {
    "beforeSha256": "9a36198ff342d24e7ad41feff9af827ee0981a9275bb31f7aa26dff52f420570",
-   "afterSha256": "892d030c9208910149273f8041ae746275001581b71d509841b51ef46964eafe",
+   "afterSha256": "cb6573275873ccd0c04834ad3f0953921f810bc10ba2c96e62d4e2bcef6b18aa",
    "edits": [
+    [
+     856,
+     "</title>",
+     "</title><style>@media(max-width:480px){body.eco-site h2,body.eco-site .section-title{overflow-wrap:anywhere;hyphens:auto;text-wrap:balance}}</style>"
+    ],
     [
      2165,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/living-room.webp\"",
@@ -27695,6 +27710,11 @@
      92765,
      "<div class=\"footer-column\">\n                <h4>Privát + céges</h4>",
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
+    ],
+    [
+     93596,
+     "<h4>Kapcsolat</h4>\n                <ul>",
+     "<h4>Kapcsolat</h4>\n                <ul>\n                    <li><a href=\"karrier.html\" style=\"display:inline-flex;align-items:center;min-height:44px;font-weight:600\">Karrier – dolgozz velünk!</a></li>"
     ],
     [
      94255,
@@ -53733,12 +53753,12 @@
   },
   "sitemap.xml": {
    "beforeSha256": "d99c01d52caba764cdaffec820157217f2906157995c99d1513c6f47bbcba5d2",
-   "afterSha256": "57890e4c0c31624345c0889a55e9fc92c90db9f9b848d21bb1cb475ca78d0fcf",
+   "afterSha256": "a34da1aee1ded12032ab8c07e1a1271b909cba0bbb99fddd3ce9f7f17c5df8b3",
    "edits": [
     [
      21674,
      "</urlset>",
-     "  <url><loc>https://ecocleantisztito.hu/adatvedelem.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/aszf.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/en/privacy.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/en/terms.html</loc></url>\n</urlset>"
+     "  <url><loc>https://ecocleantisztito.hu/adatvedelem.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/aszf.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/en/privacy.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/en/terms.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karrier.html</loc></url>\n</urlset>"
     ]
    ]
   },
@@ -66660,27 +66680,27 @@
   },
   "takaritas-siofok.html": {
    "beforeSha256": "fb1f211abda362f3a967e5160d808ac235a0f5d4af18e036bcbfed95f4b83e77",
-   "afterSha256": "12c4080ea81b82ec59ef041ca9710fee7d2ef26f9191a9a2e964181a90972cba",
+   "afterSha256": "4c913243ed1b49af76bc095ff8c21155a7f81f4da00783bc9bdfe34640151cc6",
    "edits": [
     [
      366,
      "<title>Prémium Professzionális Takarítás Siófok | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
-     "<title>Céges takarítás Siófokon – 30 000 Ft-tól</title>"
+     "<title>Apartmantakarítás és céges takarítás Siófokon | ECO Clean</title>"
     ],
     [
      475,
      "<meta name=\"description\" content=\"ECO Clean Siófok ☎06702408141 ⭐ Prémium takarítás Siófokon. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával. 15+ év tapasztalat, 191+ elégedett ügyfél. INGYENES helyszíni felmérés!\">",
-     "<meta name=\"description\" content=\"Céges takarítás Siófokon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">"
+     "<meta name=\"description\" content=\"Apartmantakarítás Siófokon vendégváltáskor, egyszeri vagy rendszeres céges takarítás. Rendelési minimum 30 000 Ft-tól. Kérj egyedi írásos ajánlatot!\">"
     ],
     [
      1048,
      "<meta property=\"og:title\" content=\"Prémium Takarítás Siófok | ECO Clean - ⭐ 5.0 Értékelés\">",
-     "<meta property=\"og:title\" content=\"Céges takarítás Siófokon – 30 000 Ft-tól\">"
+     "<meta property=\"og:title\" content=\"Apartmantakarítás és céges takarítás Siófokon | ECO Clean\">"
     ],
     [
      1144,
      "<meta property=\"og:description\" content=\"Professzionális takarítás Siófokon. 15+ év tapasztalat, vegyszermentes technológia.\">",
-     "<meta property=\"og:description\" content=\"Céges takarítás Siófokon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">"
+     "<meta property=\"og:description\" content=\"Apartmantakarítás Siófokon vendégváltáskor, egyszeri vagy rendszeres céges takarítás. Rendelési minimum 30 000 Ft-tól. Kérj egyedi írásos ajánlatot!\">"
     ],
     [
      1446,
@@ -66690,17 +66710,17 @@
     [
      1605,
      "<meta name=\"twitter:title\" content=\"Prémium Takarítás Siófok | ECO Clean\">",
-     "<meta name=\"twitter:title\" content=\"Céges takarítás Siófokon – 30 000 Ft-tól\">"
+     "<meta name=\"twitter:title\" content=\"Apartmantakarítás és céges takarítás Siófokon | ECO Clean\">"
     ],
     [
      1684,
      "<meta name=\"twitter:description\" content=\"Vegyszermentes takarítás Siófokon. 15+ év tapasztalat.\">",
-     "<meta name=\"twitter:description\" content=\"Céges takarítás Siófokon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\">"
+     "<meta name=\"twitter:description\" content=\"Apartmantakarítás Siófokon vendégváltáskor, egyszeri vagy rendszeres céges takarítás. Rendelési minimum 30 000 Ft-tól. Kérj egyedi írásos ajánlatot!\">"
     ],
     [
      1939,
      "\"description\": \"Vegyszermentes prémium takarítás Siófokon és a Siófok környékén. Professzionális ipari takarítás Siófokon és a Petőfi sétány és a víztorony környékén. Irodák, szállodák, éttermek, üzletek komplex takarítása vegyszer\"",
-     "\"description\": \"Céges takarítás Siófokon. Egyszeri és rendszeres takarítás irodáknak és szálláshelyeknek. Rendelési minimum 30 000 Ft-tól. Kérj írásos ajánlatot!\""
+     "\"description\": \"Apartmantakarítás Siófokon vendégváltáskor, egyszeri vagy rendszeres céges takarítás. Rendelési minimum 30 000 Ft-tól. Kérj egyedi írásos ajánlatot!\""
     ],
     [
      3330,
@@ -66800,12 +66820,12 @@
     [
      16987,
      "<h1 class=\"subpage-hero-title\">Prémium Takarítás <span class=\"eco-gradient\">Siófok</span></h1>",
-     "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Siófokon</span></h1>"
+     "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Apartmantakarítás és céges takarítás <span class=\"eco-gradient\">Siófokon</span></h1>"
     ],
     [
      17094,
      "<p class=\"subpage-hero-desc\">\n                Professzionális ipari takarítás Siófokon és a Petőfi sétány és a víztorony környékén. Irodák, szállodák, éttermek, üzletek komplex takarítása vegyszermentes technológiával. 15+ év tapasztalat, 191+ elégedett üzleti partner.\n            </p>",
-     "<p class=\"subpage-hero-desc\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> Vendégváltásnál írd meg, hány apartman készül el egyszerre, és mikor érkeznek az új vendégek. Az árat és az időpontot írásban egyeztetjük.</p>"
+     "<p class=\"subpage-hero-desc\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> Szálláshelyek, irodák és üzletek egyszeri vagy rendszeres takarítására kérhetsz írásos ajánlatot.</p>"
     ],
     [
      17440,
@@ -66815,7 +66835,7 @@
     [
      17758,
      "<div class=\"trust-badges\" data-legacy-style=\"2\">",
-     "<nav aria-label=\"További szolgáltatásaink Siófokon\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-siofok.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-siofok.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-siofok.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">"
+     "<div style=\"margin:14px auto 0\"><a href=\"#apartman-ajanlat\" style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-underline-offset:4px;text-decoration:underline;font-size:16px;font-weight:700;overflow-wrap:anywhere\">Ajánlatot kérek vendégváltásra ↓</a></div><nav aria-label=\"További szolgáltatásaink Siófokon\" style=\"display:flex;flex-wrap:wrap;justify-content:center;gap:0 14px;margin:12px auto;max-width:100%;font-size:15px\"><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;font-weight:600;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"ablaktisztitas-siofok.html\">Ablaktisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"karpittisztitas-siofok.html\">Kárpittisztítás</a><a style=\"display:inline-flex;align-items:center;min-height:48px;color:inherit;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere\" href=\"matractisztitas-siofok.html\">Matractisztítás</a></nav><div class=\"trust-badges\" data-legacy-style=\"2\">"
     ],
     [
      18230,
@@ -66828,6 +66848,21 @@
      "<span class=\"number\" style=\"font-size:1.15rem\">Írásos</span><span class=\"label\">ajánlat</span>"
     ],
     [
+     19199,
+     "Siófok-specifikus takarítási megoldások",
+     "Milyen helyszínre kérsz takarítást?"
+    ],
+    [
+     19291,
+     "Siófok különleges környezete és turisztikai jellege speciális takarítási igényeket támaszt.",
+     "Írd meg az alapterületet és a feladatokat. Ha rendszeres takarítást szeretnél, a gyakoriságot is add meg."
+    ],
+    [
+     19418,
+     "<div class=\"industry-grid\">",
+     "<section id=\"apartman-ajanlat\" tabindex=\"-1\" aria-labelledby=\"apartman-cim\" style=\"max-width:970px;margin:26px auto 42px;padding:clamp(18px,4vw,48px);background:#e5ecdf;color:#253f33;border-radius:20px;text-align:left;overflow-wrap:anywhere;scroll-margin-top:114px\"><h2 id=\"apartman-cim\" style=\"color:inherit;font:normal clamp(26px,4.4vw,46px)/1.14 Georgia,serif;margin:0 0 16px;hyphens:auto\">Apartmantakarítás két vendég között</h2><p style=\"color:inherit;line-height:1.55;font-size:17px\">Egyetlen vendégváltásra vagy az egész szezonra is kérhetsz ajánlatot. Írd meg, hány apartmanról van szó, mekkorák, és mennyi idő telik el a távozás és az érkezés között. Ha ágynemű- vagy törölközőcserét is kérsz, azt is jelezd.</p><p style=\"color:inherit;margin:14px 0;font-size:16px\"><strong>A rendelési minimum 30 000 Ft-tól indul.</strong> A díjat és a vállalható időpontokat írásban egyeztetjük.</p><div style=\"display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px\"><a href=\"mailto:info@ecocleantisztito.hu?subject=Apartmantakar%C3%ADt%C3%A1s%20%E2%80%93%20Si%C3%B3fok%20%E2%80%93%20vend%C3%A9gv%C3%A1lt%C3%A1s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20k%C3%A9rek%20si%C3%B3foki%20apartmantakar%C3%ADt%C3%A1sra.%0D%0A%0D%0AC%C3%A9g%20vagy%20sz%C3%A1ll%C3%A1shely%20neve%3A%20%0D%0AApartmanok%20sz%C3%A1ma%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AEgyszeri%20vagy%20rendszeres%20munka%2C%20gyakoris%C3%A1g%3A%20%0D%0ATervezett%20id%C5%91szak%2C%20els%C5%91%20alkalom%3A%20%0D%0AT%C3%A1voz%C3%A1s%20%C3%A9s%20%C3%A9rkez%C3%A9s%20k%C3%B6z%C3%B6tti%20id%C5%91%3A%20%0D%0AFeladatok%2C%20%C3%A1gynem%C5%B1-%20%C3%A9s%20t%C3%B6r%C3%B6lk%C3%B6z%C5%91csere%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-flex;align-items:center;min-height:48px;padding:12px 18px;font-size:16px;line-height:1.4;border-radius:24px;color:white;background:#304e38;font-weight:600;text-decoration:none;max-width:100%;white-space:normal\">Levélminta vendégváltáshoz</a><a href=\"tel:+36702408141\" style=\"display:inline-flex;align-items:center;min-height:48px;text-decoration:underline;color:inherit\">06 70 240 8141</a></div><p style=\"font-size:15px;margin-top:12px;color:inherit\">A levelet te szerkeszted és küldöd el. Az ajánlatkérés még nem foglalás. Vendégek adatait és belépési kódot ne küldj.</p><details style=\"margin-top:8px;font-size:16px;line-height:1.5\"><summary style=\"cursor:pointer;padding:13px 0;font-weight:600\">Másolható levélminta</summary><div style=\"padding:14px;background:white;color:#253f33;border-radius:12px;user-select:text\"><b>info@ecocleantisztito.hu</b><br>Apartmantakarítás – Siófok – vendégváltás<br><br>Kedves ECO Clean!<br><br>Írásos ajánlatot kérek siófoki apartmantakarításra.<br><br>Cég vagy szálláshely neve: <br>Apartmanok száma és alapterülete (m²): <br>Egyszeri vagy rendszeres munka, gyakoriság: <br>Tervezett időszak, első alkalom: <br>Távozás és érkezés közötti idő: <br>Feladatok, ágynemű- és törölközőcsere: <br><br>Köszönöm!</div></details></section><div class=\"industry-grid\">"
+    ],
+    [
      19624,
      "Vendégváltás közötti expressz takarítás,",
      "Takarítás két vendég között,"
@@ -66836,6 +66871,11 @@
      19826,
      "Expressz vendégváltás 2-4 óra alatt",
      "Vendégváltás előre egyeztetett időben"
+    ],
+    [
+     22388,
+     "Takarítás árak",
+     "Takarítási árak"
     ],
     [
      22535,
@@ -67106,6 +67146,11 @@
      58007,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
+    ],
+    [
+     59437,
+     "<h4>Kapcsolat</h4>\n                <ul>",
+     "<h4>Kapcsolat</h4>\n                <ul>\n                    <li><a href=\"karrier.html\" style=\"display:inline-flex;align-items:center;min-height:44px;font-weight:600\">Karrier – dolgozz velünk!</a></li>"
     ],
     [
      59884,
@@ -70346,6 +70391,11 @@
   "img/karpittisztitas-utan-2.jpg": {
    "sha256": "a965ca4fb737b0130388329d1f1285794b34e68dca0fce390a1df01df842733a",
    "bytes": 37820,
+   "source": "release-support/site-fixes"
+  },
+  "karrier.html": {
+   "sha256": "290ab68b8d4e4f5437899beaff0f599f09a0eddd44c7f84fb6195636aff4e0c6",
+   "bytes": 11533,
    "source": "release-support/site-fixes"
   },
   "mediterranean/assets/bedroom.jpg": {
