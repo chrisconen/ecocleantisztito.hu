@@ -16919,8 +16919,8 @@
       "source": "demo/karpittisztitas-solt.html"
     },
     "karpittisztitas-sopron.html": {
-      "sha256": "5f9a735a9ae5ca766b08c601f2f058d3a356f14a2bc21dbbe7acbcdd195df48e",
-      "bytes": 123062,
+      "sha256": "811c9859cdfb75751c729cd7faf90b7a25db0b92a4eb84ea8c6ad060fd947271",
+      "bytes": 123305,
       "source": "demo/karpittisztitas-sopron.html"
     },
     "karpittisztitas-szekszard.html": {
@@ -17614,8 +17614,8 @@
       "source": "demo/szonyegtisztitas-siofok.html"
     },
     "szonyegtisztitas-sopron.html": {
-      "sha256": "8887555012b4b1aa6e811f5d3477aeea9e1e4a147a16675b84f5dd12147aa468",
-      "bytes": 36949,
+      "sha256": "bc1910604e27b2844d88e6caa9944cd57e18ea8201d6a68f2d0057c77169af96",
+      "bytes": 38349,
       "source": "demo/szonyegtisztitas-sopron.html"
     },
     "szonyegtisztitas-szombathely.html": {
@@ -18568,6 +18568,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "02c226b25a71be1378ae5fe5b6e488748061ce70eebc8d65ec6407b700040084"
+    "sha256": "9f98a046ed5e682e47dcd2bdec34f631c539e7fb1e28d551f69af477dee85136"
   }
 }

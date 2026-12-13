@@ -6,7 +6,9 @@
   "why": "F29: a városválasztó menü vissza a városi oldalakra (Chris, 2026-12-08)",
   "exclude": [
    "karpittisztitas-gyor.html",
-   "szonyegtisztitas-gyor.html"
+   "szonyegtisztitas-gyor.html",
+   "karpittisztitas-sopron.html",
+   "szonyegtisztitas-sopron.html"
   ]
  },
  {
@@ -16,7 +18,9 @@
   "why": "F29: a városválasztó menü vissza a városi oldalakra (Chris, 2026-12-08)",
   "exclude": [
    "karpittisztitas-gyor.html",
-   "szonyegtisztitas-gyor.html"
+   "szonyegtisztitas-gyor.html",
+   "karpittisztitas-sopron.html",
+   "szonyegtisztitas-sopron.html"
   ]
  },
  {
