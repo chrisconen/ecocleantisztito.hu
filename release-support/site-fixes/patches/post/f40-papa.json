@@ -1,0 +1,422 @@
+[
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<title>Kárpittisztítás Pápa – 10 500 Ft-tól \\| ECO Clean</title>",
+  "new": "<title>Kárpittisztítás Pápán – árkalkulátor és foglalás | ECO Clean</title>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<meta property=\"og:title\" content=\"Prémium Kárpittisztítás Pápa \\| ECO Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Pápán – árkalkulátor és foglalás | ECO Clean\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<meta name=\"description\" content=\"Kárpittisztítás Pápán: szófa 10 500 Ft, L kanapé 15 000 Ft alapártól\\. Kiszállás körzet szerint, külön díjjal\\. Saját referenciafotók és online árkalkulátor\\.\">",
+  "new": "<meta name=\"description\" content=\"Kanapé, fotel és szék tisztítása Pápán. Kétszemélyes szófa kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft, extrák nélkül. Számolj árat online!\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<meta property=\"og:description\" content=\"Kárpittisztítás Pápán: szófa 10 500 Ft, L kanapé 15 000 Ft alapártól\\. Kiszállás körzet szerint, külön díjjal\\. Saját referenciafotók és online árkalkulátor\\.\">",
+  "new": "<meta property=\"og:description\" content=\"Kanapé, fotel és szék tisztítása Pápán. Kétszemélyes szófa kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft, extrák nélkül. Számolj árat online!\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "\"description\": \"Vegyszermentes prémium kárpittisztítás Pápán\\. kanapék, fotelek, irodai székek professzionális mélytisztítása ipari gőztisztítóval\\. Atkaírtás tanúsítvánnyal!\"",
+  "new": "\"description\": \"Kanapé, fotel és szék tisztítása Pápán. Kétszemélyes szófa kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft, extrák nélkül. Számolj árat online!\"",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<ul class=\"nav-main eco-local-nav\" aria-label=\"(?![^\"]*cégeknek|Cégeknek)[^\"]*\">.*?</ul>",
+  "new": "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>",
+  "why": "F40: A matracos céges menüpont pontosítása"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<ul class=\"nav-mobile-menu eco-local-nav\" aria-label=\"(?![^\"]*cégeknek|Cégeknek)[^\"]*\">.*?</ul>",
+  "new": "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>",
+  "why": "F40: A matracos céges menüpont pontosítása"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": ">Céges ajánlatkérés ",
+  "new": ">Matracra kérek ajánlatot ",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést\\. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Pápán kiszállással együtt a belvárosban <strong>14 000 Ft</strong>, a külvárosban <strong>14 500 Ft</strong>, extrák nélkül.</p>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<a href=\"megrendeles\\.html#booking\" class=\"btn btn-primary\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Online foglalás</a>",
+  "new": "<a href=\"#studio-kalkulator\" class=\"btn btn-primary\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Ár és foglalás</a>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<section class=\"gyor-stories\" id=\"gyor-referenciak\">",
+  "new": "<nav aria-label=\"További szolgáltatásaink Pápán\" style=\"display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 20px;max-width:1080px;margin:16px auto;padding:16px 18px;border:1px solid #c5dcd5;border-radius:16px;background:#f1faf6;color:#123e35;text-align:center;font-size:16px;line-height:1.45;overflow-wrap:anywhere\"><strong style=\"width:100%\">Más szolgáltatást keresel Pápán?</strong><a class=\"eco-pa-route\" href=\"matractisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Matractisztítás →</a><a class=\"eco-pa-route\" href=\"szonyegtisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges szőnyegtisztítás →</a><a class=\"eco-pa-route\" href=\"takaritas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges takarítás →</a><a class=\"eco-pa-route\" href=\"ablaktisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges ablaktisztítás →</a></nav><section class=\"gyor-stories\" id=\"gyor-referenciak\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<title>Ipari szőnyegtisztítás Pápa \\| ECO Clean - Vegyszermentes tisztítás</title>",
+  "new": "<title>Céges szőnyegtisztítás Pápán – árak és ajánlatkérés | ECO Clean</title>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<meta property=\"og:title\" content=\"Ipari szőnyegtisztítás Pápa \\| ECO Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Pápán – árak és ajánlatkérés | ECO Clean\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<meta name=\"description\" content=\"ECO Clean Pápa ☎06702408141 Ipari szőnyegtisztítás vállalatoknak Pápa és környékén\\. irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.\">",
+  "new": "<meta name=\"description\" content=\"Szőnyegpadlók és futószőnyegek tisztítása Pápán, kizárólag cégeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<meta property=\"og:description\" content=\"Ipari szőnyegtisztítás vállalatoknak Pápa és környékén!\">",
+  "new": "<meta property=\"og:description\" content=\"Szőnyegpadlók és futószőnyegek tisztítása Pápán, kizárólag cégeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "\"description\": \"Ipari szőnyegtisztítás vállalatoknak Pápán\\. irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.\"",
+  "new": "\"description\": \"Szőnyegpadlók és futószőnyegek tisztítása Pápán, kizárólag cégeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\"",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<ul class=\"nav-main eco-local-nav\" aria-label=\"(?![^\"]*cégeknek|Cégeknek)[^\"]*\">.*?</ul>",
+  "new": "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>",
+  "why": "F40: A matracos céges menüpont pontosítása"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<ul class=\"nav-mobile-menu eco-local-nav\" aria-label=\"(?![^\"]*cégeknek|Cégeknek)[^\"]*\">.*?</ul>",
+  "new": "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>",
+  "why": "F40: A matracos céges menüpont pontosítása"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": ">Céges ajánlatkérés ",
+  "new": ">Matracra kérek ajánlatot ",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<h1 class=\"subpage-hero-title\">Ipari szőnyegtisztítás <span class=\"eco-gradient\">Pápa</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Pápán</span></h1>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Pápán és környékén\\. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák, szállodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. <strong>A rendelési minimum 25 000 Ft-tól indul.</strong> Az árat és az időpontot írásban egyeztetjük.</p>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "href=\"#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": ">Árajánlat kérés<",
+  "new": ">Ajánlatkérés<",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<section class=\"cta\" id=\"árajánlat\">",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div><section class=\"cta\" id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px;overflow-wrap:anywhere\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<h2>Kérj árajánlatot <span>Pápán</span>!</h2>\n            <p>Hívj most és kérj ingyenes árajánlatot ipari szőnyegtisztítás szolgáltatásunkra!</p>",
+  "new": "<h2>Írásos ajánlat <span>szőnyegtisztításra</span></h2><p>Írd meg, milyen és mennyire szennyezett a szőnyeg. Szőnyegpadlónál a becsült felületet négyzetméterben, futószőnyegnél a hosszt folyóméterben add meg.</p>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<a href=\"mailto:info@ecocleantisztito\\.hu\" class=\"btn btn-secondary\">\n                    <svg xmlns=\"http://www\\.w3\\.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 4h16c1\\.1 0 2 \\.9 2 2v12c0 1\\.1-\\.9 2-2 2H4c-1\\.1 0-2-\\.9-2-2V6c0-1\\.1\\.9-2 2-2z\"></path><polyline points=\"22,6 12,13 2,6\"></polyline></svg>\n                    Email\n                </a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20P%C3%A1pa%20%C3%A9s%20k%C3%B6rny%C3%A9ke&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0AC%C3%A9gn%C3%A9v%3A%20%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20fel%C3%BClet%20(m%C2%B2)%20vagy%20hossz%20(fm)%3A%20%0D%0AFoltok%2C%20b%C3%BAtorok%2C%20hozz%C3%A1f%C3%A9r%C3%A9s%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91pont%20vagy%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" class=\"btn btn-secondary\" style=\"white-space:normal\">Levélminta megnyitása</a>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<div class=\"cta-info\">Munkaidő:",
+  "new": "<p>A mintát a leveleződben szerkesztheted és küldheted el. Ha nem nyílik meg, írj az <strong>info@ecocleantisztito.hu</strong> címre. Az ajánlatkérés még nem foglalás.</p><div class=\"cta-info\">Munkaidő:",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<!-- OTHER CITIES -->",
+  "new": "<nav aria-label=\"További szolgáltatásaink Pápán\" style=\"display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 20px;max-width:1080px;margin:16px auto;padding:16px 18px;border:1px solid #c5dcd5;border-radius:16px;background:#f1faf6;color:#123e35;text-align:center;font-size:16px;line-height:1.45;overflow-wrap:anywhere\"><strong style=\"width:100%\">Más szolgáltatást keresel Pápán?</strong><a class=\"eco-pa-route\" href=\"karpittisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Kárpittisztítás →</a><a class=\"eco-pa-route\" href=\"matractisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Matractisztítás →</a><a class=\"eco-pa-route\" href=\"takaritas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges takarítás →</a><a class=\"eco-pa-route\" href=\"ablaktisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges ablaktisztítás →</a></nav><!-- OTHER CITIES -->",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "<span>Kedvezmény</span>",
+  "new": "<span>Egyedi ár</span>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": "Hétvégi munkavégzés felár nélkül\\.",
+  "new": "A hétvégi munkavégzés feltételeire egyedi írásos ajánlatot adunk.",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<title>Ipari takarítás Pápa \\| ECO Clean - Vegyszermentes tisztítás</title>",
+  "new": "<title>Céges takarítás Pápán – irodák és üzemek | ECO Clean</title>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<meta property=\"og:title\" content=\"Ipari takarítás Pápa \\| ECO Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Céges takarítás Pápán – irodák és üzemek | ECO Clean\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<meta name=\"description\" content=\"ECO Clean Pápa ☎06702408141 Komplex ipari takarítás Pápa és környékén\\. napi takarítás, nagytakarítás, építés utáni takarítás irodákban, üzemekben\\.\">",
+  "new": "<meta name=\"description\" content=\"Irodatakarítás, nagytakarítás és építés utáni takarítás cégeknek Pápán. A rendelési minimum 30 000 Ft-tól indul. Kérj egyszeri vagy rendszeres takarítást!\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<meta property=\"og:description\" content=\"Komplex ipari takarítás Pápa és környékén!\">",
+  "new": "<meta property=\"og:description\" content=\"Irodatakarítás, nagytakarítás és építés utáni takarítás cégeknek Pápán. A rendelési minimum 30 000 Ft-tól indul. Kérj egyszeri vagy rendszeres takarítást!\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "\"description\": \"Komplex ipari takarítás Pápán\\. napi takarítás, nagytakarítás, építés utáni takarítás irodákban, üzemekben\\.\"",
+  "new": "\"description\": \"Irodatakarítás, nagytakarítás és építés utáni takarítás cégeknek Pápán. A rendelési minimum 30 000 Ft-tól indul. Kérj egyszeri vagy rendszeres takarítást!\"",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<ul class=\"nav-main eco-local-nav\" aria-label=\"(?![^\"]*cégeknek|Cégeknek)[^\"]*\">.*?</ul>",
+  "new": "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>",
+  "why": "F40: A matracos céges menüpont pontosítása"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<ul class=\"nav-mobile-menu eco-local-nav\" aria-label=\"(?![^\"]*cégeknek|Cégeknek)[^\"]*\">.*?</ul>",
+  "new": "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>",
+  "why": "F40: A matracos céges menüpont pontosítása"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": ">Céges ajánlatkérés ",
+  "new": ">Matracra kérek ajánlatot ",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<h1 class=\"subpage-hero-title\">Ipari takarítás <span class=\"eco-gradient\">Pápa</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges takarítás <span class=\"eco-gradient\">Pápán</span></h1>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<p class=\"subpage-hero-desc\">Komplex ipari takarítás Pápán és környékén\\. Napi takarítás, nagytakarítás, építés utáni takarítás irodákban, üzemekben\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák és üzemek rendszeres takarítását, nagytakarítását és építés utáni takarítását vállaljuk. <strong>A rendelési minimum 30 000 Ft-tól indul.</strong> Az árat és az időpontot írásban egyeztetjük.</p>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "href=\"#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": ">Árajánlat kérés<",
+  "new": ">Ajánlatkérés<",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<section class=\"cta\" id=\"árajánlat\">",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div><section class=\"cta\" id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px;overflow-wrap:anywhere\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<h2>Kérj árajánlatot <span>Pápán</span>!</h2>\n            <p>Hívj most és kérj ingyenes árajánlatot ipari takarítás szolgáltatásunkra!</p>",
+  "new": "<h2>Írásos ajánlat <span>takarításra</span></h2><p>Írd meg az épület típusát, alapterületét, az elvégzendő feladatokat és a kívánt gyakoriságot. Ha csak munkaidőn kívül lehet takarítani, add meg a lehetséges időszakot.</p>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<a href=\"mailto:info@ecocleantisztito\\.hu\" class=\"btn btn-secondary\">\n                    <svg xmlns=\"http://www\\.w3\\.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 4h16c1\\.1 0 2 \\.9 2 2v12c0 1\\.1-\\.9 2-2 2H4c-1\\.1 0-2-\\.9-2-2V6c0-1\\.1\\.9-2 2-2z\"></path><polyline points=\"22,6 12,13 2,6\"></polyline></svg>\n                    Email\n                </a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20takar%C3%ADt%C3%A1s%20%E2%80%93%20P%C3%A1pa%20%C3%A9s%20k%C3%B6rny%C3%A9ke&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0AC%C3%A9gn%C3%A9v%3A%20%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0AHelyis%C3%A9g%20t%C3%ADpusa%20%C3%A9s%20alapter%C3%BClete%20(m%C2%B2)%3A%20%0D%0AFeladatok%20%C3%A9s%20gyakoris%C3%A1g%3A%20%0D%0ABejut%C3%A1s%2C%20munkaid%C5%91n%20k%C3%ADv%C3%BCli%20munkav%C3%A9gz%C3%A9s%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91pont%20vagy%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" class=\"btn btn-secondary\" style=\"white-space:normal\">Levélminta megnyitása</a>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<div class=\"cta-info\">Munkaidő:",
+  "new": "<p>A mintát a leveleződben szerkesztheted és küldheted el. Ha nem nyílik meg, írj az <strong>info@ecocleantisztito.hu</strong> címre. Az ajánlatkérés még nem foglalás.</p><div class=\"cta-info\">Munkaidő:",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "takaritas-papa.html",
+  "pattern": "<!-- OTHER CITIES -->",
+  "new": "<nav aria-label=\"További szolgáltatásaink Pápán\" style=\"display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 20px;max-width:1080px;margin:16px auto;padding:16px 18px;border:1px solid #c5dcd5;border-radius:16px;background:#f1faf6;color:#123e35;text-align:center;font-size:16px;line-height:1.45;overflow-wrap:anywhere\"><strong style=\"width:100%\">Más szolgáltatást keresel Pápán?</strong><a class=\"eco-pa-route\" href=\"karpittisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Kárpittisztítás →</a><a class=\"eco-pa-route\" href=\"matractisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Matractisztítás →</a><a class=\"eco-pa-route\" href=\"szonyegtisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges szőnyegtisztítás →</a><a class=\"eco-pa-route\" href=\"ablaktisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges ablaktisztítás →</a></nav><!-- OTHER CITIES -->",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<title>Ablak és kirakatmosás Pápa \\| ECO Clean - Vegyszermentes tisztítás</title>",
+  "new": "<title>Céges ablaktisztítás Pápán – ablak és kirakat | ECO Clean</title>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<meta property=\"og:title\" content=\"Ablak és kirakatmosás Pápa \\| ECO Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Céges ablaktisztítás Pápán – ablak és kirakat | ECO Clean\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<meta name=\"description\" content=\"ECO Clean Pápa ☎06702408141 Professzionális ablaktisztítás Pápa és környékén\\. üzletkirakatok, irodaházak, bevásárlóközpontok ablakainak tisztítása\\.\">",
+  "new": "<meta name=\"description\" content=\"Kirakatok, irodaablakok és üveghomlokzatok tisztítása cégeknek Pápán. A rendelési minimum 20 000 Ft-tól indul. Kérj írásos ajánlatot!\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<meta property=\"og:description\" content=\"Professzionális ablaktisztítás Pápa és környékén!\">",
+  "new": "<meta property=\"og:description\" content=\"Kirakatok, irodaablakok és üveghomlokzatok tisztítása cégeknek Pápán. A rendelési minimum 20 000 Ft-tól indul. Kérj írásos ajánlatot!\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "\"description\": \"Professzionális ablaktisztítás Pápán\\. üzletkirakatok, irodaházak, bevásárlóközpontok ablakainak tisztítása\\.\"",
+  "new": "\"description\": \"Kirakatok, irodaablakok és üveghomlokzatok tisztítása cégeknek Pápán. A rendelési minimum 20 000 Ft-tól indul. Kérj írásos ajánlatot!\"",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<ul class=\"nav-main eco-local-nav\" aria-label=\"(?![^\"]*cégeknek|Cégeknek)[^\"]*\">.*?</ul>",
+  "new": "<ul class=\"nav-main\"><li class=\"nav-item\" data-menu=\"kárpittisztítás\"><span class=\"nav-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"matractisztítás\"><span class=\"nav-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"szonyegtisztítás\"><span class=\"nav-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"takaritas\"><span class=\"nav-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"nav-item\" data-menu=\"ablaktisztítás\"><span class=\"nav-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span></li><li class=\"eco-b2b-nav\"><a class=\"nav-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>",
+  "why": "F40: A matracos céges menüpont pontosítása"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<ul class=\"nav-mobile-menu eco-local-nav\" aria-label=\"(?![^\"]*cégeknek|Cégeknek)[^\"]*\">.*?</ul>",
+  "new": "<ul class=\"nav-mobile-menu\"><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Kárpittisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"karpittisztitas-gyor.html\">Győr</a><a href=\"karpittisztitas-sopron.html\">Sopron</a><a href=\"karpittisztitas-szombathely.html\">Szombathely</a><a href=\"karpittisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"karpittisztitas-papa.html\">Pápa</a><a href=\"karpittisztitas-komarom.html\">Komárom</a><a href=\"karpittisztitas-tatabanya.html\">Tatabánya</a><a href=\"karpittisztitas-tata.html\">Tata</a><a href=\"karpittisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"karpittisztitas-balatonfured.html\">Balatonfüred</a><a href=\"karpittisztitas-tihany.html\">Tihany</a><a href=\"karpittisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"karpittisztitas-revfulop.html\">Révfülöp</a><a href=\"karpittisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"karpittisztitas-siofok.html\">Siófok</a><a href=\"karpittisztitas-zamardi.html\">Zamárdi</a><a href=\"karpittisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"karpittisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"karpittisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"karpittisztitas-keszthely.html\">Keszthely</a><a href=\"karpittisztitas-heviz.html\">Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Matractisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"matractisztitas-gyor.html\">Győr</a><a href=\"matractisztitas-sopron.html\">Sopron</a><a href=\"matractisztitas-szombathely.html\">Szombathely</a><a href=\"matractisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"matractisztitas-papa.html\">Pápa</a><a href=\"matractisztitas-komarom.html\">Komárom</a><a href=\"matractisztitas-tatabanya.html\">Tatabánya</a><a href=\"matractisztitas-tata.html\">Tata</a><a href=\"matractisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"matractisztitas-balatonfured.html\">Balatonfüred</a><a href=\"matractisztitas-tihany.html\">Tihany</a><a href=\"matractisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"matractisztitas-revfulop.html\">Révfülöp</a><a href=\"matractisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"matractisztitas-siofok.html\">Siófok</a><a href=\"matractisztitas-zamardi.html\">Zamárdi</a><a href=\"matractisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"matractisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"matractisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"matractisztitas-keszthely.html\">Keszthely</a><a href=\"matractisztitas-heviz.html\">Hévíz</a><a href=\"matractisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Szőnyegtisztítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-gyor.html\">Győr</a><a href=\"szonyegtisztitas-sopron.html\">Sopron</a><a href=\"szonyegtisztitas-szombathely.html\">Szombathely</a><a href=\"szonyegtisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"szonyegtisztitas-papa.html\">Pápa</a><a href=\"szonyegtisztitas-komarom.html\">Komárom</a><a href=\"szonyegtisztitas-tatabanya.html\">Tatabánya</a><a href=\"szonyegtisztitas-tata.html\">Tata</a><a href=\"szonyegtisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-balatonfured.html\">Balatonfüred</a><a href=\"szonyegtisztitas-tihany.html\">Tihany</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"szonyegtisztitas-revfulop.html\">Révfülöp</a><a href=\"szonyegtisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-siofok.html\">Siófok</a><a href=\"szonyegtisztitas-zamardi.html\">Zamárdi</a><a href=\"szonyegtisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"szonyegtisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"szonyegtisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"szonyegtisztitas-keszthely.html\">Keszthely</a><a href=\"szonyegtisztitas-heviz.html\">Hévíz</a><a href=\"szonyegtisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Takarítás <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"takaritas-gyor.html\">Győr</a><a href=\"takaritas-sopron.html\">Sopron</a><a href=\"takaritas-szombathely.html\">Szombathely</a><a href=\"takaritas-mosonmagyarovar.html\">M.óvár</a><a href=\"takaritas-papa.html\">Pápa</a><a href=\"takaritas-komarom.html\">Komárom</a><a href=\"takaritas-tatabanya.html\">Tatabánya</a><a href=\"takaritas-tata.html\">Tata</a><a href=\"takaritas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"takaritas-balatonfured.html\">Balatonfüred</a><a href=\"takaritas-tihany.html\">Tihany</a><a href=\"takaritas-balatonalmadi.html\">Balatonalmádi</a><a href=\"takaritas-revfulop.html\">Révfülöp</a><a href=\"takaritas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"takaritas-siofok.html\">Siófok</a><a href=\"takaritas-zamardi.html\">Zamárdi</a><a href=\"takaritas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"takaritas-balatonlelle.html\">Balatonlelle</a><a href=\"takaritas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"takaritas-keszthely.html\">Keszthely</a><a href=\"takaritas-heviz.html\">Hévíz</a><a href=\"takaritas-tapolca.html\">Tapolca</a></div></div></li><li class=\"nav-mobile-item\"><span class=\"nav-mobile-link\">Ablak/kirakat <svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><polyline points=\"6 9 12 15 18 9\"></polyline></svg></span><div class=\"nav-mobile-submenu\"><span class=\"region-label\">Nyugat-Dunántúl</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-gyor.html\">Győr</a><a href=\"ablaktisztitas-sopron.html\">Sopron</a><a href=\"ablaktisztitas-szombathely.html\">Szombathely</a><a href=\"ablaktisztitas-mosonmagyarovar.html\">M.óvár</a><a href=\"ablaktisztitas-papa.html\">Pápa</a><a href=\"ablaktisztitas-komarom.html\">Komárom</a><a href=\"ablaktisztitas-tatabanya.html\">Tatabánya</a><a href=\"ablaktisztitas-tata.html\">Tata</a><a href=\"ablaktisztitas-veszprem.html\">Veszprém</a></div><span class=\"region-label\">Balaton észak</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-balatonfured.html\">Balatonfüred</a><a href=\"ablaktisztitas-tihany.html\">Tihany</a><a href=\"ablaktisztitas-balatonalmadi.html\">Balatonalmádi</a><a href=\"ablaktisztitas-revfulop.html\">Révfülöp</a><a href=\"ablaktisztitas-badacsony.html\">Badacsony</a></div><span class=\"region-label\">Balaton dél</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-siofok.html\">Siófok</a><a href=\"ablaktisztitas-zamardi.html\">Zamárdi</a><a href=\"ablaktisztitas-balatonfoldvar.html\">Balatonföldvár</a><a href=\"ablaktisztitas-balatonlelle.html\">Balatonlelle</a><a href=\"ablaktisztitas-fonyod.html\">Fonyód</a></div><span class=\"region-label\">Balaton nyugat</span><div class=\"cities-grid\"><a href=\"ablaktisztitas-keszthely.html\">Keszthely</a><a href=\"ablaktisztitas-heviz.html\">Hévíz</a><a href=\"ablaktisztitas-tapolca.html\">Tapolca</a></div></div></li><li class=\"eco-b2b-mobile\"><a class=\"nav-mobile-link\" href=\"matractisztitas-cegeknek.html\">Matrac cégeknek</a></li></ul>",
+  "why": "F40: A matracos céges menüpont pontosítása"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": ">Céges ajánlatkérés ",
+  "new": ">Matracra kérek ajánlatot ",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<h1 class=\"subpage-hero-title\">Ablak és kirakatmosás <span class=\"eco-gradient\">Pápa</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges ablaktisztítás <span class=\"eco-gradient\">Pápán</span></h1>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<p class=\"subpage-hero-desc\">Professzionális ablaktisztítás Pápán és környékén\\. üzletkirakatok, irodaházak, bevásárlóközpontok ablakainak tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Üzletek kirakatait, irodák ablakait és üveghomlokzatokat tisztítunk. <strong>A rendelési minimum 20 000 Ft-tól indul.</strong> Az árat és az időpontot írásban egyeztetjük.</p>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "href=\"#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": ">Árajánlat kérés<",
+  "new": ">Ajánlatkérés<",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<section class=\"cta\" id=\"árajánlat\">",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div><section class=\"cta\" id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px;overflow-wrap:anywhere\">",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<h2>Kérj árajánlatot <span>Pápán</span>!</h2>\n            <p>Hívj most és kérj ingyenes árajánlatot ablak és kirakatmosás szolgáltatásunkra!</p>",
+  "new": "<h2>Írásos ajánlat <span>ablaktisztításra</span></h2><p>Írd meg a kirakat vagy ablak méretét, darabszámát és magasságát. Jelezd, hogy melyik oldalról hozzáférhető, és egy vagy mindkét oldalt kérnéd tisztítani.</p>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<a href=\"mailto:info@ecocleantisztito\\.hu\" class=\"btn btn-secondary\">\n                    <svg xmlns=\"http://www\\.w3\\.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 4h16c1\\.1 0 2 \\.9 2 2v12c0 1\\.1-\\.9 2-2 2H4c-1\\.1 0-2-\\.9-2-2V6c0-1\\.1\\.9-2 2-2z\"></path><polyline points=\"22,6 12,13 2,6\"></polyline></svg>\n                    Email\n                </a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20ablaktiszt%C3%ADt%C3%A1s%20%E2%80%93%20P%C3%A1pa%20%C3%A9s%20k%C3%B6rny%C3%A9ke&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0AC%C3%A9gn%C3%A9v%3A%20%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0AAblak%20vagy%20kirakat%20t%C3%ADpusa%2C%20darabsz%C3%A1ma%2C%20m%C3%A9rete%20(m%C2%B2)%3A%20%0D%0AMagass%C3%A1g%20%C3%A9s%20hozz%C3%A1f%C3%A9r%C3%A9s%3A%20%0D%0ATiszt%C3%ADtand%C3%B3%20oldalak%20sz%C3%A1ma%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91pont%20vagy%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" class=\"btn btn-secondary\" style=\"white-space:normal\">Levélminta megnyitása</a>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<div class=\"cta-info\">Munkaidő:",
+  "new": "<p>A mintát a leveleződben szerkesztheted és küldheted el. Ha nem nyílik meg, írj az <strong>info@ecocleantisztito.hu</strong> címre. Az ajánlatkérés még nem foglalás.</p><div class=\"cta-info\">Munkaidő:",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<!-- OTHER CITIES -->",
+  "new": "<nav aria-label=\"További szolgáltatásaink Pápán\" style=\"display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 20px;max-width:1080px;margin:16px auto;padding:16px 18px;border:1px solid #c5dcd5;border-radius:16px;background:#f1faf6;color:#123e35;text-align:center;font-size:16px;line-height:1.45;overflow-wrap:anywhere\"><strong style=\"width:100%\">Más szolgáltatást keresel Pápán?</strong><a class=\"eco-pa-route\" href=\"karpittisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Kárpittisztítás →</a><a class=\"eco-pa-route\" href=\"matractisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Matractisztítás →</a><a class=\"eco-pa-route\" href=\"szonyegtisztitas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges szőnyegtisztítás →</a><a class=\"eco-pa-route\" href=\"takaritas-papa.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges takarítás →</a></nav><!-- OTHER CITIES -->",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "<span>Kedvezmény</span>",
+  "new": "<span>Egyedi ár</span>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ },
+ {
+  "glob": "ablaktisztitas-papa.html",
+  "pattern": "Magasban \\(3m\\+\\)</h3>\n                    <div class=\"pricing-price\"><span>\\+50%</span> </div>\n                    <p class=\"pricing-note\">állapottól függő ár</p>",
+  "new": "Magasban (3 métertől)</h3><div class=\"pricing-price\"><span>Egyedi ár</span></div><p class=\"pricing-note\">Írásos ajánlat a magasság és a hozzáférés alapján</p>",
+  "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
+ }
+]

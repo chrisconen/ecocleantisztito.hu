@@ -15499,8 +15499,8 @@
       "source": "demo/ablaktisztitas-mosonmagyarovar.html"
     },
     "ablaktisztitas-papa.html": {
-      "sha256": "12ca4ab2750ada031280cef92e393dadca5a98337104b45342909a813a4e72ab",
-      "bytes": 36775,
+      "sha256": "fde992022b5df3ed7914b77026daf657adad68775bccedbc63130371a7b83beb",
+      "bytes": 39338,
       "source": "demo/ablaktisztitas-papa.html"
     },
     "ablaktisztitas-revfulop.html": {
@@ -16899,8 +16899,8 @@
       "source": "demo/karpittisztitas-paks.html"
     },
     "karpittisztitas-papa.html": {
-      "sha256": "2522f840894b78e6f1a87fb2525c57ec57004b2863f6c0579937798933c2ecf0",
-      "bytes": 124668,
+      "sha256": "1a7036d2ee2954604f7b6bd24504fa9dd2d566871110d3a04fe0e4d27b25cce2",
+      "bytes": 126231,
       "source": "demo/karpittisztitas-papa.html"
     },
     "karpittisztitas-revfulop.html": {
@@ -17599,8 +17599,8 @@
       "source": "demo/szonyegtisztitas-mosonmagyarovar.html"
     },
     "szonyegtisztitas-papa.html": {
-      "sha256": "6fbd58aa3fdd62eba0a4cbe7f14a199de8db33ce701ba27600a2564d005955e2",
-      "bytes": 36869,
+      "sha256": "4288989c7b4c0c8294f7161279b6d7aa46d4842c697ec575d46e3b678708aeb3",
+      "bytes": 39541,
       "source": "demo/szonyegtisztitas-papa.html"
     },
     "szonyegtisztitas-revfulop.html": {
@@ -17709,8 +17709,8 @@
       "source": "demo/takaritas-mosonmagyarovar.html"
     },
     "takaritas-papa.html": {
-      "sha256": "f435383558b7847c00b71622fab0b1d80898533bd6197e83374d3621c3669222",
-      "bytes": 36662,
+      "sha256": "7bf7a5c59677286ee6bf6dcfdbe180e402d2c3d4f83ebe03b1aa7876bf2a3483",
+      "bytes": 39372,
       "source": "demo/takaritas-papa.html"
     },
     "takaritas-revfulop.html": {
@@ -18568,6 +18568,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "7fd27c76697442f4250b5e4696a1a22f2b7d35c476deab884d6087ab74622eb2"
+    "sha256": "1ba7e15c96f331d98c27c8309c75507b586a56a25c1e00adeac9469071f791de"
   }
 }
