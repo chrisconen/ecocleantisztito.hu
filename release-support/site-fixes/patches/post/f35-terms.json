@@ -1,0 +1,287 @@
+[
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "6–12 óra",
+  "new": "4–12 óra",
+  "why": "F35: Nedves kárpit száradása"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "6–12 óra",
+  "new": "4–12 óra",
+  "why": "F35: Főoldali tájékoztatás"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Az ipari elszívó technológiánknak köszönhetően a száradási idő minimális[.] Normál körülmények[^\"<]{0,255}",
+  "new": "Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet, a hőmérséklet, a páratartalom és a szellőzés is számít. Csak teljes száradás után használd a bútort.",
+  "why": "F35: Nedves kárpit száradása",
+  "exclude": [
+   "karpittisztitas-mosonmagyarovar.html"
+  ]
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Az ipari elszívónak köszönhetően 4-6 óra alatt száraz a kárpit[.][^<]+",
+  "new": "Nedves tisztítás után általában 4–12 órával számolj. Használat előtt ellenőrizd, hogy a kárpit teljesen megszáradt-e.",
+  "why": "F35: Nedves kárpit száradása"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Gyorsan szárad [(]4-6 óra alatt használható[)]",
+  "new": "Nedves tisztítás után általában 4–12 óra száradás",
+  "why": "F35: Nedves kárpit száradása"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Abszolút! Épp ez a technológiánk legnagyobb előnye[.][^\"]*a vendégek azonnal használhatják a bútorokat[.]",
+  "new": "A tisztítás frissebb, tisztább kárpitot ad. Éttermekben és kóstolótermekben is várd meg a teljes száradást, mielőtt újra használatba veszed a bútorokat.",
+  "why": "F35: Nedves kárpit száradása"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Abszolút! Ez a technológiánk alapköve és egyik legnagyobb előnye[.] A tisztítás frissebb, tisztább kárpitot ad – éttermek, borkóstolók számára ideális megoldás[.]",
+  "new": "A tisztítás frissebb, tisztább kárpitot ad. Éttermekben és kóstolótermekben is várd meg a teljes száradást, mielőtt újra használatba veszed a bútorokat.",
+  "why": "F35: Nedves kárpit száradása"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Igen, kifejezetten specializálódtunk üzleti ügyfelekre[.!] Éves karbantartási szerződéseket is[^\"<]{0,260}",
+  "new": "Igen. A helyszín, a bútorok típusa és darabszáma, valamint a kért időablak alapján egyedi írásos ajánlatot adunk. Az éves szerződés, az expressz vagy az éjszakai munka feltételeit és a vállalható időpontot külön egyeztetjük.",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Üzleti csomagok borászatoknak &amp; szállásoknak",
+  "new": "Kárpittisztítás cégeknek",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Borászat Csomag",
+  "new": "Borászatok",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Szálláshely Csomag",
+  "new": "Szálláshelyek",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Étterem Csomag",
+  "new": "Éttermek",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Kóstoló tér teljes tisztítása",
+  "new": "Kóstolótermek kárpittisztítása",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "10-15 ülőhely: ~40 000 Ft-tól",
+  "new": "Add meg az ülőhelyek számát.",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Éves szerződés: -15%",
+  "new": "Éves szerződés egyedi feltételekkel",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Apartman/ház komplex tisztítás",
+  "new": "Apartmanok és vendégházak",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Vendégváltás expressz: [+]20%",
+  "new": "Sürgős munka külön egyeztetéssel",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "20[+] szék: jelentős kedvezmény",
+  "new": "Írd meg, hány széket tisztítsunk.",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Éjszakai munka: nincs felár",
+  "new": "Éjszakai időpont kérésre, egyeztetéssel",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Vendégváltás közötti expressz tisztítás",
+  "new": "Expressz igény előzetes egyeztetéssel",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Airbnb/Booking szállásadók kedvezménye",
+  "new": "Egyedi ajánlat szállásadóknak",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Éjszakai/hajnali munkavégzés lehetséges",
+  "new": "Éjszakai vagy hajnali időpont egyeztetése",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "is kínálunk kedvezményes áron[.]",
+  "new": "is kínálunk egyedi írásos ajánlat alapján.",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Főszezon – szállások vendég(?:<wbr>)?váltás közötti expressz tisztítása[.][^<]+",
+  "new": "Két vendég között a tisztításon felül a száradásra is hagyj időt. Nedves kezelés után ez általában 4–12 óra.",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Expressz szolgáltatás elérhető [+]20%-ért",
+  "new": "Sürgős munkához kérj írásos ajánlatot.",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Borászatoknak kedvezményes csomagok!",
+  "new": "Borászatoknak egyedi ajánlatot adunk.",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "Holtszezon – ideális időszak a nagy volumenű munkákra[.][^<]+",
+  "new": "A csendesebb téli napokra előre megtervezhetjük a szálloda vagy panzió bútorainak tisztítását.",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "-15% téli kedvezmény januárban!",
+  "new": "A januári munkákra kérj írásos ajánlatot.",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "(?=<div class=\"pricing-note-box\">\\s*<p data-legacy-style=\"11\"><strong>Fontos információ ANDANTE)",
+  "new": "<aside id=\"ceges-ajanlat\" aria-label=\"Írásos ajánlatkérés\" style=\"max-width:760px;margin:24px auto;text-align:center;padding:clamp(16px,3vw,30px);border:1px solid #b6c8bc;border-radius:16px;background:#f3f7f1;color:#193e31;overflow-wrap:anywhere\"><h3 style=\"color:#193e31;margin:0 0 10px\">Mikor és hol tisztítsunk?</h3><p style=\"color:#193e31;line-height:1.55;margin:0 auto 15px\">Írd meg a települést, a bútorok típusát és darabszámát, valamint a kívánt időpontot. Az árat és a vállalható időpontot írásban jelezzük. A céges feltételeket külön egyeztetjük.</p><a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20k%C3%A1rpittiszt%C3%ADt%C3%A1s%20%E2%80%93%20aj%C3%A1nlatk%C3%A9r%C3%A9s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0AB%C3%BAtorok%20t%C3%ADpusa%20%C3%A9s%20darabsz%C3%A1ma%3A%20%0D%0AK%C3%A9rt%20nap%20%C3%A9s%20id%C5%91ablak%3A%20%0D%0AEgy%C3%A9b%20k%C3%A9r%C3%A9s%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" style=\"display:inline-block;background:#164837;color:white;font-weight:700;border-radius:10px;padding:13px 20px;text-decoration:underline;text-underline-offset:3px\">Írásos ajánlatot kérek</a><p style=\"color:#365546;font-size:15px;line-height:1.5;margin:12px 0 0\">A gomb megnyitja a leveleződet. Közvetlenül is írhatsz az info@ecocleantisztito.hu címre. Az ajánlatkérés még nem foglalás.</p></aside>",
+  "why": "F35: Céges feltételek írásos egyeztetése"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "6–12 óra(?! kell a száradáshoz)",
+  "new": "4–12 óra",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Az ipari elszívó technológiánknak köszönhetően a száradási idő minimális[.] Normál körülmények között 4-6 óra,[^\"]{0,195}estére használható a matrac[.]",
+  "new": "Nedves kezelés után általában 4–12 óra, speciális higiéniai mélymosás után körülbelül 24 óra a száradási idő. A matracot csak teljes száradás után használd és takard le.",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Az ipari elszívó technológiánknak köszönhetően <strong>4-6 óra</strong> alatt használható[.][^!]+estére használható!",
+  "new": "Nedves kezelés után általában 4–12 óra, speciális higiéniai mélymosás után körülbelül 24 óra a száradási idő. A matracot csak teljes száradás után használd és takard le.",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "<strong>4-6 óra száradási idő</strong>",
+  "new": "<strong>nedves kezelés után általában 4–12 óra, speciális mélymosás után kb. 24 óra száradás</strong>",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "<span class=\"number\">4-6</span>\\s*<span class=\"label\">óra száradás</span>",
+  "new": "<span class=\"number\">4–12</span><span class=\"label\">óra nedves kezelés után</span>",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Ipari szárítógépeinkkel 4-6 óra alatt használható[.]",
+  "new": "Nedves kezelés után általában 4–12 órával, speciális matracmélymosás után körülbelül 24 órával számolj.",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Ipari szárítás [(]4-6 óra alatt használható[)]",
+  "new": "A matracot csak teljes száradás után használd.",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Az ipari technológiánknak köszönhetően 4-6 óra alatt használható a matrac[.] Nyáron még gyorsabb!",
+  "new": "Nedves kezelés után általában 4–12 óra, speciális higiéniai mélymosás után körülbelül 24 óra a száradási idő. A matracot csak teljes száradás után használd és takard le.",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Speciális elszívó technológiánknak köszönhetően a száradási idő minimális[.] Száraz tisztítás esetén azonnal, nedves mélytisztítás esetén [(]hőmérséklettől függően[)] 4-24 órán belül használható az ágy[.]",
+  "new": "Száraz tisztítás után a matrac azonnal használható. Nedves kezelés után általában 4–12 óra, speciális higiéniai mélymosás után körülbelül 24 óra a száradási idő. A matracot csak teljes száradás után használd és takard le.",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Száradási idő kb[.] 24 óra!</strong></p>",
+  "new": "A speciális mélymosás után kb. 24 óra a száradási idő.</strong> Egyéb nedves kezelés után általában 4–12 órával számolj. A matracot csak teljes száradás után használd.</p>",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Teljes száradás után[.] Az időt a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja[.] Az ülőfelületet vagy matracot addig ne takard le, és kövesd a kapott szárítási útmutatást[.]",
+  "new": "Nedves kezelés után általában 4–12 óra, speciális higiéniai mélymosás után körülbelül 24 óra a száradási idő. A matracot csak teljes száradás után használd és takard le.",
+  "why": "F35: Matracok száradása az eljárás szerint"
+ },
+ {
+  "glob": "matractisztitas-cegeknek*.html",
+  "pattern": "a matracnak a helyiség klímájától függően 6–12 óra kell a száradáshoz – ezt beépítjük az ütemtervbe[.]",
+  "new": "a száradás általában 4–12 óra. Speciális mélymosás után körülbelül 24 órával számolj. Az ágyat csak teljes száradás után használd.",
+  "why": "F35: Céges matracütemezés"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "nedves folttisztításnál 6–12 óra kell a száradáshoz[.]",
+  "new": "nedves folttisztításnál általában 4–12 óra, speciális mélymosásnál körülbelül 24 óra kell a teljes száradáshoz.",
+  "why": "F35: Céges tájékoztatás"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Éves szerződés: további -10%",
+  "new": "Éves szerződésre kérj írásos ajánlatot.",
+  "why": "F35: Balatoni matractisztítás, ajánlatkérés"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Rendszeres partnerkedvezmény",
+  "new": "Egyedi feltételek rendszeres munkára",
+  "why": "F35: Balatoni matractisztítás, ajánlatkérés"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Expressz tisztítás vendégváltáskor",
+  "new": "Expressz igény előzetes egyeztetéssel",
+  "why": "F35: Balatoni matractisztítás, ajánlatkérés"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "Expres z tisztítás 24 órán belül",
+  "new": "Expressz időpont külön egyeztetéssel",
+  "why": "F35: Balatoni matractisztítás, ajánlatkérés"
+ },
+ {
+  "glob": "matractisztitas-*.html",
+  "pattern": "<div class=\"pricing-price\"><span>[+]20%</span></div>\\s*<p class=\"pricing-note\">24 órán belüli kiszállás</p>\\s*<p class=\"pricing-note\">Sürgős vendégváltásokhoz</p>",
+  "new": "<div class=\"pricing-price\"><span>Egyedi</span> ajánlat</div><p class=\"pricing-note\">Az árat és az időpontot írásban egyeztetjük.</p><p class=\"pricing-note\"><a style=\"color:inherit;text-decoration:underline;display:inline-block;padding:12px 4px\" href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20matractiszt%C3%ADt%C3%A1s%20%E2%80%93%20aj%C3%A1nlatk%C3%A9r%C3%A9s&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0AMatracok%20t%C3%ADpusa%20%C3%A9s%20darabsz%C3%A1ma%3A%20%0D%0AK%C3%A9rt%20nap%20%C3%A9s%20id%C5%91ablak%3A%20%0D%0AEgy%C3%A9b%20k%C3%A9r%C3%A9s%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\">Írásos ajánlatot kérek</a></p>",
+  "why": "F35: Balatoni matractisztítás, ajánlatkérés"
+ }
+]

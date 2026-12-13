@@ -92,7 +92,7 @@ const UPSELLS = {
             priceType: "perSide", // felületenként
             duration: 20,
             icon: "💧",
-            note: "Száradási idő: általában 6–12 óra; csak teljes száradás után használd."
+            note: "Nedves kezelés után általában 4–12 órával, speciális matracmélymosás után körülbelül 24 órával számolj. Csak teljes száradás után használd."
         },
         "agykeret": {
             name: "Ágykeret, fejtámla tisztítás",

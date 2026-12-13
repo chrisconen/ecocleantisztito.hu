@@ -1,0 +1,20 @@
+[
+ {
+  "glob": "studio/configurator.js",
+  "old": "Nedves tisztítás után a száradás általában 6–12 óra.",
+  "new": "Nedves kezelés után általában 4–12 órával, speciális matracmélymosás után körülbelül 24 órával számolj.",
+  "why": "F35: Nedves kezelés utáni tájékoztatás"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "Száradási idő: általában 6–12 óra; csak teljes száradás után használd.",
+  "new": "Nedves kezelés után általában 4–12 órával, speciális matracmélymosás után körülbelül 24 órával számolj. Csak teljes száradás után használd.",
+  "why": "F35: Nedves kezelés utáni tájékoztatás"
+ },
+ {
+  "glob": "mediterranean/configurator.js",
+  "old": "Nedves matractisztításnál a száradás körülbelül 24 óra.",
+  "new": "Nedves kezelés után általában 4–12 órával, speciális matracmélymosás után körülbelül 24 órával számolj. A matracot csak teljes száradás után használd.",
+  "why": "F35: Nedves kezelés utáni tájékoztatás"
+ }
+]
