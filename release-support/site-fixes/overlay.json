@@ -27,6 +27,12 @@
   "assets/eco-loft/7b10adb7623b/wood_floor.webp": "9a4cb7c62d23f4faebc1068bb2bb9c9f539f9dfaa3a12970a5ded0b58366a399",
   "assets/img/kanape-csuszka-elotte.webp": "64b85374bb856967062318f1bf4e39e519fc9f62c27849010166bee8f61dbdc8",
   "assets/img/kanape-csuszka-utana.webp": "63a352ba4fb254b68ccf9e25100c2f3f2cca90e38edab2592edb7f20704e47bf",
+  "assets/karpittisztitas-ajka.html": "2781dbb1728dd9f2f82ec48333c765d0b782feeaaa6882be29625696fd18778d",
+  "assets/karpittisztitas-csorna.html": "9cc22ccb2d21875e4a3ac5373a5c9efe8e7abba7f1fab9083c378c305a41d82e",
+  "assets/karpittisztitas-fertod.html": "fa5b7471826c9a283e7abc75655c490dabae81ed093df6e058f89375c4c3ba54",
+  "assets/karpittisztitas-kapuvar.html": "aca0903912a7d0a98e9c0193510a6cdb8a908bc66d1f0c5768912051a4accfec",
+  "assets/karpittisztitas-koszeg.html": "c9522b662829d4b06fac4ba4848de5c3e23ce45fe8499de755e354e365a0108d",
+  "assets/karpittisztitas-sarvar.html": "34889e762d0daae5d7b2c56015692ac32721d319d1ca7ce256a2a6be973036c9",
   "assets/karrier.html": "290ab68b8d4e4f5437899beaff0f599f09a0eddd44c7f84fb6195636aff4e0c6",
   "assets/studio/assets/diszparna-l-kanapen.webp": "2db7596f740d90702f8f2709106ace105414e8f386e6e75ca8de65cc37578ea0",
   "assets/studio/assets/garnitura-3-2-1-vilagos-nappali.webp": "d72fcc8513329126514878b9543d8c48d9c2ba1aa1b499c5ed27893cdaeea911",
@@ -85,7 +91,8 @@
   "patches/post/f40-papa.json": "b8d78355b017525c44ebfb8d2b9323fa6d243aa269ab9124c2ca4779b06a398a",
   "patches/post/f42-balaton.json": "c9045192d7bc9dbc786f406d4b836f0a43f66199afb5f301da42ead669cf0ae4",
   "patches/post/f43-karrier.json": "e4a51428c694d870b362e49c6a13d0ba36669c1dd16241e282eba0d55fb586c6",
-  "patches/post/f44-vendegvaltas.json": "e385eb0ab8014e34224bdbe905ba6830d53a11dab5320168fb68cbfcc4cf2557"
+  "patches/post/f44-vendegvaltas.json": "e385eb0ab8014e34224bdbe905ba6830d53a11dab5320168fb68cbfcc4cf2557",
+  "patches/post/f45-korzetek.json": "f958f97069cbcd59a6f097836291eb7982e032c1547b8529422c1b444934a649"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -3360,7 +3367,12 @@
   "post/f44-vendegvaltas.json#6": 1,
   "post/f44-vendegvaltas.json#7": 1,
   "post/f44-vendegvaltas.json#8": 1,
-  "post/f44-vendegvaltas.json#9": 1
+  "post/f44-vendegvaltas.json#9": 1,
+  "post/f45-korzetek.json#0": 1,
+  "post/f45-korzetek.json#1": 1,
+  "post/f45-korzetek.json#2": 1,
+  "post/f45-korzetek.json#3": 1,
+  "post/f45-korzetek.json#4": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -27600,7 +27612,7 @@
   },
   "index.html": {
    "beforeSha256": "9a36198ff342d24e7ad41feff9af827ee0981a9275bb31f7aa26dff52f420570",
-   "afterSha256": "cb6573275873ccd0c04834ad3f0953921f810bc10ba2c96e62d4e2bcef6b18aa",
+   "afterSha256": "2362ad1491a3c657b44195dfee0ffb72b11f40e9c467438f828bd773f93760c0",
    "edits": [
     [
      856,
@@ -27681,6 +27693,11 @@
      48640,
      "<strong>Garanciával</strong>\n                            <span>100% elégedettség</span>",
      "<strong>5,0 ★ Google</strong>\n                            <span>219 vélemény</span>"
+    ],
+    [
+     59884,
+     "<h3>Veszprém</h3>\n                    </a>",
+     "<h3>Veszprém</h3>\n                    </a>\n                </div>\n                <div class=\"coverage-grid\">\n                    <a href=\"karpittisztitas-ajka.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Ajka</h3>\n                    </a>\n                    <a href=\"karpittisztitas-csorna.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Csorna</h3>\n                    </a>\n                    <a href=\"karpittisztitas-fertod.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Fertőd</h3>\n                    </a>\n                    <a href=\"karpittisztitas-kapuvar.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Kapuvár</h3>\n                    </a>\n                    <a href=\"karpittisztitas-koszeg.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Kőszeg</h3>\n                    </a>\n                    <a href=\"karpittisztitas-sarvar.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Sárvár</h3>\n                    </a>"
     ],
     [
      68329,
@@ -35012,7 +35029,7 @@
   },
   "karpittisztitas-keszthely.html": {
    "beforeSha256": "29803240f410915e5e80d9ee4c240692e63150f49d1d42ecc966c2f493fc1a39",
-   "afterSha256": "179c0bd75aa4d16eea25775aae89e55d412ded2b79e6a77035f999b299016967",
+   "afterSha256": "09978a74bc47734f77af9dc0e115fd73859d52e677afd9e7547cd554e868c561",
    "edits": [
     [
      366,
@@ -35568,6 +35585,11 @@
      117201,
      "<section class=\"med-section med-faq\"",
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-keszthely\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Keszthely és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-keszthely\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Keszthely központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával ellenőrizheted a díjat és a 60 perces munkára elérhető szabad napot. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Keszthely</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Gyenesdiás, Cserszegtomaj, Hévíz, Vonyarcvashegy, Alsópáhok, Felsőpáhok, Sármellék, Balatongyörök, Rezi, Szentgyörgyvár, Nemesbük, Karmacs, Vállus.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Bókaháza, Zalaapáti, Vindornyafok, Zalacsány, Nemesvita, Balatonederics, Lesencefalu, Zalaköveskút, Várvölgy, Esztergályhorváti, Zalavár, Gétye, Zalaszántó, Vindornyalak, Lesencetomaj, Kehidakustány, Lesenceistvánd, Szigliget, Ligetfalva, Szentpéterúr, Zalaszentmárton, Tilaj, Uzsa, Zalaszentlászló, Hegymagas, Vindornyaszőlős, Egeraracsa, Sénye, Raposka, Almásháza, Zalaszabar, Dióskál, Kallósd, Zalaigrice, Badacsonytördemic, Pacsa, Bazsi, Nagygörbő, Nemesrádó, Döbröce, Kisapáti, Nagyrada, Sümegprága, Padár, Tapolca, Nagykapornak, Nemesgulács, Balatonmagyaród, Kisgörbő, Sümegcsehi.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Alibánfa, Alsónemesapáti, Alsórajk, Apácatorna, Babosdöbréte, Bagod, Bak, Baktüttös, Batyk, Bocfölde, Bocska, Bodorfa, Bucsuta, Bérbaltavár, Bögöte, Börzönce, Csapi, Csatár, Csehi, Csehimindszent, Csipkerek, Dabronc, Dobronhegy, Dötk, Egervár, Fűzvölgy, Galambok, Garabonc, Gellénháza, Gelse, Gelsesziget, Gombosszeg, Győrvár, Gógánfa, Gősfa, Hahót, Hetyefő, Homokkomárom, Hosszúvölgy, Hosztót, Hottó, Iborfia, Jánosháza, Kacorlak, Karakó, Keléd, Kemendollár, Kerecseny, Kilimán, Kisberzseny, Kiskutas, Kispáli, Kisrécse, Kisvásárhely, Kolontár, Káptalanfa, Lakhegy, Lickóvadamos, Magyarszentmiklós, Magyarszerdahely, Megyer, Miháld, Mihályfa, Mikosszéplak, Milejszeg, Nagybakónak, Nagykanizsa, Nagykutas, Nagylengyel, Nagypáli, Nagyrécse, Nagytilaj, Nemeshany, Nemeshetés, Nemeskeresztúr, Olaszfa, Ormándlak, Orosztony, Pakod, Pat, Pethőhenye, Petrikeresztúr, Pusztaederics, Pusztamagyaród, Pusztaszentlászló, Pálfiszeg, Pókaszepetk, Pölöske, Pölöskefő, Pötréte, Rigács, Sand, Szalapa, Szentimrefalva, Szentkozmadombja, Szentliszló, Sárhida, Söjtör, Tekenye, Teskánd, Tófej, Türje, Tüskevár, Ukk, Vasboldogasszony, Veszprémgalsa, Vöckönd, Zalaboldogfa, Zalabér, Zalaegerszeg, Zalaerdőd, Zalagyömörő, Zalaistvánd, Zalakaros, Zalakomár, Zalameggyes, Zalamerenye, Zalaszegvár, Zalaszentbalázs, Zalaszentiván, Zalaszentjakab, Zalaszentlőrinc, Zalasárszeg, Zalatárnok, Zalavég, Zalaújlak, Újudvar.</p><p class=\"eco-local-src\">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-heviz.html\">Kárpittisztítás Hévíz</a><a href=\"karpittisztitas-tapolca.html\">Kárpittisztítás Tapolca</a><a href=\"karpittisztitas-badacsony.html\">Kárpittisztítás Badacsony</a><a href=\"karpittisztitas-fonyod.html\">Kárpittisztítás Fonyód</a><a href=\"karpittisztitas-revfulop.html\">Kárpittisztítás Révfülöp</a><a href=\"karpittisztitas-balatonboglar.html\">Kárpittisztítás Balatonboglár</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
+    ],
+    [
+     117664,
+     "<details class=\"med-faq-item\" open=\"\"><summary><span>Milyen gyakran érdemes",
+     "<details class=\"med-faq-item\" id=\"helyi-tipp-keszthely\" open=\"\"><summary><span>Este már aludhatunk a kitisztított kanapén Keszthelyen?</span><span class=\"studio-symbol\" aria-hidden=\"true\">+</span></summary><p>Ha a kihúzható kanapé egyben az esti fekhelyetek is, úgy válassz időpontot, hogy legyen másik helyetek aludni, ha a szövet még nyirkos. Nedves kárpittisztítás után általában 4–12 óra a száradás. Nyisd ki a kanapét, és a fekvőfelületet, a párnák alját, a széleket és a hajtásokat is nézd meg. Amíg nedves részt találsz, hagyd szellőzni a bútort. Ágynemű csak a teljesen száraz felületre kerüljön. A tisztítás előtt mondd el, ha ugyanazt a kanapét nappal ülésre, éjjel alvásra is használjátok. Keszthelyen lakossági tisztításhoz online választhatsz időpontot.</p></details><details class=\"med-faq-item\"><summary><span>Milyen gyakran érdemes"
     ],
     [
      122003,
@@ -36763,7 +36785,7 @@
   },
   "karpittisztitas-papa.html": {
    "beforeSha256": "0e5d06db45cc7f23c0be1ebeb2dd6853485ce670983934153ed346ddf88df42e",
-   "afterSha256": "3be9189585ec71602d3b574779e1905c4c2c1048013d76ddfe8001f13abcbb47",
+   "afterSha256": "0f5ed2dd1b947af64e069263e662418981c7302906ed0fd9564ec6724b1af1c7",
    "edits": [
     [
      366,
@@ -37099,6 +37121,11 @@
      88048,
      "<section class=\"med-section med-faq\"",
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-papa\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Pápa és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-papa\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Pápa központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával ellenőrizheted a díjat és a 60 perces munkára elérhető szabad napot. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Pápa</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Dáka, Adásztevel, Nagygyimót, Nóráp, Pápadereske, Mezőlak, Pápakovácsi, Takácsi, Nagyacsád, Vaszar, Békás, Nagytevel, Kup, Nyárád, Homokbödöge, Mihályháza, Ugod.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Béb, Nemesgörzsöny, Csót, Vanyola, Ganna, Pápasalamon, Döbrönte, Kemeneshőgyész, Bakonypölöske, Marcaltő, Gecse, Nagyalásony, Nemesszalók, Vinár, Egyházaskesző, Dabrony, Magyargencs, Malomsok, Gyarmat, Szergény, Marcalgergelyi, Csikvánd, Bakonyjákó, Bakonyság, Várkesző, Bakonyszücs, Szerecseny, Vid, Bakonykoppány, Noszlop, Bakonyszentiván, Lovászpatona, Somlóvecse, Rábaszentandrás, Kisszőlős, Sobor, Pápateszér, Külsővat, Németbánya, Magyarpolány, Farkasgyepű, Szany, Somlószőlős, Doba, Egeralja, Kemenesmagasi, Adorjánháza, Nagydém, Oroszi.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Ajka, Apácatorna, Bakonybánk, Bakonybél, Bakonygyirót, Bakonynána, Bakonyoszlop, Bakonypéterd, Bakonyszentkirály, Bakonyszentlászló, Bakonytamási, Barbacs, Beled, Boba, Bodonhely, Bodorfa, Bogyoszló, Borgáta, Borszörcsök, Borzavár, Bágyogszovát, Bársonyos, Celldömölk, Cirák, Csatka, Csesznek, Csetény, Csorna, Csánig, Csögle, Csönge, Devecser, Dudar, Duka, Dénesfa, Dör, Edve, Egyed, Egyházashetye, Farád, Fehértó, Fenyőfő, Gic, Gyóró, Gyömöre, Győrasszonyfa, Gérce, Hetyefő, Hosztót, Iszkáz, Jobaháza, Jákfa, Jánosháza, Kajárpéc, Kamond, Karakó, Karakószörcsök, Keléd, Kemeneskápolna, Kemenesmihályfa, Kemenespálfa, Kemenesszentmárton, Kemenesszentpéter, Kemenessömjén, Kenyeri, Kerta, Kisbabot, Kisberzseny, Kiscsősz, Kisfalud, Kislőd, Kispirit, Kissomlyó, Kolontár, Káld, Káptalanfa, Kóny, Köcsk, Lázi, Maglóca, Magyarkeresztúr, Megyer, Mersevát, Mesteri, Mihályi, Mórichida, Nagyesztergár, Nagypirit, Nagysimonyi, Nemeshany, Nemeskeresztúr, Nemeskocs, Nick, Ostffyasszonyfa, Porva, Potyond, Páli, Pápoc, Pásztori, Ravazd, Rigács, Románd, Rábacsanak, Rábacsécsény, Rábakecöl, Rábapordány, Rábasebes, Rábaszentmihály, Rábaszentmiklós, Rábatamási, Réde, Répcelak, Répceszemere, Sikátor, Sitke, Sokorópátka, Somlójenő, Somlóvásárhely, Sopronnémeti, Szentimrefalva, Szil, Szilsárkány, Szárföld, Tarjánpuszta, Tokorcs, Táp, Tápszentmiklós, Tét, Tüskevár, Ukk, Uraiújfalu, Vadosfa, Vashosszúfalu, Veszprémgalsa, Veszprémvarsány, Vág, Vámoscsalád, Városlőd, Vásárosfalu, Vásárosmiske, Vönöck, Zalaerdőd, Zalagyömörő, Zalameggyes, Zalaszegvár, Zsebeháza, Árpás, Úrkút.</p><p class=\"eco-local-src\">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
+    ],
+    [
+     88511,
+     "<details class=\"med-faq-item\" open=\"\"><summary><span>Milyen gyakran érdemes",
+     "<details class=\"med-faq-item\" id=\"helyi-tipp-papa\" open=\"\"><summary><span>Mit számoljak össze hat étkezőszék tisztítása előtt Pápán?</span><span class=\"studio-symbol\" aria-hidden=\"true\">+</span></summary><p>Állíts egymás mellé két széket, és nézd meg őket oldalról. Előfordulhat, hogy az ülőlap mind a hat széken kárpitozott, de csak kettőnek van szövet a háttámláján. Ilyenkor a leírásban szerepeljen négy kárpitozott ülőlapú szék és két olyan szék, amelyen a támla is kárpitozott. Ettől még összesen hat székről van szó. A két típusról egy-egy képet is készíthetsz úgy, hogy az ülés és a háttámla egyszerre látszódjon. Ha kétséged van, küldd el a képeket közvetlenül nekünk. A pápai megrendelés előtt így pontosíthatjuk, mely felületekre kéred a munkát. A helyi oldalon az időpontokat is megnézheted.</p></details><details class=\"med-faq-item\"><summary><span>Milyen gyakran érdemes"
     ],
     [
      92845,
@@ -39951,7 +39978,7 @@
   },
   "karpittisztitas-tata.html": {
    "beforeSha256": "58383af8a7d7de85b3e542de3b2e98785b102df1c8372ae44b4c83671637b0f0",
-   "afterSha256": "7181152c8f68f1b77c79521354998863101e9c7da2cf4bc58778067a2e0ff445",
+   "afterSha256": "61a7aad42895dcafa0e5dbc9a8f7159950bcf72b19cd82b0c22448847a316602",
    "edits": [
     [
      393,
@@ -40252,6 +40279,11 @@
      88036,
      "<section class=\"med-section med-faq\"",
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-tata\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Tata és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-tata\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">Tatán, Tatabányán és Komáromban a kiszállás belvárosban 3 500 Ft, külvárosban 4 000 Ft. A kereső a kiválasztott város naptárát mutatja. Más településeknél a díjat a tatai városközponttól mért légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával ellenőrizheted a díjat és a 60 perces munkára elérhető szabad napot. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Tata</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Baj, Szomód, Vértesszőlős, Naszály, Dunaszentmiklós, Dunaalmás, Kocs, Almásfüzitő, Tardos, Neszmély.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Mocsa, Vértestolna, Környe, Kömlőd, Héreg, Kecskéd, Tarján, Süttő, Szákszend, Vértessomló, Dad, Kisigmánd, Lábatlan, Csém, Nagyigmánd, Oroszlány, Bokod, Bajót.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Aka, Alcsútdoboz, Annavölgy, Bakonybánk, Bakonyszombathely, Bakonysárkány, Balinka, Bicske, Bodajk, Budajenő, Bársonyos, Csatka, Csolnok, Csákberény, Csákvár, Császár, Csókakő, Dorog, Dág, Esztergom, Ete, Etyek, Felcsút, Gánt, Herceghalom, Kerékteleki, Kesztölc, Kisbér, Leányvár, Mezőörs, Mogyorósbánya, Mány, Máriahalom, Mór, Nagyveleg, Nyergesújfalu, Perbál, Piliscsaba, Piliscsév, Pilisjászfalu, Pusztavám, Réde, Rétalap, Szomor, Sárisáp, Söréd, Súr, Tabajd, Telki, Tinnye, Tokod, Tokodaltáró, Táp, Tápszentmiklós, Tát, Tök, Vértesacsa, Vérteskethely, Zsámbék, Zámoly, Ácsteszér, Ászár, Úny.</p><p class=\"eco-local-src\">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-tatabanya.html\">Kárpittisztítás Tatabánya</a><a href=\"karpittisztitas-komarom.html\">Kárpittisztítás Komárom</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
+    ],
+    [
+     88499,
+     "<details class=\"med-faq-item\" open=\"\"><summary><span>Milyen gyakran érdemes",
+     "<details class=\"med-faq-item\" id=\"helyi-tipp-tata\" open=\"\"><summary><span>Tatabányán lakom, de a szüleim tatai kanapéját tisztíttatnám ki. Melyik körzetet válasszam?</span><span class=\"studio-symbol\" aria-hidden=\"true\">+</span></summary><p>A tatai körzetet válaszd, ha a kanapé a szüleid tatai otthonában van. A körzetet az dönti el, hol kell kitisztítani a bútort. Akkor is ezt a helyszínt vedd alapul, ha a foglalást Tatabányáról intézed. Ha először a tatabányai naptárat nyitottad meg, válts át Tatára, és nézd meg újra a kiszállási díjat és a szabad időpontokat. A választott napot azzal is egyeztesd, aki beengedi a munkatársat. Továbblépés előtt olvasd át az összesítést. A megfelelő bútor, a darabszám és a tatai helyszín is stimmeljen. Az időpontot a visszaigazolás alapján írd be a saját naptáradba.</p></details><details class=\"med-faq-item\"><summary><span>Milyen gyakran érdemes"
     ],
     [
      92833,
@@ -53804,8 +53836,13 @@
   },
   "sitemap.xml": {
    "beforeSha256": "d99c01d52caba764cdaffec820157217f2906157995c99d1513c6f47bbcba5d2",
-   "afterSha256": "a34da1aee1ded12032ab8c07e1a1271b909cba0bbb99fddd3ce9f7f17c5df8b3",
+   "afterSha256": "701fdaeb900be6c4019e582f21652619e77df96d1ae447491b052f901e49d5fa",
    "edits": [
+    [
+     3047,
+     "",
+     "  <url><loc>https://ecocleantisztito.hu/karpittisztitas-ajka.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-csorna.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-fertod.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-kapuvar.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-koszeg.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-sarvar.html</loc></url>\n"
+    ],
     [
      21674,
      "</urlset>",
@@ -70694,9 +70731,49 @@
    "bytes": 37820,
    "source": "release-support/site-fixes"
   },
+  "karpittisztitas-ajka.html": {
+   "sha256": "2781dbb1728dd9f2f82ec48333c765d0b782feeaaa6882be29625696fd18778d",
+   "bytes": 10233,
+   "source": "release-support/site-fixes"
+  },
+  "karpittisztitas-csorna.html": {
+   "sha256": "9cc22ccb2d21875e4a3ac5373a5c9efe8e7abba7f1fab9083c378c305a41d82e",
+   "bytes": 10444,
+   "source": "release-support/site-fixes"
+  },
+  "karpittisztitas-fertod.html": {
+   "sha256": "fa5b7471826c9a283e7abc75655c490dabae81ed093df6e058f89375c4c3ba54",
+   "bytes": 10377,
+   "source": "release-support/site-fixes"
+  },
+  "karpittisztitas-kapuvar.html": {
+   "sha256": "aca0903912a7d0a98e9c0193510a6cdb8a908bc66d1f0c5768912051a4accfec",
+   "bytes": 10385,
+   "source": "release-support/site-fixes"
+  },
+  "karpittisztitas-koszeg.html": {
+   "sha256": "c9522b662829d4b06fac4ba4848de5c3e23ce45fe8499de755e354e365a0108d",
+   "bytes": 10469,
+   "source": "release-support/site-fixes"
+  },
+  "karpittisztitas-sarvar.html": {
+   "sha256": "34889e762d0daae5d7b2c56015692ac32721d319d1ca7ce256a2a6be973036c9",
+   "bytes": 10473,
+   "source": "release-support/site-fixes"
+  },
   "karrier.html": {
    "sha256": "290ab68b8d4e4f5437899beaff0f599f09a0eddd44c7f84fb6195636aff4e0c6",
    "bytes": 11533,
+   "source": "release-support/site-fixes"
+  },
+  "korzet.css": {
+   "sha256": "28da137774093008923652d92ec58fa27f3f307b34267c653fa6b3e5c4806693",
+   "bytes": 3837,
+   "source": "release-support/site-fixes"
+  },
+  "korzet.js": {
+   "sha256": "3dff1f7ff0a8742cbc2937aa360ebd43d12c5f4c44a20505d423188aa8ccdd6f",
+   "bytes": 290,
    "source": "release-support/site-fixes"
   },
   "mediterranean/assets/bedroom.jpg": {

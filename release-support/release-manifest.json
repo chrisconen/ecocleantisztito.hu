@@ -16784,9 +16784,14 @@
       "source": "img/vegyszermentes-karpittisztito.webp"
     },
     "index.html": {
-      "sha256": "cb6573275873ccd0c04834ad3f0953921f810bc10ba2c96e62d4e2bcef6b18aa",
-      "bytes": 102680,
+      "sha256": "2362ad1491a3c657b44195dfee0ffb72b11f40e9c467438f828bd773f93760c0",
+      "bytes": 105864,
       "source": "demo/index.html"
+    },
+    "karpittisztitas-ajka.html": {
+      "sha256": "2781dbb1728dd9f2f82ec48333c765d0b782feeaaa6882be29625696fd18778d",
+      "bytes": 10233,
+      "source": "release-support/site-fixes"
     },
     "karpittisztitas-badacsony.html": {
       "sha256": "4f18b0f708bbefe9b3699f3a6b80cfc9723d98e673269eb969dde57a43751b0b",
@@ -16838,6 +16843,11 @@
       "bytes": 153298,
       "source": "demo/karpittisztitas-balatonszemes.html"
     },
+    "karpittisztitas-csorna.html": {
+      "sha256": "9cc22ccb2d21875e4a3ac5373a5c9efe8e7abba7f1fab9083c378c305a41d82e",
+      "bytes": 10444,
+      "source": "release-support/site-fixes"
+    },
     "karpittisztitas-dunafoldvar.html": {
       "sha256": "0c74ccb310f1b6ec0ec159d94ddf1d38c19a03543e7366e0b7cbb46cf38c6151",
       "bytes": 102612,
@@ -16847,6 +16857,11 @@
       "sha256": "eca3c7450c7d4682b92b77b6ed2fec470183f22eefb96f0ea80520c40a62d5ae",
       "bytes": 202289,
       "source": "demo/karpittisztitas-elotte-utana.html"
+    },
+    "karpittisztitas-fertod.html": {
+      "sha256": "fa5b7471826c9a283e7abc75655c490dabae81ed093df6e058f89375c4c3ba54",
+      "bytes": 10377,
+      "source": "release-support/site-fixes"
     },
     "karpittisztitas-fonyod.html": {
       "sha256": "0f2dd8f447e212c523fa29717e6d84ce3e343009ee883e90438ef618ae6f1c37",
@@ -16868,9 +16883,14 @@
       "bytes": 103050,
       "source": "demo/karpittisztitas-kalocsa.html"
     },
+    "karpittisztitas-kapuvar.html": {
+      "sha256": "aca0903912a7d0a98e9c0193510a6cdb8a908bc66d1f0c5768912051a4accfec",
+      "bytes": 10385,
+      "source": "release-support/site-fixes"
+    },
     "karpittisztitas-keszthely.html": {
-      "sha256": "179c0bd75aa4d16eea25775aae89e55d412ded2b79e6a77035f999b299016967",
-      "bytes": 154469,
+      "sha256": "09978a74bc47734f77af9dc0e115fd73859d52e677afd9e7547cd554e868c561",
+      "bytes": 155301,
       "source": "demo/karpittisztitas-keszthely.html"
     },
     "karpittisztitas-kiskoros.html": {
@@ -16882,6 +16902,11 @@
       "sha256": "13955ef21cc3c4e144ab3872bc39cfd1f72da167f7441d1febf7570fed04ec2a",
       "bytes": 123239,
       "source": "demo/karpittisztitas-komarom.html"
+    },
+    "karpittisztitas-koszeg.html": {
+      "sha256": "c9522b662829d4b06fac4ba4848de5c3e23ce45fe8499de755e354e365a0108d",
+      "bytes": 10469,
+      "source": "release-support/site-fixes"
     },
     "karpittisztitas-matractisztitas.html": {
       "sha256": "f6db9072b4f34a2907c96c14db2057461669346da4f8af23f9612def9817fd78",
@@ -16899,14 +16924,19 @@
       "source": "demo/karpittisztitas-paks.html"
     },
     "karpittisztitas-papa.html": {
-      "sha256": "3be9189585ec71602d3b574779e1905c4c2c1048013d76ddfe8001f13abcbb47",
-      "bytes": 126231,
+      "sha256": "0f5ed2dd1b947af64e069263e662418981c7302906ed0fd9564ec6724b1af1c7",
+      "bytes": 127120,
       "source": "demo/karpittisztitas-papa.html"
     },
     "karpittisztitas-revfulop.html": {
       "sha256": "a9b4e48bcd4ac57776ed30139bcd39a25f56e7d58a2dd09f62077a5a8c0d9971",
       "bytes": 153048,
       "source": "demo/karpittisztitas-revfulop.html"
+    },
+    "karpittisztitas-sarvar.html": {
+      "sha256": "34889e762d0daae5d7b2c56015692ac32721d319d1ca7ce256a2a6be973036c9",
+      "bytes": 10473,
+      "source": "release-support/site-fixes"
     },
     "karpittisztitas-siofok.html": {
       "sha256": "fee2858ae3bb59ad3bd9fc649b0ad941d40215dfe230fd71b35a40d00973d30c",
@@ -16939,8 +16969,8 @@
       "source": "demo/karpittisztitas-tapolca.html"
     },
     "karpittisztitas-tata.html": {
-      "sha256": "7181152c8f68f1b77c79521354998863101e9c7da2cf4bc58778067a2e0ff445",
-      "bytes": 123445,
+      "sha256": "61a7aad42895dcafa0e5dbc9a8f7159950bcf72b19cd82b0c22448847a316602",
+      "bytes": 124319,
       "source": "demo/karpittisztitas-tata.html"
     },
     "karpittisztitas-tatabanya.html": {
@@ -16982,6 +17012,16 @@
       "sha256": "16d0fc3c7d4ec73de2bb035fdccfb5a1eb09b1a134c709a7560964a092076117",
       "bytes": 65089,
       "source": "demo/komarom.html"
+    },
+    "korzet.css": {
+      "sha256": "28da137774093008923652d92ec58fa27f3f307b34267c653fa6b3e5c4806693",
+      "bytes": 3837,
+      "source": "release-support/site-fixes"
+    },
+    "korzet.js": {
+      "sha256": "3dff1f7ff0a8742cbc2937aa360ebd43d12c5f4c44a20505d423188aa8ccdd6f",
+      "bytes": 290,
+      "source": "release-support/site-fixes"
     },
     "large-order-panel.css": {
       "sha256": "7ee9f41419c7654ff82c638ad803e9ca98fa4f28a4509872a3c95851e4e75715",
@@ -17394,8 +17434,8 @@
       "source": "site.webmanifest (existing icons and approved palette)"
     },
     "sitemap.xml": {
-      "sha256": "a34da1aee1ded12032ab8c07e1a1271b909cba0bbb99fddd3ce9f7f17c5df8b3",
-      "bytes": 22014,
+      "sha256": "701fdaeb900be6c4019e582f21652619e77df96d1ae447491b052f901e49d5fa",
+      "bytes": 22493,
       "source": "generated from active inventory"
     },
     "studio/assets/diszparna-l-kanapen.webp": {
@@ -18573,6 +18613,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "e60a55b228faf31253eb975aea79b5597e40bd5cdab2ef835ab6bb5172b85cb6"
+    "sha256": "83d43e361e931cbfa88ffb329d82dbf4f20eb377646343d8dc68cc7a74b41208"
   }
 }
