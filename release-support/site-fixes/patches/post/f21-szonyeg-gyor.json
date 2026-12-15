@@ -2,13 +2,13 @@
  {
   "glob": "szonyegtisztitas-gyor.html",
   "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Győr\\ \\|\\ ECO\\ Clean\\ \\-\\ Vegyszermentes\\ tisztítás</title>",
-  "new": "<title>Céges szőnyegtisztítás Győr – árak és ajánlat | ECO Clean</title>",
+  "new": "<title>Céges szőnyegtisztítás Győrben – árak | ECO Clean</title>",
   "why": "F21: fő kulcsszó a címben"
  },
  {
   "glob": "szonyegtisztitas-gyor.html",
   "pattern": "content=\"ECO\\ Clean\\ Győr\\ ☎06702408141\\ Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Győr\\ és\\ környékén\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "content=\"Helyszíni szőnyegtisztítás Győrben, kizárólag cégeknek. Szőnyegpadló 800 Ft/m²-től, minimum rendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\"",
+  "new": "content=\"Céges szőnyegtisztítás Győrben. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
   "why": "F21: meta leírás"
  },
  {

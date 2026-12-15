@@ -2,31 +2,31 @@
  {
   "glob": "karpittisztitas-sopron.html",
   "pattern": "<title>Kárpittisztítás Sopron – 10 500 Ft-tól \\| ECO Clean</title>",
-  "new": "<title>Kárpittisztítás Sopron – árak és foglalás | ECO Clean</title>",
+  "new": "<title>Kárpittisztítás Sopron – 10 500 Ft-tól | ECO Clean</title>",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
   "glob": "karpittisztitas-sopron.html",
   "pattern": "<meta property=\"og:title\" content=\"Prémium Kárpittisztítás Sopron \\| ECO Clean\">",
-  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Sopron – árak és foglalás | ECO Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Sopron – 10 500 Ft-tól | ECO Clean\">",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
   "glob": "karpittisztitas-sopron.html",
   "pattern": "<meta name=\"description\" content=\"Kárpittisztítás Sopronban: szófa 10 500 Ft, L kanapé 15 000 Ft alapártól\\. Kiszállás körzet szerint, külön díjjal\\. Saját referenciafotók és online árkalkulátor\\.\">",
-  "new": "<meta name=\"description\" content=\"Kanapé, fotel és szék tisztítása otthonodban. Egy kétszemélyes szófa tisztítása kiszállással Sopron belvárosában 14 000 Ft, külvárosában 14 500 Ft.\">",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Sopronban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. A szófa így a belvárosban 14 000 Ft, extrák nélkül.\">",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
   "glob": "karpittisztitas-sopron.html",
   "pattern": "<meta property=\"og:description\" content=\"Kárpittisztítás Sopronban: szófa 10 500 Ft, L kanapé 15 000 Ft alapártól\\. Kiszállás körzet szerint, külön díjjal\\. Saját referenciafotók és online árkalkulátor\\.\">",
-  "new": "<meta property=\"og:description\" content=\"Kanapé, fotel és szék tisztítása otthonodban. Egy kétszemélyes szófa tisztítása kiszállással Sopron belvárosában 14 000 Ft, külvárosában 14 500 Ft.\">",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Sopronban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. A szófa így a belvárosban 14 000 Ft, extrák nélkül.\">",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
   "glob": "karpittisztitas-sopron.html",
   "pattern": "\"description\": \"Vegyszermentes prémium kárpittisztítás Sopronban\\. kanapék, fotelek, irodai székek professzionális mélytisztítása ipari gőztisztítóval\\. Atkaírtás tanúsítvánnyal!\"",
-  "new": "\"description\": \"Kanapé, fotel és szék tisztítása otthonodban. Egy kétszemélyes szófa tisztítása kiszállással Sopron belvárosában 14 000 Ft, külvárosában 14 500 Ft.\"",
+  "new": "\"description\": \"Kárpittisztítás Sopronban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. A szófa így a belvárosban 14 000 Ft, extrák nélkül.\"",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
@@ -38,31 +38,31 @@
  {
   "glob": "szonyegtisztitas-sopron.html",
   "pattern": "<title>Ipari szőnyegtisztítás Sopron \\| ECO Clean - Vegyszermentes tisztítás</title>",
-  "new": "<title>Céges szőnyegtisztítás Sopron – árak és ajánlat | ECO Clean</title>",
+  "new": "<title>Céges szőnyegtisztítás Sopronban – árak | ECO Clean</title>",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
   "glob": "szonyegtisztitas-sopron.html",
   "pattern": "<meta property=\"og:title\" content=\"Ipari szőnyegtisztítás Sopron \\| ECO Clean\">",
-  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Sopron – árak és ajánlat | ECO Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Sopronban – árak | ECO Clean\">",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
   "glob": "szonyegtisztitas-sopron.html",
   "pattern": "<meta name=\"description\" content=\"ECO Clean Sopron ☎06702408141 Ipari szőnyegtisztítás vállalatoknak Sopron és környékén\\. irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.\">",
-  "new": "<meta name=\"description\" content=\"Szőnyegpadló és futószőnyeg helyszíni tisztítása Sopronban és környékén, kizárólag cégeknek. Minimum rendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\">",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Sopronban. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\">",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
   "glob": "szonyegtisztitas-sopron.html",
   "pattern": "<meta property=\"og:description\" content=\"Ipari szőnyegtisztítás vállalatoknak Sopron és környékén!\">",
-  "new": "<meta property=\"og:description\" content=\"Szőnyegpadló és futószőnyeg helyszíni tisztítása Sopronban és környékén, kizárólag cégeknek. Minimum rendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\">",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Sopronban. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\">",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
   "glob": "szonyegtisztitas-sopron.html",
   "pattern": "\"description\": \"Ipari szőnyegtisztítás vállalatoknak Sopronban\\. irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.\"",
-  "new": "\"description\": \"Szőnyegpadló és futószőnyeg helyszíni tisztítása Sopronban és környékén, kizárólag cégeknek. Minimum rendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\"",
+  "new": "\"description\": \"Céges szőnyegtisztítás Sopronban. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {
@@ -92,7 +92,7 @@
  {
   "glob": "karpittisztitas-sopron.html",
   "pattern": "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést\\. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal\\.</p>",
-  "new": "<p class=\"gyor-lead\">Kanapét, fotelt és széket tisztítunk az otthonodban. Egy kétszemélyes szófa tisztítása kiszállással együtt Sopron belvárosában <strong>14 000 Ft</strong>, külvárosában <strong>14 500 Ft</strong>, extrák nélkül.<br><a class=\"eco-so-route\" href=\"szonyegtisztitas-sopron.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:7px\">Szőnyegtisztítás kizárólag cégeknek →</a></p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Sopronban 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a class=\"eco-so-route\" href=\"szonyegtisztitas-sopron.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:7px\">Szőnyegtisztítás kizárólag cégeknek →</a></p>",
   "why": "F38: Sopron · kárpitfoglalás és céges szőnyeges ajánlatkérés külön útvonalon"
  },
  {

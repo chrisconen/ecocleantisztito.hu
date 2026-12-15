@@ -2,31 +2,31 @@
   {
     "glob": "karpittisztitas-keszthely.html",
     "pattern": "<title>Kárpittisztítás Keszthely – 10 500 Ft-tól \\| ECO Clean</title>",
-    "new": "<title>Kárpittisztítás Keszthelyen – árkalkulátor és foglalás | ECO Clean</title>",
+    "new": "<title>Kárpittisztítás Keszthely – 10 500 Ft-tól | ECO Clean</title>",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
     "glob": "karpittisztitas-keszthely.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Kárpittisztítás Keszthely \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Keszthelyen – árkalkulátor és foglalás | ECO Clean\">",
+    "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Keszthely – 10 500 Ft-tól | ECO Clean\">",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
     "glob": "karpittisztitas-keszthely.html",
     "pattern": "<meta name=\"description\" content=\"Kárpittisztítás Keszthelyen: szófa 10 500 Ft, L kanapé 15 000 Ft alapártól\\. Kiszállás körzet szerint, külön díjjal\\. Saját referenciafotók és online árkalkulátor\\.\">",
-    "new": "<meta name=\"description\" content=\"Kárpittisztítás Keszthelyen. Egy kétszemélyes szófa tisztítása kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számolj árat és válassz időpontot!\">",
+    "new": "<meta name=\"description\" content=\"Kárpittisztítás Keszthelyen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\">",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
     "glob": "karpittisztitas-keszthely.html",
     "pattern": "<meta property=\"og:description\" content=\"Kárpittisztítás Keszthelyen: szófa 10 500 Ft, L kanapé 15 000 Ft alapártól\\. Kiszállás körzet szerint, külön díjjal\\. Saját referenciafotók és online árkalkulátor\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Keszthelyen. Egy kétszemélyes szófa tisztítása kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számolj árat és válassz időpontot!\">",
+    "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Keszthelyen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\">",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
     "glob": "karpittisztitas-keszthely.html",
     "pattern": "\"description\": \"Vegyszermentes prémium kárpittisztítás Keszthelyen és a Keszthely környékén\\. Kanapék, fotelek, étkező székek, szállodai bútorok professzionális mélytisztítása ipari extrakciós technológiával\\. Atkaírtás tanúsítvánnyal! Borászatok, turistaházak, szállások, éttermek kiszolgálása\\.\"",
-    "new": "\"description\": \"Kárpittisztítás Keszthelyen. Egy kétszemélyes szófa tisztítása kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számolj árat és válassz időpontot!\"",
+    "new": "\"description\": \"Kárpittisztítás Keszthelyen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
@@ -50,7 +50,7 @@
   {
     "glob": "karpittisztitas-keszthely.html",
     "pattern": "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést\\. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal\\.</p>",
-    "new": "<p class=\"gyor-lead\">Keszthelyen egy kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14 000 Ft</strong>, a külvárosban <strong>14 500 Ft</strong>, extrák nélkül.<br><a class=\"eco-ke-route\" href=\"szonyegtisztitas-keszthely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:6px;max-width:100%;overflow-wrap:anywhere\">Szőnyegtisztítás kizárólag cégeknek →</a></p>",
+    "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Keszthelyen 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a class=\"eco-ke-route\" href=\"szonyegtisztitas-keszthely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:6px;max-width:100%;overflow-wrap:anywhere\">Szőnyegtisztítás kizárólag cégeknek →</a></p>",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
@@ -86,31 +86,31 @@
   {
     "glob": "szonyegtisztitas-keszthely.html",
     "pattern": "<title>Prémium Ipari Szőnyegtisztítás Keszthely \\| ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5\\.0</title>",
-    "new": "<title>Céges szőnyegtisztítás Keszthelyen – ajánlatkérés | ECO Clean</title>",
+    "new": "<title>Céges szőnyegtisztítás Keszthelyen – árak | ECO Clean</title>",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
     "glob": "szonyegtisztitas-keszthely.html",
     "pattern": "<meta property=\"og:title\" content=\"Prémium Szőnyegtisztítás Keszthely \\| ECO Clean - ⭐ 5\\.0 Értékelés\">",
-    "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Keszthelyen – ajánlatkérés | ECO Clean\">",
+    "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Keszthelyen – árak | ECO Clean\">",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
     "glob": "szonyegtisztitas-keszthely.html",
     "pattern": "<meta name=\"description\" content=\"ECO Clean Keszthely ☎06702408141 ⭐ Prémium szőnyegtisztítás Keszthelyen\\. 100% vegyszermentes bio-tisztítás ipari extrakciós technológiával\\. 15\\+ év tapasztalat, 191\\+ elégedett ügyfél\\. INGYENES helyszíni felmérés!\">",
-    "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Keszthelyen irodáknak és szálláshelyeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\">",
+    "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Keszthelyen. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\">",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
     "glob": "szonyegtisztitas-keszthely.html",
     "pattern": "<meta property=\"og:description\" content=\"Professzionális szőnyegtisztítás Keszthelyen\\. 15\\+ év tapasztalat, vegyszermentes technológia\\.\">",
-    "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Keszthelyen irodáknak és szálláshelyeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\">",
+    "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Keszthelyen. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\">",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {
     "glob": "szonyegtisztitas-keszthely.html",
     "pattern": "\"description\": \"Vegyszermentes prémium szőnyegtisztítás Keszthelyen és a Keszthely környékén\\. Professzionális ipari szőnyegtisztítás Keszthelyen és a Festetics-kastély és a Balaton Múzeum környékén\\. Szállodák, éttermek, irodák, üzletek szőnyegp\"",
-    "new": "\"description\": \"Céges szőnyegtisztítás Keszthelyen irodáknak és szálláshelyeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\"",
+    "new": "\"description\": \"Céges szőnyegtisztítás Keszthelyen. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
     "why": "F39: Keszthely · céges ajánlatkérés és kárpitfoglalás"
   },
   {

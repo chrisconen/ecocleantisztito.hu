@@ -1,0 +1,2354 @@
+[
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Badacsony\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Badacsony – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Badacsonyban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Badacsonyban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Badacsonyban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Badacsonyban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Badacsony\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Badacsony – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Badacsony\\-hegyen\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Badacsonyban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Badacsonyban\\ és\\ a\\ Badacsony\\-hegy\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Badacsonyban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-badacsony.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Badacsonyban 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-badacsony.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Badacsonyban →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-baja.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Kárpittisztítás\\ Baja\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Baja – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-baja.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Baján:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Baján. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-baja.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Baján:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Baján. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-baja.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Kárpittisztítás\\ Baja\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Baja – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-baja.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Kárpittisztítás\\ Baján:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Baján. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-baja.html",
+  "pattern": "\"description\":\\ \"Kárpittisztítás\\ Baján:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Baján. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-baja.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Baján <strong>10 500 Ft</strong>, az L alakú kanapéé <strong>15 000 Ft</strong>. A kiszállás külön díjas. Válassz körzetet, majd küldd el e-mailben az ajánlatkérést. Az időpontot külön egyeztetjük.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonalmádi\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Balatonalmádi – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Balatonalmádiban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Balatonalmádiban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Balatonalmádiban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Balatonalmádiban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonalmádi\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Balatonalmádi – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Balatonalmádi\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Balatonalmádiban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Balatonalmádiban\\ és\\ a\\ Balatonalmádi\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Balatonalmádiban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonalmadi.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonalmádiban 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonalmadi.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonalmádiban →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonboglár\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Balatonboglár – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Balatonbogláron:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Balatonbogláron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Balatonbogláron:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Balatonbogláron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonboglár\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Balatonboglár – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Balatonboglár\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Balatonbogláron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Balatonbogláron\\ és\\ a\\ Balatonboglár\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Balatonbogláron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonbogláron 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonboglar.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonbogláron →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonföldvár\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Balatonföldvár – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Balatonföldváron:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Balatonföldváron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Balatonföldváron:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Balatonföldváron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonföldvár\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Balatonföldvár – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Balatonföldvár\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Balatonföldváron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Balatonföldváron\\ és\\ a\\ Balatonföldvár\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Balatonföldváron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfoldvar.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonföldváron 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonfoldvar.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonföldváron →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonfüred\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Balatonfüred – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Balatonfüreden:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Balatonfüreden. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Balatonfüreden:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Balatonfüreden. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonfüred\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Balatonfüred – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Balatonfüred\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Balatonfüreden. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Balatonfüreden\\ és\\ a\\ Balatonfüred\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Balatonfüreden. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfured.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonfüreden 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonfured.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonfüreden →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonfűzfő\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Balatonfűzfő – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Balatonfűzfőn:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Balatonfűzfőn. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Balatonfűzfőn:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Balatonfűzfőn. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonfűzfő\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Balatonfűzfő – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Balatonfűzfő\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Balatonfűzfőn. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Balatonfűzfőn\\ és\\ a\\ Balatonfűzfő\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Balatonfűzfőn. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonfűzfőn 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonfuzfo.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonfűzfőn →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonkenese\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Balatonkenese – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Balatonkenesén:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Balatonkenesén. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Balatonkenesén:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Balatonkenesén. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonkenese\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Balatonkenese – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Balatonkenese\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Balatonkenesén. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Balatonkenesén\\ és\\ a\\ Balatonkenese\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Balatonkenesén. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonkenesén 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonkenese.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonkenesén →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonlelle\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Balatonlelle – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Balatonlellén:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Balatonlellén. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Balatonlellén:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Balatonlellén. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonlelle\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Balatonlelle – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Balatonlelle\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Balatonlellén. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Balatonlellén\\ és\\ a\\ Balatonlelle\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Balatonlellén. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonlelle.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonlellén 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonlelle.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonlellén →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonszemes\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Balatonszemes – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Balatonszemesen:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Balatonszemesen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Balatonszemesen:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Balatonszemesen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Balatonszemes\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Balatonszemes – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Balatonszemes\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Balatonszemesen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Balatonszimesen\\ és\\ a\\ Balatonszemes\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Balatonszemesen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonszemesen 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonszemes.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonszemesen →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-dunafoldvar.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Kárpittisztítás\\ Dunaföldvár\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Dunaföldvár – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-dunafoldvar.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Dunaföldváron:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Dunaföldváron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-dunafoldvar.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Dunaföldváron:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Dunaföldváron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-dunafoldvar.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Kárpittisztítás\\ Dunaföldvár\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Dunaföldvár – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-dunafoldvar.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Kárpittisztítás\\ Dunaföldváron:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Dunaföldváron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-dunafoldvar.html",
+  "pattern": "\"description\":\\ \"Kárpittisztítás\\ Dunaföldváron:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Dunaföldváron. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-dunafoldvar.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Dunaföldváron <strong>10 500 Ft</strong>, az L alakú kanapéé <strong>15 000 Ft</strong>. A kiszállás külön díjas. Válassz körzetet, majd küldd el e-mailben az ajánlatkérést. Az időpontot külön egyeztetjük.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Fonyód\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Fonyód – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Fonyódon:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Fonyódon. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Fonyódon:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Fonyódon. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Fonyód\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Fonyód – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Fonyód\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Fonyódon. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Fonyódon\\ és\\ a\\ Fonyód\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Fonyódon. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-fonyod.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Fonyódon 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-fonyod.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Fonyódon →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Győrben:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ Győrben\\ 3\\ 500\\ Ft\\-tól\\.\\ Saját\\ előtte–utána\\ képek,\\ online\\ árkalkulátor\\ és\\ foglalás\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Győrben. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Győrben:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ Győrben\\ 3\\ 500\\ Ft\\-tól\\.\\ Saját\\ előtte–utána\\ képek,\\ online\\ árkalkulátor\\ és\\ foglalás\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Győrben. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "\"description\":\\ \"Kárpittisztítás\\ Győrben:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ Győrben\\ 3\\ 500\\ Ft\\-tól\\.\\ Saját\\ előtte–utána\\ képek,\\ online\\ árkalkulátor\\ és\\ foglalás\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Győrben. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Hévíz\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Hévíz – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Hévízen:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Hévízen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Hévízen:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Hévízen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Hévíz\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Hévíz – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Hévíz\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Hévízen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Hévízen\\ és\\ a\\ Hévíz\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Hévízen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-heviz.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Hévízen 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-heviz.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Hévízen →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kalocsa.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Kárpittisztítás\\ Kalocsa\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Kalocsa – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kalocsa.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Kalocsán:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Kalocsán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kalocsa.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Kalocsán:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Kalocsán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kalocsa.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Kárpittisztítás\\ Kalocsa\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Kalocsa – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kalocsa.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Kárpittisztítás\\ Kalocsán:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Kalocsán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kalocsa.html",
+  "pattern": "\"description\":\\ \"Kárpittisztítás\\ Kalocsán:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Kalocsán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kalocsa.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Kalocsán <strong>10 500 Ft</strong>, az L alakú kanapéé <strong>15 000 Ft</strong>. A kiszállás külön díjas. Válassz körzetet, majd küldd el e-mailben az ajánlatkérést. Az időpontot külön egyeztetjük.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-keszthely.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Keszthely\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Keszthely – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-keszthely.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Keszthely\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Keszthelyen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kiskoros.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Kárpittisztítás\\ Kiskőrös\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Kiskőrös – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kiskoros.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Kiskőrösön:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Kiskőrösön. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kiskoros.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Kiskőrösön:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Kiskőrösön. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kiskoros.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Kárpittisztítás\\ Kiskőrös\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Kiskőrös – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kiskoros.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Kárpittisztítás\\ Kiskőrösön:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Kiskőrösön. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kiskoros.html",
+  "pattern": "\"description\":\\ \"Kárpittisztítás\\ Kiskőrösön:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Kiskőrösön. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-kiskoros.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Kiskőrösön <strong>10 500 Ft</strong>, az L alakú kanapéé <strong>15 000 Ft</strong>. A kiszállás külön díjas. Válassz körzetet, majd küldd el e-mailben az ajánlatkérést. Az időpontot külön egyeztetjük.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-komarom.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Komárom\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Komárom – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-komarom.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Komáromban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Komáromban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-komarom.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Komáromban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Komáromban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-komarom.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Komáromban\\.\\ kanapék,\\ fotelek,\\ irodai\\ székek\\ professzionális\\ mélytisztítása\\ ipari\\ gőztisztítóval\\.\\ Atkaírtás\\ tanúsítvánnyal!\"",
+  "new": "\"description\": \"Kárpittisztítás Komáromban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-komarom.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-komarom.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-komarom.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-komarom.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Komáromban 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-komarom.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Komáromban →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Mosonmagyaróváron\\.\\ kanapék,\\ fotelek,\\ irodai\\ székek\\ professzionális\\ mélytisztítása\\ ipari\\ gőztisztítóval\\.\\ Atkaírtás\\ tanúsítvánnyal!\"",
+  "new": "\"description\": \"Kárpittisztítás Mosonmagyaróváron. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Nézd meg a körzeted díját és a szabad napokat!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-mosonmagyarovar.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-paks.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Kárpittisztítás\\ Paks\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Paks – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-paks.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Pakson:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Pakson. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-paks.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Pakson:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Pakson. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-paks.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Kárpittisztítás\\ Paks\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Paks – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-paks.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Kárpittisztítás\\ Pakson:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Pakson. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-paks.html",
+  "pattern": "\"description\":\\ \"Kárpittisztítás\\ Pakson:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Pakson. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-paks.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Pakson <strong>10 500 Ft</strong>, az L alakú kanapéé <strong>15 000 Ft</strong>. A kiszállás külön díjas. Válassz körzetet, majd küldd el e-mailben az ajánlatkérést. Az időpontot külön egyeztetjük.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Révfülöp\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Révfülöp – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Révfülöpön:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Révfülöpön. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Révfülöpön:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Révfülöpön. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Révfülöp\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Révfülöp – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Révfülöp\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Révfülöpön. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Révfülöpön\\ és\\ a\\ Révfülöp\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Révfülöpön. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-revfulop.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Révfülöpön 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-revfulop.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Révfülöpön →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Siófok\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Siófok – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Siófokon:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Siófokon, otthon vagy a nyaralóban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Siófokon:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Siófokon, otthon vagy a nyaralóban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Siófok\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Siófok – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Siófok\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Siófokon, otthon vagy a nyaralóban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Siófokon\\ és\\ a\\ Siófok\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Siófokon, otthon vagy a nyaralóban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-siofok.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása 10 500 Ft. Siófok belvárosában 3 500 Ft a kiszállás, így összesen <strong>14 000 Ft</strong>-ot fizetsz. A külvárosban a teljes ár <strong>14 500 Ft</strong>, extrák nélkül.<br><a href=\"szonyegtisztitas-siofok.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Siófokon →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-solt.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Kárpittisztítás\\ Solt\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Solt – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-solt.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Solton:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Solton. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-solt.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Solton:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Solton. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-solt.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Kárpittisztítás\\ Solt\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Solt – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-solt.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Kárpittisztítás\\ Solton:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Solton. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-solt.html",
+  "pattern": "\"description\":\\ \"Kárpittisztítás\\ Solton:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Solton. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-solt.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Solton <strong>10 500 Ft</strong>, az L alakú kanapéé <strong>15 000 Ft</strong>. A kiszállás külön díjas. Válassz körzetet, majd küldd el e-mailben az ajánlatkérést. Az időpontot külön egyeztetjük.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-szekszard.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Kárpittisztítás\\ Szekszárd\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Szekszárd – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-szekszard.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Szekszárdon:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Szekszárdon. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-szekszard.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Szekszárdon:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Szekszárdon. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-szekszard.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Kárpittisztítás\\ Szekszárd\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Szekszárd – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-szekszard.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Kárpittisztítás\\ Szekszárdon:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Szekszárdon. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-szekszard.html",
+  "pattern": "\"description\":\\ \"Kárpittisztítás\\ Szekszárdon:\\ képes\\ árösszesítő,\\ anyaghoz\\ igazított\\ gondoskodás\\ és\\ valódi\\ előtte–utána\\ eredmények\\.\\ ECO\\ Clean\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Szekszárdon. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Kérj ajánlatot e-mailben!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-szekszard.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Szekszárdon <strong>10 500 Ft</strong>, az L alakú kanapéé <strong>15 000 Ft</strong>. A kiszállás külön díjas. Válassz körzetet, majd küldd el e-mailben az ajánlatkérést. Az időpontot külön egyeztetjük.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Tapolca\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Tapolca – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Tapolcán:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Tapolcán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Tapolcán:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Tapolcán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Tapolca\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Tapolca – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Tapolca\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Tapolcán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Tapolcán\\ és\\ a\\ Tapolca\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Tapolcán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tapolca.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Tapolcán 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-tapolca.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Tapolcán →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tata.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Tata\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Tata – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tata.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Tatán:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Tatán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tata.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Tatán:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Tatán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tata.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Tatán\\.\\ kanapék,\\ fotelek,\\ irodai\\ székek\\ professzionális\\ mélytisztítása\\ ipari\\ gőztisztítóval\\.\\ Atkaírtás\\ tanúsítvánnyal!\"",
+  "new": "\"description\": \"Kárpittisztítás Tatán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tata.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tata.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tata.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tata.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Tatán 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-tata.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Tatán →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tatabanya.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Tatabánya\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Tatabánya – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tatabanya.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Tatabányán:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Tatabányán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tatabanya.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Tatabányán:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Tatabányán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tatabanya.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Tatabányán\\.\\ kanapék,\\ fotelek,\\ irodai\\ székek\\ professzionális\\ mélytisztítása\\ ipari\\ gőztisztítóval\\.\\ Atkaírtás\\ tanúsítvánnyal!\"",
+  "new": "\"description\": \"Kárpittisztítás Tatabányán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tatabanya.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tatabanya.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tatabanya.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tatabanya.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Tatabányán 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-tatabanya.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Tatabányán →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Tihany\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Tihany – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Tihanyban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Tihanyban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Tihanyban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Tihanyban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Tihany\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Tihany – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Tihany\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Tihanyban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Tihanyban\\ és\\ a\\ Tihany\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Tihanyban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-tihany.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Tihanyban 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-tihany.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Tihanyban →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Zamárdi\\ \\|\\ ECO\\ Clean\\ \\-\\ ⭐\\ 5\\.0\\ Értékelés\"",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Zamárdi – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Zamárdiban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Zamárdiban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Zamárdiban:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Zamárdiban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Zamárdi\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Kárpittisztítás Zamárdi – 10 500 Ft-tól | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ mélytisztítás\\ a\\ Zamárdi\\.\\ Borászatok,\\ szállások,\\ éttermek\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Kárpittisztítás Zamárdiban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Zamárdiban\\ és\\ a\\ Zamárdi\\ környékén\\.\\ Kanapék,\\ fotelek,\\ étkező\\ székek,\\ szállodai\\ bútorok\\ professzionális\\ mélytisztítása\\ ipari\\ extrakciós\\ technológiával\\.\\ Atkaírtás\\ tanúsítvánnyal!\\ Borászatok,\\ turistaházak,\\ szállások,\\ éttermek\\ kiszolgálása\\.\"",
+  "new": "\"description\": \"Kárpittisztítás Zamárdiban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "href=\"megrendeles\\.html\\#booking\"\\ class=\"btn\\ btn\\-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "\\ Online\\ foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "karpittisztitas-zamardi.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Zamárdiban 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-zamardi.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Zamárdiban →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Balatonboglár\\ \\|\\ ECO\\ Clean</title>",
+  "new": "<title>Céges szőnyegtisztítás Balatonbogláron – ajánlatkérés | ECO Clean</title>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Balatonboglár\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Balatonbogláron – ajánlatkérés | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonbogláron\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonbogláron\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "\"description\":\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonbogláron\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\":\"Céges szőnyegtisztítás Balatonbogláron. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\"\\ id=\"service\\-title\">Ipari\\ szőnyegtisztítás\\ <span\\ class=\"eco\\-gradient\">Balatonboglár</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\" id=\"service-title\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Balatonbogláron</span></h1>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonbogláron\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<a\\ href=\"\\#szolgaltatas\"\\ class=\"btn\\ btn\\-secondary\">Szolgáltatásunk</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#szolgaltatas\" class=\"btn btn-secondary\">Szolgáltatásunk</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "href=\"\\#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "id=\"árajánlat\"",
+  "new": "id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "(?=<section class=\"cta\" id=\"árajánlat\")",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": ">Árajánlat\\ kérés</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<h2\\ id=\"contact\\-title\">Kérj\\ <span>árajánlatot!</span></h2>",
+  "new": "<h2 id=\"contact-title\">Írásos ajánlat Balatonbogláron</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<p>Hívj\\ most\\ és\\ kérj\\ ingyenes\\ árajánlatot\\ ipari\\ szőnyegtisztítás\\ szolgáltatásunkra!</p>",
+  "new": "<p>Az ajánlathoz add meg a helyszínt, a becsült négyzetmétert és a foltok típusát. A levélmintát a saját leveleződben szerkesztheted és küldheted el.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<a\\ href=\"mailto:info@ecocleantisztito\\.hu\"\\ class=\"btn\\ btn\\-secondary\">Email</a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Balatonbogl%C3%A1r&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Balatonbogl%C3%A1r%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "(?=<div class=\"subpage-hero-cta\">)",
+  "new": "<p style=\"margin:0 0 16px\"><a href=\"karpittisztitas-balatonboglar.html\" style=\"color:inherit;text-decoration:underline;font-weight:700\">Kanapé és fotel tisztítása Balatonbogláron →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Balatonfűzfő\\ \\|\\ ECO\\ Clean</title>",
+  "new": "<title>Céges szőnyegtisztítás Balatonfűzfőn – ajánlatkérés | ECO Clean</title>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Balatonfűzfő\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Balatonfűzfőn – ajánlatkérés | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonfűzfőn\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonfűzfőn\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "\"description\":\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonfűzfőn\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\":\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\"\\ id=\"service\\-title\">Ipari\\ szőnyegtisztítás\\ <span\\ class=\"eco\\-gradient\">Balatonfűzfő</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\" id=\"service-title\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Balatonfűzfőn</span></h1>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonfűzfőn\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<a\\ href=\"\\#szolgaltatas\"\\ class=\"btn\\ btn\\-secondary\">Szolgáltatásunk</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#szolgaltatas\" class=\"btn btn-secondary\">Szolgáltatásunk</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "href=\"\\#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "id=\"árajánlat\"",
+  "new": "id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "(?=<section class=\"cta\" id=\"árajánlat\")",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": ">Árajánlat\\ kérés</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<h2\\ id=\"contact\\-title\">Kérj\\ <span>árajánlatot!</span></h2>",
+  "new": "<h2 id=\"contact-title\">Írásos ajánlat Balatonfűzfőn</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<p>Hívj\\ most\\ és\\ kérj\\ ingyenes\\ árajánlatot\\ ipari\\ szőnyegtisztítás\\ szolgáltatásunkra!</p>",
+  "new": "<p>Az ajánlathoz add meg a helyszínt, a becsült négyzetmétert és a foltok típusát. A levélmintát a saját leveleződben szerkesztheted és küldheted el.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<a\\ href=\"mailto:info@ecocleantisztito\\.hu\"\\ class=\"btn\\ btn\\-secondary\">Email</a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Balatonf%C5%B1zf%C5%91&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Balatonf%C5%B1zf%C5%91%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "(?=<div class=\"subpage-hero-cta\">)",
+  "new": "<p style=\"margin:0 0 16px\"><a href=\"karpittisztitas-balatonfuzfo.html\" style=\"color:inherit;text-decoration:underline;font-weight:700\">Kanapé és fotel tisztítása Balatonfűzfőn →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Balatonkenese\\ \\|\\ ECO\\ Clean</title>",
+  "new": "<title>Céges szőnyegtisztítás Balatonkenesén – ajánlatkérés | ECO Clean</title>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Balatonkenese\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Balatonkenesén – ajánlatkérés | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonkenesén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonkenesén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "\"description\":\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonkenesén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\":\"Céges szőnyegtisztítás Balatonkenesén. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\"\\ id=\"service\\-title\">Ipari\\ szőnyegtisztítás\\ <span\\ class=\"eco\\-gradient\">Balatonkenese</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\" id=\"service-title\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Balatonkenesén</span></h1>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonkenesén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<a\\ href=\"\\#szolgaltatas\"\\ class=\"btn\\ btn\\-secondary\">Szolgáltatásunk</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#szolgaltatas\" class=\"btn btn-secondary\">Szolgáltatásunk</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "href=\"\\#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "id=\"árajánlat\"",
+  "new": "id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "(?=<section class=\"cta\" id=\"árajánlat\")",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": ">Árajánlat\\ kérés</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<h2\\ id=\"contact\\-title\">Kérj\\ <span>árajánlatot!</span></h2>",
+  "new": "<h2 id=\"contact-title\">Írásos ajánlat Balatonkenesén</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<p>Hívj\\ most\\ és\\ kérj\\ ingyenes\\ árajánlatot\\ ipari\\ szőnyegtisztítás\\ szolgáltatásunkra!</p>",
+  "new": "<p>Az ajánlathoz add meg a helyszínt, a becsült négyzetmétert és a foltok típusát. A levélmintát a saját leveleződben szerkesztheted és küldheted el.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<a\\ href=\"mailto:info@ecocleantisztito\\.hu\"\\ class=\"btn\\ btn\\-secondary\">Email</a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Balatonkenese&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Balatonkenese%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "(?=<div class=\"subpage-hero-cta\">)",
+  "new": "<p style=\"margin:0 0 16px\"><a href=\"karpittisztitas-balatonkenese.html\" style=\"color:inherit;text-decoration:underline;font-weight:700\">Kanapé és fotel tisztítása Balatonkenesén →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Balatonszemes\\ \\|\\ ECO\\ Clean</title>",
+  "new": "<title>Céges szőnyegtisztítás Balatonszemesen – ajánlatkérés | ECO Clean</title>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Balatonszemes\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Balatonszemesen – ajánlatkérés | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonszemesen\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonszemesen\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "\"description\":\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonszemesen\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\":\"Céges szőnyegtisztítás Balatonszemesen. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\"\\ id=\"service\\-title\">Ipari\\ szőnyegtisztítás\\ <span\\ class=\"eco\\-gradient\">Balatonszemes</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\" id=\"service-title\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Balatonszemesen</span></h1>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonszemesen\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<a\\ href=\"\\#szolgaltatas\"\\ class=\"btn\\ btn\\-secondary\">Szolgáltatásunk</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#szolgaltatas\" class=\"btn btn-secondary\">Szolgáltatásunk</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "href=\"\\#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "id=\"árajánlat\"",
+  "new": "id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "(?=<section class=\"cta\" id=\"árajánlat\")",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": ">Árajánlat\\ kérés</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<h2\\ id=\"contact\\-title\">Kérj\\ <span>árajánlatot!</span></h2>",
+  "new": "<h2 id=\"contact-title\">Írásos ajánlat Balatonszemesen</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<p>Hívj\\ most\\ és\\ kérj\\ ingyenes\\ árajánlatot\\ ipari\\ szőnyegtisztítás\\ szolgáltatásunkra!</p>",
+  "new": "<p>Az ajánlathoz add meg a helyszínt, a becsült négyzetmétert és a foltok típusát. A levélmintát a saját leveleződben szerkesztheted és küldheted el.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<a\\ href=\"mailto:info@ecocleantisztito\\.hu\"\\ class=\"btn\\ btn\\-secondary\">Email</a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Balatonszemes&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Balatonszemes%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "(?=<div class=\"subpage-hero-cta\">)",
+  "new": "<p style=\"margin:0 0 16px\"><a href=\"karpittisztitas-balatonszemes.html\" style=\"color:inherit;text-decoration:underline;font-weight:700\">Kanapé és fotel tisztítása Balatonszemesen →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-gyor.html",
+  "pattern": ">Ipari\\ szőnyegtisztítás\\ árak</h2>",
+  "new": ">Céges szőnyegtisztítás díjai</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-keszthely.html",
+  "pattern": "<meta\\ name=\"twitter:title\"\\ content=\"Prémium\\ Szőnyegtisztítás\\ Keszthely\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta name=\"twitter:title\" content=\"Céges szőnyegtisztítás Keszthelyen – árak | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-keszthely.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Vegyszermentes\\ szőnyegtisztítás\\ Keszthelyen\\.\\ 15\\+\\ év\\ tapasztalat\\.\"",
+  "new": "<meta name=\"twitter:description\" content=\"Céges szőnyegtisztítás Keszthelyen. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Komárom\\ \\|\\ ECO\\ Clean\\ \\-\\ Vegyszermentes\\ tisztítás</title>",
+  "new": "<title>Céges szőnyegtisztítás Komáromban – árak | ECO Clean</title>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Komárom\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Komáromban – árak | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"ECO\\ Clean\\ Komárom\\ ☎06702408141\\ Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Komárom\\ és\\ környékén\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Komáromban. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Komárom\\ és\\ környékén!\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Komáromban. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "\"description\":\\ \"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Komáromban\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\": \"Céges szőnyegtisztítás Komáromban. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\">Ipari\\ szőnyegtisztítás\\ <span\\ class=\"eco\\-gradient\">Komárom</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Komáromban</span></h1>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": ">Ipari\\ szőnyegtisztítás\\ árak</h2>",
+  "new": ">Céges szőnyegtisztítás díjai</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Komáromban\\ és\\ környékén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. <strong>Megrendelést 25 000 Ft-tól vállalunk.</strong> Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<a\\ href=\"\\#arak\"\\ class=\"btn\\ btn\\-secondary\">Áraink</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "href=\"\\#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "id=\"árajánlat\"",
+  "new": "id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "(?=<section class=\"cta\" id=\"árajánlat\")",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": ">Árajánlat\\ kérés</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<h2>Kérj\\ árajánlatot\\ <span>Komáromban</span>!</h2>",
+  "new": "<h2>Írásos ajánlat Komáromban</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<p>Hívj\\ most\\ és\\ kérj\\ ingyenes\\ árajánlatot\\ ipari\\ szőnyegtisztítás\\ szolgáltatásunkra!</p>",
+  "new": "<p>Az ajánlathoz add meg a helyszínt, a becsült négyzetmétert és a foltok típusát. A levélmintát a saját leveleződben szerkesztheted és küldheted el.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "<a\\ href=\"mailto:info@ecocleantisztito\\.hu\"\\ class=\"btn\\ btn\\-secondary\">\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ <svg\\ xmlns=\"http://www\\.w3\\.org/2000/svg\"\\ width=\"20\"\\ height=\"20\"\\ viewBox=\"0\\ 0\\ 24\\ 24\"\\ fill=\"none\"\\ stroke=\"currentColor\"\\ stroke\\-width=\"2\"><path\\ d=\"M4\\ 4h16c1\\.1\\ 0\\ 2\\ \\.9\\ 2\\ 2v12c0\\ 1\\.1\\-\\.9\\ 2\\-2\\ 2H4c\\-1\\.1\\ 0\\-2\\-\\.9\\-2\\-2V6c0\\-1\\.1\\.9\\-2\\ 2\\-2z\"></path><polyline\\ points=\"22,6\\ 12,13\\ 2,6\"></polyline></svg>\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ Email\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ </a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Kom%C3%A1rom&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Kom%C3%A1rom%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-komarom.html",
+  "pattern": "(?=<div class=\"subpage-hero-cta\">)",
+  "new": "<p style=\"margin:0 0 16px\"><a href=\"karpittisztitas-komarom.html\" style=\"color:inherit;text-decoration:underline;font-weight:700\">Kanapé és fotel tisztítása Komáromban →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Mosonmagyaróvár\\ \\|\\ ECO\\ Clean\\ \\-\\ Vegyszermentes\\ tisztítás</title>",
+  "new": "<title>Céges szőnyegtisztítás Mosonmagyaróváron – árak | ECO Clean</title>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Mosonmagyaróvár\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Mosonmagyaróváron – árak | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"ECO\\ Clean\\ Mosonmagyaróvár\\ ☎06702408141\\ Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Mosonmagyaróvár\\ és\\ környékén\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Mosonmagyaróváron. Szőnyegpadló 800 Ft/m²-től, futószőnyeg 1 500 Ft/fm-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Mosonmagyaróvár\\ és\\ környékén!\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Mosonmagyaróváron. Szőnyegpadló 800 Ft/m²-től, futószőnyeg 1 500 Ft/fm-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "\"description\":\\ \"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Mosonmagyaróváron\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\": \"Céges szőnyegtisztítás Mosonmagyaróváron. Szőnyegpadló 800 Ft/m²-től, futószőnyeg 1 500 Ft/fm-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\">Ipari\\ szőnyegtisztítás\\ <span\\ class=\"eco\\-gradient\">Mosonmagyaróvár</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Mosonmagyaróváron</span></h1>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": ">Ipari\\ szőnyegtisztítás\\ árak</h2>",
+  "new": ">Céges szőnyegtisztítás díjai</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Mosonmagyaróváron\\ és\\ környékén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. <strong>Megrendelést 25 000 Ft-tól vállalunk.</strong> Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<a\\ href=\"\\#arak\"\\ class=\"btn\\ btn\\-secondary\">Áraink</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "href=\"\\#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "id=\"árajánlat\"",
+  "new": "id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "(?=<section class=\"cta\" id=\"árajánlat\")",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": ">Árajánlat\\ kérés</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<h2>Kérj\\ árajánlatot\\ <span>Mosonmagyaróváron</span>!</h2>",
+  "new": "<h2>Írásos ajánlat Mosonmagyaróváron</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<p>Hívj\\ most\\ és\\ kérj\\ ingyenes\\ árajánlatot\\ ipari\\ szőnyegtisztítás\\ szolgáltatásunkra!</p>",
+  "new": "<p>Az ajánlathoz add meg a helyszínt, a becsült négyzetmétert és a foltok típusát. A levélmintát a saját leveleződben szerkesztheted és küldheted el.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "<a\\ href=\"mailto:info@ecocleantisztito\\.hu\"\\ class=\"btn\\ btn\\-secondary\">\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ <svg\\ xmlns=\"http://www\\.w3\\.org/2000/svg\"\\ width=\"20\"\\ height=\"20\"\\ viewBox=\"0\\ 0\\ 24\\ 24\"\\ fill=\"none\"\\ stroke=\"currentColor\"\\ stroke\\-width=\"2\"><path\\ d=\"M4\\ 4h16c1\\.1\\ 0\\ 2\\ \\.9\\ 2\\ 2v12c0\\ 1\\.1\\-\\.9\\ 2\\-2\\ 2H4c\\-1\\.1\\ 0\\-2\\-\\.9\\-2\\-2V6c0\\-1\\.1\\.9\\-2\\ 2\\-2z\"></path><polyline\\ points=\"22,6\\ 12,13\\ 2,6\"></polyline></svg>\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ Email\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ </a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Mosonmagyar%C3%B3v%C3%A1r&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Mosonmagyar%C3%B3v%C3%A1r%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-mosonmagyarovar.html",
+  "pattern": "(?=<div class=\"subpage-hero-cta\">)",
+  "new": "<p style=\"margin:0 0 16px\"><a href=\"karpittisztitas-mosonmagyarovar.html\" style=\"color:inherit;text-decoration:underline;font-weight:700\">Kanapé és fotel tisztítása Mosonmagyaróváron →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-siofok.html",
+  "pattern": "Siófok\\-specifikus\\ szőnyegtisztítási\\ megoldások",
+  "new": "Szőnyegtisztítás szálláshelyeken és irodákban",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-siofok.html",
+  "pattern": "Siófok\\ különleges\\ környezete\\ és\\ turisztikai\\ jellege\\ speciális\\ szőnyegtisztítási\\ igényeket\\ támaszt\\.",
+  "new": "Szobák, folyosók és közös terek esetén külön is add meg a becsült felületet. Így könnyebb megtervezni a munkát a vendégforgalom mellett.",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-sopron.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\">Ipari\\ szőnyegtisztítás\\ <span\\ class=\"eco\\-gradient\">Sopron</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Sopronban</span></h1>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-sopron.html",
+  "pattern": ">Ipari\\ szőnyegtisztítás\\ árak</h2>",
+  "new": ">Céges szőnyegtisztítás díjai</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Tata\\ \\|\\ ECO\\ Clean\\ \\-\\ Vegyszermentes\\ tisztítás</title>",
+  "new": "<title>Céges szőnyegtisztítás Tatán – árak | ECO Clean</title>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Tata\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Tatán – árak | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"ECO\\ Clean\\ Tata\\ ☎06702408141\\ Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Tata\\ és\\ környékén\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Tatán. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Tata\\ és\\ környékén!\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Tatán. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "\"description\":\\ \"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Tatán\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\": \"Céges szőnyegtisztítás Tatán. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\">Ipari\\ szőnyegtisztítás\\ <span\\ class=\"eco\\-gradient\">Tata</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Tatán</span></h1>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": ">Ipari\\ szőnyegtisztítás\\ árak</h2>",
+  "new": ">Céges szőnyegtisztítás díjai</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Tatán\\ és\\ környékén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. <strong>Megrendelést 25 000 Ft-tól vállalunk.</strong> Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<a\\ href=\"\\#arak\"\\ class=\"btn\\ btn\\-secondary\">Áraink</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "href=\"\\#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "id=\"árajánlat\"",
+  "new": "id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "(?=<section class=\"cta\" id=\"árajánlat\")",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": ">Árajánlat\\ kérés</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<h2>Kérj\\ árajánlatot\\ <span>Tatán</span>!</h2>",
+  "new": "<h2>Írásos ajánlat Tatán</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<p>Hívj\\ most\\ és\\ kérj\\ ingyenes\\ árajánlatot\\ ipari\\ szőnyegtisztítás\\ szolgáltatásunkra!</p>",
+  "new": "<p>Az ajánlathoz add meg a helyszínt, a becsült négyzetmétert és a foltok típusát. A levélmintát a saját leveleződben szerkesztheted és küldheted el.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "<a\\ href=\"mailto:info@ecocleantisztito\\.hu\"\\ class=\"btn\\ btn\\-secondary\">\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ <svg\\ xmlns=\"http://www\\.w3\\.org/2000/svg\"\\ width=\"20\"\\ height=\"20\"\\ viewBox=\"0\\ 0\\ 24\\ 24\"\\ fill=\"none\"\\ stroke=\"currentColor\"\\ stroke\\-width=\"2\"><path\\ d=\"M4\\ 4h16c1\\.1\\ 0\\ 2\\ \\.9\\ 2\\ 2v12c0\\ 1\\.1\\-\\.9\\ 2\\-2\\ 2H4c\\-1\\.1\\ 0\\-2\\-\\.9\\-2\\-2V6c0\\-1\\.1\\.9\\-2\\ 2\\-2z\"></path><polyline\\ points=\"22,6\\ 12,13\\ 2,6\"></polyline></svg>\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ Email\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ </a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Tata&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Tata%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tata.html",
+  "pattern": "(?=<div class=\"subpage-hero-cta\">)",
+  "new": "<p style=\"margin:0 0 16px\"><a href=\"karpittisztitas-tata.html\" style=\"color:inherit;text-decoration:underline;font-weight:700\">Kanapé és fotel tisztítása Tatán →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Tatabánya\\ \\|\\ ECO\\ Clean\\ \\-\\ Vegyszermentes\\ tisztítás</title>",
+  "new": "<title>Céges szőnyegtisztítás Tatabányán – árak | ECO Clean</title>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Tatabánya\\ \\|\\ ECO\\ Clean\"",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Tatabányán – árak | ECO Clean\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"ECO\\ Clean\\ Tatabánya\\ ☎06702408141\\ Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Tatabánya\\ és\\ környékén\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Tatabányán. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Tatabánya\\ és\\ környékén!\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Tatabányán. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "\"description\":\\ \"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Tatabányán\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\": \"Céges szőnyegtisztítás Tatabányán. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<h1\\ class=\"subpage\\-hero\\-title\">Ipari\\ szőnyegtisztítás\\ <span\\ class=\"eco\\-gradient\">Tatabánya</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Tatabányán</span></h1>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": ">Ipari\\ szőnyegtisztítás\\ árak</h2>",
+  "new": ">Céges szőnyegtisztítás díjai</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Tatabányán\\ és\\ környékén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. <strong>Megrendelést 25 000 Ft-tól vállalunk.</strong> Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<a\\ href=\"\\#arak\"\\ class=\"btn\\ btn\\-secondary\">Áraink</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "href=\"\\#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "id=\"árajánlat\"",
+  "new": "id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px\"",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "(?=<section class=\"cta\" id=\"árajánlat\")",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": ">Árajánlat\\ kérés</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<h2>Kérj\\ árajánlatot\\ <span>Tatabányán</span>!</h2>",
+  "new": "<h2>Írásos ajánlat Tatabányán</h2>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<p>Hívj\\ most\\ és\\ kérj\\ ingyenes\\ árajánlatot\\ ipari\\ szőnyegtisztítás\\ szolgáltatásunkra!</p>",
+  "new": "<p>Az ajánlathoz add meg a helyszínt, a becsült négyzetmétert és a foltok típusát. A levélmintát a saját leveleződben szerkesztheted és küldheted el.</p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "<a\\ href=\"mailto:info@ecocleantisztito\\.hu\"\\ class=\"btn\\ btn\\-secondary\">\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ <svg\\ xmlns=\"http://www\\.w3\\.org/2000/svg\"\\ width=\"20\"\\ height=\"20\"\\ viewBox=\"0\\ 0\\ 24\\ 24\"\\ fill=\"none\"\\ stroke=\"currentColor\"\\ stroke\\-width=\"2\"><path\\ d=\"M4\\ 4h16c1\\.1\\ 0\\ 2\\ \\.9\\ 2\\ 2v12c0\\ 1\\.1\\-\\.9\\ 2\\-2\\ 2H4c\\-1\\.1\\ 0\\-2\\-\\.9\\-2\\-2V6c0\\-1\\.1\\.9\\-2\\ 2\\-2z\"></path><polyline\\ points=\"22,6\\ 12,13\\ 2,6\"></polyline></svg>\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ Email\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ </a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Tatab%C3%A1nya&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Tatab%C3%A1nya%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "szonyegtisztitas-tatabanya.html",
+  "pattern": "(?=<div class=\"subpage-hero-cta\">)",
+  "new": "<p style=\"margin:0 0 16px\"><a href=\"karpittisztitas-tatabanya.html\" style=\"color:inherit;text-decoration:underline;font-weight:700\">Kanapé és fotel tisztítása Tatabányán →</a></p>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ },
+ {
+  "glob": "sitemap.xml",
+  "pattern": "(<loc>https://ecocleantisztito\\.hu/szonyegtisztitas-(?:badacsony|balatonalmadi|balatonboglar|balatonfoldvar|balatonfured|balatonfuzfo|balatonkenese|balatonlelle|balatonszemes|fonyod|gyor|heviz|keszthely|komarom|mosonmagyarovar|revfulop|siofok|sopron|tapolca|tata|tatabanya|tihany|zamardi)\\.html</loc>)(?=</url>)",
+  "new": "\\g<1><lastmod>2026-12-15</lastmod>",
+  "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
+ }
+]

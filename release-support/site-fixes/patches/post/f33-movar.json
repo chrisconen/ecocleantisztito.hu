@@ -8,25 +8,25 @@
  {
   "glob": "karpittisztitas-mosonmagyarovar.html",
   "pattern": "<title>Kárpittisztítás Mosonmagyaróvár [^<]+</title>",
-  "new": "<title>Kárpittisztítás Mosonmagyaróvár | Árak kiszállással – ECO Clean</title>",
+  "new": "<title>Kárpittisztítás Mosonmagyaróvár – 10 500 Ft-tól | ECO Clean</title>",
   "why": "F33: keresési cím az alapár és a végösszeg keverése nélkül"
  },
  {
   "glob": "karpittisztitas-mosonmagyarovar.html",
   "pattern": "Kárpittisztítás Mosonmagyaróváron: szófa 10 500 Ft[^\"]+",
-  "new": "Kétszemélyes kanapé tisztítása Mosonmagyaróváron kiszállással együtt a belvárosban 14 000 Ft, a külvárosban 14 500 Ft. Számold ki a saját áradat!",
+  "new": "Kárpittisztítás Mosonmagyaróváron. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Nézd meg a körzeted díját és a szabad napokat!",
   "why": "F33: helyi példa a keresési leírásban és megosztáskor"
  },
  {
   "glob": "karpittisztitas-mosonmagyarovar.html",
   "pattern": "Prémium Kárpittisztítás Mosonmagyaróvár [|] ECO Clean",
-  "new": "Kárpittisztítás Mosonmagyaróvár | Árak kiszállással – ECO Clean",
+  "new": "Kárpittisztítás Mosonmagyaróvár – 10 500 Ft-tól | ECO Clean",
   "why": "F33: megosztási cím"
  },
  {
   "glob": "karpittisztitas-mosonmagyarovar.html",
   "pattern": "<p class=\"gyor-lead\">[^<]+</p>",
-  "new": "<p class=\"gyor-lead\">Egy kétszemélyes kanapé tisztítása kiszállással együtt a belvárosban <strong>14 000 Ft</strong>, a külvárosban <strong>14 500 Ft</strong>. Mindkét ár extrák nélkül értendő.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása 10 500 Ft. Mosonmagyaróvár belvárosában a kiszállás 3 500 Ft, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban összesen <strong>14 500 Ft</strong>-ot fizetsz, extrák nélkül.<br><a href=\"szonyegtisztitas-mosonmagyarovar.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Mosonmagyaróváron →</a></p>",
   "why": "F33: városi végösszegek"
  },
  {

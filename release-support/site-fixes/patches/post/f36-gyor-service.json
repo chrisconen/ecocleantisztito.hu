@@ -50,13 +50,13 @@
  {
   "glob": "szonyegtisztitas-gyor.html",
   "pattern": "<meta property=\"og:title\" content=\"Ipari szőnyegtisztítás Győr \\| ECO Clean\">",
-  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Győr – árak és ajánlat | ECO Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Győrben – árak | ECO Clean\">",
   "why": "F36: Győri szolgáltatások elkülönítése"
  },
  {
   "glob": "karpittisztitas-gyor.html",
   "pattern": "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést\\. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal\\.</p>",
-  "new": "<p class=\"gyor-lead\">Kanapét, fotelt és széket tisztítunk a helyszínen. Számold ki az árat, majd válassz szabad időpontot.<br><a class=\"eco-gy-route\" href=\"szonyegtisztitas-gyor.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:7px\">Céges szőnyegtisztítás Győrben</a><br>Szőnyeget kizárólag cégeknek tisztítunk, külön ajánlat alapján.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Győrben 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a class=\"eco-gy-route\" href=\"szonyegtisztitas-gyor.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:7px\">Céges szőnyegtisztítás Győrben</a><br>Szőnyeget kizárólag cégeknek tisztítunk, külön ajánlat alapján.</p>",
   "why": "F36: Győri szolgáltatások elkülönítése"
  },
  {
@@ -68,13 +68,13 @@
  {
   "glob": "szonyegtisztitas-gyor.html",
   "pattern": "<meta property=\"og:description\" content=\"Ipari szőnyegtisztítás vállalatoknak Győr és környékén!\">",
-  "new": "<meta property=\"og:description\" content=\"Helyszíni szőnyegtisztítás Győrben, kizárólag cégeknek. Szőnyegpadló 800 Ft/m²-től, minimum rendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\">",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Győrben. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!\">",
   "why": "F36: Győri szolgáltatások elkülönítése"
  },
  {
   "glob": "szonyegtisztitas-gyor.html",
   "pattern": "Ipari szőnyegtisztítás vállalatoknak Győrben\\. irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.",
-  "new": "Helyszíni szőnyegtisztítás Győrben és környékén, kizárólag cégeknek. Irodák, szállodák és bankok szőnyegpadlóit tisztítjuk.",
+  "new": "Céges szőnyegtisztítás Győrben. Szőnyegpadló 800 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot a méret és az állapot alapján!",
   "why": "F36: Győri szolgáltatások elkülönítése"
  },
  {

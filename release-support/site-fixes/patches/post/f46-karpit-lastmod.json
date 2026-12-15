@@ -2,13 +2,13 @@
   {
     "glob": "sitemap.xml",
     "pattern": "(<loc>https://ecocleantisztito\\.hu/karpittisztitas-(?:badacsony|baja|balatonalmadi|balatonboglar|balatonfoldvar|balatonfured|balatonfuzfo|balatonkenese|balatonlelle|balatonszemes|dunafoldvar|fonyod|gyor|heviz|kalocsa|kiskoros|komarom|mosonmagyarovar|paks|revfulop|siofok|solt|sopron|szekszard|tapolca|tatabanya|tihany|zamardi)\\.html</loc>)(?=</url>)",
-    "new": "\\g<1><lastmod>2026-12-13</lastmod>",
-    "why": "F46 · Kárpitoldalak utolsó tartalmi módosítása a kiadási előzmények szerint, a puszta verzióazonosító-változásokat kihagyva."
+    "new": "\\g<1><lastmod>2026-12-15</lastmod>",
+    "why": "F48 · A városi árak és a rendelési mód tartalmi frissítése."
   },
   {
     "glob": "sitemap.xml",
     "pattern": "(<loc>https://ecocleantisztito\\.hu/karpittisztitas-(?:keszthely|tata)\\.html</loc>)(?=</url>)",
-    "new": "\\g<1><lastmod>2026-12-14</lastmod>",
-    "why": "F46 · Kárpitoldalak utolsó tartalmi módosítása a kiadási előzmények szerint, a puszta verzióazonosító-változásokat kihagyva."
+    "new": "\\g<1><lastmod>2026-12-15</lastmod>",
+    "why": "F48 · A városi árak és a rendelési mód tartalmi frissítése."
   }
 ]
