@@ -1,0 +1,74 @@
+[
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "<h1>Kárpittisztítás\\ Győrben\\.<br><em>Látható\\ különbséggel\\.</em></h1>",
+  "new": "<h1>Kárpittisztítás <br><em>Győrben</em></h1>",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "Győr\\ ·\\ Online\\ megrendelés\\ előkészítése",
+  "new": "Győr · Árkalkulátor és foglalás",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "Ár\\ és\\ szabad\\ időpont<span\\ aria\\-hidden=\"true\">→</span>",
+  "new": "Ár és foglalás<span aria-hidden=\"true\">→</span>",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "Inkább\\ telefonálok</a>",
+  "new": "Telefonálok</a>",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "<p\\ class=\"gyor\\-travel\"><strong>Kiszállás:\\ belváros\\ 3\\ 500\\ Ft,\\ külváros\\ 4\\ 000\\ Ft\\.</strong></p>",
+  "new": "<p class=\"gyor-travel\"><strong>Kiszállás a belvárosban 3&nbsp;500&nbsp;Ft, a külvárosban 4&nbsp;000&nbsp;Ft.</strong></p>",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "szonyegtisztitas-gyor.html",
+  "pattern": "<h3\\ class=\"pricing\\-item\\-name\">Min\\.\\ rendelés</h3>\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ <div\\ class=\"pricing\\-price\"><span>25\\ 000</span>\\ Ft\\-tól</div>\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ <p\\ class=\"pricing\\-note\">állapottól\\ függő\\ ár</p>",
+  "new": "<h3 class=\"pricing-item-name\">Megrendelés</h3><div class=\"pricing-price\"><span>25 000</span> Ft-tól</div><p class=\"pricing-note\">céges ügyfeleknek</p>",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "szonyegtisztitas-gyor.html",
+  "pattern": "<h3\\ class=\"pricing\\-item\\-name\">Rendszeres\\ szerződés</h3>\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ <div\\ class=\"pricing\\-price\"><span>Kedvezmény</span>\\ </div>\\\n\\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ \\ <p\\ class=\"pricing\\-note\">állapottól\\ függő\\ ár</p>",
+  "new": "<h3 class=\"pricing-item-name\">Rendszeres tisztítás</h3><div class=\"pricing-price\"><span>Egyedi ár</span></div><p class=\"pricing-note\">a gyakoriság alapján kérj ajánlatot</p>",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"PRÉMIUM\\ vegyszermentes\\ kárpittisztítás,\\ kanapé,\\ fotel,\\ szék\\ \\&amp;\\ matractisztítás\\ Győr\\ és\\ a\\ Balaton\\ környékén\\.\\ 100%\\ bio\\-tisztítás,\\ atkaírtás\\.\\ ☎️\\ 06\\ 70\\ 240\\ 8141\">",
+  "new": "<meta name=\"description\" content=\"Helyszíni kárpit- és matractisztítás Győrben és a Balaton környékén. Szőnyegtisztítás kizárólag cégeknek. Válassz települést az árakhoz és az időpont-egyeztetéshez!\">",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Professzionális\\ vegyszermentes\\ kárpit\\ és\\ matrac\\ tisztítás\\.\\ 100%\\ bio,\\ gyerekeknek\\ és\\ allergiásoknak\\ is\\ biztonságos!\">",
+  "new": "<meta property=\"og:description\" content=\"Helyszíni kárpit- és matractisztítás Győrben és a Balaton környékén. Szőnyegtisztítás kizárólag cégeknek. Válassz települést az árakhoz és az időpont-egyeztetéshez!\">",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "<meta\\ name=\"twitter:description\"\\ content=\"Professzionális\\ vegyszermentes\\ kárpit\\ és\\ matrac\\ tisztítás\\.\\ 100%\\ bio,\\ gyerekeknek\\ és\\ allergiásoknak\\ is\\ biztonságos!\">",
+  "new": "<meta name=\"twitter:description\" content=\"Helyszíni kárpit- és matractisztítás Győrben és a Balaton környékén. Szőnyegtisztítás kizárólag cégeknek. Válassz települést az árakhoz és az időpont-egyeztetéshez!\">",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "sitemap.xml",
+  "pattern": "(<loc>https://ecocleantisztito\\.hu/</loc>)(?=</url>)",
+  "new": "\\g<1><lastmod>2026-12-15</lastmod>",
+  "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
+ },
+ {
+  "glob": "karpittisztitas-gyor.html",
+  "pattern": "(?=<title>)",
+  "new": "<style>\n@media(max-width:480px) and (max-height:730px){\n .gyor-hero-copy .gyor-eyebrow{display:none}\n .gyor-hero-copy .gyor-lead{margin-top:8px}\n .gyor-hero-copy .gyor-rating-link{margin-block:4px}\n .gyor-hero-copy .gyor-prices{margin-top:8px}\n .gyor-hero-copy .gyor-travel{margin-top:8px}\n}\n</style>\n<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n const calc=document.querySelector('[data-studio-configurator]');\n if(!calc)return;\n const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');\n if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);\n calc.tabIndex=-1;\n\n document.addEventListener('click',function(e){\n  const a=e.target.closest('a[href=\"#studio-kalkulator\"]');\n  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;\n  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;\n  e.preventDefault();\n  e.stopPropagation();\n  calc.focus({preventScroll:true});\n  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});\n  // Reference photos above the calculator may finish loading after the jump.\n  const watcher=new AbortController();\n  const stop=()=>watcher.abort();\n  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});\n  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};\n  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});\n  requestAnimationFrame(align);\n  setTimeout(align,300);\n  setTimeout(stop,1400);\n },true);\n});\n</script>",
+  "why": "F49B · Győri árkalkulátor közvetlen elérése, a fotók késői betöltése mellett is."
+ }
+]

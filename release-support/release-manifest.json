@@ -16784,8 +16784,8 @@
       "source": "img/vegyszermentes-karpittisztito.webp"
     },
     "index.html": {
-      "sha256": "2362ad1491a3c657b44195dfee0ffb72b11f40e9c467438f828bd773f93760c0",
-      "bytes": 105864,
+      "sha256": "7eb6c744e1874a535fc7fba6542d0748db7238b7d2f4e5e3ae198e852a6a298d",
+      "bytes": 106001,
       "source": "demo/index.html"
     },
     "karpittisztitas-ajka.html": {
@@ -16869,8 +16869,8 @@
       "source": "demo/karpittisztitas-fonyod.html"
     },
     "karpittisztitas-gyor.html": {
-      "sha256": "83ec5f046c78d710b96f29cd78deb523fcb2dd4af2b20239604b4eb8019901e9",
-      "bytes": 133609,
+      "sha256": "3ccfcf818940ced4c88199f31459da3b88ff6a5b8e21a52657f2166ef0ab0353",
+      "bytes": 135482,
       "source": "demo/karpittisztitas-gyor.html"
     },
     "karpittisztitas-heviz.html": {
@@ -17434,8 +17434,8 @@
       "source": "site.webmanifest (existing icons and approved palette)"
     },
     "sitemap.xml": {
-      "sha256": "a94146397fe312db82298276678e96f7550852af37e54cb191d5392b2508d2f8",
-      "bytes": 24378,
+      "sha256": "b9dfbcfdc22c647217a8a6e6d5ca84672a5a62dd398baf3d66332529176afe7a",
+      "bytes": 24407,
       "source": "generated from active inventory"
     },
     "studio/assets/diszparna-l-kanapen.webp": {
@@ -17619,8 +17619,8 @@
       "source": "demo/szonyegtisztitas-fonyod.html"
     },
     "szonyegtisztitas-gyor.html": {
-      "sha256": "abd3cdd5ff99b3a6fe28c2de2f8972c9fc5c829d9aa54fe966695fde73671273",
-      "bytes": 49966,
+      "sha256": "7cb5d5326aa4ec71e008d8af5c2f516785ae4628a1aed500ad3b94b248b7764e",
+      "bytes": 49883,
       "source": "demo/szonyegtisztitas-gyor.html"
     },
     "szonyegtisztitas-heviz.html": {
@@ -18613,6 +18613,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "3573570338fb5d480d968c2acd4fb18ef4ce0e4dd5d7db7ce366b315f8ded25b"
+    "sha256": "bc57f2c6dab703d4603fe0a5088e6026cbd7c8ac57cec9498fc6c28828f8ba0f"
   }
 }

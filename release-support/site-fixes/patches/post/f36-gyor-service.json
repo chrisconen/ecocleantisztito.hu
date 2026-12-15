@@ -56,7 +56,7 @@
  {
   "glob": "karpittisztitas-gyor.html",
   "pattern": "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést\\. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal\\.</p>",
-  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Győrben 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a class=\"eco-gy-route\" href=\"szonyegtisztitas-gyor.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:7px\">Céges szőnyegtisztítás Győrben</a><br>Szőnyeget kizárólag cégeknek tisztítunk, külön ajánlat alapján.</p>",
+  "new": "<p class=\"gyor-lead\" style=\"padding-inline-end:36px\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>",
   "why": "F36: Győri szolgáltatások elkülönítése"
  },
  {
@@ -80,7 +80,7 @@
  {
   "glob": "szonyegtisztitas-gyor.html",
   "pattern": "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Győrben és környékén\\. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.</p>",
-  "new": "<p class=\"subpage-hero-desc\">Irodák, szállodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. Lakossági szőnyegtisztítást nem vállalunk.</p><p style=\"font-size:16px;line-height:1.55;margin:0 0 18px\"><strong>Minimum rendelés 25 000 Ft-tól.</strong><br>A pontos árat a méret és az állapot alapján adjuk meg.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák, szállodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. Lakossági szőnyegtisztítást nem vállalunk.</p><p style=\"font-size:16px;line-height:1.55;margin:0 0 18px\"><strong>Megrendelés 25 000 Ft-tól.</strong><br>A pontos árat a méret és az állapot alapján adjuk meg.</p>",
   "why": "F36: Győri szolgáltatások elkülönítése"
  },
  {

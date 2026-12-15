@@ -75,7 +75,7 @@
   "patches/post/f21-szonyeg-gyor.json": "9346348fcb906b62e993458342d176027a1289b184a28f02b0ae3e9f2bf70309",
   "patches/post/f22-matrac-gyor.json": "80d08d90a02d5590517277e4d1bed1df46d8667094d685d43cfaf52a543025df",
   "patches/post/f23-takaritas-gyor.json": "0a6e29e2536ae0f3103b127f3b09edf4bb7be60a047540a3f176b674352a24fd",
-  "patches/post/f24-zr-local.json": "a55ffe2cbbc25215cc7f5e677d6f6f0a46eb7fe14c3af5fcd634fa4ac6f88387",
+  "patches/post/f24-zr-local.json": "530ffa6121bc9ff04c6b6684bab8711be0987aba8ea16f0824b20e3727aab045",
   "patches/post/f25-zone-40km.json": "7174804ff69f410e11c832ea0fb1dfe938be63763e335bf1fdea5414f0265289",
   "patches/post/f26-room.json": "8f63c042e1748aa8f345b1ed1c10dfde115bbffa068e02b5ffb04b560b628cbc",
   "patches/post/f28-b2b-band-gyor.json": "4304ceb83416ec103aa035b128ea1fbfb65db876d045e013b23c6ade0aca7c70",
@@ -84,7 +84,7 @@
   "patches/post/f33-movar.json": "b34b5d02dc4b176f0eb12b6513940fffd064e5fd30e54c6594eead77de968243",
   "patches/post/f34-local-zones.json": "a5908e066d0d1c27ed92606b6f59af68dd6f8765ddd5a7776286a9271732c77c",
   "patches/post/f35-terms.json": "d4f443e1b1b751eb3c7ec17959749d4abb94fcbc35cfe52fdc7131d5133b1227",
-  "patches/post/f36-gyor-service.json": "9dc2e8deffbcf273d7f3de9d70e82f3b8cff0e1f502a7744537ae360100790e7",
+  "patches/post/f36-gyor-service.json": "269d2fc51c1af473f3654b74fb249a8dc343c4a85af2c809f80df375c6afbe64",
   "patches/post/f37-vas.json": "dc439087fab4a2d7c0dcfe2a0966feb93e862a430345ab776dbd83465ee50124",
   "patches/post/f38-sopron.json": "32660618f3d1d0430ddf1479f805462bb53e7620664a4b414cc61d1c5da66bdf",
   "patches/post/f39-keszthely.json": "b8d670713d52083d18616a4995cbd920979b46f30938fe3554e103446f42cf1d",
@@ -95,7 +95,8 @@
   "patches/post/f45-korzetek.json": "9fc1ffbd1503f46eeb17b407930c3cc22c297b8727b32f0dbcdb6bb1ec0e8c68",
   "patches/post/f46-karpit-lastmod.json": "4cf4e8294087eabb7aba2f5962c481204ed79b737e063fa272992bd80526fc97",
   "patches/post/f47-harom-varos.json": "b63cd0cbb3caa1890ecd313d242952d9b2e7080220da991c90cb142f9c17c100",
-  "patches/post/f48-varosi-arak.json": "79e7887e43095e7923c464161d6cb1e0670b7bc8b23df8aa4098e8a392f1808f"
+  "patches/post/f48-varosi-arak.json": "79e7887e43095e7923c464161d6cb1e0670b7bc8b23df8aa4098e8a392f1808f",
+  "patches/post/f49-gyor.json": "49c19d59198b073bd221d2c99348441d62dadf82c9fadad6aa154207e3aedfc2"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -3828,7 +3829,19 @@
   "post/f48-varosi-arak.json#96": 1,
   "post/f48-varosi-arak.json#97": 1,
   "post/f48-varosi-arak.json#98": 1,
-  "post/f48-varosi-arak.json#99": 1
+  "post/f48-varosi-arak.json#99": 1,
+  "post/f49-gyor.json#0": 1,
+  "post/f49-gyor.json#1": 1,
+  "post/f49-gyor.json#10": 1,
+  "post/f49-gyor.json#11": 1,
+  "post/f49-gyor.json#2": 2,
+  "post/f49-gyor.json#3": 1,
+  "post/f49-gyor.json#4": 1,
+  "post/f49-gyor.json#5": 1,
+  "post/f49-gyor.json#6": 1,
+  "post/f49-gyor.json#7": 1,
+  "post/f49-gyor.json#8": 1,
+  "post/f49-gyor.json#9": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -28068,7 +28081,7 @@
   },
   "index.html": {
    "beforeSha256": "9a36198ff342d24e7ad41feff9af827ee0981a9275bb31f7aa26dff52f420570",
-   "afterSha256": "2362ad1491a3c657b44195dfee0ffb72b11f40e9c467438f828bd773f93760c0",
+   "afterSha256": "7eb6c744e1874a535fc7fba6542d0748db7238b7d2f4e5e3ae198e852a6a298d",
    "edits": [
     [
      856,
@@ -28076,9 +28089,24 @@
      "</title><style>@media(max-width:480px){body.eco-site h2,body.eco-site .section-title{overflow-wrap:anywhere;hyphens:auto;text-wrap:balance}}</style>"
     ],
     [
+     973,
+     "<meta name=\"description\" content=\"PRÉMIUM vegyszermentes kárpittisztítás, kanapé, fotel, szék &amp; matractisztítás Győr és a Balaton környékén. 100% bio-tisztítás, atkaírtás. ☎️ 06 70 240 8141\">",
+     "<meta name=\"description\" content=\"Helyszíni kárpit- és matractisztítás Győrben és a Balaton környékén. Szőnyegtisztítás kizárólag cégeknek. Válassz települést az árakhoz és az időpont-egyeztetéshez!\">"
+    ],
+    [
+     2003,
+     "<meta property=\"og:description\" content=\"Professzionális vegyszermentes kárpit és matrac tisztítás. 100% bio, gyerekeknek és allergiásoknak is biztonságos!\">",
+     "<meta property=\"og:description\" content=\"Helyszíni kárpit- és matractisztítás Győrben és a Balaton környékén. Szőnyegtisztítás kizárólag cégeknek. Válassz települést az árakhoz és az időpont-egyeztetéshez!\">"
+    ],
+    [
      2165,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/living-room.webp\"",
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/living-room.jpg\""
+    ],
+    [
+     2618,
+     "<meta name=\"twitter:description\" content=\"Professzionális vegyszermentes kárpit és matrac tisztítás. 100% bio, gyerekeknek és allergiásoknak is biztonságos!\">",
+     "<meta name=\"twitter:description\" content=\"Helyszíni kárpit- és matractisztítás Győrben és a Balaton környékén. Szőnyegtisztítás kizárólag cégeknek. Válassz települést az árakhoz és az időpont-egyeztetéshez!\">"
     ],
     [
      2781,
@@ -34872,8 +34900,13 @@
   },
   "karpittisztitas-gyor.html": {
    "beforeSha256": "01711e9219fc24976160f71c489fcdb4f6c418215ee0b672d410521b4261c2b1",
-   "afterSha256": "83ec5f046c78d710b96f29cd78deb523fcb2dd4af2b20239604b4eb8019901e9",
+   "afterSha256": "3ccfcf818940ced4c88199f31459da3b88ff6a5b8e21a52657f2166ef0ab0353",
    "edits": [
+    [
+     366,
+     "",
+     "<style>\n@media(max-width:480px) and (max-height:730px){\n .gyor-hero-copy .gyor-eyebrow{display:none}\n .gyor-hero-copy .gyor-lead{margin-top:8px}\n .gyor-hero-copy .gyor-rating-link{margin-block:4px}\n .gyor-hero-copy .gyor-prices{margin-top:8px}\n .gyor-hero-copy .gyor-travel{margin-top:8px}\n}\n</style>\n<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n const calc=document.querySelector('[data-studio-configurator]');\n if(!calc)return;\n const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');\n if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);\n calc.tabIndex=-1;\n\n document.addEventListener('click',function(e){\n  const a=e.target.closest('a[href=\"#studio-kalkulator\"]');\n  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;\n  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;\n  e.preventDefault();\n  e.stopPropagation();\n  calc.focus({preventScroll:true});\n  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});\n  // Reference photos above the calculator may finish loading after the jump.\n  const watcher=new AbortController();\n  const stop=()=>watcher.abort();\n  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});\n  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};\n  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});\n  requestAnimationFrame(align);\n  setTimeout(align,300);\n  setTimeout(stop,1400);\n },true);\n});\n</script>"
+    ],
     [
      366,
      "<title>Kárpittisztítás Győr – 18 000 Ft-tól | ECO Clean</title>",
@@ -35035,9 +35068,14 @@
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
     ],
     [
+     15194,
+     "<h1>Kárpittisztítás Győrben.<br><em>Látható különbséggel.</em></h1>",
+     "<h1>Kárpittisztítás <br><em>Győrben</em></h1>"
+    ],
+    [
      15270,
      "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
-     "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Győrben 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a class=\"eco-gy-route\" href=\"szonyegtisztitas-gyor.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:7px\">Céges szőnyegtisztítás Győrben</a><br>Szőnyeget kizárólag cégeknek tisztítunk, külön ajánlat alapján.</p>"
+     "<p class=\"gyor-lead\" style=\"padding-inline-end:36px\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>"
     ],
     [
      15788,
@@ -35060,9 +35098,24 @@
      "<span>Ebédlőszék</span><strong>2 500 Ft</strong>"
     ],
     [
-     16538,
-     "<div class=\"gyor-actions\">",
-     "<form class=\"eco-zip\" data-eco-zip data-city=\"gyor\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-gyor\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-gyor\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-gyor\" placeholder=\"pl. Győr vagy 9000\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-gyor\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
+     16437,
+     "<p class=\"gyor-travel\"><strong>Kiszállás: belváros 3 500 Ft, külváros 4 000 Ft.</strong></p>",
+     "<p class=\"gyor-travel\"><strong>Kiszállás a belvárosban 3&nbsp;500&nbsp;Ft, a külvárosban 4&nbsp;000&nbsp;Ft.</strong></p>"
+    ],
+    [
+     16614,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
+    ],
+    [
+     16717,
+     "Inkább telefonálok</a>",
+     "Telefonálok</a>"
+    ],
+    [
+     16754,
+     "<p class=\"gyor-scope\">Győri városi alapárak, választható extrák nélkül. A környező települések díjait a kalkulátorban, a körzet kiválasztása után látod. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
+     "<p class=\"gyor-scope\" style=\"font-size:13px;line-height:1.55;margin-bottom:16px\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"gyor\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-gyor\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-gyor\" style=\"scroll-margin-top:185px\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-gyor\" placeholder=\"pl. Győr vagy 9000\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-gyor\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-gyor.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Szőnyegtisztítás kizárólag cégeknek →</a>"
     ],
     [
      17063,
@@ -35093,6 +35146,11 @@
      22143,
      "Ebédlőszék: <strong>4 000 Ft</strong>",
      "Ebédlőszék: <strong>2 500 Ft</strong>"
+    ],
+    [
+     22904,
+     "Győr · Online megrendelés előkészítése",
+     "Győr · Árkalkulátor és foglalás"
     ],
     [
      39929,
@@ -35252,7 +35310,7 @@
     [
      90363,
      "<section class=\"med-section med-faq\"",
-     "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-gyor\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Győr és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-gyor\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Győr központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával ellenőrizheted a díjat és a 60 perces munkára elérhető szabad napot. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Győr</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Győrújfalu, Károlyháza, Kisbajcs, Vámosszabadi, Abda, Győrzámoly, Győrújbarát, Nagybajcs, Töltéstava, Ikrény, Vének.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Győrladamér, Kunsziget, Nyúl, Börcs, Dunaszeg, Öttevény, Koroncó, Győrság, Rábapatona, Pér, Gönyű, Dunaszentpál, Écs, Győrszemere, Pázmándfalu, Nagyszentjános, Tényő, Bőny, Mosonszentmiklós, Pannonhalma, Enese, Mecsér, Mérges, Felpéc, Ásványráró, Bezi, Nyalka.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Acsalag, Bakonybánk, Bakonygyirót, Bakonypéterd, Bakonyszentkirály, Bakonyszentlászló, Bakonyszombathely, Bakonytamási, Barbacs, Bodonhely, Bogyoszló, Bágyogszovát, Bársonyos, Csorna, Dör, Egyed, Ete, Farád, Fehértó, Gic, Gyömöre, Győrasszonyfa, Győrsövényház, Jobaháza, Kajárpéc, Kerékteleki, Kisbabot, Kisbér, Kóny, Lázi, Maglóca, Markotabödöge, Mezőörs, Mórichida, Potyond, Pásztori, Ravazd, Románd, Rábacsanak, Rábacsécsény, Rábapordány, Rábaszentmihály, Rábaszentmiklós, Rábatamási, Réde, Rétalap, Sikátor, Sokorópátka, Sopronnémeti, Szil, Szilsárkány, Tarjánpuszta, Táp, Tápszentmiklós, Tét, Veszprémvarsány, Vérteskethely, Zsebeháza, Árpás, Ászár.</p><p class=\"eco-local-src\">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-mosonmagyarovar.html\">Kárpittisztítás Mosonmagyaróvár</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
+     "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-gyor\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Győr és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-gyor\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Győr központja közötti légvonalbeli távolság adja. <a href=\"#eco-zip-gyor\" style=\"color:inherit;text-decoration:underline\">A településkeresőben</a> a településed nevével vagy irányítószámával ellenőrizheted a díjat és a 60 perces munkára elérhető szabad napot. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Győr</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Győrújfalu, Károlyháza, Kisbajcs, Vámosszabadi, Abda, Győrzámoly, Győrújbarát, Nagybajcs, Töltéstava, Ikrény, Vének.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Győrladamér, Kunsziget, Nyúl, Börcs, Dunaszeg, Öttevény, Koroncó, Győrság, Rábapatona, Pér, Gönyű, Dunaszentpál, Écs, Győrszemere, Pázmándfalu, Nagyszentjános, Tényő, Bőny, Mosonszentmiklós, Pannonhalma, Enese, Mecsér, Mérges, Felpéc, Ásványráró, Bezi, Nyalka.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Acsalag, Bakonybánk, Bakonygyirót, Bakonypéterd, Bakonyszentkirály, Bakonyszentlászló, Bakonyszombathely, Bakonytamási, Barbacs, Bodonhely, Bogyoszló, Bágyogszovát, Bársonyos, Csorna, Dör, Egyed, Ete, Farád, Fehértó, Gic, Gyömöre, Győrasszonyfa, Győrsövényház, Jobaháza, Kajárpéc, Kerékteleki, Kisbabot, Kisbér, Kóny, Lázi, Maglóca, Markotabödöge, Mezőörs, Mórichida, Potyond, Pásztori, Ravazd, Románd, Rábacsanak, Rábacsécsény, Rábapordány, Rábaszentmihály, Rábaszentmiklós, Rábatamási, Réde, Rétalap, Sikátor, Sokorópátka, Sopronnémeti, Szil, Szilsárkány, Tarjánpuszta, Táp, Tápszentmiklós, Tét, Veszprémvarsány, Vérteskethely, Zsebeháza, Árpás, Ászár.</p><p class=\"eco-local-src\">Ezt a körzetet is online foglalhatod: a kalkulátorban válaszd „A város 40 km-es körzetében” lehetőséget. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-mosonmagyarovar.html\">Kárpittisztítás Mosonmagyaróvár</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
     ],
     [
      95160,
@@ -35303,6 +35361,11 @@
      102113,
      "<script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">",
      "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=8eae1439c697\" defer=\"\"></script><script src=\"ui/summary-qty.js?v=b9d3c9dc79bd\" defer=\"\"></script><script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">"
+    ],
+    [
+     103002,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
     ],
     [
      103135,
@@ -55507,8 +55570,13 @@
   },
   "sitemap.xml": {
    "beforeSha256": "d99c01d52caba764cdaffec820157217f2906157995c99d1513c6f47bbcba5d2",
-   "afterSha256": "a94146397fe312db82298276678e96f7550852af37e54cb191d5392b2508d2f8",
+   "afterSha256": "b9dfbcfdc22c647217a8a6e6d5ca84672a5a62dd398baf3d66332529176afe7a",
    "edits": [
+    [
+     1895,
+     "<loc>https://ecocleantisztito.hu/</loc>",
+     "<loc>https://ecocleantisztito.hu/</loc><lastmod>2026-12-15</lastmod>"
+    ],
     [
      1948,
      "<loc>https://ecocleantisztito.hu/karpittisztitas-badacsony.html</loc>",
@@ -59955,7 +60023,7 @@
   },
   "szonyegtisztitas-gyor.html": {
    "beforeSha256": "081877c8ac4ac736ca284323e4f746e56aae7a7780544fab1a77c82901dcf353",
-   "afterSha256": "abd3cdd5ff99b3a6fe28c2de2f8972c9fc5c829d9aa54fe966695fde73671273",
+   "afterSha256": "7cb5d5326aa4ec71e008d8af5c2f516785ae4628a1aed500ad3b94b248b7764e",
    "edits": [
     [
      366,
@@ -60020,7 +60088,7 @@
     [
      9264,
      "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Győrben és környékén. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.</p>",
-     "<p class=\"subpage-hero-desc\">Irodák, szállodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. Lakossági szőnyegtisztítást nem vállalunk.</p><p style=\"font-size:16px;line-height:1.55;margin:0 0 18px\"><strong>Minimum rendelés 25 000 Ft-tól.</strong><br>A pontos árat a méret és az állapot alapján adjuk meg.</p>"
+     "<p class=\"subpage-hero-desc\">Irodák, szállodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. Lakossági szőnyegtisztítást nem vállalunk.</p><p style=\"font-size:16px;line-height:1.55;margin:0 0 18px\"><strong>Megrendelés 25 000 Ft-tól.</strong><br>A pontos árat a méret és az állapot alapján adjuk meg.</p>"
     ],
     [
      10085,
@@ -60031,6 +60099,16 @@
      11085,
      ">Ipari szőnyegtisztítás árak</h2>",
      ">Céges szőnyegtisztítás díjai</h2>"
+    ],
+    [
+     11927,
+     "<h3 class=\"pricing-item-name\">Min. rendelés</h3>\n                    <div class=\"pricing-price\"><span>25 000</span> Ft-tól</div>\n                    <p class=\"pricing-note\">állapottól függő ár</p>",
+     "<h3 class=\"pricing-item-name\">Megrendelés</h3><div class=\"pricing-price\"><span>25 000</span> Ft-tól</div><p class=\"pricing-note\">céges ügyfeleknek</p>"
+    ],
+    [
+     12776,
+     "<h3 class=\"pricing-item-name\">Rendszeres szerződés</h3>\n                    <div class=\"pricing-price\"><span>Kedvezmény</span> </div>\n                    <p class=\"pricing-note\">állapottól függő ár</p>",
+     "<h3 class=\"pricing-item-name\">Rendszeres tisztítás</h3><div class=\"pricing-price\"><span>Egyedi ár</span></div><p class=\"pricing-note\">a gyakoriság alapján kérj ajánlatot</p>"
     ],
     [
      14516,
