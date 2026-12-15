@@ -92,7 +92,8 @@
   "patches/post/f42-balaton.json": "c9045192d7bc9dbc786f406d4b836f0a43f66199afb5f301da42ead669cf0ae4",
   "patches/post/f43-karrier.json": "e4a51428c694d870b362e49c6a13d0ba36669c1dd16241e282eba0d55fb586c6",
   "patches/post/f44-vendegvaltas.json": "e385eb0ab8014e34224bdbe905ba6830d53a11dab5320168fb68cbfcc4cf2557",
-  "patches/post/f45-korzetek.json": "f958f97069cbcd59a6f097836291eb7982e032c1547b8529422c1b444934a649"
+  "patches/post/f45-korzetek.json": "9fc1ffbd1503f46eeb17b407930c3cc22c297b8727b32f0dbcdb6bb1ec0e8c68",
+  "patches/post/f46-karpit-lastmod.json": "173ef002fb60b2eddc02550fb99deedfa5e9306b20a9a238dac460f5e50ea6f1"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -3372,7 +3373,9 @@
   "post/f45-korzetek.json#1": 1,
   "post/f45-korzetek.json#2": 1,
   "post/f45-korzetek.json#3": 1,
-  "post/f45-korzetek.json#4": 1
+  "post/f45-korzetek.json#4": 1,
+  "post/f46-karpit-lastmod.json#0": 30,
+  "post/f46-karpit-lastmod.json#1": 3
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -53836,12 +53839,177 @@
   },
   "sitemap.xml": {
    "beforeSha256": "d99c01d52caba764cdaffec820157217f2906157995c99d1513c6f47bbcba5d2",
-   "afterSha256": "701fdaeb900be6c4019e582f21652619e77df96d1ae447491b052f901e49d5fa",
+   "afterSha256": "9dfad6f0cc57cbb0d7acd293ae7e887d5d3d9615e55c3070e587bad0add970ca",
    "edits": [
+    [
+     1948,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-badacsony.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-badacsony.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2031,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-baja.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-baja.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2109,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonalmadi.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonalmadi.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2196,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonboglar.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonboglar.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2283,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonfoldvar.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonfoldvar.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2371,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonfured.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonfured.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2457,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonfuzfo.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonfuzfo.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2543,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonkenese.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonkenese.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2630,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonlelle.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonlelle.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2716,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonszemes.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-balatonszemes.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2803,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-dunafoldvar.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-dunafoldvar.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     2974,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-fonyod.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-fonyod.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
     [
      3047,
      "",
-     "  <url><loc>https://ecocleantisztito.hu/karpittisztitas-ajka.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-csorna.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-fertod.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-kapuvar.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-koszeg.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-sarvar.html</loc></url>\n"
+     "  <url><loc>https://ecocleantisztito.hu/karpittisztitas-ajka.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-csorna.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-fertod.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-kapuvar.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-koszeg.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-sarvar.html</loc><lastmod>2026-12-14</lastmod></url>\n"
+    ],
+    [
+     3054,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-gyor.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-gyor.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     3132,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-heviz.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-heviz.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     3211,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-kalocsa.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-kalocsa.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     3292,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-keszthely.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-keszthely.html</loc><lastmod>2026-12-14</lastmod>"
+    ],
+    [
+     3375,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-kiskoros.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-kiskoros.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     3457,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-komarom.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-komarom.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     3627,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-mosonmagyarovar.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-mosonmagyarovar.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     3716,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-paks.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-paks.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     3794,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-papa.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-papa.html</loc><lastmod>2026-12-14</lastmod>"
+    ],
+    [
+     3872,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-revfulop.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-revfulop.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     3954,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-siofok.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-siofok.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     4034,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-solt.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-solt.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     4112,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-sopron.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-sopron.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     4192,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-szekszard.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-szekszard.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     4275,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-szombathely.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-szombathely.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     4360,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-tapolca.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-tapolca.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     4441,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-tata.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-tata.html</loc><lastmod>2026-12-14</lastmod>"
+    ],
+    [
+     4519,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-tatabanya.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-tatabanya.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     4602,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-tihany.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-tihany.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     4682,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-veszprem.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-veszprem.html</loc><lastmod>2026-12-13</lastmod>"
+    ],
+    [
+     4764,
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-zamardi.html</loc>",
+     "<loc>https://ecocleantisztito.hu/karpittisztitas-zamardi.html</loc><lastmod>2026-12-13</lastmod>"
     ],
     [
      21674,

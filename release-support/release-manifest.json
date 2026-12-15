@@ -17434,8 +17434,8 @@
       "source": "site.webmanifest (existing icons and approved palette)"
     },
     "sitemap.xml": {
-      "sha256": "701fdaeb900be6c4019e582f21652619e77df96d1ae447491b052f901e49d5fa",
-      "bytes": 22493,
+      "sha256": "9dfad6f0cc57cbb0d7acd293ae7e887d5d3d9615e55c3070e587bad0add970ca",
+      "bytes": 23624,
       "source": "generated from active inventory"
     },
     "studio/assets/diszparna-l-kanapen.webp": {
@@ -18613,6 +18613,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "83d43e361e931cbfa88ffb329d82dbf4f20eb377646343d8dc68cc7a74b41208"
+    "sha256": "e81579f2eba24cc874e2eaf0e1e7b828bdcd3db9e6c418a41b98e218980303da"
   }
 }

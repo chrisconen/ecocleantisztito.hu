@@ -8,7 +8,7 @@
   {
     "glob": "sitemap.xml",
     "pattern": "(?=  <url><loc>https://ecocleantisztito\\.hu/karpittisztitas-gyor\\.html</loc>)",
-    "new": "  <url><loc>https://ecocleantisztito.hu/karpittisztitas-ajka.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-csorna.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-fertod.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-kapuvar.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-koszeg.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-sarvar.html</loc></url>\n",
+    "new": "  <url><loc>https://ecocleantisztito.hu/karpittisztitas-ajka.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-csorna.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-fertod.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-kapuvar.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-koszeg.html</loc><lastmod>2026-12-14</lastmod></url>\n  <url><loc>https://ecocleantisztito.hu/karpittisztitas-sarvar.html</loc><lastmod>2026-12-14</lastmod></url>\n",
     "why": "F45 · Hat önálló kárpitoldal, körzetlista és három helyi kérdés"
   },
   {
