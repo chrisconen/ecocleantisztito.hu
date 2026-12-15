@@ -75,7 +75,7 @@
   "patches/post/f21-szonyeg-gyor.json": "9346348fcb906b62e993458342d176027a1289b184a28f02b0ae3e9f2bf70309",
   "patches/post/f22-matrac-gyor.json": "80d08d90a02d5590517277e4d1bed1df46d8667094d685d43cfaf52a543025df",
   "patches/post/f23-takaritas-gyor.json": "0a6e29e2536ae0f3103b127f3b09edf4bb7be60a047540a3f176b674352a24fd",
-  "patches/post/f24-zr-local.json": "530ffa6121bc9ff04c6b6684bab8711be0987aba8ea16f0824b20e3727aab045",
+  "patches/post/f24-zr-local.json": "c7b696cd3e2b0a3b9921f699cfc114c305313251c2b80dee51fdff31cb41551a",
   "patches/post/f25-zone-40km.json": "7174804ff69f410e11c832ea0fb1dfe938be63763e335bf1fdea5414f0265289",
   "patches/post/f26-room.json": "8f63c042e1748aa8f345b1ed1c10dfde115bbffa068e02b5ffb04b560b628cbc",
   "patches/post/f28-b2b-band-gyor.json": "4304ceb83416ec103aa035b128ea1fbfb65db876d045e013b23c6ade0aca7c70",
@@ -83,10 +83,10 @@
   "patches/post/f30-quantity.json": "e98602dfb41f8e4f411dd90035984df72b0da8512fd10c03d2a8e4b036268f60",
   "patches/post/f33-movar.json": "b34b5d02dc4b176f0eb12b6513940fffd064e5fd30e54c6594eead77de968243",
   "patches/post/f34-local-zones.json": "a5908e066d0d1c27ed92606b6f59af68dd6f8765ddd5a7776286a9271732c77c",
-  "patches/post/f35-terms.json": "d4f443e1b1b751eb3c7ec17959749d4abb94fcbc35cfe52fdc7131d5133b1227",
+  "patches/post/f35-terms.json": "0db0bf44204fc4a1eae86e80fc1f3709fd580894b773305f76763d62a34dc9d8",
   "patches/post/f36-gyor-service.json": "269d2fc51c1af473f3654b74fb249a8dc343c4a85af2c809f80df375c6afbe64",
-  "patches/post/f37-vas.json": "dc439087fab4a2d7c0dcfe2a0966feb93e862a430345ab776dbd83465ee50124",
-  "patches/post/f38-sopron.json": "32660618f3d1d0430ddf1479f805462bb53e7620664a4b414cc61d1c5da66bdf",
+  "patches/post/f37-vas.json": "b15e72c8d1c0d0d4ca35f97a24aa5d9da6ee206176f729f065426f085be89fd1",
+  "patches/post/f38-sopron.json": "66de8fb56d502f237ef309322f0ecfb87517b0502347c222ca9cfeb7a6720b6c",
   "patches/post/f39-keszthely.json": "b8d670713d52083d18616a4995cbd920979b46f30938fe3554e103446f42cf1d",
   "patches/post/f40-papa.json": "8afb6255058f6828c98156348f5f202b572a61a4ff6ea123fbd0d3254d789714",
   "patches/post/f42-balaton.json": "7414b9a5b0dceb416452d4f9db5d73519d25214539ede666505464c42c16bbbb",
@@ -95,8 +95,9 @@
   "patches/post/f45-korzetek.json": "9fc1ffbd1503f46eeb17b407930c3cc22c297b8727b32f0dbcdb6bb1ec0e8c68",
   "patches/post/f46-karpit-lastmod.json": "4cf4e8294087eabb7aba2f5962c481204ed79b737e063fa272992bd80526fc97",
   "patches/post/f47-harom-varos.json": "b63cd0cbb3caa1890ecd313d242952d9b2e7080220da991c90cb142f9c17c100",
-  "patches/post/f48-varosi-arak.json": "79e7887e43095e7923c464161d6cb1e0670b7bc8b23df8aa4098e8a392f1808f",
-  "patches/post/f49-gyor.json": "49c19d59198b073bd221d2c99348441d62dadf82c9fadad6aa154207e3aedfc2"
+  "patches/post/f48-varosi-arak.json": "25b9cf1b7891b363d85ea08f78ca440484513cb6ffa8de1a224edda94dc3f9e1",
+  "patches/post/f49-gyor.json": "aa0dda148de76fd57d12ec05898da319b45ce1ac0aa37a2753124d092fd5a54c",
+  "patches/post/f50-balaton-nyugat.json": "ac79501c8cc1603b06e6efcdc0a05bc3040f0755442a029566f69736ddcf58b3"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -1280,16 +1281,16 @@
   "post/f35-terms.json#16": 17,
   "post/f35-terms.json#17": 17,
   "post/f35-terms.json#18": 17,
-  "post/f35-terms.json#19": 17,
+  "post/f35-terms.json#19": 13,
   "post/f35-terms.json#2": 41,
-  "post/f35-terms.json#20": 17,
-  "post/f35-terms.json#21": 17,
-  "post/f35-terms.json#22": 17,
-  "post/f35-terms.json#23": 17,
-  "post/f35-terms.json#24": 17,
-  "post/f35-terms.json#25": 17,
-  "post/f35-terms.json#26": 17,
-  "post/f35-terms.json#27": 17,
+  "post/f35-terms.json#20": 13,
+  "post/f35-terms.json#21": 13,
+  "post/f35-terms.json#22": 13,
+  "post/f35-terms.json#23": 13,
+  "post/f35-terms.json#24": 13,
+  "post/f35-terms.json#25": 13,
+  "post/f35-terms.json#26": 13,
+  "post/f35-terms.json#27": 13,
   "post/f35-terms.json#28": 17,
   "post/f35-terms.json#29": 23,
   "post/f35-terms.json#3": 17,
@@ -1303,7 +1304,7 @@
   "post/f35-terms.json#37": 8,
   "post/f35-terms.json#38": 8,
   "post/f35-terms.json#39": 14,
-  "post/f35-terms.json#4": 17,
+  "post/f35-terms.json#4": 13,
   "post/f35-terms.json#40": 42,
   "post/f35-terms.json#41": 2,
   "post/f35-terms.json#42": 17,
@@ -1343,7 +1344,6 @@
   "post/f37-vas.json#0": 2,
   "post/f37-vas.json#1": 2,
   "post/f37-vas.json#2": 1,
-  "post/f37-vas.json#3": 1,
   "post/f38-sopron.json#0": 1,
   "post/f38-sopron.json#1": 1,
   "post/f38-sopron.json#10": 1,
@@ -1363,7 +1363,6 @@
   "post/f38-sopron.json#23": 1,
   "post/f38-sopron.json#24": 1,
   "post/f38-sopron.json#25": 1,
-  "post/f38-sopron.json#26": 1,
   "post/f38-sopron.json#3": 1,
   "post/f38-sopron.json#4": 1,
   "post/f38-sopron.json#5": 1,
@@ -3833,7 +3832,7 @@
   "post/f49-gyor.json#0": 1,
   "post/f49-gyor.json#1": 1,
   "post/f49-gyor.json#10": 1,
-  "post/f49-gyor.json#11": 1,
+  "post/f49-gyor.json#11": 7,
   "post/f49-gyor.json#2": 2,
   "post/f49-gyor.json#3": 1,
   "post/f49-gyor.json#4": 1,
@@ -3841,7 +3840,53 @@
   "post/f49-gyor.json#6": 1,
   "post/f49-gyor.json#7": 1,
   "post/f49-gyor.json#8": 1,
-  "post/f49-gyor.json#9": 1
+  "post/f49-gyor.json#9": 1,
+  "post/f50-balaton-nyugat.json#0": 1,
+  "post/f50-balaton-nyugat.json#1": 2,
+  "post/f50-balaton-nyugat.json#10": 2,
+  "post/f50-balaton-nyugat.json#11": 1,
+  "post/f50-balaton-nyugat.json#12": 1,
+  "post/f50-balaton-nyugat.json#13": 1,
+  "post/f50-balaton-nyugat.json#14": 1,
+  "post/f50-balaton-nyugat.json#15": 1,
+  "post/f50-balaton-nyugat.json#16": 1,
+  "post/f50-balaton-nyugat.json#17": 1,
+  "post/f50-balaton-nyugat.json#18": 1,
+  "post/f50-balaton-nyugat.json#19": 2,
+  "post/f50-balaton-nyugat.json#2": 1,
+  "post/f50-balaton-nyugat.json#20": 1,
+  "post/f50-balaton-nyugat.json#21": 1,
+  "post/f50-balaton-nyugat.json#22": 1,
+  "post/f50-balaton-nyugat.json#23": 1,
+  "post/f50-balaton-nyugat.json#24": 1,
+  "post/f50-balaton-nyugat.json#25": 1,
+  "post/f50-balaton-nyugat.json#26": 1,
+  "post/f50-balaton-nyugat.json#27": 1,
+  "post/f50-balaton-nyugat.json#28": 2,
+  "post/f50-balaton-nyugat.json#29": 1,
+  "post/f50-balaton-nyugat.json#3": 1,
+  "post/f50-balaton-nyugat.json#30": 1,
+  "post/f50-balaton-nyugat.json#31": 2,
+  "post/f50-balaton-nyugat.json#32": 1,
+  "post/f50-balaton-nyugat.json#33": 1,
+  "post/f50-balaton-nyugat.json#34": 2,
+  "post/f50-balaton-nyugat.json#35": 1,
+  "post/f50-balaton-nyugat.json#36": 1,
+  "post/f50-balaton-nyugat.json#37": 1,
+  "post/f50-balaton-nyugat.json#38": 1,
+  "post/f50-balaton-nyugat.json#39": 1,
+  "post/f50-balaton-nyugat.json#4": 1,
+  "post/f50-balaton-nyugat.json#40": 1,
+  "post/f50-balaton-nyugat.json#41": 1,
+  "post/f50-balaton-nyugat.json#42": 1,
+  "post/f50-balaton-nyugat.json#43": 1,
+  "post/f50-balaton-nyugat.json#44": 1,
+  "post/f50-balaton-nyugat.json#45": 1,
+  "post/f50-balaton-nyugat.json#5": 1,
+  "post/f50-balaton-nyugat.json#6": 1,
+  "post/f50-balaton-nyugat.json#7": 1,
+  "post/f50-balaton-nyugat.json#8": 1,
+  "post/f50-balaton-nyugat.json#9": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -28081,7 +28126,7 @@
   },
   "index.html": {
    "beforeSha256": "9a36198ff342d24e7ad41feff9af827ee0981a9275bb31f7aa26dff52f420570",
-   "afterSha256": "7eb6c744e1874a535fc7fba6542d0748db7238b7d2f4e5e3ae198e852a6a298d",
+   "afterSha256": "aa24d00757abbf5e280dda7e5408189031f58db3cd7af99a6b696a22476c349a",
    "edits": [
     [
      856,
@@ -28179,9 +28224,29 @@
      "<strong>5,0 ★ Google</strong>\n                            <span>219 vélemény</span>"
     ],
     [
+     54836,
+     "Mindenhol ott vagyunk Észak-Nyugat Magyarországon!",
+     "Hol szeretnél tisztítást kérni?"
+    ],
+    [
      59884,
      "<h3>Veszprém</h3>\n                    </a>",
      "<h3>Veszprém</h3>\n                    </a>\n                </div>\n                <div class=\"coverage-grid\">\n                    <a href=\"karpittisztitas-ajka.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Ajka</h3>\n                    </a>\n                    <a href=\"karpittisztitas-csorna.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Csorna</h3>\n                    </a>\n                    <a href=\"karpittisztitas-fertod.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Fertőd</h3>\n                    </a>\n                    <a href=\"karpittisztitas-kapuvar.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Kapuvár</h3>\n                    </a>\n                    <a href=\"karpittisztitas-koszeg.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Kőszeg</h3>\n                    </a>\n                    <a href=\"karpittisztitas-sarvar.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Sárvár</h3>\n                    </a>"
+    ],
+    [
+     61222,
+     "",
+     "<a href=\"karpittisztitas-balatonfuzfo.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Balatonfűzfő</h3>\n                    </a>\n                    <a href=\"karpittisztitas-balatonkenese.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Balatonkenese</h3>\n                    </a>\n                    "
+    ],
+    [
+     64601,
+     "",
+     "<a href=\"karpittisztitas-balatonboglar.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Balatonboglár</h3>\n                    </a>\n                    <a href=\"karpittisztitas-balatonszemes.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Balatonszemes</h3>\n                    </a>\n                    "
+    ],
+    [
+     67378,
+     "<h3>Tapolca</h3>\n                    </a>\n                </div>",
+     "<h3>Tapolca</h3>\n                    </a>\n                </div><nav aria-label=\"Balatoni céges szőnyegtisztítás\" style=\"margin-top:32px;text-align:center\"><h3>Céges szőnyegtisztítás a Balatonnál</h3><div style=\"display:flex;flex-wrap:wrap;justify-content:center;margin-top:8px\"><a href=\"szonyegtisztitas-balatonboglar.html\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 12px\">Balatonboglár</a><a href=\"szonyegtisztitas-balatonfuzfo.html\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 12px\">Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonkenese.html\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 12px\">Balatonkenese</a><a href=\"szonyegtisztitas-balatonszemes.html\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 12px\">Balatonszemes</a></div></nav>"
     ],
     [
      68329,
@@ -29695,8 +29760,13 @@
   },
   "karpittisztitas-balatonboglar.html": {
    "beforeSha256": "aedc3c42170fbb58cc80577024425d866ffc2ae369db16224af79e24c1ddc882",
-   "afterSha256": "cf90d14e06358dc7b4cebe45069fff0e5a3ee6bdbfb885d4cff69bb857c28957",
+   "afterSha256": "30e39569f2b8c4ee7b1c78ed6784b0cd3c70f0870bc2aebe0f59612e91afbfeb",
    "edits": [
+    [
+     366,
+     "",
+     "<style>\n@media(max-width:480px) and (max-height:730px){\n .gyor-hero-copy .gyor-eyebrow{display:none}\n .gyor-hero-copy .gyor-lead{margin-top:8px}\n .gyor-hero-copy .gyor-rating-link{margin-block:4px}\n .gyor-hero-copy .gyor-prices{margin-top:8px}\n .gyor-hero-copy .gyor-travel{margin-top:8px}\n}\n</style>\n<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n const calc=document.querySelector('[data-studio-configurator]');\n if(!calc)return;\n const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');\n if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);\n calc.tabIndex=-1;\n\n document.addEventListener('click',function(e){\n  const a=e.target.closest('a[href=\"#studio-kalkulator\"]');\n  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;\n  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;\n  e.preventDefault();\n  e.stopPropagation();\n  calc.focus({preventScroll:true});\n  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});\n  // Reference photos above the calculator may finish loading after the jump.\n  const watcher=new AbortController();\n  const stop=()=>watcher.abort();\n  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});\n  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};\n  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});\n  requestAnimationFrame(align);\n  setTimeout(align,300);\n  setTimeout(stop,1400);\n },true);\n});\n</script>"
+    ],
     [
      402,
      " – 18 000 Ft-tól | ECO Clean",
@@ -29858,9 +29928,14 @@
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
     ],
     [
+     15545,
+     "<h1>Kárpittisztítás<br><span class=\"regional-city-name\">Balatonbogláron.</span><br><em>Látható különbséggel.</em></h1>",
+     "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Balatonbogláron</em></h1>"
+    ],
+    [
      15672,
      "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
-     "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonbogláron 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonboglar.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonbogláron →</a></p>"
+     "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>"
     ],
     [
      16190,
@@ -29888,9 +29963,19 @@
      "Kiszállás: 3 500–6 500 Ft, a választott körzettől függően."
     ],
     [
-     16969,
-     "<div class=\"gyor-actions\">",
-     "<form class=\"eco-zip\" data-eco-zip data-city=\"balatonboglar\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonboglar\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonboglar\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonboglar\" placeholder=\"pl. Balatonboglár vagy 8630\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonboglar\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
+     17044,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
+    ],
+    [
+     17147,
+     "Inkább telefonálok</a>",
+     "Telefonálok</a>"
+    ],
+    [
+     17184,
+     "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
+     "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"balatonboglar\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonboglar\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonboglar\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonboglar\" placeholder=\"pl. Balatonboglár vagy 8630\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonboglar\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-balatonboglar.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Balatonbogláron →</a>"
     ],
     [
      17497,
@@ -29923,29 +30008,9 @@
      "Ebédlőszék: <strong>2 500 Ft</strong>"
     ],
     [
-     41838,
-     "Vendégváltás közötti expressz tisztítás",
-     "Expressz igény előzetes egyeztetéssel"
-    ],
-    [
-     41910,
-     ">Allergén mentesítés atkaírtással<",
-     ">Atka- és allergénkezelés<"
-    ],
-    [
-     42043,
-     "Airbnb/Booking szállásadók kedvezménye",
-     "Egyedi ajánlat szállásadóknak"
-    ],
-    [
-     42850,
-     "Éjszakai/hajnali munkavégzés lehetséges",
-     "Éjszakai vagy hajnali időpont egyeztetése"
-    ],
-    [
-     43273,
-     "Biztonságos tisztítás\n                        babáknak, kismamáknak és házi kedvenceknek is.",
-     "Tisztítás a frissebb, tisztább kárpitért."
+     39836,
+     "<section class=\"industry-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Specializáció</div>\n                <h2 class=\"section-title\">Balaton<wbr>boglár-specifikus tisztítási megoldások</h2>\n                <p class=\"section-description\">A Balaton<wbr>boglár különleges környezete és turisztikai jellege speciális\n                    tisztítási igényeket támaszt. Minden iparágra szabott megoldásaink garantálják a tökéletes\n                    eredményt.</p>\n            </div>\n\n            <div class=\"industry-grid\">\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Borászatok &amp; Borkóstolók</h3>\n                    <p>A balatonboglari borászatok borkóstoló terei, fogadóhelyiségei különleges bánásmódot igényelnek. A\n                        borfoltok, élelmiszermaradványok és a vendég<wbr>forgalom okozta szennyeződések szakszerű\n                        eltávolítása.</p>\n                    <ul class=\"industry-features\">\n                        <li>Borfolt eltávolítás speciális kezeléssel</li>\n                        <li>Élelmiszer-biztos tisztítószerek</li>\n                        <li>Szezon előtti nagytakarítás</li>\n                        <li>Éves karbantartási szerződés</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Turistaházak &amp; Szállások</h3>\n                    <p>A Balaton<wbr>boglár környéki nyaralók, apartmanok és turistaházak vendég<wbr>váltás közötti frissítése\n                        kulcsfontosságú. Gyors, hatékony tisztítás minimális kiesési idővel.</p>\n                    <ul class=\"industry-features\">\n                        <li>Vendégváltás közötti expressz tisztítás</li>\n                        <li>Allergén mentesítés atkaírtással</li>\n                        <li>Szezonnyitás/zárás nagytakarítás</li>\n                        <li>Airbnb/Booking szállásadók kedvezménye</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Éttermek &amp; Vendéglátóhelyek</h3>\n                    <p>A balatonboglari éttermek, teraszok, panorámás vendég<wbr>látóhelyek kiemelt tisztasági elvárásait\n                        teljesítjük. HACCP-kompatibilis, élelmiszer-biztos tisztítás.</p>\n                    <ul class=\"industry-features\">\n                        <li>Étterem székek és padok tisztítása</li>\n                        <li>Terasz bútorok frissítése</li>\n                        <li>Szezon előtti komplex felkészítés</li>\n                        <li>Éjszakai/hajnali munkavégzés lehetséges</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Magánlakások &amp; Családi házak</h3>\n                    <p>A helyi lakosok és nyaralótulajdonosok otthonának rendszeres karbantartása. Biztonságos tisztítás\n                        babáknak, kismamáknak és házi kedvenceknek is.</p>\n                    <ul class=\"industry-features\">\n                        <li>Allergiás családoknak ajánlott</li>\n                        <li>Háziállat-szag semlegesítés</li>\n                        <li>Gyermekbiztos tisztítószerek</li>\n                        <li>Rugalmas időpontok</li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n    </section>",
+     "<section class=\"industry-section\" aria-label=\"Kiszállás és időpont\"><div class=\"section-container\" style=\"max-width:980px\">\n<div class=\"section-header\"><div class=\"section-label\">Balatonboglár és környéke</div><h2 class=\"section-title\">A nyaraló kulcsa másnál van?</h2><p class=\"section-description\">Egyeztesd, ki enged be minket és ki tud utána szellőztetni. Ha a következő vendégek érkezéséig kevés idő marad, ezt foglalás előtt jelezd.</p></div>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;color:#234539\">\n<article style=\"padding:24px;background:#f5f4ed;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Kiszállás a környéken</h3><p>Szőlősgyörökön és Gyugyon a kiszállás 4 500&nbsp;Ft. Egy kétszemélyes szófa tisztítása így összesen <strong>15 000&nbsp;Ft</strong>, extrák nélkül.</p><a style=\"color:inherit;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#eco-zip-balatonboglar\">Másik települést keresek →</a></article>\n<article style=\"padding:24px;background:#edf2eb;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Mikor használható újra a bútor?</h3><p>Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet és a szellőzés is számít. Vendégváltásnál hagyj időt a teljes száradásra.</p><a class=\"gyor-button\" style=\"background:none;color:inherit;padding:0;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#studio-kalkulator\">Ár és foglalás →</a></article></div></div></section>"
     ],
     [
      44694,
@@ -30103,24 +30168,9 @@
      "<h3>Prémium minőség</h3>\n                    <p>Nem ismerünk kompromisszumot: az első alkalommal mindent megteszünk, amit az anyag elbír.</p>"
     ],
     [
-     81039,
-     "eltávolítjuk a szennyeződések 99,9%-át,\n                        beleértve az atkákat, azok petéit és ürülékét is.",
-     "csökkentjük a felgyűlt por, bőrhám és atkaallergén mennyiségét."
-    ],
-    [
-     81340,
-     "allergiamentes környezetet szeretnének biztosítani",
-     "frissebb, tisztább környezetet szeretnének biztosítani"
-    ],
-    [
-     82177,
-     "Gyorsan szárad (4-6 óra alatt használható)",
-     "Nedves tisztítás után általában 4–12 óra száradás"
-    ],
-    [
-     83129,
-     "is kínálunk kedvezményes áron.",
-     "is kínálunk egyedi írásos ajánlat alapján."
+     78808,
+     "    <!-- HELYI JELLEGZETESSÉGEK SZEKCIÓ - BŐVÍTETT -->\n    <section class=\"why-us-detailed\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <h2 class=\"section-title\">Miért több ez, mint egyszerű kárpittisztítás?</h2>\n                <p class=\"section-description\">Balaton<wbr>boglár, a magyar borkultúra fellegvára és vulkanikus tanúhegy,\n                    különleges tisztítási igényeket támaszt.</p>\n            </div>\n\n            <div class=\"content-blocks\">\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-phone\" aria-hidden=\"true\"></span> A Balaton<wbr>boglár egyedi kihívásai</h3>\n                    <p>Balaton<wbr>boglár nem csupán egy település – ez egy <strong>UNESCO Világörökség-várományos\n                            borvidék</strong> szíve, ahol a vulkanikus talaj, a mikroklíma és a Balaton közelsége\n                        egyedülálló környezetet teremt. Az itt található <strong>borászatok, pincészetek, panorámás\n                            éttermek és prémium szálláshelyek</strong> speciális tisztítási megoldást igényelnek.</p>\n                    <p>A turistaforgalom és a vendég<wbr>látás okozta intenzív használat, a borfoltok, az\n                        élelmiszermaradványok és a poratkák gyors szaporodása mind olyan kihívások, amelyekre az ECO\n                        Clean technológiája ad választ. <strong>Több mint 50 balatonboglari borászat és szálláshely</strong>\n                        bízik bennünk évről évre.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-shield\" aria-hidden=\"true\"></span> A \"láthatatlan ellenség\" elleni védelem</h3>\n                    <p>A <strong>Balaton-parti mikroklíma</strong> – a magas páratartalom és a hőmérséklet-ingadozás –\n                        ideális táptalajt biztosít a poratkáknak és allergéneknek. Egy átlagos kanapéban <strong>akár 2\n                            millió poratka</strong> is élhet, amelyek ürüléke súlyos allergiás reakciókat válthat ki.\n                    </p>\n                    <p>Speciális <strong>ipari extrakciós gépeinkkel</strong> eltávolítjuk a szennyeződések 99,9%-át,\n                        beleértve az atkákat, azok petéit és ürülékét is. A tisztítás után kérésre <strong>tanúsítványt\n                            adunk az atkaírtás eredményéről</strong> – ez különösen fontos szállásadók számára, akik\n                        allergiamentes környezetet szeretnének biztosítani vendég<wbr>eiknek.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> High-Tech ipari technológia a hegy lábánál</h3>\n                    <p>Nagynyomású <strong>extrakciós gépeink</strong> és <strong>bio-aktív tisztítószereink</strong> a\n                        jövő technológiáját hozzák el Balaton<wbr>boglárra. Ez nem a hagyományos \"szőnyegtisztítás\" – ez\n                        precíziós mélytisztítás, amely:</p>\n                    <ul data-legacy-style=\"12\">\n                        <li>Nem áztatja el a kárpitot (minimális nedvességbevitel)</li>\n                        <li>Nem hagy vegyszerszagot (100% természetes alapanyagok)</li>\n                        <li>Gyorsan szárad (4-6 óra alatt használható)</li>\n                        <li>Megőrzi a szövet eredeti textúráját és színét</li>\n                    </ul>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Borfolt? Vörösbor-katasztrófa? Nem probléma!</h3>\n                    <p>A Balaton<wbr>boglár borvidék szívében különösen gyakori kihívás a <strong>borfoltok kezelése</strong>.\n                        Legyen szó vörösbor, rozé vagy akár szőlőmust okozta szennyeződésről, speciális enzimes\n                        kezelésünk hatékonyan oldja és távolítja el a makacs foltokat anélkül, hogy károsítaná a kárpit\n                        szövetét.</p>\n                    <p>Borászatok, borkóstolók és éttermek számára <strong>szezon előtti nagytakarítást</strong> és\n                        <strong>éves karbantartási szerződéseket</strong> is kínálunk kedvezményes áron.\n                    </p>\n                </div>\n            </div>\n        </div>\n    </section>\n",
+     ""
     ],
     [
      89123,
@@ -30178,34 +30228,14 @@
      ">Atka- és allergénkezelési tanúsítvány<"
     ],
     [
-     95026,
-     "Főszezon – szállások vendég<wbr>váltás közötti expressz tisztítása. Gyors száradás a meleg időnek\n                        köszönhetően (3-4 óra).",
-     "Két vendég között a tisztításon felül a száradásra is hagyj időt. Nedves kezelés után ez általában 4–12 óra."
-    ],
-    [
-     95292,
-     "Expressz szolgáltatás elérhető +20%-ért",
-     "Sürgős munkához kérj írásos ajánlatot."
-    ],
-    [
-     95861,
-     "Borászatoknak kedvezményes csomagok!",
-     "Borászatoknak egyedi ajánlatot adunk."
-    ],
-    [
-     96161,
-     "Holtszezon – ideális időszak a nagy volumenű munkákra. Szállodák, panziók teljes bútor-felújítása\n                        kedvezményes áron.",
-     "A csendesebb téli napokra előre megtervezhetjük a szálloda vagy panzió bútorainak tisztítását."
-    ],
-    [
-     96422,
-     "-15% téli kedvezmény januárban!",
-     "A januári munkákra kérj írásos ajánlatot."
-    ],
-    [
-     99117,
-     "Az\n                        atkaírtás után látható javulás állt be a tüneteiben. ",
+     93669,
+     "    <!-- ÚJ: SZEZONALITÁS SZEKCIÓ -->\n    <section class=\"seasonal-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Szezonális tanácsok</div>\n                <h2 class=\"section-title\">Mikor érdemes tisztíttatni Balaton<wbr>bogláron?</h2>\n                <p class=\"section-description\">A balatonboglari szezonalitás figyelembevételével optimalizáljuk a tisztítási\n                    időpontokat.</p>\n            </div>\n\n            <div class=\"seasonal-grid\">\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Tavasz (márc-máj)</h3>\n                    <p>Szezonnyitás előtti nagytakarítás ideje. Ideális a borászatok, szállások és éttermek\n                        felkészítésére a turistaszezonra.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Foglalj 2-3 héttel előre – nagy a kereslet!</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Nyár (jún-aug)</h3>\n                    <p>Főszezon – szállások vendég<wbr>váltás közötti expressz tisztítása. Gyors száradás a meleg időnek\n                        köszönhetően (3-4 óra).</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Expressz szolgáltatás elérhető +20%-ért</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Ősz (szept-nov)</h3>\n                    <p>Szezonzárás és szüreti rendezvények utáni tisztítás. Borfoltok, vendég<wbr>forgalom okozta\n                        szennyeződések eltávolítása.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Borászatoknak kedvezményes csomagok!</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Tél (dec-feb)</h3>\n                    <p>Holtszezon – ideális időszak a nagy volumenű munkákra. Szállodák, panziók teljes bútor-felújítása\n                        kedvezményes áron.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> -15% téli kedvezmény januárban!</div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n",
      ""
+    ],
+    [
+     96620,
+     "<section class=\"testimonials-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Ügyfeleink mondták</div>\n                <h2 class=\"section-title\">200+ 5*-os értékelés Balaton<wbr>bogláron és környékén</h2>\n                <p class=\"section-description\">Borászatok, szállásadók és magánszemélyek véleménye a szolgáltatásunkról.\n                </p>\n            </div>\n\n            <div class=\"testimonials-grid\">\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"A borkóstolónk kanapéi és foteljei évek óta kapják a borfoltokat. Az\n                        ECO Clean csapata minden foltot eltávolított, a bútorok pedig úgy néznek ki, mint újak. Azóta\n                        minden szezon előtt hívjuk őket.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">SZ</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Szabó István</h4>\n                            <span>Szent György-hegy Pincészet, Balatonboglár</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Airbnb szállásadóként kulcsfontosságú a gyors vendég<wbr>váltás. Az ECO\n                        Clean reggel tisztít, délutánra száraz minden, és a vendég<wbr>ek mindig dicsérik a friss, tiszta\n                        bútorokat. Megbízható partner!\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">KA</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Kovács Anna</h4>\n                            <span>Panoráma Apartman, Badacsonyörs</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Allergiás gyermekünk miatt kerestünk vegyszermentes megoldást. Az\n                        atkaírtás után látható javulás állt be a tüneteiben. A tanúsítvány is nagyon hasznos volt az\n                        orvos számára.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">NP</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Nagy Péterné</h4>\n                            <span>Magánszemély, Balatonboglár</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Éttermünk 40 kárpitozott székét tavasszal és ősszel is\n                        megtisztíttatjuk. A csapat professzionális, gyors, és a hajnali munkavégzést is vállalják, hogy\n                        ne zavarjuk a vendég<wbr>eket.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">TM</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Tóth Mihály</h4>\n                            <span>Balatonboglári Panoráma Étterem</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"A kutyánk kedvenc helye a kanapé volt – a szagot és a szőrt is\n                        tökéletesen eltávolították. Nem gondoltam volna, hogy ennyire visszaállítható egy ilyen állapotú\n                        bútor!\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">BJ</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Balogh Judit</h4>\n                            <span>Magánszemély, Ábrahámhegy</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"10 éve működtetjük a panziókat, és ez a legjobb tisztítószolgáltatás,\n                        amit valaha kipróbáltunk. A vendég<wbr>ek visszajelzései alapján éves szerződést kötöttünk velük.\"\n                    </p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">VG</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Varga Gábor</h4>\n                            <span>Vulkán Panzió, Badacsonytomaj</span>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>",
+     "<section class=\"testimonials-section\" style=\"text-align:center;padding:36px 16px\"><h2 class=\"section-title\">Ügyfeleink tapasztalatai</h2><a style=\"display:inline-block;margin-top:14px;color:inherit;text-decoration:underline\" href=\"https://maps.google.com/?cid=10581696163890001047\" target=\"_blank\" rel=\"noopener noreferrer\">Az ECO Clean Google-véleményei →</a></section>"
     ],
     [
      102256,
@@ -30306,6 +30336,11 @@
      129464,
      "<script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">",
      "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=8eae1439c697\" defer=\"\"></script><script src=\"ui/summary-qty.js?v=b9d3c9dc79bd\" defer=\"\"></script><script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">"
+    ],
+    [
+     130348,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
     ],
     [
      130481,
@@ -31563,8 +31598,13 @@
   },
   "karpittisztitas-balatonfuzfo.html": {
    "beforeSha256": "6ab81e52f00a011e35605d44576f3e8608b739b672c4b015b117bfd720af1b0c",
-   "afterSha256": "63329c2d6e9ecf27f9b0ee2946cfd9abdd5f066cb68533f07356f8455dbf1fc4",
+   "afterSha256": "9ce056cbe6c460c918a243865505bfbffbc50b271c280742c68258fcb918d71c",
    "edits": [
+    [
+     366,
+     "",
+     "<style>\n@media(max-width:480px) and (max-height:730px){\n .gyor-hero-copy .gyor-eyebrow{display:none}\n .gyor-hero-copy .gyor-lead{margin-top:8px}\n .gyor-hero-copy .gyor-rating-link{margin-block:4px}\n .gyor-hero-copy .gyor-prices{margin-top:8px}\n .gyor-hero-copy .gyor-travel{margin-top:8px}\n}\n</style>\n<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n const calc=document.querySelector('[data-studio-configurator]');\n if(!calc)return;\n const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');\n if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);\n calc.tabIndex=-1;\n\n document.addEventListener('click',function(e){\n  const a=e.target.closest('a[href=\"#studio-kalkulator\"]');\n  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;\n  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;\n  e.preventDefault();\n  e.stopPropagation();\n  calc.focus({preventScroll:true});\n  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});\n  // Reference photos above the calculator may finish loading after the jump.\n  const watcher=new AbortController();\n  const stop=()=>watcher.abort();\n  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});\n  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};\n  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});\n  requestAnimationFrame(align);\n  setTimeout(align,300);\n  setTimeout(stop,1400);\n },true);\n});\n</script>"
+    ],
     [
      401,
      " – 18 000 Ft-tól | ECO Clean",
@@ -31721,9 +31761,14 @@
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
     ],
     [
+     15488,
+     "<h1>Kárpittisztítás<br><span class=\"regional-city-name\">Balatonfűzfőn.</span><br><em>Látható különbséggel.</em></h1>",
+     "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Balatonfűzfőn</em></h1>"
+    ],
+    [
      15613,
      "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
-     "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonfűzfőn 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonfuzfo.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonfűzfőn →</a></p>"
+     "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>"
     ],
     [
      16131,
@@ -31751,9 +31796,19 @@
      "Kiszállás: 3 500–6 500 Ft, a választott körzettől függően."
     ],
     [
-     16910,
-     "<div class=\"gyor-actions\">",
-     "<form class=\"eco-zip\" data-eco-zip data-city=\"balatonfuzfo\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonfuzfo\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonfuzfo\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonfuzfo\" placeholder=\"pl. Balatonfűzfő vagy 8175\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonfuzfo\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
+     16985,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
+    ],
+    [
+     17088,
+     "Inkább telefonálok</a>",
+     "Telefonálok</a>"
+    ],
+    [
+     17125,
+     "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
+     "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"balatonfuzfo\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonfuzfo\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonfuzfo\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonfuzfo\" placeholder=\"pl. Balatonfűzfő vagy 8175\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonfuzfo\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-balatonfuzfo.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Balatonfűzfőn →</a>"
     ],
     [
      17438,
@@ -31786,29 +31841,9 @@
      "Ebédlőszék: <strong>2 500 Ft</strong>"
     ],
     [
-     41768,
-     "Vendégváltás közötti expressz tisztítás",
-     "Expressz igény előzetes egyeztetéssel"
-    ],
-    [
-     41840,
-     ">Allergén mentesítés atkaírtással<",
-     ">Atka- és allergénkezelés<"
-    ],
-    [
-     41973,
-     "Airbnb/Booking szállásadók kedvezménye",
-     "Egyedi ajánlat szállásadóknak"
-    ],
-    [
-     42779,
-     "Éjszakai/hajnali munkavégzés lehetséges",
-     "Éjszakai vagy hajnali időpont egyeztetése"
-    ],
-    [
-     43202,
-     "Biztonságos tisztítás\n                        babáknak, kismamáknak és házi kedvenceknek is.",
-     "Tisztítás a frissebb, tisztább kárpitért."
+     39770,
+     "<section class=\"industry-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Specializáció</div>\n                <h2 class=\"section-title\">Balaton<wbr>fűzfő-specifikus tisztítási megoldások</h2>\n                <p class=\"section-description\">A Balaton<wbr>fűzfő különleges környezete és turisztikai jellege speciális\n                    tisztítási igényeket támaszt. Minden iparágra szabott megoldásaink garantálják a tökéletes\n                    eredményt.</p>\n            </div>\n\n            <div class=\"industry-grid\">\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Borászatok &amp; Borkóstolók</h3>\n                    <p>A balatonfuzfoi borászatok borkóstoló terei, fogadóhelyiségei különleges bánásmódot igényelnek. A\n                        borfoltok, élelmiszermaradványok és a vendég<wbr>forgalom okozta szennyeződések szakszerű\n                        eltávolítása.</p>\n                    <ul class=\"industry-features\">\n                        <li>Borfolt eltávolítás speciális kezeléssel</li>\n                        <li>Élelmiszer-biztos tisztítószerek</li>\n                        <li>Szezon előtti nagytakarítás</li>\n                        <li>Éves karbantartási szerződés</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Turistaházak &amp; Szállások</h3>\n                    <p>A Balaton<wbr>fűzfő környéki nyaralók, apartmanok és turistaházak vendég<wbr>váltás közötti frissítése\n                        kulcsfontosságú. Gyors, hatékony tisztítás minimális kiesési idővel.</p>\n                    <ul class=\"industry-features\">\n                        <li>Vendégváltás közötti expressz tisztítás</li>\n                        <li>Allergén mentesítés atkaírtással</li>\n                        <li>Szezonnyitás/zárás nagytakarítás</li>\n                        <li>Airbnb/Booking szállásadók kedvezménye</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Éttermek &amp; Vendéglátóhelyek</h3>\n                    <p>A balatonfuzfoi éttermek, teraszok, panorámás vendég<wbr>látóhelyek kiemelt tisztasági elvárásait\n                        teljesítjük. HACCP-kompatibilis, élelmiszer-biztos tisztítás.</p>\n                    <ul class=\"industry-features\">\n                        <li>Étterem székek és padok tisztítása</li>\n                        <li>Terasz bútorok frissítése</li>\n                        <li>Szezon előtti komplex felkészítés</li>\n                        <li>Éjszakai/hajnali munkavégzés lehetséges</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Magánlakások &amp; Családi házak</h3>\n                    <p>A helyi lakosok és nyaralótulajdonosok otthonának rendszeres karbantartása. Biztonságos tisztítás\n                        babáknak, kismamáknak és házi kedvenceknek is.</p>\n                    <ul class=\"industry-features\">\n                        <li>Allergiás családoknak ajánlott</li>\n                        <li>Háziállat-szag semlegesítés</li>\n                        <li>Gyermekbiztos tisztítószerek</li>\n                        <li>Rugalmas időpontok</li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n    </section>",
+     "<section class=\"industry-section\" aria-label=\"Kiszállás és időpont\"><div class=\"section-container\" style=\"max-width:980px\">\n<div class=\"section-header\"><div class=\"section-label\">Balatonfűzfő és környéke</div><h2 class=\"section-title\">Kanapé mellé étkezőszéket is tisztíttatnál?</h2><p class=\"section-description\">A kalkulátorban külön válaszd ki a kanapét és a székek darabszámát. Egy kétszemélyes szófa és két étkezőszék alapára összesen 15 500 Ft, a kiszállás és az extrák ezen felül fizetendők.</p></div>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;color:#234539\">\n<article style=\"padding:24px;background:#f5f4ed;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Kiszállás a környéken</h3><p>Papkeszin és Vilonyán a kiszállás 4 500&nbsp;Ft. Egy kétszemélyes szófa tisztítása így összesen <strong>15 000&nbsp;Ft</strong>, extrák nélkül.</p><a style=\"color:inherit;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#eco-zip-balatonfuzfo\">Másik települést keresek →</a></article>\n<article style=\"padding:24px;background:#edf2eb;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Mikor használható újra a bútor?</h3><p>Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet és a szellőzés is számít. Vendégváltásnál hagyj időt a teljes száradásra.</p><a class=\"gyor-button\" style=\"background:none;color:inherit;padding:0;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#studio-kalkulator\">Ár és foglalás →</a></article></div></div></section>"
     ],
     [
      44619,
@@ -31966,24 +32001,9 @@
      "<h3>Prémium minőség</h3>\n                    <p>Nem ismerünk kompromisszumot: az első alkalommal mindent megteszünk, amit az anyag elbír.</p>"
     ],
     [
-     80958,
-     "eltávolítjuk a szennyeződések 99,9%-át,\n                        beleértve az atkákat, azok petéit és ürülékét is.",
-     "csökkentjük a felgyűlt por, bőrhám és atkaallergén mennyiségét."
-    ],
-    [
-     81259,
-     "allergiamentes környezetet szeretnének biztosítani",
-     "frissebb, tisztább környezetet szeretnének biztosítani"
-    ],
-    [
-     82095,
-     "Gyorsan szárad (4-6 óra alatt használható)",
-     "Nedves tisztítás után általában 4–12 óra száradás"
-    ],
-    [
-     83046,
-     "is kínálunk kedvezményes áron.",
-     "is kínálunk egyedi írásos ajánlat alapján."
+     78731,
+     "    <!-- HELYI JELLEGZETESSÉGEK SZEKCIÓ - BŐVÍTETT -->\n    <section class=\"why-us-detailed\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <h2 class=\"section-title\">Miért több ez, mint egyszerű kárpittisztítás?</h2>\n                <p class=\"section-description\">Balaton<wbr>fűzfő, a magyar borkultúra fellegvára és vulkanikus tanúhegy,\n                    különleges tisztítási igényeket támaszt.</p>\n            </div>\n\n            <div class=\"content-blocks\">\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-phone\" aria-hidden=\"true\"></span> A Balaton<wbr>fűzfő egyedi kihívásai</h3>\n                    <p>Balaton<wbr>fűzfő nem csupán egy település – ez egy <strong>UNESCO Világörökség-várományos\n                            borvidék</strong> szíve, ahol a vulkanikus talaj, a mikroklíma és a Balaton közelsége\n                        egyedülálló környezetet teremt. Az itt található <strong>borászatok, pincészetek, panorámás\n                            éttermek és prémium szálláshelyek</strong> speciális tisztítási megoldást igényelnek.</p>\n                    <p>A turistaforgalom és a vendég<wbr>látás okozta intenzív használat, a borfoltok, az\n                        élelmiszermaradványok és a poratkák gyors szaporodása mind olyan kihívások, amelyekre az ECO\n                        Clean technológiája ad választ. <strong>Több mint 50 balatonfuzfoi borászat és szálláshely</strong>\n                        bízik bennünk évről évre.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-shield\" aria-hidden=\"true\"></span> A \"láthatatlan ellenség\" elleni védelem</h3>\n                    <p>A <strong>Balaton-parti mikroklíma</strong> – a magas páratartalom és a hőmérséklet-ingadozás –\n                        ideális táptalajt biztosít a poratkáknak és allergéneknek. Egy átlagos kanapéban <strong>akár 2\n                            millió poratka</strong> is élhet, amelyek ürüléke súlyos allergiás reakciókat válthat ki.\n                    </p>\n                    <p>Speciális <strong>ipari extrakciós gépeinkkel</strong> eltávolítjuk a szennyeződések 99,9%-át,\n                        beleértve az atkákat, azok petéit és ürülékét is. A tisztítás után kérésre <strong>tanúsítványt\n                            adunk az atkaírtás eredményéről</strong> – ez különösen fontos szállásadók számára, akik\n                        allergiamentes környezetet szeretnének biztosítani vendég<wbr>eiknek.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> High-Tech ipari technológia a hegy lábánál</h3>\n                    <p>Nagynyomású <strong>extrakciós gépeink</strong> és <strong>bio-aktív tisztítószereink</strong> a\n                        jövő technológiáját hozzák el Balaton<wbr>fűzfőre. Ez nem a hagyományos \"szőnyegtisztítás\" – ez\n                        precíziós mélytisztítás, amely:</p>\n                    <ul data-legacy-style=\"12\">\n                        <li>Nem áztatja el a kárpitot (minimális nedvességbevitel)</li>\n                        <li>Nem hagy vegyszerszagot (100% természetes alapanyagok)</li>\n                        <li>Gyorsan szárad (4-6 óra alatt használható)</li>\n                        <li>Megőrzi a szövet eredeti textúráját és színét</li>\n                    </ul>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Borfolt? Vörösbor-katasztrófa? Nem probléma!</h3>\n                    <p>A Balaton<wbr>fűzfő borvidék szívében különösen gyakori kihívás a <strong>borfoltok kezelése</strong>.\n                        Legyen szó vörösbor, rozé vagy akár szőlőmust okozta szennyeződésről, speciális enzimes\n                        kezelésünk hatékonyan oldja és távolítja el a makacs foltokat anélkül, hogy károsítaná a kárpit\n                        szövetét.</p>\n                    <p>Borászatok, borkóstolók és éttermek számára <strong>szezon előtti nagytakarítást</strong> és\n                        <strong>éves karbantartási szerződéseket</strong> is kínálunk kedvezményes áron.\n                    </p>\n                </div>\n            </div>\n        </div>\n    </section>\n",
+     ""
     ],
     [
      88818,
@@ -32026,34 +32046,14 @@
      ">Atka- és allergénkezelési tanúsítvány<"
     ],
     [
-     94854,
-     "Főszezon – szállások vendég<wbr>váltás közötti expressz tisztítása. Gyors száradás a meleg időnek\n                        köszönhetően (3-4 óra).",
-     "Két vendég között a tisztításon felül a száradásra is hagyj időt. Nedves kezelés után ez általában 4–12 óra."
-    ],
-    [
-     95120,
-     "Expressz szolgáltatás elérhető +20%-ért",
-     "Sürgős munkához kérj írásos ajánlatot."
-    ],
-    [
-     95689,
-     "Borászatoknak kedvezményes csomagok!",
-     "Borászatoknak egyedi ajánlatot adunk."
-    ],
-    [
-     95989,
-     "Holtszezon – ideális időszak a nagy volumenű munkákra. Szállodák, panziók teljes bútor-felújítása\n                        kedvezményes áron.",
-     "A csendesebb téli napokra előre megtervezhetjük a szálloda vagy panzió bútorainak tisztítását."
-    ],
-    [
-     96250,
-     "-15% téli kedvezmény januárban!",
-     "A januári munkákra kérj írásos ajánlatot."
-    ],
-    [
-     98942,
-     "Az\n                        atkaírtás után látható javulás állt be a tüneteiben. ",
+     93500,
+     "    <!-- ÚJ: SZEZONALITÁS SZEKCIÓ -->\n    <section class=\"seasonal-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Szezonális tanácsok</div>\n                <h2 class=\"section-title\">Mikor érdemes tisztíttatni Balaton<wbr>fűzfőn?</h2>\n                <p class=\"section-description\">A balatonfuzfoi szezonalitás figyelembevételével optimalizáljuk a tisztítási\n                    időpontokat.</p>\n            </div>\n\n            <div class=\"seasonal-grid\">\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Tavasz (márc-máj)</h3>\n                    <p>Szezonnyitás előtti nagytakarítás ideje. Ideális a borászatok, szállások és éttermek\n                        felkészítésére a turistaszezonra.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Foglalj 2-3 héttel előre – nagy a kereslet!</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Nyár (jún-aug)</h3>\n                    <p>Főszezon – szállások vendég<wbr>váltás közötti expressz tisztítása. Gyors száradás a meleg időnek\n                        köszönhetően (3-4 óra).</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Expressz szolgáltatás elérhető +20%-ért</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Ősz (szept-nov)</h3>\n                    <p>Szezonzárás és szüreti rendezvények utáni tisztítás. Borfoltok, vendég<wbr>forgalom okozta\n                        szennyeződések eltávolítása.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Borászatoknak kedvezményes csomagok!</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Tél (dec-feb)</h3>\n                    <p>Holtszezon – ideális időszak a nagy volumenű munkákra. Szállodák, panziók teljes bútor-felújítása\n                        kedvezményes áron.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> -15% téli kedvezmény januárban!</div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n",
      ""
+    ],
+    [
+     96448,
+     "<section class=\"testimonials-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Ügyfeleink mondták</div>\n                <h2 class=\"section-title\">200+ 5*-os értékelés Balaton<wbr>fűzfőn és környékén</h2>\n                <p class=\"section-description\">Borászatok, szállásadók és magánszemélyek véleménye a szolgáltatásunkról.\n                </p>\n            </div>\n\n            <div class=\"testimonials-grid\">\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"A borkóstolónk kanapéi és foteljei évek óta kapják a borfoltokat. Az\n                        ECO Clean csapata minden foltot eltávolított, a bútorok pedig úgy néznek ki, mint újak. Azóta\n                        minden szezon előtt hívjuk őket.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">SZ</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Szabó István</h4>\n                            <span>Szent György-hegy Pincészet, Balatonfűzfő</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Airbnb szállásadóként kulcsfontosságú a gyors vendég<wbr>váltás. Az ECO\n                        Clean reggel tisztít, délutánra száraz minden, és a vendég<wbr>ek mindig dicsérik a friss, tiszta\n                        bútorokat. Megbízható partner!\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">KA</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Kovács Anna</h4>\n                            <span>Panoráma Apartman, Badacsonyörs</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Allergiás gyermekünk miatt kerestünk vegyszermentes megoldást. Az\n                        atkaírtás után látható javulás állt be a tüneteiben. A tanúsítvány is nagyon hasznos volt az\n                        orvos számára.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">NP</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Nagy Péterné</h4>\n                            <span>Magánszemély, Balatonfűzfő</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Éttermünk 40 kárpitozott székét tavasszal és ősszel is\n                        megtisztíttatjuk. A csapat professzionális, gyors, és a hajnali munkavégzést is vállalják, hogy\n                        ne zavarjuk a vendég<wbr>eket.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">TM</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Tóth Mihály</h4>\n                            <span>Balatonfűzfői Panoráma Étterem</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"A kutyánk kedvenc helye a kanapé volt – a szagot és a szőrt is\n                        tökéletesen eltávolították. Nem gondoltam volna, hogy ennyire visszaállítható egy ilyen állapotú\n                        bútor!\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">BJ</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Balogh Judit</h4>\n                            <span>Magánszemély, Ábrahámhegy</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"10 éve működtetjük a panziókat, és ez a legjobb tisztítószolgáltatás,\n                        amit valaha kipróbáltunk. A vendég<wbr>ek visszajelzései alapján éves szerződést kötöttünk velük.\"\n                    </p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">VG</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Varga Gábor</h4>\n                            <span>Vulkán Panzió, Badacsonytomaj</span>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>",
+     "<section class=\"testimonials-section\" style=\"text-align:center;padding:36px 16px\"><h2 class=\"section-title\">Ügyfeleink tapasztalatai</h2><a style=\"display:inline-block;margin-top:14px;color:inherit;text-decoration:underline\" href=\"https://maps.google.com/?cid=10581696163890001047\" target=\"_blank\" rel=\"noopener noreferrer\">Az ECO Clean Google-véleményei →</a></section>"
     ],
     [
      102079,
@@ -32156,6 +32156,11 @@
      "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=8eae1439c697\" defer=\"\"></script><script src=\"ui/summary-qty.js?v=b9d3c9dc79bd\" defer=\"\"></script><script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">"
     ],
     [
+     130148,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
+    ],
+    [
      130281,
      "</body>",
      "<script src=\"ui/eco-local.js?v=2f174e6eccaa\" defer></script>\n</body>"
@@ -32164,8 +32169,13 @@
   },
   "karpittisztitas-balatonkenese.html": {
    "beforeSha256": "dd3517b788ee3a39a2d17ca777d691addc608796d8b366f9cc362356bdbdb1ef",
-   "afterSha256": "7fa8ce1f32ef8697022e017535535fadfdce1aca377ab71fea85ce593aea1bd2",
+   "afterSha256": "0050e1c56243d8f0a3d52f4d09c5f19e51b5b13c36db78c6a660573649bab956",
    "edits": [
+    [
+     366,
+     "",
+     "<style>\n@media(max-width:480px) and (max-height:730px){\n .gyor-hero-copy .gyor-eyebrow{display:none}\n .gyor-hero-copy .gyor-lead{margin-top:8px}\n .gyor-hero-copy .gyor-rating-link{margin-block:4px}\n .gyor-hero-copy .gyor-prices{margin-top:8px}\n .gyor-hero-copy .gyor-travel{margin-top:8px}\n}\n</style>\n<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n const calc=document.querySelector('[data-studio-configurator]');\n if(!calc)return;\n const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');\n if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);\n calc.tabIndex=-1;\n\n document.addEventListener('click',function(e){\n  const a=e.target.closest('a[href=\"#studio-kalkulator\"]');\n  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;\n  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;\n  e.preventDefault();\n  e.stopPropagation();\n  calc.focus({preventScroll:true});\n  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});\n  // Reference photos above the calculator may finish loading after the jump.\n  const watcher=new AbortController();\n  const stop=()=>watcher.abort();\n  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});\n  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};\n  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});\n  requestAnimationFrame(align);\n  setTimeout(align,300);\n  setTimeout(stop,1400);\n },true);\n});\n</script>"
+    ],
     [
      402,
      " – 18 000 Ft-tól | ECO Clean",
@@ -32322,9 +32332,14 @@
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
     ],
     [
+     15529,
+     "<h1>Kárpittisztítás<br><span class=\"regional-city-name\">Balatonkenesén.</span><br><em>Látható különbséggel.</em></h1>",
+     "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Balatonkenesén</em></h1>"
+    ],
+    [
      15655,
      "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
-     "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonkenesén 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonkenese.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonkenesén →</a></p>"
+     "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>"
     ],
     [
      16173,
@@ -32352,9 +32367,19 @@
      "Kiszállás: 3 500–6 500 Ft, a választott körzettől függően."
     ],
     [
-     16952,
-     "<div class=\"gyor-actions\">",
-     "<form class=\"eco-zip\" data-eco-zip data-city=\"balatonkenese\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonkenese\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonkenese\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonkenese\" placeholder=\"pl. Balatonkenese vagy 8174\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonkenese\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
+     17027,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
+    ],
+    [
+     17130,
+     "Inkább telefonálok</a>",
+     "Telefonálok</a>"
+    ],
+    [
+     17167,
+     "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
+     "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"balatonkenese\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonkenese\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonkenese\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonkenese\" placeholder=\"pl. Balatonkenese vagy 8174\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonkenese\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-balatonkenese.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Balatonkenesén →</a>"
     ],
     [
      17480,
@@ -32387,29 +32412,9 @@
      "Ebédlőszék: <strong>2 500 Ft</strong>"
     ],
     [
-     41821,
-     "Vendégváltás közötti expressz tisztítás",
-     "Expressz igény előzetes egyeztetéssel"
-    ],
-    [
-     41893,
-     ">Allergén mentesítés atkaírtással<",
-     ">Atka- és allergénkezelés<"
-    ],
-    [
-     42026,
-     "Airbnb/Booking szállásadók kedvezménye",
-     "Egyedi ajánlat szállásadóknak"
-    ],
-    [
-     42833,
-     "Éjszakai/hajnali munkavégzés lehetséges",
-     "Éjszakai vagy hajnali időpont egyeztetése"
-    ],
-    [
-     43256,
-     "Biztonságos tisztítás\n                        babáknak, kismamáknak és házi kedvenceknek is.",
-     "Tisztítás a frissebb, tisztább kárpitért."
+     39819,
+     "<section class=\"industry-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Specializáció</div>\n                <h2 class=\"section-title\">Balaton<wbr>kenese-specifikus tisztítási megoldások</h2>\n                <p class=\"section-description\">A Balaton<wbr>kenese különleges környezete és turisztikai jellege speciális\n                    tisztítási igényeket támaszt. Minden iparágra szabott megoldásaink garantálják a tökéletes\n                    eredményt.</p>\n            </div>\n\n            <div class=\"industry-grid\">\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Borászatok &amp; Borkóstolók</h3>\n                    <p>A balatonkenesei borászatok borkóstoló terei, fogadóhelyiségei különleges bánásmódot igényelnek. A\n                        borfoltok, élelmiszermaradványok és a vendég<wbr>forgalom okozta szennyeződések szakszerű\n                        eltávolítása.</p>\n                    <ul class=\"industry-features\">\n                        <li>Borfolt eltávolítás speciális kezeléssel</li>\n                        <li>Élelmiszer-biztos tisztítószerek</li>\n                        <li>Szezon előtti nagytakarítás</li>\n                        <li>Éves karbantartási szerződés</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Turistaházak &amp; Szállások</h3>\n                    <p>A Balaton<wbr>kenese környéki nyaralók, apartmanok és turistaházak vendég<wbr>váltás közötti frissítése\n                        kulcsfontosságú. Gyors, hatékony tisztítás minimális kiesési idővel.</p>\n                    <ul class=\"industry-features\">\n                        <li>Vendégváltás közötti expressz tisztítás</li>\n                        <li>Allergén mentesítés atkaírtással</li>\n                        <li>Szezonnyitás/zárás nagytakarítás</li>\n                        <li>Airbnb/Booking szállásadók kedvezménye</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Éttermek &amp; Vendéglátóhelyek</h3>\n                    <p>A balatonkenesei éttermek, teraszok, panorámás vendég<wbr>látóhelyek kiemelt tisztasági elvárásait\n                        teljesítjük. HACCP-kompatibilis, élelmiszer-biztos tisztítás.</p>\n                    <ul class=\"industry-features\">\n                        <li>Étterem székek és padok tisztítása</li>\n                        <li>Terasz bútorok frissítése</li>\n                        <li>Szezon előtti komplex felkészítés</li>\n                        <li>Éjszakai/hajnali munkavégzés lehetséges</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Magánlakások &amp; Családi házak</h3>\n                    <p>A helyi lakosok és nyaralótulajdonosok otthonának rendszeres karbantartása. Biztonságos tisztítás\n                        babáknak, kismamáknak és házi kedvenceknek is.</p>\n                    <ul class=\"industry-features\">\n                        <li>Allergiás családoknak ajánlott</li>\n                        <li>Háziállat-szag semlegesítés</li>\n                        <li>Gyermekbiztos tisztítószerek</li>\n                        <li>Rugalmas időpontok</li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n    </section>",
+     "<section class=\"industry-section\" aria-label=\"Kiszállás és időpont\"><div class=\"section-container\" style=\"max-width:980px\">\n<div class=\"section-header\"><div class=\"section-label\">Balatonkenese és környéke</div><h2 class=\"section-title\">Melyik címre kérsz kiszállást?</h2><p class=\"section-description\">Ha a nyaralód Balatonakarattyán van, a keresőbe ezt írd be. A foglalásnál a tisztítás helyszínét add meg akkor is, ha a számlázási címed másik településen van.</p></div>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;color:#234539\">\n<article style=\"padding:24px;background:#f5f4ed;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Kiszállás a környéken</h3><p>Balatonakarattyán és Csajágon a kiszállás 4 500&nbsp;Ft. Egy kétszemélyes szófa tisztítása így összesen <strong>15 000&nbsp;Ft</strong>, extrák nélkül.</p><a style=\"color:inherit;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#eco-zip-balatonkenese\">Másik települést keresek →</a></article>\n<article style=\"padding:24px;background:#edf2eb;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Mikor használható újra a bútor?</h3><p>Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet és a szellőzés is számít. Vendégváltásnál hagyj időt a teljes száradásra.</p><a class=\"gyor-button\" style=\"background:none;color:inherit;padding:0;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#studio-kalkulator\">Ár és foglalás →</a></article></div></div></section>"
     ],
     [
      44675,
@@ -32567,24 +32572,9 @@
      "<h3>Prémium minőség</h3>\n                    <p>Nem ismerünk kompromisszumot: az első alkalommal mindent megteszünk, amit az anyag elbír.</p>"
     ],
     [
-     81019,
-     "eltávolítjuk a szennyeződések 99,9%-át,\n                        beleértve az atkákat, azok petéit és ürülékét is.",
-     "csökkentjük a felgyűlt por, bőrhám és atkaallergén mennyiségét."
-    ],
-    [
-     81320,
-     "allergiamentes környezetet szeretnének biztosítani",
-     "frissebb, tisztább környezetet szeretnének biztosítani"
-    ],
-    [
-     82157,
-     "Gyorsan szárad (4-6 óra alatt használható)",
-     "Nedves tisztítás után általában 4–12 óra száradás"
-    ],
-    [
-     83109,
-     "is kínálunk kedvezményes áron.",
-     "is kínálunk egyedi írásos ajánlat alapján."
+     78788,
+     "    <!-- HELYI JELLEGZETESSÉGEK SZEKCIÓ - BŐVÍTETT -->\n    <section class=\"why-us-detailed\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <h2 class=\"section-title\">Miért több ez, mint egyszerű kárpittisztítás?</h2>\n                <p class=\"section-description\">Balaton<wbr>kenese, a magyar borkultúra fellegvára és vulkanikus tanúhegy,\n                    különleges tisztítási igényeket támaszt.</p>\n            </div>\n\n            <div class=\"content-blocks\">\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-phone\" aria-hidden=\"true\"></span> A Balaton<wbr>kenese egyedi kihívásai</h3>\n                    <p>Balaton<wbr>kenese nem csupán egy település – ez egy <strong>UNESCO Világörökség-várományos\n                            borvidék</strong> szíve, ahol a vulkanikus talaj, a mikroklíma és a Balaton közelsége\n                        egyedülálló környezetet teremt. Az itt található <strong>borászatok, pincészetek, panorámás\n                            éttermek és prémium szálláshelyek</strong> speciális tisztítási megoldást igényelnek.</p>\n                    <p>A turistaforgalom és a vendég<wbr>látás okozta intenzív használat, a borfoltok, az\n                        élelmiszermaradványok és a poratkák gyors szaporodása mind olyan kihívások, amelyekre az ECO\n                        Clean technológiája ad választ. <strong>Több mint 50 balatonkenesei borászat és szálláshely</strong>\n                        bízik bennünk évről évre.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-shield\" aria-hidden=\"true\"></span> A \"láthatatlan ellenség\" elleni védelem</h3>\n                    <p>A <strong>Balaton-parti mikroklíma</strong> – a magas páratartalom és a hőmérséklet-ingadozás –\n                        ideális táptalajt biztosít a poratkáknak és allergéneknek. Egy átlagos kanapéban <strong>akár 2\n                            millió poratka</strong> is élhet, amelyek ürüléke súlyos allergiás reakciókat válthat ki.\n                    </p>\n                    <p>Speciális <strong>ipari extrakciós gépeinkkel</strong> eltávolítjuk a szennyeződések 99,9%-át,\n                        beleértve az atkákat, azok petéit és ürülékét is. A tisztítás után kérésre <strong>tanúsítványt\n                            adunk az atkaírtás eredményéről</strong> – ez különösen fontos szállásadók számára, akik\n                        allergiamentes környezetet szeretnének biztosítani vendég<wbr>eiknek.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> High-Tech ipari technológia a hegy lábánál</h3>\n                    <p>Nagynyomású <strong>extrakciós gépeink</strong> és <strong>bio-aktív tisztítószereink</strong> a\n                        jövő technológiáját hozzák el Balaton<wbr>kenesére. Ez nem a hagyományos \"szőnyegtisztítás\" – ez\n                        precíziós mélytisztítás, amely:</p>\n                    <ul data-legacy-style=\"12\">\n                        <li>Nem áztatja el a kárpitot (minimális nedvességbevitel)</li>\n                        <li>Nem hagy vegyszerszagot (100% természetes alapanyagok)</li>\n                        <li>Gyorsan szárad (4-6 óra alatt használható)</li>\n                        <li>Megőrzi a szövet eredeti textúráját és színét</li>\n                    </ul>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Borfolt? Vörösbor-katasztrófa? Nem probléma!</h3>\n                    <p>A Balaton<wbr>kenese borvidék szívében különösen gyakori kihívás a <strong>borfoltok kezelése</strong>.\n                        Legyen szó vörösbor, rozé vagy akár szőlőmust okozta szennyeződésről, speciális enzimes\n                        kezelésünk hatékonyan oldja és távolítja el a makacs foltokat anélkül, hogy károsítaná a kárpit\n                        szövetét.</p>\n                    <p>Borászatok, borkóstolók és éttermek számára <strong>szezon előtti nagytakarítást</strong> és\n                        <strong>éves karbantartási szerződéseket</strong> is kínálunk kedvezményes áron.\n                    </p>\n                </div>\n            </div>\n        </div>\n    </section>\n",
+     ""
     ],
     [
      89131,
@@ -32642,34 +32632,14 @@
      ">Atka- és allergénkezelési tanúsítvány<"
     ],
     [
-     94984,
-     "Főszezon – szállások vendég<wbr>váltás közötti expressz tisztítása. Gyors száradás a meleg időnek\n                        köszönhetően (3-4 óra).",
-     "Két vendég között a tisztításon felül a száradásra is hagyj időt. Nedves kezelés után ez általában 4–12 óra."
-    ],
-    [
-     95250,
-     "Expressz szolgáltatás elérhető +20%-ért",
-     "Sürgős munkához kérj írásos ajánlatot."
-    ],
-    [
-     95819,
-     "Borászatoknak kedvezményes csomagok!",
-     "Borászatoknak egyedi ajánlatot adunk."
-    ],
-    [
-     96119,
-     "Holtszezon – ideális időszak a nagy volumenű munkákra. Szállodák, panziók teljes bútor-felújítása\n                        kedvezményes áron.",
-     "A csendesebb téli napokra előre megtervezhetjük a szálloda vagy panzió bútorainak tisztítását."
-    ],
-    [
-     96380,
-     "-15% téli kedvezmény januárban!",
-     "A januári munkákra kérj írásos ajánlatot."
-    ],
-    [
-     99074,
-     "Az\n                        atkaírtás után látható javulás állt be a tüneteiben. ",
+     93628,
+     "    <!-- ÚJ: SZEZONALITÁS SZEKCIÓ -->\n    <section class=\"seasonal-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Szezonális tanácsok</div>\n                <h2 class=\"section-title\">Mikor érdemes tisztíttatni Balaton<wbr>kenesén?</h2>\n                <p class=\"section-description\">A balatonkenesei szezonalitás figyelembevételével optimalizáljuk a tisztítási\n                    időpontokat.</p>\n            </div>\n\n            <div class=\"seasonal-grid\">\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Tavasz (márc-máj)</h3>\n                    <p>Szezonnyitás előtti nagytakarítás ideje. Ideális a borászatok, szállások és éttermek\n                        felkészítésére a turistaszezonra.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Foglalj 2-3 héttel előre – nagy a kereslet!</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Nyár (jún-aug)</h3>\n                    <p>Főszezon – szállások vendég<wbr>váltás közötti expressz tisztítása. Gyors száradás a meleg időnek\n                        köszönhetően (3-4 óra).</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Expressz szolgáltatás elérhető +20%-ért</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Ősz (szept-nov)</h3>\n                    <p>Szezonzárás és szüreti rendezvények utáni tisztítás. Borfoltok, vendég<wbr>forgalom okozta\n                        szennyeződések eltávolítása.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Borászatoknak kedvezményes csomagok!</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Tél (dec-feb)</h3>\n                    <p>Holtszezon – ideális időszak a nagy volumenű munkákra. Szállodák, panziók teljes bútor-felújítása\n                        kedvezményes áron.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> -15% téli kedvezmény januárban!</div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n",
      ""
+    ],
+    [
+     96578,
+     "<section class=\"testimonials-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Ügyfeleink mondták</div>\n                <h2 class=\"section-title\">200+ 5*-os értékelés Balaton<wbr>kenesén és környékén</h2>\n                <p class=\"section-description\">Borászatok, szállásadók és magánszemélyek véleménye a szolgáltatásunkról.\n                </p>\n            </div>\n\n            <div class=\"testimonials-grid\">\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"A borkóstolónk kanapéi és foteljei évek óta kapják a borfoltokat. Az\n                        ECO Clean csapata minden foltot eltávolított, a bútorok pedig úgy néznek ki, mint újak. Azóta\n                        minden szezon előtt hívjuk őket.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">SZ</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Szabó István</h4>\n                            <span>Szent György-hegy Pincészet, Balatonkenese</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Airbnb szállásadóként kulcsfontosságú a gyors vendég<wbr>váltás. Az ECO\n                        Clean reggel tisztít, délutánra száraz minden, és a vendég<wbr>ek mindig dicsérik a friss, tiszta\n                        bútorokat. Megbízható partner!\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">KA</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Kovács Anna</h4>\n                            <span>Panoráma Apartman, Badacsonyörs</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Allergiás gyermekünk miatt kerestünk vegyszermentes megoldást. Az\n                        atkaírtás után látható javulás állt be a tüneteiben. A tanúsítvány is nagyon hasznos volt az\n                        orvos számára.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">NP</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Nagy Péterné</h4>\n                            <span>Magánszemély, Balatonkenese</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Éttermünk 40 kárpitozott székét tavasszal és ősszel is\n                        megtisztíttatjuk. A csapat professzionális, gyors, és a hajnali munkavégzést is vállalják, hogy\n                        ne zavarjuk a vendég<wbr>eket.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">TM</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Tóth Mihály</h4>\n                            <span>Balatonkenesei Panoráma Étterem</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"A kutyánk kedvenc helye a kanapé volt – a szagot és a szőrt is\n                        tökéletesen eltávolították. Nem gondoltam volna, hogy ennyire visszaállítható egy ilyen állapotú\n                        bútor!\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">BJ</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Balogh Judit</h4>\n                            <span>Magánszemély, Ábrahámhegy</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"10 éve működtetjük a panziókat, és ez a legjobb tisztítószolgáltatás,\n                        amit valaha kipróbáltunk. A vendég<wbr>ek visszajelzései alapján éves szerződést kötöttünk velük.\"\n                    </p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">VG</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Varga Gábor</h4>\n                            <span>Vulkán Panzió, Badacsonytomaj</span>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>",
+     "<section class=\"testimonials-section\" style=\"text-align:center;padding:36px 16px\"><h2 class=\"section-title\">Ügyfeleink tapasztalatai</h2><a style=\"display:inline-block;margin-top:14px;color:inherit;text-decoration:underline\" href=\"https://maps.google.com/?cid=10581696163890001047\" target=\"_blank\" rel=\"noopener noreferrer\">Az ECO Clean Google-véleményei →</a></section>"
     ],
     [
      102213,
@@ -32770,6 +32740,11 @@
      129425,
      "<script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">",
      "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=8eae1439c697\" defer=\"\"></script><script src=\"ui/summary-qty.js?v=b9d3c9dc79bd\" defer=\"\"></script><script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">"
+    ],
+    [
+     130309,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
     ],
     [
      130442,
@@ -33401,8 +33376,13 @@
   },
   "karpittisztitas-balatonszemes.html": {
    "beforeSha256": "baa18a5573acbfe8e3c5dbbd2158c770ea22495e8e1023674e91b5182f0e62a5",
-   "afterSha256": "ebf1d6bb9ce316b8421fea8904ddd12c6c0f4fb308089a60ab02d131a5c1667b",
+   "afterSha256": "c08ab18f62093febce5f2c3d1ff7c307ab5f6767b1efa9ffd4d1a3a83cb653c2",
    "edits": [
+    [
+     366,
+     "",
+     "<style>\n@media(max-width:480px) and (max-height:730px){\n .gyor-hero-copy .gyor-eyebrow{display:none}\n .gyor-hero-copy .gyor-lead{margin-top:8px}\n .gyor-hero-copy .gyor-rating-link{margin-block:4px}\n .gyor-hero-copy .gyor-prices{margin-top:8px}\n .gyor-hero-copy .gyor-travel{margin-top:8px}\n}\n</style>\n<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n const calc=document.querySelector('[data-studio-configurator]');\n if(!calc)return;\n const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');\n if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);\n calc.tabIndex=-1;\n\n document.addEventListener('click',function(e){\n  const a=e.target.closest('a[href=\"#studio-kalkulator\"]');\n  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;\n  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;\n  e.preventDefault();\n  e.stopPropagation();\n  calc.focus({preventScroll:true});\n  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});\n  // Reference photos above the calculator may finish loading after the jump.\n  const watcher=new AbortController();\n  const stop=()=>watcher.abort();\n  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});\n  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};\n  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});\n  requestAnimationFrame(align);\n  setTimeout(align,300);\n  setTimeout(stop,1400);\n },true);\n});\n</script>"
+    ],
     [
      402,
      " – 18 000 Ft-tól | ECO Clean",
@@ -33559,9 +33539,14 @@
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
     ],
     [
+     15533,
+     "<h1>Kárpittisztítás<br><span class=\"regional-city-name\">Balatonszemesen.</span><br><em>Látható különbséggel.</em></h1>",
+     "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Balatonszemesen</em></h1>"
+    ],
+    [
      15660,
      "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
-     "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonszemesen 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonszemes.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonszemesen →</a></p>"
+     "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>"
     ],
     [
      16178,
@@ -33589,9 +33574,19 @@
      "Kiszállás: 3 500–6 500 Ft, a választott körzettől függően."
     ],
     [
-     16957,
-     "<div class=\"gyor-actions\">",
-     "<form class=\"eco-zip\" data-eco-zip data-city=\"balatonszemes\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonszemes\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonszemes\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonszemes\" placeholder=\"pl. Balatonszemes vagy 8636\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonszemes\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
+     17032,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
+    ],
+    [
+     17135,
+     "Inkább telefonálok</a>",
+     "Telefonálok</a>"
+    ],
+    [
+     17172,
+     "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
+     "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"balatonszemes\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonszemes\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonszemes\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonszemes\" placeholder=\"pl. Balatonszemes vagy 8636\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonszemes\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-balatonszemes.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Balatonszemesen →</a>"
     ],
     [
      17485,
@@ -33624,29 +33619,9 @@
      "Ebédlőszék: <strong>2 500 Ft</strong>"
     ],
     [
-     41826,
-     "Vendégváltás közötti expressz tisztítás",
-     "Expressz igény előzetes egyeztetéssel"
-    ],
-    [
-     41898,
-     ">Allergén mentesítés atkaírtással<",
-     ">Atka- és allergénkezelés<"
-    ],
-    [
-     42031,
-     "Airbnb/Booking szállásadók kedvezménye",
-     "Egyedi ajánlat szállásadóknak"
-    ],
-    [
-     42838,
-     "Éjszakai/hajnali munkavégzés lehetséges",
-     "Éjszakai vagy hajnali időpont egyeztetése"
-    ],
-    [
-     43261,
-     "Biztonságos tisztítás\n                        babáknak, kismamáknak és házi kedvenceknek is.",
-     "Tisztítás a frissebb, tisztább kárpitért."
+     39824,
+     "<section class=\"industry-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Specializáció</div>\n                <h2 class=\"section-title\">Balaton<wbr>szemes-specifikus tisztítási megoldások</h2>\n                <p class=\"section-description\">A Balaton<wbr>szemes különleges környezete és turisztikai jellege speciális\n                    tisztítási igényeket támaszt. Minden iparágra szabott megoldásaink garantálják a tökéletes\n                    eredményt.</p>\n            </div>\n\n            <div class=\"industry-grid\">\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Borászatok &amp; Borkóstolók</h3>\n                    <p>A balatonszemesi borászatok borkóstoló terei, fogadóhelyiségei különleges bánásmódot igényelnek. A\n                        borfoltok, élelmiszermaradványok és a vendég<wbr>forgalom okozta szennyeződések szakszerű\n                        eltávolítása.</p>\n                    <ul class=\"industry-features\">\n                        <li>Borfolt eltávolítás speciális kezeléssel</li>\n                        <li>Élelmiszer-biztos tisztítószerek</li>\n                        <li>Szezon előtti nagytakarítás</li>\n                        <li>Éves karbantartási szerződés</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Turistaházak &amp; Szállások</h3>\n                    <p>A Balaton<wbr>szemes környéki nyaralók, apartmanok és turistaházak vendég<wbr>váltás közötti frissítése\n                        kulcsfontosságú. Gyors, hatékony tisztítás minimális kiesési idővel.</p>\n                    <ul class=\"industry-features\">\n                        <li>Vendégváltás közötti expressz tisztítás</li>\n                        <li>Allergén mentesítés atkaírtással</li>\n                        <li>Szezonnyitás/zárás nagytakarítás</li>\n                        <li>Airbnb/Booking szállásadók kedvezménye</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Éttermek &amp; Vendéglátóhelyek</h3>\n                    <p>A balatonszemesi éttermek, teraszok, panorámás vendég<wbr>látóhelyek kiemelt tisztasági elvárásait\n                        teljesítjük. HACCP-kompatibilis, élelmiszer-biztos tisztítás.</p>\n                    <ul class=\"industry-features\">\n                        <li>Étterem székek és padok tisztítása</li>\n                        <li>Terasz bútorok frissítése</li>\n                        <li>Szezon előtti komplex felkészítés</li>\n                        <li>Éjszakai/hajnali munkavégzés lehetséges</li>\n                    </ul>\n                </div>\n\n                <div class=\"industry-card\">\n                    <div class=\"industry-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Magánlakások &amp; Családi házak</h3>\n                    <p>A helyi lakosok és nyaralótulajdonosok otthonának rendszeres karbantartása. Biztonságos tisztítás\n                        babáknak, kismamáknak és házi kedvenceknek is.</p>\n                    <ul class=\"industry-features\">\n                        <li>Allergiás családoknak ajánlott</li>\n                        <li>Háziállat-szag semlegesítés</li>\n                        <li>Gyermekbiztos tisztítószerek</li>\n                        <li>Rugalmas időpontok</li>\n                    </ul>\n                </div>\n            </div>\n        </div>\n    </section>",
+     "<section class=\"industry-section\" aria-label=\"Kiszállás és időpont\"><div class=\"section-container\" style=\"max-width:980px\">\n<div class=\"section-header\"><div class=\"section-label\">Balatonszemes és környéke</div><h2 class=\"section-title\">Kihúzható a kanapé?</h2><p class=\"section-description\">Az ülőfelület mellett a fekvőrészt is meg szeretnéd tisztíttatni? Nyisd ki a bútort a fotóhoz, és jelezd, melyik felületre kérsz árat.</p></div>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;color:#234539\">\n<article style=\"padding:24px;background:#f5f4ed;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Kiszállás a környéken</h3><p>Balatonőszödön és Szóládon a kiszállás 4 500&nbsp;Ft. Egy kétszemélyes szófa tisztítása így összesen <strong>15 000&nbsp;Ft</strong>, extrák nélkül.</p><a style=\"color:inherit;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#eco-zip-balatonszemes\">Másik települést keresek →</a></article>\n<article style=\"padding:24px;background:#edf2eb;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Mikor használható újra a bútor?</h3><p>Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet és a szellőzés is számít. Vendégváltásnál hagyj időt a teljes száradásra.</p><a class=\"gyor-button\" style=\"background:none;color:inherit;padding:0;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#studio-kalkulator\">Ár és foglalás →</a></article></div></div></section>"
     ],
     [
      44682,
@@ -33804,24 +33779,9 @@
      "<h3>Prémium minőség</h3>\n                    <p>Nem ismerünk kompromisszumot: az első alkalommal mindent megteszünk, amit az anyag elbír.</p>"
     ],
     [
-     81027,
-     "eltávolítjuk a szennyeződések 99,9%-át,\n                        beleértve az atkákat, azok petéit és ürülékét is.",
-     "csökkentjük a felgyűlt por, bőrhám és atkaallergén mennyiségét."
-    ],
-    [
-     81328,
-     "allergiamentes környezetet szeretnének biztosítani",
-     "frissebb, tisztább környezetet szeretnének biztosítani"
-    ],
-    [
-     82165,
-     "Gyorsan szárad (4-6 óra alatt használható)",
-     "Nedves tisztítás után általában 4–12 óra száradás"
-    ],
-    [
-     83117,
-     "is kínálunk kedvezményes áron.",
-     "is kínálunk egyedi írásos ajánlat alapján."
+     78796,
+     "    <!-- HELYI JELLEGZETESSÉGEK SZEKCIÓ - BŐVÍTETT -->\n    <section class=\"why-us-detailed\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <h2 class=\"section-title\">Miért több ez, mint egyszerű kárpittisztítás?</h2>\n                <p class=\"section-description\">Balaton<wbr>szemes, a magyar borkultúra fellegvára és vulkanikus tanúhegy,\n                    különleges tisztítási igényeket támaszt.</p>\n            </div>\n\n            <div class=\"content-blocks\">\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-phone\" aria-hidden=\"true\"></span> A Balaton<wbr>szemes egyedi kihívásai</h3>\n                    <p>Balaton<wbr>szemes nem csupán egy település – ez egy <strong>UNESCO Világörökség-várományos\n                            borvidék</strong> szíve, ahol a vulkanikus talaj, a mikroklíma és a Balaton közelsége\n                        egyedülálló környezetet teremt. Az itt található <strong>borászatok, pincészetek, panorámás\n                            éttermek és prémium szálláshelyek</strong> speciális tisztítási megoldást igényelnek.</p>\n                    <p>A turistaforgalom és a vendég<wbr>látás okozta intenzív használat, a borfoltok, az\n                        élelmiszermaradványok és a poratkák gyors szaporodása mind olyan kihívások, amelyekre az ECO\n                        Clean technológiája ad választ. <strong>Több mint 50 balatonszemesi borászat és szálláshely</strong>\n                        bízik bennünk évről évre.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-shield\" aria-hidden=\"true\"></span> A \"láthatatlan ellenség\" elleni védelem</h3>\n                    <p>A <strong>Balaton-parti mikroklíma</strong> – a magas páratartalom és a hőmérséklet-ingadozás –\n                        ideális táptalajt biztosít a poratkáknak és allergéneknek. Egy átlagos kanapéban <strong>akár 2\n                            millió poratka</strong> is élhet, amelyek ürüléke súlyos allergiás reakciókat válthat ki.\n                    </p>\n                    <p>Speciális <strong>ipari extrakciós gépeinkkel</strong> eltávolítjuk a szennyeződések 99,9%-át,\n                        beleértve az atkákat, azok petéit és ürülékét is. A tisztítás után kérésre <strong>tanúsítványt\n                            adunk az atkaírtás eredményéről</strong> – ez különösen fontos szállásadók számára, akik\n                        allergiamentes környezetet szeretnének biztosítani vendég<wbr>eiknek.</p>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> High-Tech ipari technológia a hegy lábánál</h3>\n                    <p>Nagynyomású <strong>extrakciós gépeink</strong> és <strong>bio-aktív tisztítószereink</strong> a\n                        jövő technológiáját hozzák el Balaton<wbr>szemesre. Ez nem a hagyományos \"szőnyegtisztítás\" – ez\n                        precíziós mélytisztítás, amely:</p>\n                    <ul data-legacy-style=\"12\">\n                        <li>Nem áztatja el a kárpitot (minimális nedvességbevitel)</li>\n                        <li>Nem hagy vegyszerszagot (100% természetes alapanyagok)</li>\n                        <li>Gyorsan szárad (4-6 óra alatt használható)</li>\n                        <li>Megőrzi a szövet eredeti textúráját és színét</li>\n                    </ul>\n                </div>\n\n                <div class=\"content-block\">\n                    <h3><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Borfolt? Vörösbor-katasztrófa? Nem probléma!</h3>\n                    <p>A Balaton<wbr>szemes borvidék szívében különösen gyakori kihívás a <strong>borfoltok kezelése</strong>.\n                        Legyen szó vörösbor, rozé vagy akár szőlőmust okozta szennyeződésről, speciális enzimes\n                        kezelésünk hatékonyan oldja és távolítja el a makacs foltokat anélkül, hogy károsítaná a kárpit\n                        szövetét.</p>\n                    <p>Borászatok, borkóstolók és éttermek számára <strong>szezon előtti nagytakarítást</strong> és\n                        <strong>éves karbantartási szerződéseket</strong> is kínálunk kedvezményes áron.\n                    </p>\n                </div>\n            </div>\n        </div>\n    </section>\n",
+     ""
     ],
     [
      88575,
@@ -33879,34 +33839,14 @@
      ">Atka- és allergénkezelési tanúsítvány<"
     ],
     [
-     94997,
-     "Főszezon – szállások vendég<wbr>váltás közötti expressz tisztítása. Gyors száradás a meleg időnek\n                        köszönhetően (3-4 óra).",
-     "Két vendég között a tisztításon felül a száradásra is hagyj időt. Nedves kezelés után ez általában 4–12 óra."
-    ],
-    [
-     95263,
-     "Expressz szolgáltatás elérhető +20%-ért",
-     "Sürgős munkához kérj írásos ajánlatot."
-    ],
-    [
-     95832,
-     "Borászatoknak kedvezményes csomagok!",
-     "Borászatoknak egyedi ajánlatot adunk."
-    ],
-    [
-     96132,
-     "Holtszezon – ideális időszak a nagy volumenű munkákra. Szállodák, panziók teljes bútor-felújítása\n                        kedvezményes áron.",
-     "A csendesebb téli napokra előre megtervezhetjük a szálloda vagy panzió bútorainak tisztítását."
-    ],
-    [
-     96393,
-     "-15% téli kedvezmény januárban!",
-     "A januári munkákra kérj írásos ajánlatot."
-    ],
-    [
-     99088,
-     "Az\n                        atkaírtás után látható javulás állt be a tüneteiben. ",
+     93640,
+     "    <!-- ÚJ: SZEZONALITÁS SZEKCIÓ -->\n    <section class=\"seasonal-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Szezonális tanácsok</div>\n                <h2 class=\"section-title\">Mikor érdemes tisztíttatni Balaton<wbr>szimesen?</h2>\n                <p class=\"section-description\">A balatonszemesi szezonalitás figyelembevételével optimalizáljuk a tisztítási\n                    időpontokat.</p>\n            </div>\n\n            <div class=\"seasonal-grid\">\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Tavasz (márc-máj)</h3>\n                    <p>Szezonnyitás előtti nagytakarítás ideje. Ideális a borászatok, szállások és éttermek\n                        felkészítésére a turistaszezonra.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-calendar\" aria-hidden=\"true\"></span> Foglalj 2-3 héttel előre – nagy a kereslet!</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Nyár (jún-aug)</h3>\n                    <p>Főszezon – szállások vendég<wbr>váltás közötti expressz tisztítása. Gyors száradás a meleg időnek\n                        köszönhetően (3-4 óra).</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Expressz szolgáltatás elérhető +20%-ért</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Ősz (szept-nov)</h3>\n                    <p>Szezonzárás és szüreti rendezvények utáni tisztítás. Borfoltok, vendég<wbr>forgalom okozta\n                        szennyeződések eltávolítása.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> Borászatoknak kedvezményes csomagok!</div>\n                </div>\n\n                <div class=\"seasonal-card\">\n                    <div class=\"seasonal-icon\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <h3>Tél (dec-feb)</h3>\n                    <p>Holtszezon – ideális időszak a nagy volumenű munkákra. Szállodák, panziók teljes bútor-felújítása\n                        kedvezményes áron.</p>\n                    <div class=\"seasonal-tip\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span> -15% téli kedvezmény januárban!</div>\n                </div>\n            </div>\n        </div>\n    </section>\n\n    <div class=\"section-divider\"></div>\n",
      ""
+    ],
+    [
+     96591,
+     "<section class=\"testimonials-section\">\n        <div class=\"section-container\">\n            <div class=\"section-header\">\n                <div class=\"section-label\">Ügyfeleink mondták</div>\n                <h2 class=\"section-title\">200+ 5*-os értékelés Balaton<wbr>szimesen és környékén</h2>\n                <p class=\"section-description\">Borászatok, szállásadók és magánszemélyek véleménye a szolgáltatásunkról.\n                </p>\n            </div>\n\n            <div class=\"testimonials-grid\">\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"A borkóstolónk kanapéi és foteljei évek óta kapják a borfoltokat. Az\n                        ECO Clean csapata minden foltot eltávolított, a bútorok pedig úgy néznek ki, mint újak. Azóta\n                        minden szezon előtt hívjuk őket.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">SZ</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Szabó István</h4>\n                            <span>Szent György-hegy Pincészet, Balatonszemes</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Airbnb szállásadóként kulcsfontosságú a gyors vendég<wbr>váltás. Az ECO\n                        Clean reggel tisztít, délutánra száraz minden, és a vendég<wbr>ek mindig dicsérik a friss, tiszta\n                        bútorokat. Megbízható partner!\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">KA</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Kovács Anna</h4>\n                            <span>Panoráma Apartman, Badacsonyörs</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Allergiás gyermekünk miatt kerestünk vegyszermentes megoldást. Az\n                        atkaírtás után látható javulás állt be a tüneteiben. A tanúsítvány is nagyon hasznos volt az\n                        orvos számára.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">NP</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Nagy Péterné</h4>\n                            <span>Magánszemély, Balatonszemes</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"Éttermünk 40 kárpitozott székét tavasszal és ősszel is\n                        megtisztíttatjuk. A csapat professzionális, gyors, és a hajnali munkavégzést is vállalják, hogy\n                        ne zavarjuk a vendég<wbr>eket.\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">TM</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Tóth Mihály</h4>\n                            <span>Balatonszemesi Panoráma Étterem</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"A kutyánk kedvenc helye a kanapé volt – a szagot és a szőrt is\n                        tökéletesen eltávolították. Nem gondoltam volna, hogy ennyire visszaállítható egy ilyen állapotú\n                        bútor!\"</p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">BJ</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Balogh Judit</h4>\n                            <span>Magánszemély, Ábrahámhegy</span>\n                        </div>\n                    </div>\n                </div>\n\n                <div class=\"testimonial-card\">\n                    <div class=\"testimonial-stars\"><span class=\"studio-icon studio-icon-leaf\" aria-hidden=\"true\"></span></div>\n                    <p class=\"testimonial-text\">\"10 éve működtetjük a panziókat, és ez a legjobb tisztítószolgáltatás,\n                        amit valaha kipróbáltunk. A vendég<wbr>ek visszajelzései alapján éves szerződést kötöttünk velük.\"\n                    </p>\n                    <div class=\"testimonial-author\">\n                        <div class=\"testimonial-avatar\">VG</div>\n                        <div class=\"testimonial-info\">\n                            <h4>Varga Gábor</h4>\n                            <span>Vulkán Panzió, Badacsonytomaj</span>\n                        </div>\n                    </div>\n                </div>\n            </div>\n        </div>\n    </section>",
+     "<section class=\"testimonials-section\" style=\"text-align:center;padding:36px 16px\"><h2 class=\"section-title\">Ügyfeleink tapasztalatai</h2><a style=\"display:inline-block;margin-top:14px;color:inherit;text-decoration:underline\" href=\"https://maps.google.com/?cid=10581696163890001047\" target=\"_blank\" rel=\"noopener noreferrer\">Az ECO Clean Google-véleményei →</a></section>"
     ],
     [
      102227,
@@ -34007,6 +33947,11 @@
      129435,
      "<script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">",
      "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=8eae1439c697\" defer=\"\"></script><script src=\"ui/summary-qty.js?v=b9d3c9dc79bd\" defer=\"\"></script><script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">"
+    ],
+    [
+     130319,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
     ],
     [
      130452,
@@ -39878,8 +39823,13 @@
   },
   "karpittisztitas-sopron.html": {
    "beforeSha256": "5c0a907c91321644313084602d5b0c589134f58b3c01243db233e6eaeae97928",
-   "afterSha256": "3bdd9ff988ca1c1f16df248b7a30214e5053b5e51a4a3449539addf80dc599b2",
+   "afterSha256": "4141561bb827a035f9a70aae5060166111f1af4032055cd46d749e0f5c2d0d53",
    "edits": [
+    [
+     366,
+     "",
+     "<style>\n@media(max-width:480px) and (max-height:730px){\n .gyor-hero-copy .gyor-eyebrow{display:none}\n .gyor-hero-copy .gyor-lead{margin-top:8px}\n .gyor-hero-copy .gyor-rating-link{margin-block:4px}\n .gyor-hero-copy .gyor-prices{margin-top:8px}\n .gyor-hero-copy .gyor-travel{margin-top:8px}\n}\n</style>\n<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n const calc=document.querySelector('[data-studio-configurator]');\n if(!calc)return;\n const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');\n if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);\n calc.tabIndex=-1;\n\n document.addEventListener('click',function(e){\n  const a=e.target.closest('a[href=\"#studio-kalkulator\"]');\n  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;\n  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;\n  e.preventDefault();\n  e.stopPropagation();\n  calc.focus({preventScroll:true});\n  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});\n  // Reference photos above the calculator may finish loading after the jump.\n  const watcher=new AbortController();\n  const stop=()=>watcher.abort();\n  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});\n  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};\n  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});\n  requestAnimationFrame(align);\n  setTimeout(align,300);\n  setTimeout(stop,1400);\n },true);\n});\n</script>"
+    ],
     [
      366,
      "<title>Kárpittisztítás Sopron – 18 000 Ft-tól | ECO Clean</title>",
@@ -39888,7 +39838,7 @@
     [
      436,
      "<meta name=\"description\" content=\"Kárpittisztítás Sopronban: szófa 18 000 Ft, L kanapé 20 000 Ft alapártól. Kiszállás körzet szerint, külön díjjal. Saját referenciafotók és online árkalkulátor.\">",
-     "<meta name=\"description\" content=\"Kárpittisztítás Sopronban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. A szófa így a belvárosban 14 000 Ft, extrák nélkül.\">"
+     "<meta name=\"description\" content=\"Kárpittisztítás Sopronban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\">"
     ],
     [
      1149,
@@ -39898,12 +39848,12 @@
     [
      1233,
      "<meta property=\"og:description\" content=\"Kárpittisztítás Sopronban: szófa 18 000 Ft, L kanapé 20 000 Ft alapártól. Kiszállás körzet szerint, külön díjjal. Saját referenciafotók és online árkalkulátor.\">",
-     "<meta property=\"og:description\" content=\"Kárpittisztítás Sopronban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. A szófa így a belvárosban 14 000 Ft, extrák nélkül.\">"
+     "<meta property=\"og:description\" content=\"Kárpittisztítás Sopronban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\">"
     ],
     [
      1922,
      "\"description\": \"Vegyszermentes prémium kárpittisztítás Sopronban. kanapék, fotelek, irodai székek professzionális mélytisztítása ipari gőztisztítóval. Atkaírtás tanúsítvánnyal!\"",
-     "\"description\": \"Kárpittisztítás Sopronban. Szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. A szófa így a belvárosban 14 000 Ft, extrák nélkül.\""
+     "\"description\": \"Kárpittisztítás Sopronban. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!\""
     ],
     [
      2741,
@@ -40011,9 +39961,14 @@
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
     ],
     [
+     13338,
+     "<h1>Kárpittisztítás<br><span class=\"regional-city-name\">Sopronban.</span><br><em>Látható különbséggel.</em></h1>",
+     "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Sopronban</em></h1>"
+    ],
+    [
      13459,
      "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
-     "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Sopronban 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a class=\"eco-so-route\" href=\"szonyegtisztitas-sopron.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:7px\">Szőnyegtisztítás kizárólag cégeknek →</a></p>"
+     "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>"
     ],
     [
      13977,
@@ -40041,14 +39996,19 @@
      "Kiszállás: 3 500–6 500 Ft, a választott körzettől függően."
     ],
     [
-     14756,
-     "<div class=\"gyor-actions\">",
-     "<form class=\"eco-zip\" data-eco-zip data-city=\"sopron\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-sopron\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-sopron\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-sopron\" placeholder=\"pl. Sopron vagy 9400\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-sopron\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
+     14831,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
+    ],
+    [
+     14934,
+     "Inkább telefonálok</a>",
+     "Telefonálok</a>"
     ],
     [
      14971,
      "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
-     "<p class=\"gyor-scope\">A kártyákon a tisztítás alapárát látod. A kalkulátorban válassz bútort és körzetet, majd a megrendelőben vedd át a tételeket és válassz időpontot.</p>"
+     "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"sopron\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-sopron\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-sopron\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-sopron\" placeholder=\"pl. Sopron vagy 9400\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-sopron\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-sopron.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Sopronban →</a>"
     ],
     [
      15284,
@@ -40286,6 +40246,11 @@
      "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=8eae1439c697\" defer=\"\"></script><script src=\"ui/summary-qty.js?v=b9d3c9dc79bd\" defer=\"\"></script><script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">"
     ],
     [
+     101036,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
+    ],
+    [
      101169,
      "</body>",
      "<script src=\"ui/eco-local.js?v=2f174e6eccaa\" defer></script>\n</body>"
@@ -40470,8 +40435,13 @@
   },
   "karpittisztitas-szombathely.html": {
    "beforeSha256": "059e0991de2999a8ff51e93360c21ef523580f8a7785a7207ea333a62e4f688f",
-   "afterSha256": "02f3c700a846edc850cc860ad568c7402f81f69fa7baf5ef30793e19b929c231",
+   "afterSha256": "535b9228a3888e7dde48857a2570aa0e6bfab69d46829301d3f96a04d769f1e5",
    "edits": [
+    [
+     366,
+     "",
+     "<style>\n@media(max-width:480px) and (max-height:730px){\n .gyor-hero-copy .gyor-eyebrow{display:none}\n .gyor-hero-copy .gyor-lead{margin-top:8px}\n .gyor-hero-copy .gyor-rating-link{margin-block:4px}\n .gyor-hero-copy .gyor-prices{margin-top:8px}\n .gyor-hero-copy .gyor-travel{margin-top:8px}\n}\n</style>\n<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n const calc=document.querySelector('[data-studio-configurator]');\n if(!calc)return;\n const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');\n if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);\n calc.tabIndex=-1;\n\n document.addEventListener('click',function(e){\n  const a=e.target.closest('a[href=\"#studio-kalkulator\"]');\n  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;\n  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;\n  e.preventDefault();\n  e.stopPropagation();\n  calc.focus({preventScroll:true});\n  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});\n  // Reference photos above the calculator may finish loading after the jump.\n  const watcher=new AbortController();\n  const stop=()=>watcher.abort();\n  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});\n  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};\n  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});\n  requestAnimationFrame(align);\n  setTimeout(align,300);\n  setTimeout(stop,1400);\n },true);\n});\n</script>"
+    ],
     [
      400,
      " – 18 000 Ft-tól | ECO Clean",
@@ -40603,9 +40573,14 @@
      "lang=\"en\" title=\"English version\" aria-label=\"EN — English version\">EN</a>"
     ],
     [
+     13526,
+     "<h1>Kárpittisztítás<br><span class=\"regional-city-name\">Szombathelyen.</span><br><em>Látható különbséggel.</em></h1>",
+     "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Szombathelyen</em></h1>"
+    ],
+    [
      13651,
      "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal.</p>",
-     "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása 10 500 Ft. A kiszállás a belvárosban 3 500 Ft, így összesen <strong>14 000 Ft</strong>-ot fizetsz. A külvárosban a teljes ár <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.</p>"
+     "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>"
     ],
     [
      14169,
@@ -40633,14 +40608,19 @@
      "Kiszállás: 3 500–6 500 Ft, a választott körzettől függően."
     ],
     [
-     14948,
-     "<div class=\"gyor-actions\">",
-     "<form class=\"eco-zip\" data-eco-zip data-city=\"szombathely\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-szombathely\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-szombathely\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-szombathely\" placeholder=\"pl. Szombathely vagy 9700\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-szombathely\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">"
+     15023,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
+    ],
+    [
+     15126,
+     "Inkább telefonálok</a>",
+     "Telefonálok</a>"
     ],
     [
      15163,
      "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>",
-     "<p class=\"gyor-scope\">Válaszd ki a bútort és a körzetet a kalkulátorban. A kiszállással együtt számolt árat már az időpont kiválasztása előtt látod.</p>"
+     "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"szombathely\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-szombathely\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-szombathely\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-szombathely\" placeholder=\"pl. Szombathely vagy 9700\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-szombathely\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Szombathelyen →</a>"
     ],
     [
      15476,
@@ -40861,6 +40841,11 @@
      100455,
      "<script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">",
      "<script src=\"ui/eco-room.js?v=db94e7cf5f72\" defer=\"\"></script><script src=\"eco-loft/7b10adb7623b/activate.js?v=8eae1439c697\" defer=\"\"></script><script src=\"ui/summary-qty.js?v=b9d3c9dc79bd\" defer=\"\"></script><script src=\"studio/interactions.js?v=0e294ed3ad94\" defer=\"\">"
+    ],
+    [
+     101339,
+     "Ár és szabad időpont<span aria-hidden=\"true\">→</span>",
+     "Ár és foglalás<span aria-hidden=\"true\">→</span>"
     ],
     [
      101472,
@@ -57375,7 +57360,7 @@
   },
   "szonyegtisztitas-balatonboglar.html": {
    "beforeSha256": "42d87f995388395994a7dec27e97e77321318d86542d3cb997de9dffd220be10",
-   "afterSha256": "693574fd428b77adbf36b3802b592904c5b30c9b1bd960d9d36463819bbf115b",
+   "afterSha256": "d8a1be70c8e98442e04432ad51ca7c254de5475f7c285f5cf1dd405a08515738",
    "edits": [
     [
      358,
@@ -57385,7 +57370,7 @@
     [
      421,
      "<meta name=\"description\" content=\"Ipari szőnyegtisztítás vállalatoknak Balatonbogláron. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Szobák és folyosók szőnyegpadlójának helyszíni tisztítása. Kérj ajánlatot a méretek alapján!\""
     ],
     [
      767,
@@ -57395,12 +57380,12 @@
     [
      852,
      "<meta property=\"og:description\" content=\"Ipari szőnyegtisztítás vállalatoknak Balatonbogláron. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Szobák és folyosók szőnyegpadlójának helyszíni tisztítása. Kérj ajánlatot a méretek alapján!\""
     ],
     [
      1414,
      "\"description\":\"Ipari szőnyegtisztítás vállalatoknak Balatonbogláron. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "\"description\":\"Céges szőnyegtisztítás Balatonbogláron. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "\"description\":\"Céges szőnyegtisztítás Balatonbogláron. Szobák és folyosók szőnyegpadlójának helyszíni tisztítása. Kérj ajánlatot a méretek alapján!\""
     ],
     [
      2267,
@@ -57455,7 +57440,7 @@
     [
      7701,
      "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Balatonbogláron. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.</p>",
-     "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>"
+     "<p class=\"subpage-hero-desc\">Szőnyegpadlót kizárólag cégeknek tisztítunk a helyszínen. Panzió vagy apartman szőnyegpadlójához kérsz ajánlatot? Írd meg, hány szobáról van szó, és külön add meg a folyosó méretét is.</p>"
     ],
     [
      7865,
@@ -57491,6 +57476,16 @@
      12245,
      "<a href=\"mailto:info@ecocleantisztito.hu\" class=\"btn btn-secondary\">Email</a>",
      "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Balatonbogl%C3%A1r&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Balatonbogl%C3%A1r%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>"
+    ],
+    [
+     12452,
+     "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Ipari szőnyegtisztítás más városokban</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a></div></div></section>",
+     "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Céges szőnyegtisztítás más balatoni településeken</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás · Balatonalmádi</a><a href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás · Balatonlelle</a><a href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás · Siófok</a></div></div></section>"
+    ],
+    [
+     14341,
+     "Professzionális vegyszermentes tisztítás Győr, Sopron, Szombathely, Veszprém, Tatabánya, Komárom, Pápa, Mosonmagyaróvár és Tata környékén.",
+     "Helyszíni kárpit- és matractisztítás Balatonbogláron és a Balaton környékén. Szőnyegtisztítás cégeknek, egyedi ajánlat alapján."
     ],
     [
      15809,
@@ -58553,7 +58548,7 @@
   },
   "szonyegtisztitas-balatonfuzfo.html": {
    "beforeSha256": "0779ae30fc98db44b259ac0dd6e52bde284ba35d347c6f523304f71eb0fd05d6",
-   "afterSha256": "572fba48f37b59006527ce19cb282fea677d31426cb6cc8594f62b8705aedf64",
+   "afterSha256": "a85d2d51b7192d015a0102fe93f360832c12f80c5fd163a9726f3c14a64c48fa",
    "edits": [
     [
      358,
@@ -58563,7 +58558,7 @@
     [
      420,
      "<meta name=\"description\" content=\"Ipari szőnyegtisztítás vállalatoknak Balatonfűzfőn. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és üzlethelyiségek szőnyegpadlóit tisztítjuk a helyszínen. Kérj ajánlatot a felület mérete alapján!\""
     ],
     [
      763,
@@ -58573,12 +58568,12 @@
     [
      847,
      "<meta property=\"og:description\" content=\"Ipari szőnyegtisztítás vállalatoknak Balatonfűzfőn. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és üzlethelyiségek szőnyegpadlóit tisztítjuk a helyszínen. Kérj ajánlatot a felület mérete alapján!\""
     ],
     [
      1404,
      "\"description\":\"Ipari szőnyegtisztítás vállalatoknak Balatonfűzfőn. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "\"description\":\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "\"description\":\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és üzlethelyiségek szőnyegpadlóit tisztítjuk a helyszínen. Kérj ajánlatot a felület mérete alapján!\""
     ],
     [
      2254,
@@ -58633,7 +58628,7 @@
     [
      7672,
      "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Balatonfűzfőn. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.</p>",
-     "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>"
+     "<p class=\"subpage-hero-desc\">Szőnyegpadlót kizárólag cégeknek tisztítunk a helyszínen. Irodai szőnyegpadlóhoz add meg a helyiségek méretét. Írd meg, hol látszanak járásnyomok, és melyik részt takarja bútor.</p>"
     ],
     [
      7834,
@@ -58671,6 +58666,16 @@
      "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Balatonf%C5%B1zf%C5%91&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Balatonf%C5%B1zf%C5%91%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>"
     ],
     [
+     12420,
+     "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Ipari szőnyegtisztítás más városokban</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a></div></div></section>",
+     "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Céges szőnyegtisztítás más balatoni településeken</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás · Balatonalmádi</a><a href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás · Balatonlelle</a><a href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás · Siófok</a></div></div></section>"
+    ],
+    [
+     14300,
+     "Professzionális vegyszermentes tisztítás Győr, Sopron, Szombathely, Veszprém, Tatabánya, Komárom, Pápa, Mosonmagyaróvár és Tata környékén.",
+     "Helyszíni kárpit- és matractisztítás Balatonfűzfőn és a Balaton környékén. Szőnyegtisztítás cégeknek, egyedi ajánlat alapján."
+    ],
+    [
      15768,
      "\n                    <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                            <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                        </svg></a>",
      ""
@@ -58699,7 +58704,7 @@
   },
   "szonyegtisztitas-balatonkenese.html": {
    "beforeSha256": "f3ccb86e96515056d349a879d955fb4c08a268ace61e8dae926685939b033444",
-   "afterSha256": "2ddd7d9874df73c3e703a79ec25d26c5ef17c309928c8838f5feeb3f04c91d49",
+   "afterSha256": "aa41f8cf6d13a05c6213d25d52326a3b65d6c7c95726cfa732cfee9d6c27a263",
    "edits": [
     [
      358,
@@ -58709,7 +58714,7 @@
     [
      421,
      "<meta name=\"description\" content=\"Ipari szőnyegtisztítás vállalatoknak Balatonkenesén. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Recepciók, közös terek és vendégszobák helyszíni tisztítása. Kérj ajánlatot a szőnyegpadlóra!\""
     ],
     [
      766,
@@ -58719,12 +58724,12 @@
     [
      851,
      "<meta property=\"og:description\" content=\"Ipari szőnyegtisztítás vállalatoknak Balatonkenesén. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Recepciók, közös terek és vendégszobák helyszíni tisztítása. Kérj ajánlatot a szőnyegpadlóra!\""
     ],
     [
      1412,
      "\"description\":\"Ipari szőnyegtisztítás vállalatoknak Balatonkenesén. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "\"description\":\"Céges szőnyegtisztítás Balatonkenesén. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "\"description\":\"Céges szőnyegtisztítás Balatonkenesén. Recepciók, közös terek és vendégszobák helyszíni tisztítása. Kérj ajánlatot a szőnyegpadlóra!\""
     ],
     [
      2264,
@@ -58779,7 +58784,7 @@
     [
      7698,
      "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Balatonkenesén. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.</p>",
-     "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>"
+     "<p class=\"subpage-hero-desc\">Szőnyegpadlót kizárólag cégeknek tisztítunk a helyszínen. Szálláshelyen a recepciót, a közös tereket és a szobákat külön is felsorolhatod. Írd meg, mikor férünk hozzá az egyes területekhez.</p>"
     ],
     [
      7861,
@@ -58815,6 +58820,16 @@
      12241,
      "<a href=\"mailto:info@ecocleantisztito.hu\" class=\"btn btn-secondary\">Email</a>",
      "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Balatonkenese&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Balatonkenese%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>"
+    ],
+    [
+     12448,
+     "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Ipari szőnyegtisztítás más városokban</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a></div></div></section>",
+     "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Céges szőnyegtisztítás más balatoni településeken</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás · Balatonalmádi</a><a href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás · Balatonlelle</a><a href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás · Siófok</a></div></div></section>"
+    ],
+    [
+     14343,
+     "Professzionális vegyszermentes tisztítás Győr, Sopron, Szombathely, Veszprém, Tatabánya, Komárom, Pápa, Mosonmagyaróvár és Tata környékén.",
+     "Helyszíni kárpit- és matractisztítás Balatonkenesén és a Balaton környékén. Szőnyegtisztítás cégeknek, egyedi ajánlat alapján."
     ],
     [
      15811,
@@ -59361,7 +59376,7 @@
   },
   "szonyegtisztitas-balatonszemes.html": {
    "beforeSha256": "65af3cccdf4ab5638a1d3591558ed85a4b3945bcb2e488108725e4c056e820c4",
-   "afterSha256": "78711337452195abd378bfe5b763067cd34da39487edad44952550a7c207d54a",
+   "afterSha256": "adc14863905bb9de4120c3443e082837e355377ec1902cf69fb6582da0477f5c",
    "edits": [
     [
      358,
@@ -59371,7 +59386,7 @@
     [
      421,
      "<meta name=\"description\" content=\"Ipari szőnyegtisztítás vállalatoknak Balatonszemesen. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Éttermek és szálláshelyek szőnyegpadlóinak tisztítása. Írd meg a méretet és a foltok típusát az ajánlathoz!\""
     ],
     [
      767,
@@ -59381,12 +59396,12 @@
     [
      852,
      "<meta property=\"og:description\" content=\"Ipari szőnyegtisztítás vállalatoknak Balatonszemesen. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Éttermek és szálláshelyek szőnyegpadlóinak tisztítása. Írd meg a méretet és a foltok típusát az ajánlathoz!\""
     ],
     [
      1414,
      "\"description\":\"Ipari szőnyegtisztítás vállalatoknak Balatonszemesen. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.\"",
-     "\"description\":\"Céges szőnyegtisztítás Balatonszemesen. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\""
+     "\"description\":\"Céges szőnyegtisztítás Balatonszemesen. Éttermek és szálláshelyek szőnyegpadlóinak tisztítása. Írd meg a méretet és a foltok típusát az ajánlathoz!\""
     ],
     [
      2267,
@@ -59441,7 +59456,7 @@
     [
      7701,
      "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Balatonszemesen. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása.</p>",
-     "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>"
+     "<p class=\"subpage-hero-desc\">Szőnyegpadlót kizárólag cégeknek tisztítunk a helyszínen. Éttermi szőnyegpadlónál írd meg, mekkora a vendégtér, hol vannak étel- vagy italfoltok, és mikor lehet hozzáférni a felülethez.</p>"
     ],
     [
      7865,
@@ -59477,6 +59492,16 @@
      12245,
      "<a href=\"mailto:info@ecocleantisztito.hu\" class=\"btn btn-secondary\">Email</a>",
      "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Balatonszemes&amp;body=Kedves%20ECO%20Clean%21%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0AC%C3%A9g%20neve%3A%20%0D%0AHelysz%C3%ADn%3A%20Balatonszemes%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20m%C3%A9ret%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m%21\" class=\"btn btn-secondary\">Levélminta megnyitása</a>"
+    ],
+    [
+     12452,
+     "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Ipari szőnyegtisztítás más városokban</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a></div></div></section>",
+     "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Céges szőnyegtisztítás más balatoni településeken</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás · Balatonalmádi</a><a href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás · Balatonlelle</a><a href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás · Siófok</a></div></div></section>"
+    ],
+    [
+     14341,
+     "Professzionális vegyszermentes tisztítás Győr, Sopron, Szombathely, Veszprém, Tatabánya, Komárom, Pápa, Mosonmagyaróvár és Tata környékén.",
+     "Helyszíni kárpit- és matractisztítás Balatonszemesen és a Balaton környékén. Szőnyegtisztítás cégeknek, egyedi ajánlat alapján."
     ],
     [
      15809,

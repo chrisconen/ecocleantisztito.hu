@@ -218,7 +218,7 @@
  {
   "glob": "karpittisztitas-balatonboglar.html",
   "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
-  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonbogláron 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonboglar.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonbogláron →</a></p>",
+  "new": "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -398,7 +398,7 @@
  {
   "glob": "karpittisztitas-balatonfuzfo.html",
   "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
-  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonfűzfőn 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonfuzfo.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonfűzfőn →</a></p>",
+  "new": "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -458,7 +458,7 @@
  {
   "glob": "karpittisztitas-balatonkenese.html",
   "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
-  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonkenesén 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonkenese.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonkenesén →</a></p>",
+  "new": "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -578,7 +578,7 @@
  {
   "glob": "karpittisztitas-balatonszemes.html",
   "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
-  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Balatonszemesen 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href=\"szonyegtisztitas-balatonszemes.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px\">Céges szőnyegtisztítás Balatonszemesen →</a></p>",
+  "new": "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -1478,19 +1478,19 @@
  {
   "glob": "szonyegtisztitas-balatonboglar.html",
   "pattern": "<meta\\ name=\"description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonbogláron\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Szobák és folyosók szőnyegpadlójának helyszíni tisztítása. Kérj ajánlatot a méretek alapján!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
   "glob": "szonyegtisztitas-balatonboglar.html",
   "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonbogláron\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonbogláron. Szobák és folyosók szőnyegpadlójának helyszíni tisztítása. Kérj ajánlatot a méretek alapján!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
   "glob": "szonyegtisztitas-balatonboglar.html",
   "pattern": "\"description\":\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonbogláron\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "\"description\":\"Céges szőnyegtisztítás Balatonbogláron. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "\"description\":\"Céges szőnyegtisztítás Balatonbogláron. Szobák és folyosók szőnyegpadlójának helyszíni tisztítása. Kérj ajánlatot a méretek alapján!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -1502,7 +1502,7 @@
  {
   "glob": "szonyegtisztitas-balatonboglar.html",
   "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonbogláron\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
-  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Szőnyegpadlót kizárólag cégeknek tisztítunk a helyszínen. Panzió vagy apartman szőnyegpadlójához kérsz ajánlatot? Írd meg, hány szobáról van szó, és külön add meg a folyosó méretét is.</p>",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -1580,19 +1580,19 @@
  {
   "glob": "szonyegtisztitas-balatonfuzfo.html",
   "pattern": "<meta\\ name=\"description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonfűzfőn\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és üzlethelyiségek szőnyegpadlóit tisztítjuk a helyszínen. Kérj ajánlatot a felület mérete alapján!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
   "glob": "szonyegtisztitas-balatonfuzfo.html",
   "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonfűzfőn\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és üzlethelyiségek szőnyegpadlóit tisztítjuk a helyszínen. Kérj ajánlatot a felület mérete alapján!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
   "glob": "szonyegtisztitas-balatonfuzfo.html",
   "pattern": "\"description\":\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonfűzfőn\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "\"description\":\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "\"description\":\"Céges szőnyegtisztítás Balatonfűzfőn. Irodák és üzlethelyiségek szőnyegpadlóit tisztítjuk a helyszínen. Kérj ajánlatot a felület mérete alapján!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -1604,7 +1604,7 @@
  {
   "glob": "szonyegtisztitas-balatonfuzfo.html",
   "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonfűzfőn\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
-  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Szőnyegpadlót kizárólag cégeknek tisztítunk a helyszínen. Irodai szőnyegpadlóhoz add meg a helyiségek méretét. Írd meg, hol látszanak járásnyomok, és melyik részt takarja bútor.</p>",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -1682,19 +1682,19 @@
  {
   "glob": "szonyegtisztitas-balatonkenese.html",
   "pattern": "<meta\\ name=\"description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonkenesén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Recepciók, közös terek és vendégszobák helyszíni tisztítása. Kérj ajánlatot a szőnyegpadlóra!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
   "glob": "szonyegtisztitas-balatonkenese.html",
   "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonkenesén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonkenesén. Recepciók, közös terek és vendégszobák helyszíni tisztítása. Kérj ajánlatot a szőnyegpadlóra!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
   "glob": "szonyegtisztitas-balatonkenese.html",
   "pattern": "\"description\":\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonkenesén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "\"description\":\"Céges szőnyegtisztítás Balatonkenesén. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "\"description\":\"Céges szőnyegtisztítás Balatonkenesén. Recepciók, közös terek és vendégszobák helyszíni tisztítása. Kérj ajánlatot a szőnyegpadlóra!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -1706,7 +1706,7 @@
  {
   "glob": "szonyegtisztitas-balatonkenese.html",
   "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonkenesén\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
-  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Szőnyegpadlót kizárólag cégeknek tisztítunk a helyszínen. Szálláshelyen a recepciót, a közös tereket és a szobákat külön is felsorolhatod. Írd meg, mikor férünk hozzá az egyes területekhez.</p>",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -1784,19 +1784,19 @@
  {
   "glob": "szonyegtisztitas-balatonszemes.html",
   "pattern": "<meta\\ name=\"description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonszemesen\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Éttermek és szálláshelyek szőnyegpadlóinak tisztítása. Írd meg a méretet és a foltok típusát az ajánlathoz!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
   "glob": "szonyegtisztitas-balatonszemes.html",
   "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonszemesen\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Balatonszemesen. Éttermek és szálláshelyek szőnyegpadlóinak tisztítása. Írd meg a méretet és a foltok típusát az ajánlathoz!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
   "glob": "szonyegtisztitas-balatonszemes.html",
   "pattern": "\"description\":\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonszemesen\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
-  "new": "\"description\":\"Céges szőnyegtisztítás Balatonszemesen. Irodák és szálláshelyek szőnyegpadlóit tisztítjuk. Írd meg a felület méretét, és kérj egyedi ajánlatot!\"",
+  "new": "\"description\":\"Céges szőnyegtisztítás Balatonszemesen. Éttermek és szálláshelyek szőnyegpadlóinak tisztítása. Írd meg a méretet és a foltok típusát az ajánlathoz!\"",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {
@@ -1808,7 +1808,7 @@
  {
   "glob": "szonyegtisztitas-balatonszemes.html",
   "pattern": "<p\\ class=\"subpage\\-hero\\-desc\">Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Balatonszemesen\\.\\ Irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.</p>",
-  "new": "<p class=\"subpage-hero-desc\">Irodák és szálláshelyek szőnyegpadlóit tisztítjuk a helyszínen, kizárólag cégeknek. Írd meg a felület méretét és a szőnyeg állapotát, hogy ajánlatot adhassunk.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Szőnyegpadlót kizárólag cégeknek tisztítunk a helyszínen. Éttermi szőnyegpadlónál írd meg, mekkora a vendégtér, hol vannak étel- vagy italfoltok, és mikor lehet hozzáférni a felülethez.</p>",
   "why": "F48 · Helyi alapár, külön kiszállási díj és a településen elérhető rendelési mód"
  },
  {

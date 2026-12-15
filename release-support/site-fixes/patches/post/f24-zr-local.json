@@ -64,8 +64,8 @@
  },
  {
   "glob": "karpittisztitas-sopron.html",
-  "pattern": "<div class=\"gyor-actions\">",
-  "new": "<form class=\"eco-zip\" data-eco-zip data-city=\"sopron\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-sopron\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-sopron\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-sopron\" placeholder=\"pl. Sopron vagy 9400\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-sopron\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">",
+  "pattern": "<p class=\"gyor-scope\">Tisztítási alapárak,[^<]*</p>",
+  "new": "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"sopron\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-sopron\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-sopron\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-sopron\" placeholder=\"pl. Sopron vagy 9400\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-sopron\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-sopron.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Sopronban →</a>",
   "why": "F24: település/irányítószám → kiszállási díj + legközelebbi szabad nap"
  },
  {
@@ -76,8 +76,8 @@
  },
  {
   "glob": "karpittisztitas-szombathely.html",
-  "pattern": "<div class=\"gyor-actions\">",
-  "new": "<form class=\"eco-zip\" data-eco-zip data-city=\"szombathely\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-szombathely\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-szombathely\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-szombathely\" placeholder=\"pl. Szombathely vagy 9700\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-szombathely\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">",
+  "pattern": "<p class=\"gyor-scope\">Tisztítási alapárak,[^<]*</p>",
+  "new": "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"szombathely\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-szombathely\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-szombathely\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-szombathely\" placeholder=\"pl. Szombathely vagy 9700\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-szombathely\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Szombathelyen →</a>",
   "why": "F24: település/irányítószám → kiszállási díj + legközelebbi szabad nap"
  },
  {
@@ -184,8 +184,8 @@
  },
  {
   "glob": "karpittisztitas-balatonfuzfo.html",
-  "pattern": "<div class=\"gyor-actions\">",
-  "new": "<form class=\"eco-zip\" data-eco-zip data-city=\"balatonfuzfo\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonfuzfo\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonfuzfo\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonfuzfo\" placeholder=\"pl. Balatonfűzfő vagy 8175\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonfuzfo\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">",
+  "pattern": "<p class=\"gyor-scope\">Tisztítási alapárak,[^<]*</p>",
+  "new": "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"balatonfuzfo\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonfuzfo\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonfuzfo\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonfuzfo\" placeholder=\"pl. Balatonfűzfő vagy 8175\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonfuzfo\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-balatonfuzfo.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Balatonfűzfőn →</a>",
   "why": "F24: település/irányítószám → kiszállási díj + legközelebbi szabad nap"
  },
  {
@@ -196,8 +196,8 @@
  },
  {
   "glob": "karpittisztitas-balatonkenese.html",
-  "pattern": "<div class=\"gyor-actions\">",
-  "new": "<form class=\"eco-zip\" data-eco-zip data-city=\"balatonkenese\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonkenese\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonkenese\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonkenese\" placeholder=\"pl. Balatonkenese vagy 8174\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonkenese\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">",
+  "pattern": "<p class=\"gyor-scope\">Tisztítási alapárak,[^<]*</p>",
+  "new": "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"balatonkenese\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonkenese\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonkenese\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonkenese\" placeholder=\"pl. Balatonkenese vagy 8174\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonkenese\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-balatonkenese.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Balatonkenesén →</a>",
   "why": "F24: település/irányítószám → kiszállási díj + legközelebbi szabad nap"
  },
  {
@@ -256,8 +256,8 @@
  },
  {
   "glob": "karpittisztitas-balatonszemes.html",
-  "pattern": "<div class=\"gyor-actions\">",
-  "new": "<form class=\"eco-zip\" data-eco-zip data-city=\"balatonszemes\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonszemes\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonszemes\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonszemes\" placeholder=\"pl. Balatonszemes vagy 8636\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonszemes\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">",
+  "pattern": "<p class=\"gyor-scope\">Tisztítási alapárak,[^<]*</p>",
+  "new": "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"balatonszemes\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonszemes\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonszemes\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonszemes\" placeholder=\"pl. Balatonszemes vagy 8636\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonszemes\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-balatonszemes.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Balatonszemesen →</a>",
   "why": "F24: település/irányítószám → kiszállási díj + legközelebbi szabad nap"
  },
  {
@@ -292,8 +292,8 @@
  },
  {
   "glob": "karpittisztitas-balatonboglar.html",
-  "pattern": "<div class=\"gyor-actions\">",
-  "new": "<form class=\"eco-zip\" data-eco-zip data-city=\"balatonboglar\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonboglar\">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonboglar\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonboglar\" placeholder=\"pl. Balatonboglár vagy 8630\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonboglar\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><div class=\"gyor-actions\">",
+  "pattern": "<p class=\"gyor-scope\">Tisztítási alapárak,[^<]*</p>",
+  "new": "<p class=\"gyor-scope\">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class=\"eco-zip\" data-eco-zip data-city=\"balatonboglar\" data-booking=\"1\" data-src=\"ui/eco-telepulesek.json?v=7e9fbf383a58\" role=\"search\"><label for=\"eco-zip-balatonboglar\">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class=\"eco-zip-row\"><input id=\"eco-zip-balatonboglar\" type=\"text\" inputmode=\"search\" autocomplete=\"address-level2\" list=\"eco-zip-list-balatonboglar\" placeholder=\"pl. Balatonboglár vagy 8630\"><button type=\"submit\">Kiszállás és szabad nap</button></div><datalist id=\"eco-zip-list-balatonboglar\"></datalist><div class=\"eco-zip-out\" aria-live=\"polite\"></div></form><a class=\"eco-gy-route\" href=\"szonyegtisztitas-balatonboglar.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px\">Céges szőnyegtisztítás Balatonbogláron →</a>",
   "why": "F24: település/irányítószám → kiszállási díj + legközelebbi szabad nap"
  },
  {

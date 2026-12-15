@@ -1,7 +1,43 @@
 <!DOCTYPE html><html lang="hu" data-theme="light"><head><script>if(location.protocol==="http:"&&/^(www\.)?ecocleantisztito\.hu$/.test(location.hostname)){location.replace("https://ecocleantisztito.hu"+location.pathname+location.search+location.hash)}</script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kárpittisztítás Balatonfűzfő – 10 500 Ft-tól | ECO Clean</title>
+    <style>
+@media(max-width:480px) and (max-height:730px){
+ .gyor-hero-copy .gyor-eyebrow{display:none}
+ .gyor-hero-copy .gyor-lead{margin-top:8px}
+ .gyor-hero-copy .gyor-rating-link{margin-block:4px}
+ .gyor-hero-copy .gyor-prices{margin-top:8px}
+ .gyor-hero-copy .gyor-travel{margin-top:8px}
+}
+</style>
+<script>
+window.addEventListener('DOMContentLoaded',function(){
+ const calc=document.querySelector('[data-studio-configurator]');
+ if(!calc)return;
+ const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');
+ if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);
+ calc.tabIndex=-1;
+
+ document.addEventListener('click',function(e){
+  const a=e.target.closest('a[href="#studio-kalkulator"]');
+  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;
+  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;
+  e.preventDefault();
+  e.stopPropagation();
+  calc.focus({preventScroll:true});
+  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});
+  // Reference photos above the calculator may finish loading after the jump.
+  const watcher=new AbortController();
+  const stop=()=>watcher.abort();
+  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});
+  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};
+  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});
+  requestAnimationFrame(align);
+  setTimeout(align,300);
+  setTimeout(stop,1400);
+ },true);
+});
+</script><title>Kárpittisztítás Balatonfűzfő – 10 500 Ft-tól | ECO Clean</title>
     <meta name="description" content="Kárpittisztítás Balatonfűzfőn. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és foglalj online!">
     <link rel="canonical" href="https://ecocleantisztito.hu/karpittisztitas-balatonfuzfo.html">
     <link rel="alternate" hreflang="hu" href="https://ecocleantisztito.hu/karpittisztitas-balatonfuzfo.html">
@@ -237,13 +273,13 @@
     <section class="gyor-hero" id="main-content" data-conversion-calculator="studio-kalkulator" data-reviews-endpoint="https://reviews.chris-conen.workers.dev/"><div class="gyor-shell">
       <div class="gyor-hero-grid"><div class="gyor-hero-copy">
         <span class="gyor-eyebrow">ECO Clean · Balatonfűzfő és környéke</span>
-        <h1>Kárpittisztítás<br><span class="regional-city-name">Balatonfűzfőn.</span><br><em>Látható különbséggel.</em></h1>
-        <p class="gyor-lead">Egy kétszemélyes szófa tisztítása Balatonfűzfőn 10 500 Ft. A belvárosban 3 500 Ft a kiszállás, így a teljes ár <strong>14 000 Ft</strong>. A külvárosban kiszállással együtt <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.<br><a href="szonyegtisztitas-balatonfuzfo.html" style="display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:9px">Céges szőnyegtisztítás Balatonfűzfőn →</a></p>
+        <h1>Kárpittisztítás <br><em class="regional-city-name">Balatonfűzfőn</em></h1>
+        <p class="gyor-lead">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>
         <a class="gyor-rating-link" href="https://maps.google.com/?cid=10581696163890001047" target="_blank" rel="noopener noreferrer"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m12 3 2.8 5.7 6.3.9-4.5 4.4 1.1 6.2-5.7-3-5.7 3 1.1-6.2L3.2 9.6l6-.9Z"></path></svg><span data-gyor-rating="">5,0 / 5 · 219 Google-vélemény</span><span aria-hidden="true">→</span></a>
         <div class="gyor-prices" aria-label="Tisztítási alapárak, kiszállás nélkül"><a href="#studio-kalkulator" class="gyor-price" data-config-focus="1"><span>Szófa (2 személyes)</span><strong>10 500 Ft</strong><small>alapár / db</small></a><a href="#studio-kalkulator" class="gyor-price" data-config-focus="0"><span>L alakú kanapé</span><strong>15 000 Ft</strong><small>alapár / db</small></a><a href="#studio-kalkulator" class="gyor-price" data-config-focus="3"><span>Ebédlőszék</span><strong>2 500 Ft</strong><small>alapár / db</small></a></div>
         <p class="gyor-travel"><strong>Kiszállás: 3 500–6 500 Ft, a választott körzettől függően.</strong></p>
-        <form class="eco-zip" data-eco-zip data-city="balatonfuzfo" data-booking="1" data-src="ui/eco-telepulesek.json?v=7e9fbf383a58" role="search"><label for="eco-zip-balatonfuzfo">Hol tisztítsunk? Írd be a településed vagy az irányítószámod:</label><div class="eco-zip-row"><input id="eco-zip-balatonfuzfo" type="text" inputmode="search" autocomplete="address-level2" list="eco-zip-list-balatonfuzfo" placeholder="pl. Balatonfűzfő vagy 8175"><button type="submit">Kiszállás és szabad nap</button></div><datalist id="eco-zip-list-balatonfuzfo"></datalist><div class="eco-zip-out" aria-live="polite"></div></form><div class="gyor-actions"><a class="gyor-button" href="#studio-kalkulator">Ár és szabad időpont<span aria-hidden="true">→</span></a><a class="gyor-phone" href="tel:+36702408141">Inkább telefonálok</a></div>
-        <p class="gyor-scope">Tisztítási alapárak, kiszállás és választható extrák nélkül. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez. Az elérhető időpontokat a megrendelőben választhatod ki.</p>
+        <div class="gyor-actions"><a class="gyor-button" href="#studio-kalkulator">Ár és foglalás<span aria-hidden="true">→</span></a><a class="gyor-phone" href="tel:+36702408141">Telefonálok</a></div>
+        <p class="gyor-scope">Válassz bútort és körzetet a kalkulátorban, majd időpontot a megrendelőben.</p><form class="eco-zip" data-eco-zip data-city="balatonfuzfo" data-booking="1" data-src="ui/eco-telepulesek.json?v=7e9fbf383a58" role="search"><label for="eco-zip-balatonfuzfo">Kiszállási díj és szabad nap település vagy irányítószám alapján</label><div class="eco-zip-row"><input id="eco-zip-balatonfuzfo" type="text" inputmode="search" autocomplete="address-level2" list="eco-zip-list-balatonfuzfo" placeholder="pl. Balatonfűzfő vagy 8175"><button type="submit">Kiszállás és szabad nap</button></div><datalist id="eco-zip-list-balatonfuzfo"></datalist><div class="eco-zip-out" aria-live="polite"></div></form><a class="eco-gy-route" href="szonyegtisztitas-balatonfuzfo.html" style="display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:12px">Céges szőnyegtisztítás Balatonfűzfőn →</a>
       </div><div class="gyor-hero-proof"><div class="gyor-proof-top"><span>Saját munkánk</span><span>Előtte → utána</span></div><div class="eco-ba" style="--pos:50%"><img src="img/kanape-csuszka-utana.webp" alt="Világos sarokkanapé az ECO Clean saját referenciafotóján – tisztítás után" width="960" height="720" fetchpriority="high" decoding="async"><img class="eco-ba-before" src="img/kanape-csuszka-elotte.webp" alt="Ugyanaz a világos sarokkanapé foltos ülőfelülettel – tisztítás előtt" width="960" height="720" fetchpriority="high" decoding="async"><span class="eco-ba-tag eco-ba-tag-before">Előtte</span><span class="eco-ba-tag eco-ba-tag-after">Utána</span><span class="eco-ba-line" aria-hidden="true"></span><input class="eco-ba-range" type="range" min="0" max="100" value="50" aria-label="Előtte–utána összehasonlítás: húzd balra vagy jobbra"><span class="eco-ba-knob" aria-hidden="true">↔</span></div><span class="eco-ba-hint">Húzd a csúszkát. Saját munkánk, eredeti fotók; az utána-képet csak méretre és szögre igazítottuk.</span><h2>Ugyanaz a kanapé.<br>Előtte és utána.</h2><p>A foltos, világos sarokkanapé a tisztítás előtt, és ugyanez a kanapé utána. A többi munkánkat lent, eredeti fotókon mutatjuk.</p><a class="gyor-text-link" href="#gyor-referenciak">Megnézem a többi munkát →</a></div></div>
       <div class="gyor-facts"><span><i aria-hidden="true"></i>Nyilvános alapárak · a kalkulátor előre mutatja az összeget</span><span><i aria-hidden="true"></i>Bizonytalan vagy? <a href="https://m.me/EcoCleanGyor" target="_blank" rel="noopener" style="color:inherit;text-underline-offset:3px">Küldj fotót Messengeren</a>, előre megmondjuk, mire számíts</span><span><i aria-hidden="true"></i>Helyszíni tisztítás · nem kell elszállítanod</span><span><i aria-hidden="true"></i>Nedves tisztítás után általában 4–12 óra száradás</span><span><i aria-hidden="true"></i>A végleges árat a munka előtt egyeztetjük</span></div>
     </div></section><nav class="studio-chapters" aria-label="Ugrás az oldal témáihoz"><a href="#gyor-referenciak">Valódi eredmények</a><a href="#studio-kalkulator">Ár és szabad időpont</a><a href="#arak">Részletes árlista</a><a href="#anyagfelismero">Anyagkalauz</a><a href="#studio-kerdesek">Gyakori kérdések</a></nav><section class="gyor-stories" id="gyor-referenciak"><div class="gyor-shell"><div class="gyor-section-head"><div><span class="gyor-eyebrow">ECO Clean · Valódi referenciafotók</span><h2>Nézd meg, mire képes<br>egy alapos tisztítás.</h2></div><p>Az ECO Clean saját munkái, eredeti felvételeken. A fotók eltérő fényben és nézőpontból készülhettek. Az alábbi árak a jelenlegi helyi alapárak, kiszállás és extrák nélkül; nem a bemutatott munkák korabeli végösszegei.</p></div><div class="gyor-story-grid"><article class="gyor-story"><span class="gyor-story-number">01 · Sarokkanapé</span><div class="gyor-photo-pair"><figure><img src="img/karpittisztitas-elott-2.webp" alt="Világos sarokkanapé ülőfelülete az ECO Clean saját referenciafotóján – előtte" width="550" height="413" loading="lazy" decoding="async"><figcaption>Előtte</figcaption></figure><figure><img src="img/karpittisztitas-utan-2.webp" alt="Világos sarokkanapé ülőfelülete az ECO Clean saját referenciafotóján – utána" width="550" height="413" loading="lazy" decoding="async"><figcaption>Utána</figcaption></figure></div><div class="gyor-story-body"><h3>A foltok mögött ott a kedvenc bútorod.</h3><p>A világos ülőfelületen a sötétebb foltok rögtön magukra vonják a figyelmet. Az utána képen egyenletesebb, tisztább összhatás látszik. A képpár a kárpit állapotának változását mutatja; a tisztítás a szövet kopását nem javítja meg.</p><p class="gyor-story-price">L kanapé: <strong>15 000 Ft</strong> / db alapár<br>A kiszállási díjat a kiválasztott körzet alapján számoljuk.</p><a class="gyor-text-link" href="#studio-kalkulator" data-config-focus="0">Kiszámolom a saját bútorom árát →</a></div></article><article class="gyor-story"><span class="gyor-story-number">02 · Szófa</span><div class="gyor-photo-pair"><figure><img src="img/reference-sofa-before-12.jpg" alt="Szürke szófa az ECO Clean saját referenciafotóján – előtte" width="2048" height="1536" loading="lazy" decoding="async"><figcaption>Előtte</figcaption></figure><figure><img src="img/reference-sofa-after-12.jpg" alt="Szürke szófa az ECO Clean saját referenciafotóján – utána" width="2048" height="1536" loading="lazy" decoding="async"><figcaption>Utána</figcaption></figure></div><div class="gyor-story-body"><h3>A részleteknél látszik a különbség.</h3><p>Az ülőlap szélein és a varrások mellett jól követhető a változás. A tisztítás után kevésbé hangsúlyosak a sötét szennyeződések, jobban érvényesül a kárpit mintázata. A fotókon maradó nyomokat is megmutatjuk: az eredmény mindig az adott anyagtól és állapottól függ.</p><p class="gyor-story-price">Szófa (2 személyes): <strong>10 500 Ft</strong> / db alapár<br>A kiszállási díjat a kiválasztott körzet alapján számoljuk.</p><a class="gyor-text-link" href="#studio-kalkulator" data-config-focus="1">Kiszámolom a saját bútorom árát →</a></div></article><article class="gyor-story"><span class="gyor-story-number">03 · Ebédlőszék</span><div class="gyor-photo-pair"><figure><img src="img/reference-chair-before-1.jpg" alt="Sötét kárpitozott ülőlapú szék az ECO Clean saját referenciafotóján – előtte" width="1152" height="2048" loading="lazy" decoding="async"><figcaption>Előtte</figcaption></figure><figure><img src="img/reference-chair-after-1.jpg" alt="Sötét kárpitozott ülőlapú szék az ECO Clean saját referenciafotóján – utána" width="1152" height="2048" loading="lazy" decoding="async"><figcaption>Utána</figcaption></figure></div><div class="gyor-story-body"><h3>Egy kis felület is sokat változhat.</h3><p>A sötét ülőlapot az előtte képen világos, foltos réteg borítja. A tisztítás után újra egységesebb a felület. Érdemes a székeket is számba venni, amikor a kanapé tisztítását tervezed — egy kiszállással több bútorról gondoskodhatunk.</p><p class="gyor-story-price">Ebédlőszék: <strong>2 500 Ft</strong> / db alapár<br>A kiszállási díjat a kiválasztott körzet alapján számoljuk.</p><a class="gyor-text-link" href="#studio-kalkulator" data-config-focus="3">Kiszámolom a saját bútorom árát →</a></div></article></div><div class="gyor-review-note"><p><strong>A képek mellé az ügyfeleink tapasztalata.</strong><br>Az ECO Clean közös Google-profilján elolvashatod a vállalkozásunkról írt visszajelzéseket.</p><a class="gyor-text-link" href="https://maps.google.com/?cid=10581696163890001047" target="_blank" rel="noopener noreferrer">Vélemények a Google-on →</a></div></div></section><section class="med-section med-price-section" id="studio-kalkulator"><div class="med-shell"><div class="med-section-top"><div class="med-heading"><span class="med-eyebrow">Balatonfűzfő · Online megrendelés előkészítése</span><h2>Lásd a bútorokat.<br>Tervezd meg a tisztítást.</h2></div><p>Állítsd össze a tételeket, nézd meg a tájékoztató összeget, majd ellenőrizd és vidd át a választásodat a megrendelő űrlapra. Az időpontot és az elérhetőségeket ott adhatod meg.</p></div><aside class="eco-novalife-cta" aria-label="ANDANTE NovaLife kárpitkalauz"><div class="eco-novalife-cta-art" aria-hidden="true"><svg width="62" height="62" viewBox="0 0 100 100" fill="none" focusable="false"><rect x="13" y="17" width="59" height="62" rx="13" stroke="currentColor" stroke-width="1.2"></rect><path d="M24 29c9-7 16 7 25 0s12-1 13 0M24 40c9-7 16 7 25 0s12-1 13 0M24 51c9-7 16 7 25 0M24 62c9-7 16 7 25 0M31 24v47M43 24v47M55 24v20" stroke="currentColor" stroke-width="1" opacity=".45"></path><circle cx="65" cy="62" r="17" fill="#f6f2e8" stroke="currentColor" stroke-width="1.5"></circle><path d="m78 75 12 12M58 58c5-4 9 4 14 0M58 65c5-4 9 4 14 0M63 52v20M69 52v20" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"></path><circle cx="82" cy="24" r="3" fill="#b38c77" stroke="none"></circle></svg></div><div class="eco-novalife-cta-copy"><span class="eco-novalife-cta-kicker">A részletek számítanak</span><h3>Bizonytalan, hogy ANDANTE NovaLife a kárpit?</h3><p>Egy közeli fotó segíthet felismerni az ANDANTE NovaLife-ra utaló jeleket. A nálunk alkalmazott tisztítás alkalmasságát a címke és a szakmai egyeztetés alapján pontosítjuk.</p></div><a href="#anyagfelismero" class="eco-novalife-cta-link">Megnézetem a szövetet <span aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" focusable="false"><path d="m6 18 12-12M6 6h12v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path></svg></span></a></aside><div data-studio-configurator="" data-booking-url="megrendeles.html#booking" data-city="balatonfuzfo" data-source-page="karpittisztitas-balatonfuzfo.html" data-assets="studio/assets" data-image-map="{&quot;sofa&quot;:{&quot;id&quot;:&quot;sofa&quot;,&quot;file&quot;:&quot;szofa-lenkarpit-varosi-nappali.webp&quot;,&quot;width&quot;:1448,&quot;height&quot;:1086,&quot;bytes&quot;:303850,&quot;sha256&quot;:&quot;05ae401e1a2e25619290b7de6144306acfc1539d8330908b9245bca7e01ec324&quot;,&quot;alt&quot;:&quot;Kékesszürke lenhatású szófa travertin asztallal egy kortárs nappaliban – generált illusztráció&quot;},&quot;l-sofa&quot;:{&quot;id&quot;:&quot;hero&quot;,&quot;file&quot;:&quot;l-alaku-kanape-vilagos-nappali.webp&quot;,&quot;width&quot;:1672,&quot;height&quot;:941,&quot;bytes&quot;:302440,&quot;sha256&quot;:&quot;718a3b4b507c02b68a4fb688a2cebbf776a5790244696699356fb2cdadce1531&quot;,&quot;alt&quot;:&quot;Világos L alakú szövetkanapé tölgyparkettás, gondosan berendezett nappaliban – generált illusztráció&quot;},&quot;u-sofa&quot;:{&quot;id&quot;:&quot;hero&quot;,&quot;file&quot;:&quot;l-alaku-kanape-vilagos-nappali.webp&quot;,&quot;width&quot;:1672,&quot;height&quot;:941,&quot;bytes&quot;:302440,&quot;sha256&quot;:&quot;718a3b4b507c02b68a4fb688a2cebbf776a5790244696699356fb2cdadce1531&quot;,&quot;alt&quot;:&quot;Világos L alakú szövetkanapé tölgyparkettás, gondosan berendezett nappaliban – generált illusztráció&quot;},&quot;armchair&quot;:{&quot;id&quot;:&quot;armchair&quot;,&quot;file&quot;:&quot;fotel-bukle-olvasosarok.webp&quot;,&quot;width&quot;:1448,&quot;height&quot;:1086,&quot;bytes&quot;:358888,&quot;sha256&quot;:&quot;62a191c1baef26c2b61b4c9dcb53902f42ea88c2c84e98dee081173bcc575a44&quot;,&quot;alt&quot;:&quot;Világos bukléfotel tölgy polcokkal kialakított olvasósarokban – generált illusztráció&quot;},&quot;dining&quot;:{&quot;id&quot;:&quot;dining&quot;,&quot;file&quot;:&quot;karpitozott-ebedloszek-tolgy-etkezo.webp&quot;,&quot;width&quot;:1448,&quot;height&quot;:1086,&quot;bytes&quot;:295002,&quot;sha256&quot;:&quot;3d1c0818aba06f33cf691bcb75eaddd6e49f0fa3ecfe8d992488955218a61b65&quot;,&quot;alt&quot;:&quot;Kárpitozott étkezőszékek ovális tölgy étkezőasztal körül – generált illusztráció&quot;},&quot;office&quot;:{&quot;id&quot;:&quot;office&quot;,&quot;file&quot;:&quot;karpitozott-irodai-szek-dolgozoszoba.webp&quot;,&quot;width&quot;:1448,&quot;height&quot;:1086,&quot;bytes&quot;:235498,&quot;sha256&quot;:&quot;b33a4942e5eb2721f2afede6a6bfac97e0a69ad73017558062eeb343aac919ff&quot;,&quot;alt&quot;:&quot;Világos kárpitozott irodai szék egy letisztult otthoni dolgozószobában – generált illusztráció&quot;},&quot;mattress&quot;:{&quot;id&quot;:&quot;mattress&quot;,&quot;file&quot;:&quot;matrac-karpitozott-agy-vilagos-haloszoba.webp&quot;,&quot;width&quot;:1448,&quot;height&quot;:1086,&quot;bytes&quot;:268342,&quot;sha256&quot;:&quot;7923127358cd1a758a1f964b4c1a100bea7afe8d6e8772ede7a8a3862442c5b2&quot;,&quot;alt&quot;:&quot;Világos steppelt matrac kárpitozott ágyon, nyugodt hálószobai enteriőrben – generált illusztráció&quot;}}"><noscript>A képes kalkulátorhoz JavaScript szükséges. <a href="megrendeles.html#booking">Tovább a megrendelő űrlaphoz</a>.</noscript></div></div></section><section class="med-section studio-rooms" id="studio-szobak"><div class="med-shell"><div class="med-section-top"><div class="med-heading"><span class="med-eyebrow">Egy otthon. Sok szeretett részlet.</span><h2>Melyik térnek adnál<br>új frissességet?</h2></div><p>A kanapé esti pihenése, a közös étkezések vagy a nyugodt alvás: válassz egy helyiséget, és nézd meg közelebbről a naponta használt kárpitozott felületeket.</p></div><div class="studio-room-tabs" role="tablist" aria-label="Otthonod helyiségei"><button type="button" role="tab" id="room-tab-living" aria-controls="room-living" aria-selected="true" tabindex="0" data-room-tab="living">Nappali</button><button type="button" role="tab" id="room-tab-dining" aria-controls="room-dining" aria-selected="false" tabindex="-1" data-room-tab="dining">Étkező</button><button type="button" role="tab" id="room-tab-office" aria-controls="room-office" aria-selected="false" tabindex="-1" data-room-tab="office">Dolgozó</button><button type="button" role="tab" id="room-tab-bedroom" aria-controls="room-bedroom" aria-selected="false" tabindex="-1" data-room-tab="bedroom">Háló</button></div><div class="studio-room-panel" role="tabpanel" id="room-living" aria-labelledby="room-tab-living"><img class="" src="studio/assets/l-alaku-kanape-vilagos-nappali.webp" width="1672" height="941" loading="lazy" decoding="async" alt="Világos L alakú szövetkanapé tölgyparkettás, gondosan berendezett nappaliban – generált illusztráció" data-generated-interior="true"><div><span class="med-eyebrow">Balatonfűzfő · Helyszíni tisztítás</span><h3>A közös pillanatok helye.</h3><p>A kanapé háttámlája, karfája és ülőfelülete eltérően kap terhelést. A tisztításnál a teljes bútort és az anyag kezelési előírását nézzük.</p><a class="med-button" href="#studio-kalkulator" data-config-focus="0">Kiválasztom a bútort <span class="studio-icon studio-icon-sofa" aria-hidden="true"></span></a></div></div><div class="studio-room-panel" role="tabpanel" id="room-dining" aria-labelledby="room-tab-dining" hidden=""><img class="" src="studio/assets/karpitozott-ebedloszek-tolgy-etkezo.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Kárpitozott étkezőszékek ovális tölgy étkezőasztal körül – generált illusztráció" data-generated-interior="true"><div><span class="med-eyebrow">Balatonfűzfő · Helyszíni tisztítás</span><h3>A beszélgetések itt folytatódnak.</h3><p>Az étkezőszék szövete a mindennapi étkezésekből is őrizhet nyomokat. A darabszám és a kárpitozott felületek mérete együtt fontos.</p><a class="med-button" href="#studio-kalkulator" data-config-focus="3">Kiválasztom a bútort <span class="studio-icon studio-icon-sofa" aria-hidden="true"></span></a></div></div><div class="studio-room-panel" role="tabpanel" id="room-office" aria-labelledby="room-tab-office" hidden=""><img class="" src="studio/assets/karpitozott-irodai-szek-dolgozoszoba.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Világos kárpitozott irodai szék egy letisztult otthoni dolgozószobában – generált illusztráció" data-generated-interior="true"><div><span class="med-eyebrow">Balatonfűzfő · Helyszíni tisztítás</span><h3>A munkanap kényelme.</h3><p>Az irodai szék ülőlapja és háttámlája rendszeres használatban van. Az ápolt kárpit a rendezett munkakörnyezet része.</p><a class="med-button" href="#studio-kalkulator" data-config-focus="4">Kiválasztom a bútort <span class="studio-icon studio-icon-sofa" aria-hidden="true"></span></a></div></div><div class="studio-room-panel" role="tabpanel" id="room-bedroom" aria-labelledby="room-tab-bedroom" hidden=""><img class="" src="studio/assets/matrac-karpitozott-agy-vilagos-haloszoba.webp" width="1448" height="1086" loading="lazy" decoding="async" alt="Világos steppelt matrac kárpitozott ágyon, nyugodt hálószobai enteriőrben – generált illusztráció" data-generated-interior="true"><div><span class="med-eyebrow">Balatonfűzfő · Helyszíni tisztítás</span><h3>Törődés a pihenés alapjával.</h3><p>A matrac méretét és tisztítandó oldalait is válaszd ki. A huzat és a belső felépítés határozza meg a megfelelő eljárást.</p><a class="med-button" href="#studio-kalkulator" data-config-focus="5">Kiválasztom a bútort <span class="studio-icon studio-icon-sofa" aria-hidden="true"></span></a></div></div><p class="med-image-note">Saját generált enteriőr-illusztrációk; a valódi tisztítási eredményeket az eredeti referenciafotók mutatják.</p></div></section><section class="med-section med-furniture" id="szolgaltatasok"><div class="med-shell"><div class="med-section-top"><div class="med-heading "><span class="med-eyebrow">A nappalitól a hálószobáig</span><h2>Minden kedvenc darabnak jár a figyelem.</h2></div><p>A bútor formája csak az első támpont. Az anyaga, a kialakítása, a használata és a korábbi foltkezelések együtt határozzák meg, milyen tisztítás lehet megfelelő. Válaszd ki, melyik darabodról szeretnél gondoskodni.</p></div><div class="med-furniture-grid"><article class="med-furniture-card"><a class="med-furniture-photo" href="#studio-kalkulator" data-config-focus="0"><img class="" src="studio/assets/l-alaku-kanape-vilagos-nappali.webp" alt="Világos L alakú szövetkanapé tölgyparkettás, gondosan berendezett nappaliban – generált illusztráció" width="1672" height="941" loading="lazy" decoding="async" data-generated-interior="true"><span class="med-photo-action" aria-hidden="true"><span class="studio-symbol" aria-hidden="true">→</span></span></a><div class="med-furniture-text"><span class="med-item-index">01 <span class="studio-icon studio-icon-sofa" aria-hidden="true"></span></span><h3>Kanapé és ülőgarnitúra</h3><p>A családi esték központja, ahol naponta sokféle használat nyoma találkozik. Az ülőfelület mellett a karfák, a háttámlák és az elemek közötti rések állapotára is érdemes figyelni.</p><a class="med-text-link" href="#studio-kalkulator" data-config-focus="0">Tisztítás megtervezése <span class="studio-symbol" aria-hidden="true">→</span></a></div></article><article class="med-furniture-card"><a class="med-furniture-photo" href="#studio-kalkulator" data-config-focus="1"><img class="" src="studio/assets/szofa-lenkarpit-varosi-nappali.webp" alt="Kékesszürke lenhatású szófa travertin asztallal egy kortárs nappaliban – generált illusztráció" width="1448" height="1086" loading="lazy" decoding="async" data-generated-interior="true"><span class="med-photo-action" aria-hidden="true"><span class="studio-symbol" aria-hidden="true">→</span></span></a><div class="med-furniture-text"><span class="med-item-index">02 <span class="studio-icon studio-icon-sofa" aria-hidden="true"></span></span><h3>Szófa és heverő</h3><p>Egy elegáns kétszemélyes szófa vagy vendégágyként is használt heverő más-más igényt jelenthet. A fekvőfelületet és a kinyitható részeket is mutasd meg az egyeztetéskor.</p><a class="med-text-link" href="#studio-kalkulator" data-config-focus="1">Tisztítás megtervezése <span class="studio-symbol" aria-hidden="true">→</span></a></div></article><article class="med-furniture-card"><a class="med-furniture-photo" href="#studio-kalkulator" data-config-focus="2"><img class="" src="studio/assets/fotel-bukle-olvasosarok.webp" alt="Világos bukléfotel tölgy polcokkal kialakított olvasósarokban – generált illusztráció" width="1448" height="1086" loading="lazy" decoding="async" data-generated-interior="true"><span class="med-photo-action" aria-hidden="true"><span class="studio-symbol" aria-hidden="true">→</span></span></a><div class="med-furniture-text"><span class="med-item-index">03 <span class="studio-icon studio-icon-armchair" aria-hidden="true"></span></span><h3>Fotel és olvasósarok</h3><p>A kedvenc pihenőhelyen gyakran ugyanazt a fejtámlát és könyöklőt használjuk. A jól körülhatárolható, terheltebb részek külön figyelmet kérnek, különösen világos vagy finom tapintású kárpitnál.</p><a class="med-text-link" href="#studio-kalkulator" data-config-focus="2">Tisztítás megtervezése <span class="studio-symbol" aria-hidden="true">→</span></a></div></article><article class="med-furniture-card"><a class="med-furniture-photo" href="#studio-kalkulator" data-config-focus="3"><img class="" src="studio/assets/karpitozott-ebedloszek-tolgy-etkezo.webp" alt="Kárpitozott étkezőszékek ovális tölgy étkezőasztal körül – generált illusztráció" width="1448" height="1086" loading="lazy" decoding="async" data-generated-interior="true"><span class="med-photo-action" aria-hidden="true"><span class="studio-symbol" aria-hidden="true">→</span></span></a><div class="med-furniture-text"><span class="med-item-index">04 <span class="studio-icon studio-icon-armchair" aria-hidden="true"></span></span><h3>Kárpitozott étkezőszék</h3><p>Reggelik, vendégségek, hosszú beszélgetések: az étkezőszéken morzsák, ital- és ételfoltok is megjelenhetnek. A háttámla és az ülőlap tisztítási igénye eltérhet, ezért mindkettőt érdemes számba venni.</p><a class="med-text-link" href="#studio-kalkulator" data-config-focus="3">Tisztítás megtervezése <span class="studio-symbol" aria-hidden="true">→</span></a></div></article><article class="med-furniture-card"><a class="med-furniture-photo" href="#studio-kalkulator" data-config-focus="4"><img class="" src="studio/assets/karpitozott-irodai-szek-dolgozoszoba.webp" alt="Világos kárpitozott irodai szék egy letisztult otthoni dolgozószobában – generált illusztráció" width="1448" height="1086" loading="lazy" decoding="async" data-generated-interior="true"><span class="med-photo-action" aria-hidden="true"><span class="studio-symbol" aria-hidden="true">→</span></span></a><div class="med-furniture-text"><span class="med-item-index">05 <span class="studio-icon studio-icon-armchair" aria-hidden="true"></span></span><h3>Irodai szék</h3><p>A munkanapok alatt órákon át érintkezünk az ülőlappal és a háttámlával. Az otthoni dolgozósarok szövetborítású széke ugyanúgy rendszeres gondoskodást igényel, mint a nappali bútorai.</p><a class="med-text-link" href="#studio-kalkulator" data-config-focus="4">Tisztítás megtervezése <span class="studio-symbol" aria-hidden="true">→</span></a></div></article><article class="med-furniture-card"><a class="med-furniture-photo" href="#studio-kalkulator" data-config-focus="5"><img class="" src="studio/assets/matrac-karpitozott-agy-vilagos-haloszoba.webp" alt="Világos steppelt matrac kárpitozott ágyon, nyugodt hálószobai enteriőrben – generált illusztráció" width="1448" height="1086" loading="lazy" decoding="async" data-generated-interior="true"><span class="med-photo-action" aria-hidden="true"><span class="studio-symbol" aria-hidden="true">→</span></span></a><div class="med-furniture-text"><span class="med-item-index">06 <span class="studio-icon studio-icon-bed" aria-hidden="true"></span></span><h3>Matrac és kárpitozott ágy</h3><p>A huzat alatt és körül is érdemes figyelni a tisztaságra. A matrac típusa, mérete, oldalszáma és kezelési előírása mellett az ágyvég vagy kárpitozott keret állapotát is vedd számításba.</p><a class="med-text-link" href="#studio-kalkulator" data-config-focus="5">Tisztítás megtervezése <span class="studio-symbol" aria-hidden="true">→</span></a></div></article></div><p class="med-image-note">A bútorok képei generált enteriőr-illusztrációk. Az anyag tisztíthatóságát mindig egyedileg egyeztetjük.</p></div></section>
@@ -251,71 +287,11 @@
     <div class="section-divider"></div>
 
     <!-- ÚJ: IPARÁGI SPECIALIZÁCIÓ SZEKCIÓ -->
-    <section class="industry-section">
-        <div class="section-container">
-            <div class="section-header">
-                <div class="section-label">Specializáció</div>
-                <h2 class="section-title">Balaton<wbr>fűzfő-specifikus tisztítási megoldások</h2>
-                <p class="section-description">A Balaton<wbr>fűzfő különleges környezete és turisztikai jellege speciális
-                    tisztítási igényeket támaszt. Minden iparágra szabott megoldásaink garantálják a tökéletes
-                    eredményt.</p>
-            </div>
-
-            <div class="industry-grid">
-                <div class="industry-card">
-                    <div class="industry-icon"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <h3>Borászatok &amp; Borkóstolók</h3>
-                    <p>A balatonfuzfoi borászatok borkóstoló terei, fogadóhelyiségei különleges bánásmódot igényelnek. A
-                        borfoltok, élelmiszermaradványok és a vendég<wbr>forgalom okozta szennyeződések szakszerű
-                        eltávolítása.</p>
-                    <ul class="industry-features">
-                        <li>Borfolt eltávolítás speciális kezeléssel</li>
-                        <li>Élelmiszer-biztos tisztítószerek</li>
-                        <li>Szezon előtti nagytakarítás</li>
-                        <li>Éves karbantartási szerződés</li>
-                    </ul>
-                </div>
-
-                <div class="industry-card">
-                    <div class="industry-icon"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <h3>Turistaházak &amp; Szállások</h3>
-                    <p>A Balaton<wbr>fűzfő környéki nyaralók, apartmanok és turistaházak vendég<wbr>váltás közötti frissítése
-                        kulcsfontosságú. Gyors, hatékony tisztítás minimális kiesési idővel.</p>
-                    <ul class="industry-features">
-                        <li>Expressz igény előzetes egyeztetéssel</li>
-                        <li>Atka- és allergénkezelés</li>
-                        <li>Szezonnyitás/zárás nagytakarítás</li>
-                        <li>Egyedi ajánlat szállásadóknak</li>
-                    </ul>
-                </div>
-
-                <div class="industry-card">
-                    <div class="industry-icon"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <h3>Éttermek &amp; Vendéglátóhelyek</h3>
-                    <p>A balatonfuzfoi éttermek, teraszok, panorámás vendég<wbr>látóhelyek kiemelt tisztasági elvárásait
-                        teljesítjük. HACCP-kompatibilis, élelmiszer-biztos tisztítás.</p>
-                    <ul class="industry-features">
-                        <li>Étterem székek és padok tisztítása</li>
-                        <li>Terasz bútorok frissítése</li>
-                        <li>Szezon előtti komplex felkészítés</li>
-                        <li>Éjszakai vagy hajnali időpont egyeztetése</li>
-                    </ul>
-                </div>
-
-                <div class="industry-card">
-                    <div class="industry-icon"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <h3>Magánlakások &amp; Családi házak</h3>
-                    <p>A helyi lakosok és nyaralótulajdonosok otthonának rendszeres karbantartása. Tisztítás a frissebb, tisztább kárpitért.</p>
-                    <ul class="industry-features">
-                        <li>Allergiás családoknak ajánlott</li>
-                        <li>Háziállat-szag semlegesítés</li>
-                        <li>Gyermekbiztos tisztítószerek</li>
-                        <li>Rugalmas időpontok</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
+    <section class="industry-section" aria-label="Kiszállás és időpont"><div class="section-container" style="max-width:980px">
+<div class="section-header"><div class="section-label">Balatonfűzfő és környéke</div><h2 class="section-title">Kanapé mellé étkezőszéket is tisztíttatnál?</h2><p class="section-description">A kalkulátorban külön válaszd ki a kanapét és a székek darabszámát. Egy kétszemélyes szófa és két étkezőszék alapára összesen 15 500 Ft, a kiszállás és az extrák ezen felül fizetendők.</p></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;color:#234539">
+<article style="padding:24px;background:#f5f4ed;border-radius:16px"><h3 style="margin-bottom:10px">Kiszállás a környéken</h3><p>Papkeszin és Vilonyán a kiszállás 4 500&nbsp;Ft. Egy kétszemélyes szófa tisztítása így összesen <strong>15 000&nbsp;Ft</strong>, extrák nélkül.</p><a style="color:inherit;display:inline-block;margin-top:16px;text-decoration:underline" href="#eco-zip-balatonfuzfo">Másik települést keresek →</a></article>
+<article style="padding:24px;background:#edf2eb;border-radius:16px"><h3 style="margin-bottom:10px">Mikor használható újra a bútor?</h3><p>Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet és a szellőzés is számít. Vendégváltásnál hagyj időt a teljes száradásra.</p><a class="gyor-button" style="background:none;color:inherit;padding:0;display:inline-block;margin-top:16px;text-decoration:underline" href="#studio-kalkulator">Ár és foglalás →</a></article></div></div></section>
 
     <div class="section-divider"></div>
 
@@ -526,65 +502,6 @@
 
     <div class="section-divider"></div>
 
-    <!-- HELYI JELLEGZETESSÉGEK SZEKCIÓ - BŐVÍTETT -->
-    <section class="why-us-detailed">
-        <div class="section-container">
-            <div class="section-header">
-                <h2 class="section-title">Miért több ez, mint egyszerű kárpittisztítás?</h2>
-                <p class="section-description">Balaton<wbr>fűzfő, a magyar borkultúra fellegvára és vulkanikus tanúhegy,
-                    különleges tisztítási igényeket támaszt.</p>
-            </div>
-
-            <div class="content-blocks">
-                <div class="content-block">
-                    <h3><span class="studio-icon studio-icon-phone" aria-hidden="true"></span> A Balaton<wbr>fűzfő egyedi kihívásai</h3>
-                    <p>Balaton<wbr>fűzfő nem csupán egy település – ez egy <strong>UNESCO Világörökség-várományos
-                            borvidék</strong> szíve, ahol a vulkanikus talaj, a mikroklíma és a Balaton közelsége
-                        egyedülálló környezetet teremt. Az itt található <strong>borászatok, pincészetek, panorámás
-                            éttermek és prémium szálláshelyek</strong> speciális tisztítási megoldást igényelnek.</p>
-                    <p>A turistaforgalom és a vendég<wbr>látás okozta intenzív használat, a borfoltok, az
-                        élelmiszermaradványok és a poratkák gyors szaporodása mind olyan kihívások, amelyekre az ECO
-                        Clean technológiája ad választ. <strong>Több mint 50 balatonfuzfoi borászat és szálláshely</strong>
-                        bízik bennünk évről évre.</p>
-                </div>
-
-                <div class="content-block">
-                    <h3><span class="studio-icon studio-icon-shield" aria-hidden="true"></span> A "láthatatlan ellenség" elleni védelem</h3>
-                    <p>A <strong>Balaton-parti mikroklíma</strong> – a magas páratartalom és a hőmérséklet-ingadozás –
-                        ideális táptalajt biztosít a poratkáknak és allergéneknek. Egy átlagos kanapéban <strong>akár 2
-                            millió poratka</strong> is élhet, amelyek ürüléke súlyos allergiás reakciókat válthat ki.
-                    </p>
-                    <p>Speciális <strong>ipari extrakciós gépeinkkel</strong> csökkentjük a felgyűlt por, bőrhám és atkaallergén mennyiségét. A tisztítás után kérésre <strong>tanúsítványt
-                            adunk az atkaírtás eredményéről</strong> – ez különösen fontos szállásadók számára, akik
-                        frissebb, tisztább környezetet szeretnének biztosítani vendég<wbr>eiknek.</p>
-                </div>
-
-                <div class="content-block">
-                    <h3><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span> High-Tech ipari technológia a hegy lábánál</h3>
-                    <p>Nagynyomású <strong>extrakciós gépeink</strong> és <strong>bio-aktív tisztítószereink</strong> a
-                        jövő technológiáját hozzák el Balaton<wbr>fűzfőre. Ez nem a hagyományos "szőnyegtisztítás" – ez
-                        precíziós mélytisztítás, amely:</p>
-                    <ul data-legacy-style="12">
-                        <li>Nem áztatja el a kárpitot (minimális nedvességbevitel)</li>
-                        <li>Nem hagy vegyszerszagot (100% természetes alapanyagok)</li>
-                        <li>Nedves tisztítás után általában 4–12 óra száradás</li>
-                        <li>Megőrzi a szövet eredeti textúráját és színét</li>
-                    </ul>
-                </div>
-
-                <div class="content-block">
-                    <h3><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span> Borfolt? Vörösbor-katasztrófa? Nem probléma!</h3>
-                    <p>A Balaton<wbr>fűzfő borvidék szívében különösen gyakori kihívás a <strong>borfoltok kezelése</strong>.
-                        Legyen szó vörösbor, rozé vagy akár szőlőmust okozta szennyeződésről, speciális enzimes
-                        kezelésünk hatékonyan oldja és távolítja el a makacs foltokat anélkül, hogy károsítaná a kárpit
-                        szövetét.</p>
-                    <p>Borászatok, borkóstolók és éttermek számára <strong>szezon előtti nagytakarítást</strong> és
-                        <strong>éves karbantartási szerződéseket</strong> is kínálunk egyedi írásos ajánlat alapján.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
 
     <!-- ====== VIZES EXTRAKCIÓS TECHNOLÓGIA SZEKCIÓ ====== -->
     <section class="why-us-detailed" data-legacy-style="13">
@@ -750,148 +667,9 @@
 
     <div class="section-divider"></div>
 
-    <!-- ÚJ: SZEZONALITÁS SZEKCIÓ -->
-    <section class="seasonal-section">
-        <div class="section-container">
-            <div class="section-header">
-                <div class="section-label">Szezonális tanácsok</div>
-                <h2 class="section-title">Mikor érdemes tisztíttatni Balaton<wbr>fűzfőn?</h2>
-                <p class="section-description">A balatonfuzfoi szezonalitás figyelembevételével optimalizáljuk a tisztítási
-                    időpontokat.</p>
-            </div>
-
-            <div class="seasonal-grid">
-                <div class="seasonal-card">
-                    <div class="seasonal-icon"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <h3>Tavasz (márc-máj)</h3>
-                    <p>Szezonnyitás előtti nagytakarítás ideje. Ideális a borászatok, szállások és éttermek
-                        felkészítésére a turistaszezonra.</p>
-                    <div class="seasonal-tip"><span class="studio-icon studio-icon-calendar" aria-hidden="true"></span> Foglalj 2-3 héttel előre – nagy a kereslet!</div>
-                </div>
-
-                <div class="seasonal-card">
-                    <div class="seasonal-icon"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <h3>Nyár (jún-aug)</h3>
-                    <p>Két vendég között a tisztításon felül a száradásra is hagyj időt. Nedves kezelés után ez általában 4–12 óra.</p>
-                    <div class="seasonal-tip"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span> Sürgős munkához kérj írásos ajánlatot.</div>
-                </div>
-
-                <div class="seasonal-card">
-                    <div class="seasonal-icon"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <h3>Ősz (szept-nov)</h3>
-                    <p>Szezonzárás és szüreti rendezvények utáni tisztítás. Borfoltok, vendég<wbr>forgalom okozta
-                        szennyeződések eltávolítása.</p>
-                    <div class="seasonal-tip"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span> Borászatoknak egyedi ajánlatot adunk.</div>
-                </div>
-
-                <div class="seasonal-card">
-                    <div class="seasonal-icon"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <h3>Tél (dec-feb)</h3>
-                    <p>A csendesebb téli napokra előre megtervezhetjük a szálloda vagy panzió bútorainak tisztítását.</p>
-                    <div class="seasonal-tip"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span> A januári munkákra kérj írásos ajánlatot.</div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <div class="section-divider"></div>
 
     <!-- ÚJ: ÜGYFÉLVÉLEMÉNYEK SZEKCIÓ -->
-    <section class="testimonials-section">
-        <div class="section-container">
-            <div class="section-header">
-                <div class="section-label">Ügyfeleink mondták</div>
-                <h2 class="section-title">200+ 5*-os értékelés Balaton<wbr>fűzfőn és környékén</h2>
-                <p class="section-description">Borászatok, szállásadók és magánszemélyek véleménye a szolgáltatásunkról.
-                </p>
-            </div>
-
-            <div class="testimonials-grid">
-                <div class="testimonial-card">
-                    <div class="testimonial-stars"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <p class="testimonial-text">"A borkóstolónk kanapéi és foteljei évek óta kapják a borfoltokat. Az
-                        ECO Clean csapata minden foltot eltávolított, a bútorok pedig úgy néznek ki, mint újak. Azóta
-                        minden szezon előtt hívjuk őket."</p>
-                    <div class="testimonial-author">
-                        <div class="testimonial-avatar">SZ</div>
-                        <div class="testimonial-info">
-                            <h4>Szabó István</h4>
-                            <span>Szent György-hegy Pincészet, Balatonfűzfő</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="testimonial-card">
-                    <div class="testimonial-stars"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <p class="testimonial-text">"Airbnb szállásadóként kulcsfontosságú a gyors vendég<wbr>váltás. Az ECO
-                        Clean reggel tisztít, délutánra száraz minden, és a vendég<wbr>ek mindig dicsérik a friss, tiszta
-                        bútorokat. Megbízható partner!"</p>
-                    <div class="testimonial-author">
-                        <div class="testimonial-avatar">KA</div>
-                        <div class="testimonial-info">
-                            <h4>Kovács Anna</h4>
-                            <span>Panoráma Apartman, Badacsonyörs</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="testimonial-card">
-                    <div class="testimonial-stars"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <p class="testimonial-text">"Allergiás gyermekünk miatt kerestünk vegyszermentes megoldást. A tanúsítvány is nagyon hasznos volt az
-                        orvos számára."</p>
-                    <div class="testimonial-author">
-                        <div class="testimonial-avatar">NP</div>
-                        <div class="testimonial-info">
-                            <h4>Nagy Péterné</h4>
-                            <span>Magánszemély, Balatonfűzfő</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="testimonial-card">
-                    <div class="testimonial-stars"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <p class="testimonial-text">"Éttermünk 40 kárpitozott székét tavasszal és ősszel is
-                        megtisztíttatjuk. A csapat professzionális, gyors, és a hajnali munkavégzést is vállalják, hogy
-                        ne zavarjuk a vendég<wbr>eket."</p>
-                    <div class="testimonial-author">
-                        <div class="testimonial-avatar">TM</div>
-                        <div class="testimonial-info">
-                            <h4>Tóth Mihály</h4>
-                            <span>Balatonfűzfői Panoráma Étterem</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="testimonial-card">
-                    <div class="testimonial-stars"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <p class="testimonial-text">"A kutyánk kedvenc helye a kanapé volt – a szagot és a szőrt is
-                        tökéletesen eltávolították. Nem gondoltam volna, hogy ennyire visszaállítható egy ilyen állapotú
-                        bútor!"</p>
-                    <div class="testimonial-author">
-                        <div class="testimonial-avatar">BJ</div>
-                        <div class="testimonial-info">
-                            <h4>Balogh Judit</h4>
-                            <span>Magánszemély, Ábrahámhegy</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="testimonial-card">
-                    <div class="testimonial-stars"><span class="studio-icon studio-icon-leaf" aria-hidden="true"></span></div>
-                    <p class="testimonial-text">"10 éve működtetjük a panziókat, és ez a legjobb tisztítószolgáltatás,
-                        amit valaha kipróbáltunk. A vendég<wbr>ek visszajelzései alapján éves szerződést kötöttünk velük."
-                    </p>
-                    <div class="testimonial-author">
-                        <div class="testimonial-avatar">VG</div>
-                        <div class="testimonial-info">
-                            <h4>Varga Gábor</h4>
-                            <span>Vulkán Panzió, Badacsonytomaj</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <section class="testimonials-section" style="text-align:center;padding:36px 16px"><h2 class="section-title">Ügyfeleink tapasztalatai</h2><a style="display:inline-block;margin-top:14px;color:inherit;text-decoration:underline" href="https://maps.google.com/?cid=10581696163890001047" target="_blank" rel="noopener noreferrer">Az ECO Clean Google-véleményei →</a></section>
 
     <div class="section-divider"></div>
 
@@ -1137,5 +915,5 @@
 <!-- ECO-MATERIAL:script:END --><dialog class="med-image-dialog" aria-label="Nagyított szemléltető illusztráció"><button type="button" class="med-dialog-close" aria-label="Kép bezárása">×</button><img alt="Nagyított generált poratka-illusztráció, nem méretarányos"><p>Nagyított, szemléltető látványkép. A poratkák valós mérete szabad szemmel nem érzékelhető így.</p></dialog><link rel="stylesheet" href="ui/eco-room.css?v=812111d7217f"><link rel="stylesheet" href="eco-loft/7b10adb7623b/loft.css?v=fdb1f6e0587b"><link rel="stylesheet" href="ui/summary-qty.css?v=90259f84a84d"><script src="studio/configurator.js?v=91ba09ac10ed" defer=""></script><script src="ui/eco-room.js?v=db94e7cf5f72" defer=""></script><script src="eco-loft/7b10adb7623b/activate.js?v=8eae1439c697" defer=""></script><script src="ui/summary-qty.js?v=b9d3c9dc79bd" defer=""></script><script src="studio/interactions.js?v=0e294ed3ad94" defer=""></script>
 <!-- i18n language switch -->
 <style>.lang-switch{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-width:2.5rem;padding:.45rem .72rem;border:1px solid rgba(64,91,55,.35);border-radius:999px;color:#405b37;background:#fff;font-weight:700;font-size:.75rem;line-height:1;letter-spacing:.09em;text-decoration:none;white-space:nowrap;transition:background-color .15s ease,color .15s ease,border-color .15s ease}.lang-switch:hover,.lang-switch:focus-visible{background:#405b37;border-color:#405b37;color:#fffef8}.header-right{display:flex;align-items:center;justify-content:flex-end;gap:10px}@media print{.lang-switch{display:none}}</style>
-<div class="gyor-mobile-booking"><span>Kiszállás körzet szerint<strong>3 500 Ft-tól</strong></span><a class="gyor-button" href="#studio-kalkulator">Ár és szabad időpont<span aria-hidden="true">→</span></a></div><script src="studio/gyor-conversion.js?v=22c1e60d6d3e" defer></script><script src="ui/eco-local.js?v=2f174e6eccaa" defer></script>
+<div class="gyor-mobile-booking"><span>Kiszállás körzet szerint<strong>3 500 Ft-tól</strong></span><a class="gyor-button" href="#studio-kalkulator">Ár és foglalás<span aria-hidden="true">→</span></a></div><script src="studio/gyor-conversion.js?v=22c1e60d6d3e" defer></script><script src="ui/eco-local.js?v=2f174e6eccaa" defer></script>
 </body></html>

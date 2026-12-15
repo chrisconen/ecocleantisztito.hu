@@ -1,0 +1,278 @@
+[
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<h1>Kárpittisztítás<br><span\\ class=\"regional\\-city\\-name\">Balatonbogláron\\.</span><br><em>Látható\\ különbséggel\\.</em></h1>",
+  "new": "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Balatonbogláron</em></h1>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "Ár\\ és\\ szabad\\ időpont<span\\ aria\\-hidden=\"true\">→</span>",
+  "new": "Ár és foglalás<span aria-hidden=\"true\">→</span>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "Inkább\\ telefonálok</a>",
+  "new": "Telefonálok</a>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<section class=\"industry-section\">.*?</section>",
+  "new": "<section class=\"industry-section\" aria-label=\"Kiszállás és időpont\"><div class=\"section-container\" style=\"max-width:980px\">\n<div class=\"section-header\"><div class=\"section-label\">Balatonboglár és környéke</div><h2 class=\"section-title\">A nyaraló kulcsa másnál van?</h2><p class=\"section-description\">Egyeztesd, ki enged be minket és ki tud utána szellőztetni. Ha a következő vendégek érkezéséig kevés idő marad, ezt foglalás előtt jelezd.</p></div>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;color:#234539\">\n<article style=\"padding:24px;background:#f5f4ed;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Kiszállás a környéken</h3><p>Szőlősgyörökön és Gyugyon a kiszállás 4 500&nbsp;Ft. Egy kétszemélyes szófa tisztítása így összesen <strong>15 000&nbsp;Ft</strong>, extrák nélkül.</p><a style=\"color:inherit;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#eco-zip-balatonboglar\">Másik települést keresek →</a></article>\n<article style=\"padding:24px;background:#edf2eb;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Mikor használható újra a bútor?</h3><p>Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet és a szellőzés is számít. Vendégváltásnál hagyj időt a teljes száradásra.</p><a class=\"gyor-button\" style=\"background:none;color:inherit;padding:0;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#studio-kalkulator\">Ár és foglalás →</a></article></div></div></section>",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "    <!-- HELYI JELLEGZETESSÉGEK SZEKCIÓ - BŐVÍTETT -->\\s*<section class=\"why-us-detailed\">.*?</section>\\n",
+  "new": "",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "    <!-- ÚJ: SZEZONALITÁS SZEKCIÓ -->\\s*<section class=\"seasonal-section\">.*?</section>\\s*<div class=\"section-divider\"></div>\\n",
+  "new": "",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonboglar.html",
+  "pattern": "<section class=\"testimonials-section\">.*?</section>",
+  "new": "<section class=\"testimonials-section\" style=\"text-align:center;padding:36px 16px\"><h2 class=\"section-title\">Ügyfeleink tapasztalatai</h2><a style=\"display:inline-block;margin-top:14px;color:inherit;text-decoration:underline\" href=\"https://maps.google.com/?cid=10581696163890001047\" target=\"_blank\" rel=\"noopener noreferrer\">Az ECO Clean Google-véleményei →</a></section>",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "Professzionális\\ vegyszermentes\\ tisztítás\\ Győr,\\ Sopron,\\ Szombathely,\\ Veszprém,\\ Tatabánya,\\ Komárom,\\ Pápa,\\ Mosonmagyaróvár\\ és\\ Tata\\ környékén\\.",
+  "new": "Helyszíni kárpit- és matractisztítás Balatonbogláron és a Balaton környékén. Szőnyegtisztítás cégeknek, egyedi ajánlat alapján.",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonboglar.html",
+  "pattern": "<section class=\"other-cities\" aria-labelledby=\"cities-title\">.*?</section>",
+  "new": "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Céges szőnyegtisztítás más balatoni településeken</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás · Balatonalmádi</a><a href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás · Balatonlelle</a><a href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás · Siófok</a></div></div></section>",
+  "why": "F50 · Hat önhivatkozás helyett hat különböző balatoni céloldal"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<h1>Kárpittisztítás<br><span\\ class=\"regional\\-city\\-name\">Balatonfűzfőn\\.</span><br><em>Látható\\ különbséggel\\.</em></h1>",
+  "new": "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Balatonfűzfőn</em></h1>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "Ár\\ és\\ szabad\\ időpont<span\\ aria\\-hidden=\"true\">→</span>",
+  "new": "Ár és foglalás<span aria-hidden=\"true\">→</span>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "Inkább\\ telefonálok</a>",
+  "new": "Telefonálok</a>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<section class=\"industry-section\">.*?</section>",
+  "new": "<section class=\"industry-section\" aria-label=\"Kiszállás és időpont\"><div class=\"section-container\" style=\"max-width:980px\">\n<div class=\"section-header\"><div class=\"section-label\">Balatonfűzfő és környéke</div><h2 class=\"section-title\">Kanapé mellé étkezőszéket is tisztíttatnál?</h2><p class=\"section-description\">A kalkulátorban külön válaszd ki a kanapét és a székek darabszámát. Egy kétszemélyes szófa és két étkezőszék alapára összesen 15 500 Ft, a kiszállás és az extrák ezen felül fizetendők.</p></div>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;color:#234539\">\n<article style=\"padding:24px;background:#f5f4ed;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Kiszállás a környéken</h3><p>Papkeszin és Vilonyán a kiszállás 4 500&nbsp;Ft. Egy kétszemélyes szófa tisztítása így összesen <strong>15 000&nbsp;Ft</strong>, extrák nélkül.</p><a style=\"color:inherit;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#eco-zip-balatonfuzfo\">Másik települést keresek →</a></article>\n<article style=\"padding:24px;background:#edf2eb;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Mikor használható újra a bútor?</h3><p>Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet és a szellőzés is számít. Vendégváltásnál hagyj időt a teljes száradásra.</p><a class=\"gyor-button\" style=\"background:none;color:inherit;padding:0;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#studio-kalkulator\">Ár és foglalás →</a></article></div></div></section>",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "    <!-- HELYI JELLEGZETESSÉGEK SZEKCIÓ - BŐVÍTETT -->\\s*<section class=\"why-us-detailed\">.*?</section>\\n",
+  "new": "",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "    <!-- ÚJ: SZEZONALITÁS SZEKCIÓ -->\\s*<section class=\"seasonal-section\">.*?</section>\\s*<div class=\"section-divider\"></div>\\n",
+  "new": "",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonfuzfo.html",
+  "pattern": "<section class=\"testimonials-section\">.*?</section>",
+  "new": "<section class=\"testimonials-section\" style=\"text-align:center;padding:36px 16px\"><h2 class=\"section-title\">Ügyfeleink tapasztalatai</h2><a style=\"display:inline-block;margin-top:14px;color:inherit;text-decoration:underline\" href=\"https://maps.google.com/?cid=10581696163890001047\" target=\"_blank\" rel=\"noopener noreferrer\">Az ECO Clean Google-véleményei →</a></section>",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "Professzionális\\ vegyszermentes\\ tisztítás\\ Győr,\\ Sopron,\\ Szombathely,\\ Veszprém,\\ Tatabánya,\\ Komárom,\\ Pápa,\\ Mosonmagyaróvár\\ és\\ Tata\\ környékén\\.",
+  "new": "Helyszíni kárpit- és matractisztítás Balatonfűzfőn és a Balaton környékén. Szőnyegtisztítás cégeknek, egyedi ajánlat alapján.",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonfuzfo.html",
+  "pattern": "<section class=\"other-cities\" aria-labelledby=\"cities-title\">.*?</section>",
+  "new": "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Céges szőnyegtisztítás más balatoni településeken</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás · Balatonalmádi</a><a href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás · Balatonlelle</a><a href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás · Siófok</a></div></div></section>",
+  "why": "F50 · Hat önhivatkozás helyett hat különböző balatoni céloldal"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<h1>Kárpittisztítás<br><span\\ class=\"regional\\-city\\-name\">Balatonkenesén\\.</span><br><em>Látható\\ különbséggel\\.</em></h1>",
+  "new": "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Balatonkenesén</em></h1>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "Ár\\ és\\ szabad\\ időpont<span\\ aria\\-hidden=\"true\">→</span>",
+  "new": "Ár és foglalás<span aria-hidden=\"true\">→</span>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "Inkább\\ telefonálok</a>",
+  "new": "Telefonálok</a>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<section class=\"industry-section\">.*?</section>",
+  "new": "<section class=\"industry-section\" aria-label=\"Kiszállás és időpont\"><div class=\"section-container\" style=\"max-width:980px\">\n<div class=\"section-header\"><div class=\"section-label\">Balatonkenese és környéke</div><h2 class=\"section-title\">Melyik címre kérsz kiszállást?</h2><p class=\"section-description\">Ha a nyaralód Balatonakarattyán van, a keresőbe ezt írd be. A foglalásnál a tisztítás helyszínét add meg akkor is, ha a számlázási címed másik településen van.</p></div>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;color:#234539\">\n<article style=\"padding:24px;background:#f5f4ed;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Kiszállás a környéken</h3><p>Balatonakarattyán és Csajágon a kiszállás 4 500&nbsp;Ft. Egy kétszemélyes szófa tisztítása így összesen <strong>15 000&nbsp;Ft</strong>, extrák nélkül.</p><a style=\"color:inherit;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#eco-zip-balatonkenese\">Másik települést keresek →</a></article>\n<article style=\"padding:24px;background:#edf2eb;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Mikor használható újra a bútor?</h3><p>Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet és a szellőzés is számít. Vendégváltásnál hagyj időt a teljes száradásra.</p><a class=\"gyor-button\" style=\"background:none;color:inherit;padding:0;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#studio-kalkulator\">Ár és foglalás →</a></article></div></div></section>",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "    <!-- HELYI JELLEGZETESSÉGEK SZEKCIÓ - BŐVÍTETT -->\\s*<section class=\"why-us-detailed\">.*?</section>\\n",
+  "new": "",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "    <!-- ÚJ: SZEZONALITÁS SZEKCIÓ -->\\s*<section class=\"seasonal-section\">.*?</section>\\s*<div class=\"section-divider\"></div>\\n",
+  "new": "",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonkenese.html",
+  "pattern": "<section class=\"testimonials-section\">.*?</section>",
+  "new": "<section class=\"testimonials-section\" style=\"text-align:center;padding:36px 16px\"><h2 class=\"section-title\">Ügyfeleink tapasztalatai</h2><a style=\"display:inline-block;margin-top:14px;color:inherit;text-decoration:underline\" href=\"https://maps.google.com/?cid=10581696163890001047\" target=\"_blank\" rel=\"noopener noreferrer\">Az ECO Clean Google-véleményei →</a></section>",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "Professzionális\\ vegyszermentes\\ tisztítás\\ Győr,\\ Sopron,\\ Szombathely,\\ Veszprém,\\ Tatabánya,\\ Komárom,\\ Pápa,\\ Mosonmagyaróvár\\ és\\ Tata\\ környékén\\.",
+  "new": "Helyszíni kárpit- és matractisztítás Balatonkenesén és a Balaton környékén. Szőnyegtisztítás cégeknek, egyedi ajánlat alapján.",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonkenese.html",
+  "pattern": "<section class=\"other-cities\" aria-labelledby=\"cities-title\">.*?</section>",
+  "new": "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Céges szőnyegtisztítás más balatoni településeken</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonszemes.html\">Szőnyegtisztítás · Balatonszemes</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás · Balatonalmádi</a><a href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás · Balatonlelle</a><a href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás · Siófok</a></div></div></section>",
+  "why": "F50 · Hat önhivatkozás helyett hat különböző balatoni céloldal"
+ },
+ {
+  "glob": "karpittisztitas-szombathely.html",
+  "pattern": "<h1>Kárpittisztítás<br><span\\ class=\"regional\\-city\\-name\">Szombathelyen\\.</span><br><em>Látható\\ különbséggel\\.</em></h1>",
+  "new": "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Szombathelyen</em></h1>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-szombathely.html",
+  "pattern": "Ár\\ és\\ szabad\\ időpont<span\\ aria\\-hidden=\"true\">→</span>",
+  "new": "Ár és foglalás<span aria-hidden=\"true\">→</span>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-szombathely.html",
+  "pattern": "Inkább\\ telefonálok</a>",
+  "new": "Telefonálok</a>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-sopron.html",
+  "pattern": "<h1>Kárpittisztítás<br><span\\ class=\"regional\\-city\\-name\">Sopronban\\.</span><br><em>Látható\\ különbséggel\\.</em></h1>",
+  "new": "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Sopronban</em></h1>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-sopron.html",
+  "pattern": "Ár\\ és\\ szabad\\ időpont<span\\ aria\\-hidden=\"true\">→</span>",
+  "new": "Ár és foglalás<span aria-hidden=\"true\">→</span>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-sopron.html",
+  "pattern": "Inkább\\ telefonálok</a>",
+  "new": "Telefonálok</a>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<h1>Kárpittisztítás<br><span\\ class=\"regional\\-city\\-name\">Balatonszemesen\\.</span><br><em>Látható\\ különbséggel\\.</em></h1>",
+  "new": "<h1>Kárpittisztítás <br><em class=\"regional-city-name\">Balatonszemesen</em></h1>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "Ár\\ és\\ szabad\\ időpont<span\\ aria\\-hidden=\"true\">→</span>",
+  "new": "Ár és foglalás<span aria-hidden=\"true\">→</span>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "Inkább\\ telefonálok</a>",
+  "new": "Telefonálok</a>",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<section class=\"industry-section\">.*?</section>",
+  "new": "<section class=\"industry-section\" aria-label=\"Kiszállás és időpont\"><div class=\"section-container\" style=\"max-width:980px\">\n<div class=\"section-header\"><div class=\"section-label\">Balatonszemes és környéke</div><h2 class=\"section-title\">Kihúzható a kanapé?</h2><p class=\"section-description\">Az ülőfelület mellett a fekvőrészt is meg szeretnéd tisztíttatni? Nyisd ki a bútort a fotóhoz, és jelezd, melyik felületre kérsz árat.</p></div>\n<div style=\"display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:24px;color:#234539\">\n<article style=\"padding:24px;background:#f5f4ed;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Kiszállás a környéken</h3><p>Balatonőszödön és Szóládon a kiszállás 4 500&nbsp;Ft. Egy kétszemélyes szófa tisztítása így összesen <strong>15 000&nbsp;Ft</strong>, extrák nélkül.</p><a style=\"color:inherit;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#eco-zip-balatonszemes\">Másik települést keresek →</a></article>\n<article style=\"padding:24px;background:#edf2eb;border-radius:16px\"><h3 style=\"margin-bottom:10px\">Mikor használható újra a bútor?</h3><p>Nedves tisztítás után általában 4–12 óra a száradási idő. A szövet, a töltet és a szellőzés is számít. Vendégváltásnál hagyj időt a teljes száradásra.</p><a class=\"gyor-button\" style=\"background:none;color:inherit;padding:0;display:inline-block;margin-top:16px;text-decoration:underline\" href=\"#studio-kalkulator\">Ár és foglalás →</a></article></div></div></section>",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "    <!-- HELYI JELLEGZETESSÉGEK SZEKCIÓ - BŐVÍTETT -->\\s*<section class=\"why-us-detailed\">.*?</section>\\n",
+  "new": "",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "    <!-- ÚJ: SZEZONALITÁS SZEKCIÓ -->\\s*<section class=\"seasonal-section\">.*?</section>\\s*<div class=\"section-divider\"></div>\\n",
+  "new": "",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "karpittisztitas-balatonszemes.html",
+  "pattern": "<section class=\"testimonials-section\">.*?</section>",
+  "new": "<section class=\"testimonials-section\" style=\"text-align:center;padding:36px 16px\"><h2 class=\"section-title\">Ügyfeleink tapasztalatai</h2><a style=\"display:inline-block;margin-top:14px;color:inherit;text-decoration:underline\" href=\"https://maps.google.com/?cid=10581696163890001047\" target=\"_blank\" rel=\"noopener noreferrer\">Az ECO Clean Google-véleményei →</a></section>",
+  "why": "F50 · Balatoni példák a sablonos borvidéki állítások és a helyinek jelölt vélemények helyett"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "Professzionális\\ vegyszermentes\\ tisztítás\\ Győr,\\ Sopron,\\ Szombathely,\\ Veszprém,\\ Tatabánya,\\ Komárom,\\ Pápa,\\ Mosonmagyaróvár\\ és\\ Tata\\ környékén\\.",
+  "new": "Helyszíni kárpit- és matractisztítás Balatonszemesen és a Balaton környékén. Szőnyegtisztítás cégeknek, egyedi ajánlat alapján.",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "szonyegtisztitas-balatonszemes.html",
+  "pattern": "<section class=\"other-cities\" aria-labelledby=\"cities-title\">.*?</section>",
+  "new": "<section class=\"other-cities\" aria-labelledby=\"cities-title\"><div class=\"section-container\"><h3 id=\"cities-title\">Céges szőnyegtisztítás más balatoni településeken</h3><div class=\"cities-links\"><a href=\"szonyegtisztitas-balatonboglar.html\">Szőnyegtisztítás · Balatonboglár</a><a href=\"szonyegtisztitas-balatonfuzfo.html\">Szőnyegtisztítás · Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonkenese.html\">Szőnyegtisztítás · Balatonkenese</a><a href=\"szonyegtisztitas-balatonalmadi.html\">Szőnyegtisztítás · Balatonalmádi</a><a href=\"szonyegtisztitas-balatonlelle.html\">Szőnyegtisztítás · Balatonlelle</a><a href=\"szonyegtisztitas-siofok.html\">Szőnyegtisztítás · Siófok</a></div></div></section>",
+  "why": "F50 · Hat önhivatkozás helyett hat különböző balatoni céloldal"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "Mindenhol\\ ott\\ vagyunk\\ Észak\\-Nyugat\\ Magyarországon!",
+  "new": "Hol szeretnél tisztítást kérni?",
+  "why": "F50 · Helyi árak és foglalás"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "(?=<a href=\"karpittisztitas-balatonalmadi.html\" class=\"coverage-card\">)",
+  "new": "<a href=\"karpittisztitas-balatonfuzfo.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Balatonfűzfő</h3>\n                    </a>\n                    <a href=\"karpittisztitas-balatonkenese.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Balatonkenese</h3>\n                    </a>\n                    ",
+  "why": "F50 · Közvetlen főoldali kárpitlinkek a Balatonnál"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "(?=<a href=\"karpittisztitas-balatonlelle.html\" class=\"coverage-card\">)",
+  "new": "<a href=\"karpittisztitas-balatonboglar.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Balatonboglár</h3>\n                    </a>\n                    <a href=\"karpittisztitas-balatonszemes.html\" class=\"coverage-card\">\n                        <div class=\"coverage-icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\">\n                                <path d=\"M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z\"></path>\n                                <circle cx=\"12\" cy=\"10\" r=\"3\"></circle>\n                            </svg></div>\n                        <h3>Balatonszemes</h3>\n                    </a>\n                    ",
+  "why": "F50 · Közvetlen főoldali kárpitlinkek a Balatonnál"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "(<h3>Tapolca</h3>\\s*</a>\\s*</div>)(?=\\s*</div>\\s*</section>)",
+  "new": "\\g<1><nav aria-label=\"Balatoni céges szőnyegtisztítás\" style=\"margin-top:32px;text-align:center\"><h3>Céges szőnyegtisztítás a Balatonnál</h3><div style=\"display:flex;flex-wrap:wrap;justify-content:center;margin-top:8px\"><a href=\"szonyegtisztitas-balatonboglar.html\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 12px\">Balatonboglár</a><a href=\"szonyegtisztitas-balatonfuzfo.html\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 12px\">Balatonfűzfő</a><a href=\"szonyegtisztitas-balatonkenese.html\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 12px\">Balatonkenese</a><a href=\"szonyegtisztitas-balatonszemes.html\" style=\"color:inherit;text-decoration:underline;text-underline-offset:4px;padding:8px 12px\">Balatonszemes</a></div></nav>",
+  "why": "F50 · Balatoni céges ajánlatkérés közvetlenül a főoldalról"
+ }
+]

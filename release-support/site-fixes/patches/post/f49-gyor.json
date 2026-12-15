@@ -66,9 +66,9 @@
   "why": "F49 · Győri árkalkulátor és céges ajánlatkérés elválasztása, közvetlen navigáció"
  },
  {
-  "glob": "karpittisztitas-gyor.html",
-  "pattern": "(?=<title>)",
+  "glob": "karpittisztitas-*.html",
+  "pattern": "(?=<title>Kárpittisztítás (?:Győr|Balatonboglár|Balatonfűzfő|Balatonkenese|Szombathely|Sopron|Balatonszemes) –)",
   "new": "<style>\n@media(max-width:480px) and (max-height:730px){\n .gyor-hero-copy .gyor-eyebrow{display:none}\n .gyor-hero-copy .gyor-lead{margin-top:8px}\n .gyor-hero-copy .gyor-rating-link{margin-block:4px}\n .gyor-hero-copy .gyor-prices{margin-top:8px}\n .gyor-hero-copy .gyor-travel{margin-top:8px}\n}\n</style>\n<script>\nwindow.addEventListener('DOMContentLoaded',function(){\n const calc=document.querySelector('[data-studio-configurator]');\n if(!calc)return;\n const hero=document.querySelector('.gyor-hero-copy'),actions=hero.querySelector('.gyor-actions');\n if(matchMedia('(max-width:480px) and (max-height:730px)').matches)hero.querySelector('.gyor-prices').before(actions);\n calc.tabIndex=-1;\n\n document.addEventListener('click',function(e){\n  const a=e.target.closest('a[href=\"#studio-kalkulator\"]');\n  if(!a||!calc.querySelector('.med-config-products')||a.hasAttribute('data-config-focus')||a.hasAttribute('data-zone-set')||e.button||e.ctrlKey||e.shiftKey||e.metaKey||e.altKey)return;\n  if(!a.matches('.gyor-button,.btn-primary,.studio-chapters a'))return;\n  e.preventDefault();\n  e.stopPropagation();\n  calc.focus({preventScroll:true});\n  window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'});\n  // Reference photos above the calculator may finish loading after the jump.\n  const watcher=new AbortController();\n  const stop=()=>watcher.abort();\n  for(const name of ['wheel','touchstart','pointerdown','keydown'])window.addEventListener(name,stop,{passive:true,signal:watcher.signal});\n  const align=()=>{if(!watcher.signal.aborted&&Math.abs(calc.getBoundingClientRect().top-106)>6)window.scrollBy({top:calc.getBoundingClientRect().top-106,behavior:'instant'})};\n  for(const image of document.querySelectorAll('#gyor-referenciak img,.gyor-hero img'))if(!image.complete)image.addEventListener('load',align,{once:true,signal:watcher.signal});\n  requestAnimationFrame(align);\n  setTimeout(align,300);\n  setTimeout(stop,1400);\n },true);\n});\n</script>",
-  "why": "F49B · Győri árkalkulátor közvetlen elérése, a fotók késői betöltése mellett is."
+  "why": "F49B · Közvetlen ugrás a bútorválasztóhoz Győrben és az F50 településein."
  }
 ]

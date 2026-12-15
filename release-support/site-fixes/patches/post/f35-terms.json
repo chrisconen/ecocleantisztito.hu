@@ -30,7 +30,13 @@
   "glob": "karpittisztitas-*.html",
   "pattern": "Gyorsan szárad [(]4-6 óra alatt használható[)]",
   "new": "Nedves tisztítás után általában 4–12 óra száradás",
-  "why": "F35: Nedves kárpit száradása"
+  "why": "F35: Nedves kárpit száradása",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",
@@ -120,55 +126,109 @@
   "glob": "karpittisztitas-*.html",
   "pattern": "Vendégváltás közötti expressz tisztítás",
   "new": "Expressz igény előzetes egyeztetéssel",
-  "why": "F35: Céges feltételek írásos egyeztetése"
+  "why": "F35: Céges feltételek írásos egyeztetése",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "Airbnb/Booking szállásadók kedvezménye",
   "new": "Egyedi ajánlat szállásadóknak",
-  "why": "F35: Céges feltételek írásos egyeztetése"
+  "why": "F35: Céges feltételek írásos egyeztetése",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "Éjszakai/hajnali munkavégzés lehetséges",
   "new": "Éjszakai vagy hajnali időpont egyeztetése",
-  "why": "F35: Céges feltételek írásos egyeztetése"
+  "why": "F35: Céges feltételek írásos egyeztetése",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "is kínálunk kedvezményes áron[.]",
   "new": "is kínálunk egyedi írásos ajánlat alapján.",
-  "why": "F35: Céges feltételek írásos egyeztetése"
+  "why": "F35: Céges feltételek írásos egyeztetése",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "Főszezon – szállások vendég(?:<wbr>)?váltás közötti expressz tisztítása[.][^<]+",
   "new": "Két vendég között a tisztításon felül a száradásra is hagyj időt. Nedves kezelés után ez általában 4–12 óra.",
-  "why": "F35: Céges feltételek írásos egyeztetése"
+  "why": "F35: Céges feltételek írásos egyeztetése",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "Expressz szolgáltatás elérhető [+]20%-ért",
   "new": "Sürgős munkához kérj írásos ajánlatot.",
-  "why": "F35: Céges feltételek írásos egyeztetése"
+  "why": "F35: Céges feltételek írásos egyeztetése",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "Borászatoknak kedvezményes csomagok!",
   "new": "Borászatoknak egyedi ajánlatot adunk.",
-  "why": "F35: Céges feltételek írásos egyeztetése"
+  "why": "F35: Céges feltételek írásos egyeztetése",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "Holtszezon – ideális időszak a nagy volumenű munkákra[.][^<]+",
   "new": "A csendesebb téli napokra előre megtervezhetjük a szálloda vagy panzió bútorainak tisztítását.",
-  "why": "F35: Céges feltételek írásos egyeztetése"
+  "why": "F35: Céges feltételek írásos egyeztetése",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",
   "pattern": "-15% téli kedvezmény januárban!",
   "new": "A januári munkákra kérj írásos ajánlatot.",
-  "why": "F35: Céges feltételek írásos egyeztetése"
+  "why": "F35: Céges feltételek írásos egyeztetése",
+  "exclude": [
+   "karpittisztitas-balatonboglar.html",
+   "karpittisztitas-balatonfuzfo.html",
+   "karpittisztitas-balatonkenese.html",
+   "karpittisztitas-balatonszemes.html"
+  ]
  },
  {
   "glob": "karpittisztitas-*.html",

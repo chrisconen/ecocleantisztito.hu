@@ -14,13 +14,7 @@
  {
   "glob": "karpittisztitas-szombathely.html",
   "pattern": "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést\\. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal\\.</p>",
-  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása 10 500 Ft. A kiszállás a belvárosban 3 500 Ft, így összesen <strong>14 000 Ft</strong>-ot fizetsz. A külvárosban a teljes ár <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.</p>",
-  "why": "F37: A foglalási útvonal és a kiszállási díj egyértelműsítése"
- },
- {
-  "glob": "karpittisztitas-szombathely.html",
-  "pattern": "<p class=\"gyor-scope\">Tisztítási alapárak, kiszállás és választható extrák nélkül\\. Válassz körzetet a kalkulátorban a kiszállással együtt számolt összeghez\\. Az elérhető időpontokat a megrendelőben választhatod ki\\.</p>",
-  "new": "<p class=\"gyor-scope\">Válaszd ki a bútort és a körzetet a kalkulátorban. A kiszállással együtt számolt árat már az időpont kiválasztása előtt látod.</p>",
+  "new": "<p class=\"gyor-lead\">Kétszemélyes szófa tisztítása kiszállással együtt a belvárosban <strong>14&nbsp;000&nbsp;Ft</strong>, a külvárosban <strong>14&nbsp;500&nbsp;Ft</strong>, extrák nélkül.</p>",
   "why": "F37: A foglalási útvonal és a kiszállási díj egyértelműsítése"
  }
 ]
