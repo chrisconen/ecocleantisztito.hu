@@ -1,13 +1,13 @@
 [
   {
     "glob": "sitemap.xml",
-    "pattern": "(<loc>https://ecocleantisztito\\.hu/karpittisztitas-(?:badacsony|baja|balatonalmadi|balatonboglar|balatonfoldvar|balatonfured|balatonfuzfo|balatonkenese|balatonlelle|balatonszemes|dunafoldvar|fonyod|gyor|heviz|kalocsa|kiskoros|komarom|mosonmagyarovar|paks|revfulop|siofok|solt|sopron|szekszard|szombathely|tapolca|tatabanya|tihany|veszprem|zamardi)\\.html</loc>)(?=</url>)",
+    "pattern": "(<loc>https://ecocleantisztito\\.hu/karpittisztitas-(?:badacsony|baja|balatonalmadi|balatonboglar|balatonfoldvar|balatonfured|balatonfuzfo|balatonkenese|balatonlelle|balatonszemes|dunafoldvar|fonyod|gyor|heviz|kalocsa|kiskoros|komarom|mosonmagyarovar|paks|revfulop|siofok|solt|sopron|szekszard|tapolca|tatabanya|tihany|zamardi)\\.html</loc>)(?=</url>)",
     "new": "\\g<1><lastmod>2026-12-13</lastmod>",
     "why": "F46 · Kárpitoldalak utolsó tartalmi módosítása a kiadási előzmények szerint, a puszta verzióazonosító-változásokat kihagyva."
   },
   {
     "glob": "sitemap.xml",
-    "pattern": "(<loc>https://ecocleantisztito\\.hu/karpittisztitas-(?:keszthely|papa|tata)\\.html</loc>)(?=</url>)",
+    "pattern": "(<loc>https://ecocleantisztito\\.hu/karpittisztitas-(?:keszthely|tata)\\.html</loc>)(?=</url>)",
     "new": "\\g<1><lastmod>2026-12-14</lastmod>",
     "why": "F46 · Kárpitoldalak utolsó tartalmi módosítása a kiadási előzmények szerint, a puszta verzióazonosító-változásokat kihagyva."
   }

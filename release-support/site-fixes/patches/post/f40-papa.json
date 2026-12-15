@@ -2,31 +2,31 @@
  {
   "glob": "karpittisztitas-papa.html",
   "pattern": "<title>Kárpittisztítás Pápa – 10 500 Ft-tól \\| ECO Clean</title>",
-  "new": "<title>Kárpittisztítás Pápán – árkalkulátor és foglalás | ECO Clean</title>",
+  "new": "<title>Kárpittisztítás Pápa – 10 500 Ft-tól | ECO Clean</title>",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
   "glob": "karpittisztitas-papa.html",
   "pattern": "<meta property=\"og:title\" content=\"Prémium Kárpittisztítás Pápa \\| ECO Clean\">",
-  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Pápán – árkalkulátor és foglalás | ECO Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Pápa – 10 500 Ft-tól | ECO Clean\">",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
   "glob": "karpittisztitas-papa.html",
   "pattern": "<meta name=\"description\" content=\"Kárpittisztítás Pápán: szófa 10 500 Ft, L kanapé 15 000 Ft alapártól\\. Kiszállás körzet szerint, külön díjjal\\. Saját referenciafotók és online árkalkulátor\\.\">",
-  "new": "<meta name=\"description\" content=\"Kanapé, fotel és szék tisztítása Pápán. Kétszemélyes szófa kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft, extrák nélkül. Számolj árat online!\">",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Pápán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. A kiszállás 3 500 Ft-tól indul. Számold ki a teljes árat!\">",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
   "glob": "karpittisztitas-papa.html",
   "pattern": "<meta property=\"og:description\" content=\"Kárpittisztítás Pápán: szófa 10 500 Ft, L kanapé 15 000 Ft alapártól\\. Kiszállás körzet szerint, külön díjjal\\. Saját referenciafotók és online árkalkulátor\\.\">",
-  "new": "<meta property=\"og:description\" content=\"Kanapé, fotel és szék tisztítása Pápán. Kétszemélyes szófa kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft, extrák nélkül. Számolj árat online!\">",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Pápán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. A kiszállás 3 500 Ft-tól indul. Számold ki a teljes árat!\">",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
   "glob": "karpittisztitas-papa.html",
   "pattern": "\"description\": \"Vegyszermentes prémium kárpittisztítás Pápán\\. kanapék, fotelek, irodai székek professzionális mélytisztítása ipari gőztisztítóval\\. Atkaírtás tanúsítvánnyal!\"",
-  "new": "\"description\": \"Kanapé, fotel és szék tisztítása Pápán. Kétszemélyes szófa kiszállással a belvárosban 14 000 Ft, a külvárosban 14 500 Ft, extrák nélkül. Számolj árat online!\"",
+  "new": "\"description\": \"Kárpittisztítás Pápán. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. A kiszállás 3 500 Ft-tól indul. Számold ki a teljes árat!\"",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
@@ -50,7 +50,7 @@
  {
   "glob": "karpittisztitas-papa.html",
   "pattern": "<p class=\"gyor-lead\">A kedvenc helyed megérdemli a törődést\\. Kanapé, fotel és szék tisztítása az otthonodban — saját munkáink képeivel és előre kalkulálható árakkal\\.</p>",
-  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása Pápán kiszállással együtt a belvárosban <strong>14 000 Ft</strong>, a külvárosban <strong>14 500 Ft</strong>, extrák nélkül.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása 10 500 Ft. A kiszállás a belvárosban 3 500 Ft, így összesen <strong>14 000 Ft</strong>-ot fizetsz. A külvárosban a teljes ár <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.</p>",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
@@ -74,31 +74,31 @@
  {
   "glob": "szonyegtisztitas-papa.html",
   "pattern": "<title>Ipari szőnyegtisztítás Pápa \\| ECO Clean - Vegyszermentes tisztítás</title>",
-  "new": "<title>Céges szőnyegtisztítás Pápán – árak és ajánlatkérés | ECO Clean</title>",
+  "new": "<title>Céges szőnyegtisztítás Pápán – árak | ECO Clean</title>",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
   "glob": "szonyegtisztitas-papa.html",
   "pattern": "<meta property=\"og:title\" content=\"Ipari szőnyegtisztítás Pápa \\| ECO Clean\">",
-  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Pápán – árak és ajánlatkérés | ECO Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Pápán – árak | ECO Clean\">",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
   "glob": "szonyegtisztitas-papa.html",
   "pattern": "<meta name=\"description\" content=\"ECO Clean Pápa ☎06702408141 Ipari szőnyegtisztítás vállalatoknak Pápa és környékén\\. irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.\">",
-  "new": "<meta name=\"description\" content=\"Szőnyegpadlók és futószőnyegek tisztítása Pápán, kizárólag cégeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\">",
+  "new": "<meta name=\"description\" content=\"Szőnyegtisztítás Pápán cégeknek. Szőnyegpadló 800 Ft/m²-től, futószőnyeg 1 500 Ft/fm-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\">",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
   "glob": "szonyegtisztitas-papa.html",
   "pattern": "<meta property=\"og:description\" content=\"Ipari szőnyegtisztítás vállalatoknak Pápa és környékén!\">",
-  "new": "<meta property=\"og:description\" content=\"Szőnyegpadlók és futószőnyegek tisztítása Pápán, kizárólag cégeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\">",
+  "new": "<meta property=\"og:description\" content=\"Szőnyegtisztítás Pápán cégeknek. Szőnyegpadló 800 Ft/m²-től, futószőnyeg 1 500 Ft/fm-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\">",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
   "glob": "szonyegtisztitas-papa.html",
   "pattern": "\"description\": \"Ipari szőnyegtisztítás vállalatoknak Pápán\\. irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.\"",
-  "new": "\"description\": \"Szőnyegpadlók és futószőnyegek tisztítása Pápán, kizárólag cégeknek. A rendelési minimum 25 000 Ft-tól indul. Kérj írásos ajánlatot a felület alapján!\"",
+  "new": "\"description\": \"Szőnyegtisztítás Pápán cégeknek. Szőnyegpadló 800 Ft/m²-től, futószőnyeg 1 500 Ft/fm-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\"",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {
@@ -128,7 +128,7 @@
  {
   "glob": "szonyegtisztitas-papa.html",
   "pattern": "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Pápán és környékén\\. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.</p>",
-  "new": "<p class=\"subpage-hero-desc\">Irodák, szállodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. <strong>A rendelési minimum 25 000 Ft-tól indul.</strong> Az árat és az időpontot írásban egyeztetjük.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák, szállodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. <strong>Megrendelést 25 000 Ft-tól vállalunk.</strong> Írd meg a méretet és a szőnyeg állapotát, hogy pontos ajánlatot adhassunk.</p>",
   "why": "F40: Pápa · szolgáltatásválasztás és ajánlatkérés"
  },
  {

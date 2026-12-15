@@ -16924,8 +16924,8 @@
       "source": "demo/karpittisztitas-paks.html"
     },
     "karpittisztitas-papa.html": {
-      "sha256": "0f5ed2dd1b947af64e069263e662418981c7302906ed0fd9564ec6724b1af1c7",
-      "bytes": 127120,
+      "sha256": "ffd391f8213b37f7da231c0c67012c042604fb0d0ab14b7be1d6df3f0c62b905",
+      "bytes": 127007,
       "source": "demo/karpittisztitas-papa.html"
     },
     "karpittisztitas-revfulop.html": {
@@ -16959,8 +16959,8 @@
       "source": "demo/karpittisztitas-szekszard.html"
     },
     "karpittisztitas-szombathely.html": {
-      "sha256": "a2b01a824d7089ad9a55ee38178e9d04258f7adf711e9c20047be26011818861",
-      "bytes": 125204,
+      "sha256": "02f3c700a846edc850cc860ad568c7402f81f69fa7baf5ef30793e19b929c231",
+      "bytes": 126696,
       "source": "demo/karpittisztitas-szombathely.html"
     },
     "karpittisztitas-tapolca.html": {
@@ -16984,8 +16984,8 @@
       "source": "demo/karpittisztitas-tihany.html"
     },
     "karpittisztitas-veszprem.html": {
-      "sha256": "ad336b8c4a7cb311b9e755ca52d5723f12dca0322bd8161e82acd4b1b9959815",
-      "bytes": 124057,
+      "sha256": "5e797f472eb354613b9d7733c012bfe840c23c78d103a2cbfc7e17298c33a7b6",
+      "bytes": 125506,
       "source": "demo/karpittisztitas-veszprem.html"
     },
     "karpittisztitas-zamardi.html": {
@@ -17434,8 +17434,8 @@
       "source": "site.webmanifest (existing icons and approved palette)"
     },
     "sitemap.xml": {
-      "sha256": "9dfad6f0cc57cbb0d7acd293ae7e887d5d3d9615e55c3070e587bad0add970ca",
-      "bytes": 23624,
+      "sha256": "f72af84751fdbb3f794b3b43f24d8860469cc659e9e772624d66ad3e6446fa85",
+      "bytes": 23711,
       "source": "generated from active inventory"
     },
     "studio/assets/diszparna-l-kanapen.webp": {
@@ -17644,8 +17644,8 @@
       "source": "demo/szonyegtisztitas-mosonmagyarovar.html"
     },
     "szonyegtisztitas-papa.html": {
-      "sha256": "4288989c7b4c0c8294f7161279b6d7aa46d4842c697ec575d46e3b678708aeb3",
-      "bytes": 39541,
+      "sha256": "14c5fe10a8f0b88f94a1c01b95e431fd0d3d0bdd5ab3edde09d364e9e5f7a330",
+      "bytes": 39568,
       "source": "demo/szonyegtisztitas-papa.html"
     },
     "szonyegtisztitas-revfulop.html": {
@@ -17664,8 +17664,8 @@
       "source": "demo/szonyegtisztitas-sopron.html"
     },
     "szonyegtisztitas-szombathely.html": {
-      "sha256": "4b7dab30a2a3f6aa63c368deeed6a0df977709b50979033cb539284335d5d72d",
-      "bytes": 37080,
+      "sha256": "1903f68fcbe36895ae67da9e98f6afcd9f767100f0636c7ee5a5f3face1caf37",
+      "bytes": 39757,
       "source": "demo/szonyegtisztitas-szombathely.html"
     },
     "szonyegtisztitas-tapolca.html": {
@@ -17689,8 +17689,8 @@
       "source": "demo/szonyegtisztitas-tihany.html"
     },
     "szonyegtisztitas-veszprem.html": {
-      "sha256": "b511d29f1ff665a0fdf5e72cf77f7ce20d7d5fb5237681995ca5ff87042e028b",
-      "bytes": 37018,
+      "sha256": "393bc39902ca7a2d07a1b33fca235b0a39f466b8d6b6aa0b658a182db08265dc",
+      "bytes": 39710,
       "source": "demo/szonyegtisztitas-veszprem.html"
     },
     "szonyegtisztitas-zamardi.html": {
@@ -18613,6 +18613,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "e81579f2eba24cc874e2eaf0e1e7b828bdcd3db9e6c418a41b98e218980303da"
+    "sha256": "8a397d5045015511198121c47b7c4ff4c40ad21a8594fa43cfca58e88280be59"
   }
 }

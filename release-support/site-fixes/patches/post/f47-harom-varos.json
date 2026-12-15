@@ -1,0 +1,356 @@
+[
+ {
+  "glob": "karpittisztitas-szombathely.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Szombathely\\ \\|\\ ECO\\ Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Szombathely – 10 500 Ft-tól | ECO Clean\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-szombathely.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Szombathelyen:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\">",
+  "new": "<meta name=\"description\" content=\"Kárpittisztítás Szombathelyen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és válassz időpontot!\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-szombathely.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Szombathelyen:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\">",
+  "new": "<meta property=\"og:description\" content=\"Kárpittisztítás Szombathelyen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és válassz időpontot!\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-szombathely.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Szombathelyen\\.\\ kanapék,\\ fotelek,\\ irodai\\ székek\\ professzionális\\ mélytisztítása\\ ipari\\ gőztisztítóval\\.\\ Atkaírtás\\ tanúsítvánnyal!\"",
+  "new": "\"description\": \"Kárpittisztítás Szombathelyen. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Számolj árat és válassz időpontot!\"",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-szombathely.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-szombathely.html",
+  "pattern": "<section class=\"gyor-stories\" id=\"gyor-referenciak\">",
+  "new": "<nav aria-label=\"További szolgáltatásaink Szombathelyen\" style=\"display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 20px;max-width:1080px;margin:16px auto;padding:16px 18px;border:1px solid #c5dcd5;border-radius:16px;background:#f1faf6;color:#123e35;text-align:center;font-size:16px;line-height:1.45;overflow-wrap:anywhere\"><strong style=\"width:100%\">Más szolgáltatást keresel Szombathelyen?</strong><a class=\"eco-pa-route\" href=\"matractisztitas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Matractisztítás →</a><a class=\"eco-pa-route\" href=\"szonyegtisztitas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges szőnyegtisztítás →</a><a class=\"eco-pa-route\" href=\"takaritas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges takarítás →</a><a class=\"eco-pa-route\" href=\"ablaktisztitas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges ablaktisztítás →</a></nav><section class=\"gyor-stories\" id=\"gyor-referenciak\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Szombathely\\ \\|\\ ECO\\ Clean\\ \\-\\ Vegyszermentes\\ tisztítás</title>",
+  "new": "<title>Céges szőnyegtisztítás Szombathelyen – árak | ECO Clean</title>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Szombathely\\ \\|\\ ECO\\ Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Szombathelyen – árak | ECO Clean\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"ECO\\ Clean\\ Szombathely\\ ☎06702408141\\ Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Szombathely\\ és\\ környékén\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\">",
+  "new": "<meta name=\"description\" content=\"Szőnyegtisztítás Szombathelyen cégeknek. Szőnyegpadló 800 Ft/m²-től, futószőnyeg 1 500 Ft/fm-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Szombathely\\ és\\ környékén!\">",
+  "new": "<meta property=\"og:description\" content=\"Szőnyegtisztítás Szombathelyen cégeknek. Szőnyegpadló 800 Ft/m²-től, futószőnyeg 1 500 Ft/fm-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "\"description\":\\ \"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Szombathelyen\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\": \"Szőnyegtisztítás Szombathelyen cégeknek. Szőnyegpadló 800 Ft/m²-től, futószőnyeg 1 500 Ft/fm-től. Megrendelés 25 000 Ft-tól. Kérj írásos ajánlatot!\"",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": ">Céges ajánlatkérés ",
+  "new": ">Matracra kérek ajánlatot ",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<h1 class=\"subpage-hero-title\">Ipari szőnyegtisztítás <span class=\"eco-gradient\">Szombathely</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Szombathelyen</span></h1>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Szombathelyen és környékén\\. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák, szállodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. <strong>Megrendelést 25 000 Ft-tól vállalunk.</strong> Írd meg a méretet és a szőnyeg állapotát, hogy pontos ajánlatot adhassunk.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "href=\"#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": ">Árajánlat kérés<",
+  "new": ">Ajánlatkérés<",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<section class=\"cta\" id=\"árajánlat\">",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div><section class=\"cta\" id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px;overflow-wrap:anywhere\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<h2>Kérj árajánlatot <span>Szombathelyen</span>!</h2>\n            <p>Hívj most és kérj ingyenes árajánlatot ipari szőnyegtisztítás szolgáltatásunkra!</p>",
+  "new": "<h2>Írásos ajánlat <span>szőnyegtisztításra</span></h2><p>Írd meg, milyen és mennyire szennyezett a szőnyeg. Szőnyegpadlónál a becsült felületet négyzetméterben, futószőnyegnél a hosszt folyóméterben add meg.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<a href=\"mailto:info@ecocleantisztito\\.hu\" class=\"btn btn-secondary\">\n                    <svg xmlns=\"http://www\\.w3\\.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 4h16c1\\.1 0 2 \\.9 2 2v12c0 1\\.1-\\.9 2-2 2H4c-1\\.1 0-2-\\.9-2-2V6c0-1\\.1\\.9-2 2-2z\"></path><polyline points=\"22,6 12,13 2,6\"></polyline></svg>\n                    Email\n                </a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Szombathely%20%C3%A9s%20k%C3%B6rny%C3%A9ke&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0AC%C3%A9gn%C3%A9v%3A%20%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20fel%C3%BClet%20(m%C2%B2)%20vagy%20hossz%20(fm)%3A%20%0D%0AFoltok%2C%20b%C3%BAtorok%2C%20hozz%C3%A1f%C3%A9r%C3%A9s%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91pont%20vagy%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" class=\"btn btn-secondary\" style=\"white-space:normal\">Levélminta megnyitása</a>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<div class=\"cta-info\">Munkaidő:",
+  "new": "<p>A mintát a leveleződben szerkesztheted és küldheted el. Ha nem nyílik meg, írj az <strong>info@ecocleantisztito.hu</strong> címre. Az ajánlatkérés még nem foglalás.</p><div class=\"cta-info\">Munkaidő:",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": "<!-- OTHER CITIES -->",
+  "new": "<nav aria-label=\"További szolgáltatásaink Szombathelyen\" style=\"display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 20px;max-width:1080px;margin:16px auto;padding:16px 18px;border:1px solid #c5dcd5;border-radius:16px;background:#f1faf6;color:#123e35;text-align:center;font-size:16px;line-height:1.45;overflow-wrap:anywhere\"><strong style=\"width:100%\">Más szolgáltatást keresel Szombathelyen?</strong><a class=\"eco-pa-route\" href=\"karpittisztitas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Kárpittisztítás →</a><a class=\"eco-pa-route\" href=\"matractisztitas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Matractisztítás →</a><a class=\"eco-pa-route\" href=\"takaritas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges takarítás →</a><a class=\"eco-pa-route\" href=\"ablaktisztitas-szombathely.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges ablaktisztítás →</a></nav><!-- OTHER CITIES -->",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": ">Ipari\\ szőnyegtisztítás\\ árak</h2>",
+  "new": ">Céges szőnyegtisztítás díjai</h2>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-szombathely.html",
+  "pattern": ">Minden\\ ár\\ az\\ állapottól\\ függően\\ változhat\\.\\ Pontos\\ árajánlatért\\ hívj!</p>",
+  "new": ">A pontos ár a szőnyeg állapotától és méretétől függ. Szőnyegpadlónál négyzetméterrel, futószőnyegnél folyóméterrel számolunk.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Prémium\\ Kárpittisztítás\\ Veszprém\\ \\|\\ ECO\\ Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Kárpittisztítás Veszprém – 10 500 Ft-tól | ECO Clean\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"Kárpittisztítás\\ Veszprémben:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\">",
+  "new": "<meta name=\"description\" content=\"Kanapétisztítás Veszprémben. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Nézd meg a szabad időpontokat!\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Kárpittisztítás\\ Veszprémben:\\ szófa\\ 10\\ 500\\ Ft,\\ L\\ kanapé\\ 15\\ 000\\ Ft\\ alapártól\\.\\ Kiszállás\\ körzet\\ szerint,\\ külön\\ díjjal\\.\\ Saját\\ referenciafotók\\ és\\ online\\ árkalkulátor\\.\">",
+  "new": "<meta property=\"og:description\" content=\"Kanapétisztítás Veszprémben. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Nézd meg a szabad időpontokat!\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": "\"description\":\\ \"Vegyszermentes\\ prémium\\ kárpittisztítás\\ Veszprémben\\.\\ kanapék,\\ fotelek,\\ irodai\\ székek\\ professzionális\\ mélytisztítása\\ ipari\\ gőztisztítóval\\.\\ Atkaírtás\\ tanúsítvánnyal!\"",
+  "new": "\"description\": \"Kanapétisztítás Veszprémben. Kétszemélyes szófa 10 500 Ft, L alakú kanapé 15 000 Ft. Kiszállás 3 500 Ft-tól. Nézd meg a szabad időpontokat!\"",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": "href=\"megrendeles\\.html#booking\" class=\"btn btn-primary\"",
+  "new": "href=\"#studio-kalkulator\" class=\"btn btn-primary\"",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": " Online foglalás</a>",
+  "new": " Ár és foglalás</a>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": "<p\\ class=\"gyor\\-lead\">A\\ kedvenc\\ helyed\\ megérdemli\\ a\\ törődést\\.\\ Kanapé,\\ fotel\\ és\\ szék\\ tisztítása\\ az\\ otthonodban\\ —\\ saját\\ munkáink\\ képeivel\\ és\\ előre\\ kalkulálható\\ árakkal\\.</p>",
+  "new": "<p class=\"gyor-lead\">Egy kétszemélyes szófa tisztítása 10 500 Ft. A kiszállás a belvárosban 3 500 Ft, így összesen <strong>14 000 Ft</strong>-ot fizetsz. A külvárosban a teljes ár <strong>14 500 Ft</strong>. Mindkét összeg extrák nélkül értendő.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": "<p\\ class=\"gyor\\-scope\">Tisztítási\\ alapárak,\\ kiszállás\\ és\\ választható\\ extrák\\ nélkül\\.\\ Válassz\\ körzetet\\ a\\ kalkulátorban\\ a\\ kiszállással\\ együtt\\ számolt\\ összeghez\\.\\ Az\\ elérhető\\ időpontokat\\ a\\ megrendelőben\\ választhatod\\ ki\\.</p>",
+  "new": "<p class=\"gyor-scope\">Válaszd ki a bútort és a körzetet a kalkulátorban. A kiszállással együtt számolt árat már az időpont kiválasztása előtt látod.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": "\"Szőnyegtisztítás\",",
+  "new": "\"Foteltisztítás\",",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-veszprem.html",
+  "pattern": "<section class=\"gyor-stories\" id=\"gyor-referenciak\">",
+  "new": "<nav aria-label=\"További szolgáltatásaink Veszprémben\" style=\"display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 20px;max-width:1080px;margin:16px auto;padding:16px 18px;border:1px solid #c5dcd5;border-radius:16px;background:#f1faf6;color:#123e35;text-align:center;font-size:16px;line-height:1.45;overflow-wrap:anywhere\"><strong style=\"width:100%\">Más szolgáltatást keresel Veszprémben?</strong><a class=\"eco-pa-route\" href=\"matractisztitas-veszprem.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Matractisztítás →</a><a class=\"eco-pa-route\" href=\"szonyegtisztitas-veszprem.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges szőnyegtisztítás →</a><a class=\"eco-pa-route\" href=\"takaritas-veszprem.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges takarítás →</a><a class=\"eco-pa-route\" href=\"ablaktisztitas-veszprem.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges ablaktisztítás →</a></nav><section class=\"gyor-stories\" id=\"gyor-referenciak\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<title>Ipari\\ szőnyegtisztítás\\ Veszprém\\ \\|\\ ECO\\ Clean\\ \\-\\ Vegyszermentes\\ tisztítás</title>",
+  "new": "<title>Céges szőnyegtisztítás Veszprémben – árak | ECO Clean</title>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<meta\\ property=\"og:title\"\\ content=\"Ipari\\ szőnyegtisztítás\\ Veszprém\\ \\|\\ ECO\\ Clean\">",
+  "new": "<meta property=\"og:title\" content=\"Céges szőnyegtisztítás Veszprémben – árak | ECO Clean\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<meta\\ name=\"description\"\\ content=\"ECO\\ Clean\\ Veszprém\\ ☎06702408141\\ Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Veszprém\\ és\\ környékén\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\">",
+  "new": "<meta name=\"description\" content=\"Céges szőnyegtisztítás Veszprémben. Irodaszőnyeg 900 Ft/m²-től, hotelszőnyeg 750 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj ajánlatot a felület alapján!\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<meta\\ property=\"og:description\"\\ content=\"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Veszprém\\ és\\ környékén!\">",
+  "new": "<meta property=\"og:description\" content=\"Céges szőnyegtisztítás Veszprémben. Irodaszőnyeg 900 Ft/m²-től, hotelszőnyeg 750 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj ajánlatot a felület alapján!\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "\"description\":\\ \"Ipari\\ szőnyegtisztítás\\ vállalatoknak\\ Veszprémben\\.\\ irodák,\\ hotelek,\\ bankok\\ szőnyegpadlóinak\\ professzionális\\ tisztítása\\.\"",
+  "new": "\"description\": \"Céges szőnyegtisztítás Veszprémben. Irodaszőnyeg 900 Ft/m²-től, hotelszőnyeg 750 Ft/m²-től. Megrendelés 25 000 Ft-tól. Kérj ajánlatot a felület alapján!\"",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": ">Céges ajánlatkérés ",
+  "new": ">Matracra kérek ajánlatot ",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<h1 class=\"subpage-hero-title\">Ipari szőnyegtisztítás <span class=\"eco-gradient\">Veszprém</span></h1>",
+  "new": "<h1 class=\"subpage-hero-title\" style=\"overflow-wrap:anywhere;hyphens:auto\">Céges szőnyegtisztítás <span class=\"eco-gradient\">Veszprémben</span></h1>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<p class=\"subpage-hero-desc\">Ipari szőnyegtisztítás vállalatoknak Veszprémben és környékén\\. Irodák, hotelek, bankok szőnyegpadlóinak professzionális tisztítása\\.</p>",
+  "new": "<p class=\"subpage-hero-desc\">Irodák, szállodák és üzletek szőnyegpadlóit és futószőnyegeit tisztítjuk a helyszínen. <strong>Megrendelést 25 000 Ft-tól vállalunk.</strong> Írd meg a méretet és a szőnyeg állapotát, hogy pontos ajánlatot adhassunk.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "new": "<a href=\"#ceges-ajanlat\" class=\"btn btn-secondary\" style=\"white-space:normal\">Írásos ajánlatot kérek</a><a href=\"#arak\" class=\"btn btn-secondary\">Áraink</a>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "href=\"#árajánlat\"",
+  "new": "href=\"#ceges-ajanlat\"",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": ">Árajánlat kérés<",
+  "new": ">Ajánlatkérés<",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<section class=\"cta\" id=\"árajánlat\">",
+  "new": "<div id=\"árajánlat\" style=\"scroll-margin-top:106px\"></div><section class=\"cta\" id=\"ceges-ajanlat\" style=\"scroll-margin-top:106px;overflow-wrap:anywhere\">",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<h2>Kérj árajánlatot <span>Veszprémben</span>!</h2>\n            <p>Hívj most és kérj ingyenes árajánlatot ipari szőnyegtisztítás szolgáltatásunkra!</p>",
+  "new": "<h2>Írásos ajánlat <span>szőnyegtisztításra</span></h2><p>Írd meg, milyen és mennyire szennyezett a szőnyeg. Szőnyegpadlónál a becsült felületet négyzetméterben, futószőnyegnél a hosszt folyóméterben add meg.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<a href=\"mailto:info@ecocleantisztito\\.hu\" class=\"btn btn-secondary\">\n                    <svg xmlns=\"http://www\\.w3\\.org/2000/svg\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><path d=\"M4 4h16c1\\.1 0 2 \\.9 2 2v12c0 1\\.1-\\.9 2-2 2H4c-1\\.1 0-2-\\.9-2-2V6c0-1\\.1\\.9-2 2-2z\"></path><polyline points=\"22,6 12,13 2,6\"></polyline></svg>\n                    Email\n                </a>",
+  "new": "<a href=\"mailto:info@ecocleantisztito.hu?subject=C%C3%A9ges%20sz%C5%91nyegtiszt%C3%ADt%C3%A1s%20%E2%80%93%20Veszpr%C3%A9m%20%C3%A9s%20k%C3%B6rny%C3%A9ke&amp;body=Kedves%20ECO%20Clean!%0D%0A%0D%0A%C3%8Dr%C3%A1sos%20aj%C3%A1nlatot%20szeretn%C3%A9k%20k%C3%A9rni%20az%20al%C3%A1bbi%20munk%C3%A1ra.%0D%0A%0D%0AC%C3%A9gn%C3%A9v%3A%20%0D%0ATelep%C3%BCl%C3%A9s%2C%20helysz%C3%ADn%3A%20%0D%0ASz%C5%91nyeg%20t%C3%ADpusa%20%C3%A9s%20%C3%A1llapota%3A%20%0D%0ABecs%C3%BClt%20fel%C3%BClet%20(m%C2%B2)%20vagy%20hossz%20(fm)%3A%20%0D%0AFoltok%2C%20b%C3%BAtorok%2C%20hozz%C3%A1f%C3%A9r%C3%A9s%3A%20%0D%0AK%C3%ADv%C3%A1nt%20id%C5%91pont%20vagy%20id%C5%91szak%3A%20%0D%0A%0D%0AK%C3%B6sz%C3%B6n%C3%B6m!\" class=\"btn btn-secondary\" style=\"white-space:normal\">Levélminta megnyitása</a>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<div class=\"cta-info\">Munkaidő:",
+  "new": "<p>A mintát a leveleződben szerkesztheted és küldheted el. Ha nem nyílik meg, írj az <strong>info@ecocleantisztito.hu</strong> címre. Az ajánlatkérés még nem foglalás.</p><div class=\"cta-info\">Munkaidő:",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": "<!-- OTHER CITIES -->",
+  "new": "<nav aria-label=\"További szolgáltatásaink Veszprémben\" style=\"display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:4px 20px;max-width:1080px;margin:16px auto;padding:16px 18px;border:1px solid #c5dcd5;border-radius:16px;background:#f1faf6;color:#123e35;text-align:center;font-size:16px;line-height:1.45;overflow-wrap:anywhere\"><strong style=\"width:100%\">Más szolgáltatást keresel Veszprémben?</strong><a class=\"eco-pa-route\" href=\"karpittisztitas-veszprem.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Kárpittisztítás →</a><a class=\"eco-pa-route\" href=\"matractisztitas-veszprem.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Matractisztítás →</a><a class=\"eco-pa-route\" href=\"takaritas-veszprem.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges takarítás →</a><a class=\"eco-pa-route\" href=\"ablaktisztitas-veszprem.html\" style=\"display:inline-block;color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;padding-block:11px;min-height:44px;max-width:100%;overflow-wrap:anywhere\">Céges ablaktisztítás →</a></nav><!-- OTHER CITIES -->",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": ">Ipari\\ szőnyegtisztítás\\ árak</h2>",
+  "new": ">Céges szőnyegtisztítás díjai</h2>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-veszprem.html",
+  "pattern": ">Minden\\ ár\\ az\\ állapottól\\ függően\\ változhat\\.\\ Pontos\\ árajánlatért\\ hívj!</p>",
+  "new": ">A pontos ár a szőnyeg állapotától és méretétől függ. Szőnyegpadlónál négyzetméterrel, futószőnyegnél folyóméterrel számolunk.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "karpittisztitas-papa.html",
+  "pattern": "<p\\ class=\"gyor\\-scope\">Tisztítási\\ alapárak,\\ kiszállás\\ és\\ választható\\ extrák\\ nélkül\\.\\ Válassz\\ körzetet\\ a\\ kalkulátorban\\ a\\ kiszállással\\ együtt\\ számolt\\ összeghez\\.\\ Az\\ elérhető\\ időpontokat\\ a\\ megrendelőben\\ választhatod\\ ki\\.</p>",
+  "new": "<p class=\"gyor-scope\">Válaszd ki a bútort és a körzetet a kalkulátorban. A kiszállással együtt számolt árat már az időpont kiválasztása előtt látod.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": ">Árajánlat</a>",
+  "new": ">Ajánlatkérés</a>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": ">Ipari\\ szőnyegtisztítás\\ árak</h2>",
+  "new": ">Céges szőnyegtisztítás díjai</h2>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "szonyegtisztitas-papa.html",
+  "pattern": ">Minden\\ ár\\ az\\ állapottól\\ függően\\ változhat\\.\\ Pontos\\ árajánlatért\\ hívj!</p>",
+  "new": ">A pontos ár a szőnyeg állapotától és méretétől függ. Szőnyegpadlónál négyzetméterrel, futószőnyegnél folyóméterrel számolunk.</p>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ },
+ {
+  "glob": "sitemap.xml",
+  "pattern": "(<loc>https://ecocleantisztito\\.hu/(?:karpit|szonyeg)tisztitas-(?:szombathely|veszprem|papa)\\.html</loc>)(?=</url>)",
+  "new": "\\g<1><lastmod>2026-12-15</lastmod>",
+  "why": "F47 · Helyi kárpitárak és céges szőnyegajánlatok egyértelmű elkülönítése"
+ }
+]
