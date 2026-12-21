@@ -1,0 +1,38 @@
+[
+ {
+  "glob": "megrendeles.html",
+  "pattern": "<a href=\"#anyagfelismero\" class=\"eco-novalife-cta-link\">",
+  "new": "<a href=\"index.html#anyagfelismero\" class=\"eco-novalife-cta-link\" target=\"_blank\" rel=\"noopener\">",
+  "why": "F51 · Anyagfelismerő: a rendelési oldalon nincs ilyen szakasz"
+ },
+ {
+  "glob": "en/booking.html",
+  "pattern": "<a href=\"#anyagfelismero\" class=\"eco-novalife-cta-link\">",
+  "new": "<a href=\"index.html#anyagfelismero\" class=\"eco-novalife-cta-link\" target=\"_blank\" rel=\"noopener\">",
+  "why": "F51 · Anyagfelismerő: a rendelési oldalon nincs ilyen szakasz"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "(hreflang=\"(?:hu|x-default)\" href=\"https://ecocleantisztito\\.hu/)index\\.html\"",
+  "new": "\\1\"",
+  "why": "F51 · hreflang = canonical cím"
+ },
+ {
+  "glob": "en/index.html",
+  "pattern": "(hreflang=\"(?:hu|x-default)\" href=\"https://ecocleantisztito\\.hu/)index\\.html\"",
+  "new": "\\1\"",
+  "why": "F51 · hreflang = canonical cím"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "(\"item\": *\"https://ecocleantisztito\\.hu/)szonyegtisztitas\"",
+  "new": "\\1szonyegtisztitas-gyor.html\"",
+  "why": "F51 · Morzsamenü: létező oldalra mutat"
+ },
+ {
+  "glob": "**/*.html",
+  "pattern": "(\"item\": *\"https://ecocleantisztito\\.hu/)takaritas\"",
+  "new": "\\1takaritas-gyor.html\"",
+  "why": "F51 · Morzsamenü: létező oldalra mutat"
+ }
+]

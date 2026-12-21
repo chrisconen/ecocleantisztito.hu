@@ -1076,7 +1076,7 @@ async function submitLargeOrder() {
     }
 
     // Apply the ordinary booking's Hungarian-phone validation to quote requests too.
-    if (!/^(\+36|06)?[0-9]{9,10}$/.test(phone.replace(/[\s\-]/g, ''))) {
+    if (!/^(?:(?:\+36|0036|06)[0-9]{8,10}|[0-9]{9,10})$/.test(phone.replace(/[\s\-\/().]/g, ''))) {
         alert('Kérjük adj meg érvényes magyar telefonszámot!');
         document.getElementById('largeOrderPhone').focus();
         return false;
@@ -1237,8 +1237,8 @@ async function submitBooking(event) {
     }
 
     // Validation: Phone format (Hungarian phone numbers)
-    const phoneRegex = /^(\+36|06)?[0-9]{9,10}$/;
-    const cleanPhone = phone.replace(/[\s\-]/g, '');
+    const phoneRegex = /^(?:(?:\+36|0036|06)[0-9]{8,10}|[0-9]{9,10})$/;
+    const cleanPhone = phone.replace(/[\s\-\/().]/g, '');
     if (!phoneRegex.test(cleanPhone)) {
         alert('❌ Kérjük adj meg érvényes magyar telefonszámot! (pl. +36 30 123 4567 vagy 06 30 123 4567)');
         document.getElementById('phoneInput').focus();
@@ -1282,7 +1282,7 @@ async function submitBooking(event) {
 
     // Validation: Travel Zone (REQUIRED for pricing!)
     if (!State.travelZone) {
-        alert('❌ Kérjük válaszd ki a kiszállási zónát!\\n\\nEz szükséges a pontos ár kiszámításához.');
+        alert('❌ Kérjük válaszd ki a kiszállási zónát!\n\nEz szükséges a pontos ár kiszámításához.');
         // Scroll to the travel zone section
         document.getElementById('travelZoneWrap').scrollIntoView({ behavior: 'smooth', block: 'center' });
         return false;

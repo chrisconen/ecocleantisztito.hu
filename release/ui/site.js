@@ -3,6 +3,13 @@
   'use strict';
   const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
   const interiors=[
+    ...(document.documentElement.lang.startsWith('en')?[
+    ['living-room','Sofa','sage-green sofa in a bright, modern living room','58% center'],
+    ['sofa','Sofa','dusty-pink sofa in a carefully furnished living room','center center'],
+    ['armchair','Armchair','light armchair in a reading corner with natural light','center 70%'],
+    ['dining','Dining chairs','blush-coloured dining chairs around an oak table','center center'],
+    ['office','Office chair','light office chair in an elegant study corner','35% center']
+    ]:[]),
     ['living-room','Kanapé','Zsályazöld kanapé egy világos, modern nappaliban','58% center'],
     ['sofa','Szófa','Púderrózsaszín szófa egy gondosan berendezett nappaliban','center center'],
     ['armchair','Fotel','Világos fotel egy természetes fényű olvasósarokban','center 70%'],
@@ -15,11 +22,11 @@
   const chooseInterior=async(index) => {
     const currentRequest=++request;
     const [file,title,alt,position]=interiors[index];
-    const next=new Image(); next.src=`assets/${file}.webp`;
+    const next=new Image(); next.src=new URL(`${file}.webp`,picture.src).href;
     try { await next.decode(); } catch { return; }
     if(currentRequest!==request) return;
     const change=()=>{
-      picture.src=next.src; picture.alt=`Generált enteriőrkép: ${alt}`;
+      picture.src=next.src; picture.alt=`${document.documentElement.lang.startsWith('en')?'Generated interior image':'Generált enteriőrkép'}: ${alt}`;
       picture.style.objectPosition=position;
       document.getElementById('interiorCaption').textContent=title;
       document.getElementById('interiorNumber').textContent=String(index+1).padStart(2,'0');

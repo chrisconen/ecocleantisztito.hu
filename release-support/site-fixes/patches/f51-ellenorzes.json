@@ -1,0 +1,123 @@
+[
+ {
+  "glob": "ui/booking-live.js",
+  "old": "if (!/^(\\+36|06)?[0-9]{9,10}$/.test(phone.replace(/[\\s\\-]/g, ''))) {",
+  "new": "if (!/^(?:(?:\\+36|0036|06)[0-9]{8,10}|[0-9]{9,10})$/.test(phone.replace(/[\\s\\-\\/().]/g, ''))) {",
+  "why": "F51: telefonszám: +36-os vezetékes, perjeles és zárójeles alak is érvényes"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "const phoneRegex = /^(\\+36|06)?[0-9]{9,10}$/;",
+  "new": "const phoneRegex = /^(?:(?:\\+36|0036|06)[0-9]{8,10}|[0-9]{9,10})$/;",
+  "why": "F51: telefonszám: +36-os vezetékes, perjeles és zárójeles alak is érvényes"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "const cleanPhone = phone.replace(/[\\s\\-]/g, '');",
+  "new": "const cleanPhone = phone.replace(/[\\s\\-\\/().]/g, '');",
+  "why": "F51: telefonszám: +36-os vezetékes, perjeles és zárójeles alak is érvényes"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "if (!/^(\\+36|06)?[0-9]{9,10}$/.test(phone.replace(/[\\s\\-]/g, ''))) {",
+  "new": "if (!/^(?:(?:\\+36|0036|06)[0-9]{8,10}|[0-9]{9,10})$/.test(phone.replace(/[\\s\\-\\/().]/g, ''))) {",
+  "why": "F51: telefonszám: +36-os vezetékes, perjeles és zárójeles alak is érvényes"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "const phoneRegex = /^(\\+36|06)?[0-9]{9,10}$/;",
+  "new": "const phoneRegex = /^(?:(?:\\+36|0036|06)[0-9]{8,10}|[0-9]{9,10})$/;",
+  "why": "F51: telefonszám: +36-os vezetékes, perjeles és zárójeles alak is érvényes"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "const cleanPhone = phone.replace(/[\\s\\-]/g, '');",
+  "new": "const cleanPhone = phone.replace(/[\\s\\-\\/().]/g, '');",
+  "why": "F51: telefonszám: +36-os vezetékes, perjeles és zárójeles alak is érvényes"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "zónát!\\\\n\\\\nEz szükséges",
+  "new": "zónát!\\n\\nEz szükséges",
+  "why": "F51: valódi sortörés a figyelmeztetésben"
+ },
+ {
+  "glob": "ui/site.js",
+  "old": "next.src=`assets/${file}.webp`;",
+  "new": "next.src=new URL(`${file}.webp`,picture.src).href;",
+  "why": "F51: az /en/ alatt is a jó mappából jön a kép"
+ },
+ {
+  "glob": "ui/site.js",
+  "old": "['living-room','Kanapé','Zsályazöld kanapé egy világos, modern nappaliban','58% center']",
+  "new": "...(document.documentElement.lang.startsWith('en')?[\n    ['living-room','Sofa','sage-green sofa in a bright, modern living room','58% center'],\n    ['sofa','Sofa','dusty-pink sofa in a carefully furnished living room','center center'],\n    ['armchair','Armchair','light armchair in a reading corner with natural light','center 70%'],\n    ['dining','Dining chairs','blush-coloured dining chairs around an oak table','center center'],\n    ['office','Office chair','light office chair in an elegant study corner','35% center']\n    ]:[]),\n    ['living-room','Kanapé','Zsályazöld kanapé egy világos, modern nappaliban','58% center']",
+  "why": "F51: angol képaláírás és képleírás"
+ },
+ {
+  "glob": "ui/site.js",
+  "old": "picture.alt=`Generált enteriőrkép: ${alt}`;",
+  "new": "picture.alt=`${document.documentElement.lang.startsWith('en')?'Generated interior image':'Generált enteriőrkép'}: ${alt}`;",
+  "why": "F51: angol képaláírás és képleírás"
+ },
+ {
+  "glob": "ui/calendar-live.js",
+  "old": "const last = new Date(today.getFullYear(), today.getMonth() + this.config.monthsToShow, 1);",
+  "new": "const last = new Date(today.getFullYear(), today.getMonth() + this.config.monthsToShow - 1, 1);",
+  "why": "F51: csak a betöltött hónapokig lehet lapozni"
+ },
+ {
+  "glob": "ui/calendar-live.js",
+  "old": "const lastMonth = new Date(today.getFullYear(), today.getMonth() + this.config.monthsToShow, 1);",
+  "new": "const lastMonth = new Date(today.getFullYear(), today.getMonth() + this.config.monthsToShow - 1, 1);",
+  "why": "F51: csak a betöltött hónapokig lehet lapozni"
+ },
+ {
+  "glob": "ui/reviews.js",
+  "old": "    function stars(n) {",
+  "new": "    var EN = document.documentElement.lang.toLowerCase().indexOf(\"en\") === 0;\n    function t(hu, en) { return EN ? en : hu; }\n\n    function stars(n) {",
+  "why": "F51: az angol oldalakon angol szöveg"
+ },
+ {
+  "glob": "ui/reviews.js",
+  "old": "'<p class=\"reviews-unavailable\">A Google-vélemények jelenleg nem tölthetők be. Kérjük, próbáld újra később.</p>'",
+  "new": "'<p class=\"reviews-unavailable\">' + t(\"A Google-vélemények jelenleg nem tölthetők be. Kérjük, próbáld újra később.\", \"Google reviews cannot be loaded right now. Please try again later.\") + \"</p>\"",
+  "why": "F51: az angol oldalakon angol szöveg",
+  "count": 2
+ },
+ {
+  "glob": "ui/reviews.js",
+  "old": "\" Google értékelés</span>\" +",
+  "new": "t(\" Google értékelés\", \" Google reviews\") + \"</span>\" +",
+  "why": "F51: az angol oldalakon angol szöveg"
+ },
+ {
+  "glob": "ui/reviews.js",
+  "old": "GOOGLE_G + \" Google értékelés</a>\"",
+  "new": "GOOGLE_G + t(\" Google értékelés\", \" Google review\") + \"</a>\"",
+  "why": "F51: az angol oldalakon angol szöveg"
+ },
+ {
+  "glob": "ui/reviews.js",
+  "old": "GOOGLE_G + \" Google értékelés</span>\"",
+  "new": "GOOGLE_G + t(\" Google értékelés\", \" Google review\") + \"</span>\"",
+  "why": "F51: az angol oldalakon angol szöveg"
+ },
+ {
+  "glob": "ui/reviews.js",
+  "old": "aria-label=\"Előző értékelés\">",
+  "new": "aria-label=\"' + t(\"Előző értékelés\", \"Previous review\") + '\">",
+  "why": "F51: az angol oldalakon angol szöveg"
+ },
+ {
+  "glob": "ui/reviews.js",
+  "old": "aria-label=\"Következő értékelés\">",
+  "new": "aria-label=\"' + t(\"Következő értékelés\", \"Next review\") + '\">",
+  "why": "F51: az angol oldalakon angol szöveg"
+ },
+ {
+  "glob": "ui/reviews.js",
+  "old": "(d + 1) + \". értékelés\"",
+  "new": "t((d + 1) + \". értékelés\", \"Review \" + (d + 1))",
+  "why": "F51: az angol oldalakon angol szöveg"
+ }
+]

@@ -171,7 +171,7 @@ const BookingCalendar = {
         const next = new Date(date.getFullYear(), date.getMonth() + offset, 1);
         const today = this.today();
         const first = new Date(today.getFullYear(), today.getMonth(), 1);
-        const last = new Date(today.getFullYear(), today.getMonth() + this.config.monthsToShow, 1);
+        const last = new Date(today.getFullYear(), today.getMonth() + this.config.monthsToShow - 1, 1);
         if (next < first || next > last) return;
         this.state.currentMonth = next;
         this.render();
@@ -254,7 +254,7 @@ const BookingCalendar = {
         const year = date.getFullYear(), month = date.getMonth();
         const today = this.today();
         const firstMonth = new Date(today.getFullYear(), today.getMonth(), 1);
-        const lastMonth = new Date(today.getFullYear(), today.getMonth() + this.config.monthsToShow, 1);
+        const lastMonth = new Date(today.getFullYear(), today.getMonth() + this.config.monthsToShow - 1, 1);
         const title = new Intl.DateTimeFormat(this.text('hu-HU', 'en-GB'), { year: 'numeric', month: 'long' }).format(date);
         let days = this.text(['H', 'K', 'Sze', 'Cs', 'P', 'Szo', 'V'], ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun']).map(day => `<span class="calendar-weekday">${day}</span>`).join('');
         days += '<span aria-hidden="true"></span>'.repeat((date.getDay() + 6) % 7);

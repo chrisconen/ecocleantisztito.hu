@@ -4,6 +4,9 @@
     var DEFAULT_ENDPOINT = "https://reviews.chris-conen.workers.dev/";
     var AUTO_MS = 0;
 
+    var EN = document.documentElement.lang.toLowerCase().indexOf("en") === 0;
+    function t(hu, en) { return EN ? en : hu; }
+
     function stars(n) {
         n = Math.max(0, Math.min(5, Math.round(n) || 0));
         return "★★★★★".slice(0, n) + "☆☆☆☆☆".slice(0, 5 - n);
@@ -32,10 +35,10 @@
                         if ((b.rating || 0) !== (a.rating || 0)) return (b.rating || 0) - (a.rating || 0);
                         return String(b.time || "").localeCompare(String(a.time || ""));
                     });
-                if (!reviews.length) { mount.innerHTML = '<p class="reviews-unavailable">A Google-vélemények jelenleg nem tölthetők be. Kérjük, próbáld újra később.</p>'; return; }
+                if (!reviews.length) { mount.innerHTML = '<p class="reviews-unavailable">' + t("A Google-vélemények jelenleg nem tölthetők be. Kérjük, próbáld újra később.", "Google reviews cannot be loaded right now. Please try again later.") + "</p>"; return; }
                 render(root, mount, data, reviews);
             })
-            .catch(function () { mount.innerHTML = '<p class="reviews-unavailable">A Google-vélemények jelenleg nem tölthetők be. Kérjük, próbáld újra később.</p>'; });
+            .catch(function () { mount.innerHTML = '<p class="reviews-unavailable">' + t("A Google-vélemények jelenleg nem tölthetők be. Kérjük, próbáld újra később.", "Google reviews cannot be loaded right now. Please try again later.") + "</p>"; });
     }
 
     function render(root, mount, data, reviews) {
@@ -44,7 +47,7 @@
             '<div class="gr-summary">' +
             '<span class="gr-stars">' + stars(data.rating) + "</span>" +
             "<strong>" + fmtRating(data.rating) + "</strong>" +
-            "<span>" + (Number.isSafeInteger(Number(data.total)) && Number(data.total) >= 0 ? Number(data.total) : reviews.length) + " Google értékelés</span>" +
+            "<span>" + (Number.isSafeInteger(Number(data.total)) && Number(data.total) >= 0 ? Number(data.total) : reviews.length) + t(" Google értékelés", " Google reviews") + "</span>" +
             "</div>";
 
         var slides = reviews.map(function (r) {
@@ -52,8 +55,8 @@
                 ? '<img class="gr-card__photo" src="' + esc(r.photo) + '" alt="' + esc(r.author) + '" loading="lazy" referrerpolicy="no-referrer">'
                 : '<div class="gr-card__photo"></div>';
             var g = mapUri
-                ? '<a class="gr-card__g" href="' + esc(mapUri) + '" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;">' + GOOGLE_G + " Google értékelés</a>"
-                : '<span class="gr-card__g">' + GOOGLE_G + " Google értékelés</span>";
+                ? '<a class="gr-card__g" href="' + esc(mapUri) + '" target="_blank" rel="noopener noreferrer" style="text-decoration:none;color:inherit;">' + GOOGLE_G + t(" Google értékelés", " Google review") + "</a>"
+                : '<span class="gr-card__g">' + GOOGLE_G + t(" Google értékelés", " Google review") + "</span>";
             return (
                 '<div class="gr-slide"><div class="gr-card">' +
                 '<div class="gr-card__head">' + photo +
@@ -70,8 +73,8 @@
             summary +
             '<div class="gr-stage">' +
             '<div class="gr-viewport"><div class="gr-track">' + slides + "</div></div>" +
-            '<button class="gr-arrow gr-arrow--prev" type="button" aria-label="Előző értékelés"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>' +
-            '<button class="gr-arrow gr-arrow--next" type="button" aria-label="Következő értékelés"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>' +
+            '<button class="gr-arrow gr-arrow--prev" type="button" aria-label="' + t("Előző értékelés", "Previous review") + '"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>' +
+            '<button class="gr-arrow gr-arrow--next" type="button" aria-label="' + t("Következő értékelés", "Next review") + '"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>' +
             "</div>" +
             '<div class="gr-dots"></div>';
 
@@ -89,7 +92,7 @@
             var b = document.createElement("button");
             b.type = "button";
             b.className = "gr-dot" + (d === 0 ? " active" : "");
-            b.setAttribute("aria-label", (d + 1) + ". értékelés");
+            b.setAttribute("aria-label", t((d + 1) + ". értékelés", "Review " + (d + 1)));
             (function (idx) { b.addEventListener("click", function () { go(idx); restart(); }); })(d);
             dotsWrap.appendChild(b);
         }
