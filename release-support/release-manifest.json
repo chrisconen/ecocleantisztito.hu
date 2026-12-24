@@ -16058,6 +16058,11 @@
       "bytes": 37626,
       "source": "release-support/site-fixes"
     },
+    "assets/januar-plusz.jpg": {
+      "sha256": "040ed18406d4ff7d537057b76d3da2cd7062edd3a028706a0d78ad0148eedefe",
+      "bytes": 65534,
+      "source": "release-support/site-fixes"
+    },
     "assets/living-room-card.webp": {
       "sha256": "9775da32bc6671861dcc39fcb1b017dbea76f0528b790075dbc5881ff1b90769",
       "bytes": 21550,
@@ -16798,6 +16803,11 @@
       "bytes": 109057,
       "source": "demo/index.html"
     },
+    "januar.html": {
+      "sha256": "c559d1405e95f47fb0c53ffdd7b93e1dadc6c023bc953893e490657467c27502",
+      "bytes": 19719,
+      "source": "release-support/site-fixes"
+    },
     "karpittisztitas-ajka.html": {
       "sha256": "2781dbb1728dd9f2f82ec48333c765d0b782feeaaa6882be29625696fd18778d",
       "bytes": 10233,
@@ -17410,8 +17420,8 @@
     },
     "megrendeles.html": {
       "source": "release-support/homepage-booking/booking-hu.html",
-      "bytes": 29624,
-      "sha256": "2a69cb5e189f23b08fd1bde34e2ac53a464c380460636cc7ec4d498fd6fb90f8"
+      "bytes": 29965,
+      "sha256": "ffcbee7edf379e7781fa0645bd752a64405d3b2ba58ce89058c21e1b554664dd"
     },
     "mobile-menu.js": {
       "sha256": "5d683e7cd1f00f95fafe243588d4ebe7d5036ed200e22511181b0f3b5b082a0f",
@@ -17444,8 +17454,8 @@
       "source": "site.webmanifest (existing icons and approved palette)"
     },
     "sitemap.xml": {
-      "sha256": "83d9968c788d5c7ccd3b889ff992b5679497759c64d000e9dfd7c249185ee4e2",
-      "bytes": 24502,
+      "sha256": "b475517aa9ad10d2a4e9f70e3d2bbb5b2311783f28ef744ff67849824617e68c",
+      "bytes": 24595,
       "source": "generated from active inventory"
     },
     "studio/assets/diszparna-l-kanapen.webp": {
@@ -18623,6 +18633,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "831597be1c169504ba8eaf9ce8e7e2ac011ba22f2358f3b4313a5b0d7e977608"
+    "sha256": "0566fa1e0fea230ecfdb1c7fe55d3c2dc464fabd9950644e35c4756af7b6e4b2"
   }
 }

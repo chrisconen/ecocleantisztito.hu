@@ -28,6 +28,7 @@
   "assets/folt-sos.html": "58331bddfd35fe1782b6c17a826e1ef7215fd9399fd5965830c2941c1e1e3038",
   "assets/img/kanape-csuszka-elotte.webp": "64b85374bb856967062318f1bf4e39e519fc9f62c27849010166bee8f61dbdc8",
   "assets/img/kanape-csuszka-utana.webp": "63a352ba4fb254b68ccf9e25100c2f3f2cca90e38edab2592edb7f20704e47bf",
+  "assets/januar.html": "c559d1405e95f47fb0c53ffdd7b93e1dadc6c023bc953893e490657467c27502",
   "assets/karpittisztitas-ajka.html": "2781dbb1728dd9f2f82ec48333c765d0b782feeaaa6882be29625696fd18778d",
   "assets/karpittisztitas-csorna.html": "9cc22ccb2d21875e4a3ac5373a5c9efe8e7abba7f1fab9083c378c305a41d82e",
   "assets/karpittisztitas-fertod.html": "fa5b7471826c9a283e7abc75655c490dabae81ed093df6e058f89375c4c3ba54",
@@ -99,7 +100,8 @@
   "patches/post/f48-varosi-arak.json": "25b9cf1b7891b363d85ea08f78ca440484513cb6ffa8de1a224edda94dc3f9e1",
   "patches/post/f49-gyor.json": "aa0dda148de76fd57d12ec05898da319b45ce1ac0aa37a2753124d092fd5a54c",
   "patches/post/f50-balaton-nyugat.json": "ac79501c8cc1603b06e6efcdc0a05bc3040f0755442a029566f69736ddcf58b3",
-  "patches/post/f51-folt-sos.json": "025f221d60c8cad5e2e7cc79dd74a3b157591bb4c2d4b196ced82b85ed74e8ab"
+  "patches/post/f51-folt-sos.json": "025f221d60c8cad5e2e7cc79dd74a3b157591bb4c2d4b196ced82b85ed74e8ab",
+  "patches/post/f52-januar-plusz.json": "6db103add4f152796fbc7995c88896c911a3bc3246d9759c4e4ab850e2c4e7a0"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -3891,7 +3893,9 @@
   "post/f50-balaton-nyugat.json#9": 1,
   "post/f51-folt-sos.json#0": 1,
   "post/f51-folt-sos.json#1": 1,
-  "post/f51-folt-sos.json#2": 18
+  "post/f51-folt-sos.json#2": 18,
+  "post/f52-januar-plusz.json#0": 1,
+  "post/f52-januar-plusz.json#1": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -55589,7 +55593,7 @@
   },
   "megrendeles.html": {
    "beforeSha256": "e58d8fc281e056b14f6ffb30711bfa18f3d486c87e761146d01966cfdb045395",
-   "afterSha256": "2a69cb5e189f23b08fd1bde34e2ac53a464c380460636cc7ec4d498fd6fb90f8",
+   "afterSha256": "ffcbee7edf379e7781fa0645bd752a64405d3b2ba58ce89058c21e1b554664dd",
    "edits": [
     [
      755,
@@ -55615,6 +55619,11 @@
      16102,
      "<p class=\"condition-note\" id=\"conditionNote\" style=\"display:none;\"></p>",
      "<p class=\"condition-consent\" style=\"font-size:.82rem;line-height:1.5;opacity:.85;margin:10px 0 14px\">Az „Allergiás a családban” jelölés egészségügyi adat. Ha bejelölöd, kifejezetten hozzájárulsz, hogy kizárólag a munka előkészítéséhez (a megfelelő kezelés javaslatához) kezeljük, és a munka elvégzése után töröljük. Nem kötelező; a hozzájárulást bármikor visszavonhatod az info@ecocleantisztito.hu címen. <a href=\"adatvedelem.html\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline\">Adatkezelési tájékoztató</a></p>\n                        <p class=\"condition-note\" id=\"conditionNote\" style=\"display:none;\"></p>"
+    ],
+    [
+     18025,
+     "<textarea id=\"messageInput\" placeholder=\"Megjegyzés (opcionális)\" rows=\"3\"></textarea>",
+     "<textarea id=\"messageInput\" placeholder=\"Megjegyzés (opcionális)\" rows=\"3\"></textarea><script>(()=>{const t={fotel:'egy fotel',szek:'két ebédlőszék',puff:'egy puff',impregnalas:'impregnálás'},k=new URLSearchParams(location.search).get('plusz'),m=document.getElementById('messageInput');if(m&&!m.value&&Object.hasOwn(t,k)&&Date.now()<Date.parse('2027-01-29T16:00:00+01:00'))m.value='JANUÁR, ajándék: '+t[k]})()</script>"
     ],
     [
      19123,
@@ -55655,12 +55664,17 @@
   },
   "sitemap.xml": {
    "beforeSha256": "d99c01d52caba764cdaffec820157217f2906157995c99d1513c6f47bbcba5d2",
-   "afterSha256": "83d9968c788d5c7ccd3b889ff992b5679497759c64d000e9dfd7c249185ee4e2",
+   "afterSha256": "b475517aa9ad10d2a4e9f70e3d2bbb5b2311783f28ef744ff67849824617e68c",
    "edits": [
     [
      39,
      "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">",
      "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://ecocleantisztito.hu/folt-sos.html</loc><lastmod>2026-12-24</lastmod></url>"
+    ],
+    [
+     527,
+     "<url><loc>https://ecocleantisztito.hu/ablaktisztitas-fonyod.html</loc></url>",
+     "<url><loc>https://ecocleantisztito.hu/ablaktisztitas-fonyod.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/januar.html</loc><lastmod>2026-12-28</lastmod></url>"
     ],
     [
      1895,
@@ -73725,6 +73739,11 @@
    "bytes": 37626,
    "source": "release-support/site-fixes"
   },
+  "assets/januar-plusz.jpg": {
+   "sha256": "040ed18406d4ff7d537057b76d3da2cd7062edd3a028706a0d78ad0148eedefe",
+   "bytes": 65534,
+   "source": "release-support/site-fixes"
+  },
   "assets/living-room.jpg": {
    "sha256": "a55e778f612b506b431718c70eed408308b6cc413cd41d99a9f06998e65de24c",
    "bytes": 93214,
@@ -73903,6 +73922,11 @@
   "img/karpittisztitas-utan-2.jpg": {
    "sha256": "a965ca4fb737b0130388329d1f1285794b34e68dca0fce390a1df01df842733a",
    "bytes": 37820,
+   "source": "release-support/site-fixes"
+  },
+  "januar.html": {
+   "sha256": "c559d1405e95f47fb0c53ffdd7b93e1dadc6c023bc953893e490657467c27502",
+   "bytes": 19719,
    "source": "release-support/site-fixes"
   },
   "karpittisztitas-ajka.html": {
