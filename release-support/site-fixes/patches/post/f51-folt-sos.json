@@ -1,0 +1,20 @@
+[
+ {
+  "glob": "sitemap.xml",
+  "pattern": "(<urlset[^>]*>)",
+  "new": "\\1\\n  <url><loc>https://ecocleantisztito.hu/folt-sos.html</loc><lastmod>2026-12-24</lastmod></url>",
+  "why": "F51 · Folt SOS: elsősegély-oldal és belső linkek"
+ },
+ {
+  "glob": "index.html",
+  "pattern": "(<li><a href=\"mailto:info@ecocleantisztito\\.hu\">info@ecocleantisztito\\.hu</a></li>)",
+  "new": "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\\n                    \\1",
+  "why": "F51 · Folt SOS: elsősegély-oldal és belső linkek"
+ },
+ {
+  "glob": "karpittisztitas-*.html",
+  "pattern": "(<li><a href=\"mailto:info@ecocleantisztito\\.hu\">info@ecocleantisztito\\.hu</a></li>)",
+  "new": "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\\n                    \\1",
+  "why": "F51 · Folt SOS: elsősegély-oldal és belső linkek"
+ }
+]

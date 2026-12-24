@@ -25,6 +25,7 @@
   "assets/eco-loft/7b10adb7623b/rough_linen.webp": "90aef84c961d7dd220c277f6fa80b3ba8052ec4944507357ab4a24c031f1e207",
   "assets/eco-loft/7b10adb7623b/suite.webp": "d4b7a5e46e8c1b239fbb99b3e775f7f441123397428d999f5182d6b709cc3e3e",
   "assets/eco-loft/7b10adb7623b/wood_floor.webp": "9a4cb7c62d23f4faebc1068bb2bb9c9f539f9dfaa3a12970a5ded0b58366a399",
+  "assets/folt-sos.html": "58331bddfd35fe1782b6c17a826e1ef7215fd9399fd5965830c2941c1e1e3038",
   "assets/img/kanape-csuszka-elotte.webp": "64b85374bb856967062318f1bf4e39e519fc9f62c27849010166bee8f61dbdc8",
   "assets/img/kanape-csuszka-utana.webp": "63a352ba4fb254b68ccf9e25100c2f3f2cca90e38edab2592edb7f20704e47bf",
   "assets/karpittisztitas-ajka.html": "2781dbb1728dd9f2f82ec48333c765d0b782feeaaa6882be29625696fd18778d",
@@ -97,7 +98,8 @@
   "patches/post/f47-harom-varos.json": "b63cd0cbb3caa1890ecd313d242952d9b2e7080220da991c90cb142f9c17c100",
   "patches/post/f48-varosi-arak.json": "25b9cf1b7891b363d85ea08f78ca440484513cb6ffa8de1a224edda94dc3f9e1",
   "patches/post/f49-gyor.json": "aa0dda148de76fd57d12ec05898da319b45ce1ac0aa37a2753124d092fd5a54c",
-  "patches/post/f50-balaton-nyugat.json": "ac79501c8cc1603b06e6efcdc0a05bc3040f0755442a029566f69736ddcf58b3"
+  "patches/post/f50-balaton-nyugat.json": "ac79501c8cc1603b06e6efcdc0a05bc3040f0755442a029566f69736ddcf58b3",
+  "patches/post/f51-folt-sos.json": "025f221d60c8cad5e2e7cc79dd74a3b157591bb4c2d4b196ced82b85ed74e8ab"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -3886,7 +3888,10 @@
   "post/f50-balaton-nyugat.json#6": 1,
   "post/f50-balaton-nyugat.json#7": 1,
   "post/f50-balaton-nyugat.json#8": 1,
-  "post/f50-balaton-nyugat.json#9": 1
+  "post/f50-balaton-nyugat.json#9": 1,
+  "post/f51-folt-sos.json#0": 1,
+  "post/f51-folt-sos.json#1": 1,
+  "post/f51-folt-sos.json#2": 18
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -28126,7 +28131,7 @@
   },
   "index.html": {
    "beforeSha256": "9a36198ff342d24e7ad41feff9af827ee0981a9275bb31f7aa26dff52f420570",
-   "afterSha256": "aa24d00757abbf5e280dda7e5408189031f58db3cd7af99a6b696a22476c349a",
+   "afterSha256": "c8c8c7f5b1c8721e79b65cdb198da0c7c929ced9ec62b67d85aca5438b604b71",
    "edits": [
     [
      856,
@@ -28332,6 +28337,11 @@
      93596,
      "<h4>Kapcsolat</h4>\n                <ul>",
      "<h4>Kapcsolat</h4>\n                <ul>\n                    <li><a href=\"karrier.html\" style=\"display:inline-flex;align-items:center;min-height:44px;font-weight:600\">Karrier – dolgozz velünk!</a></li>"
+    ],
+    [
+     93731,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
     ],
     [
      94255,
@@ -28963,7 +28973,7 @@
   },
   "karpittisztitas-baja.html": {
    "beforeSha256": "58964f5af0460cac542f5d13d4f9addfd9944d5609aaed6972846183b20683d6",
-   "afterSha256": "2256989f4de15263483bd76228721f6941ec20fbd076d43de8a0c4a8addecd46",
+   "afterSha256": "fbe22b6cf445e5b02d3d3d91617b784f41684ad13379aa8d78eb24aab554ac8d",
    "edits": [
     [
      375,
@@ -29109,6 +29119,11 @@
      74909,
      "<section class=\"med-section med-faq\"",
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-baja\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Baja és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-baja\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Baja központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával azonnal látod a díjat. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Baja</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Szeremle, Érsekcsanád, Vaskút, Bátmonostor.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Sükösd, Dunafalva, Csávoly, Nagybaracska, Rém, Csátalja, Bácsbokod, Felsőszentiván, Gara, Bácsborsód, Nemesnádudvar.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Borota, Bácsalmás, Bácsszentgyörgy, Bácsszőlős, Császártöltés, Dávod, Hercegszántó, Jánoshalma, Katymár, Kunbaja, Kéleshalom, Madaras, Mátételke, Mélykút, Tataháza, Érsekhalma.</p><p class=\"eco-local-src\">Az árösszesítőben válaszd „A város 40 km-es körzetében” lehetőséget. Az időpontot az ajánlatkérés után egyeztetjük. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-szekszard.html\">Kárpittisztítás Szekszárd</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
+    ],
+    [
+     86277,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
     ],
     [
      87846,
@@ -33962,7 +33977,7 @@
   },
   "karpittisztitas-dunafoldvar.html": {
    "beforeSha256": "3f17a3b79d85dacf4ee17d2d03ded8265e5b5204c42d3efe62db6a790a73048c",
-   "afterSha256": "6f5f5275cf3320c4e508e001dd0b8c321e66288b6cc9694cc1ba002945f40e47",
+   "afterSha256": "5de61e9823c70bd5c73565b7163eb2d199daf1cd9c2b4a58f1c4ae2e528eddc1",
    "edits": [
     [
      382,
@@ -34110,6 +34125,11 @@
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-dunafoldvar\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Dunaföldvár és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-dunafoldvar\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Dunaföldvár központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával azonnal látod a díjat. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Dunaföldvár</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Bölcske.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Madocsa, Németkér.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Kisszékely, Miszla, Nagyszékely, Pincehely, Pálfa, Simontornya, Tolnanémedi, Udvari.</p><p class=\"eco-local-src\">Az árösszesítőben válaszd „A város 40 km-es körzetében” lehetőséget. Az időpontot az ajánlatkérés után egyeztetjük. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-solt.html\">Kárpittisztítás Solt</a><a href=\"karpittisztitas-paks.html\">Kárpittisztítás Paks</a><a href=\"karpittisztitas-kalocsa.html\">Kárpittisztítás Kalocsa</a><a href=\"karpittisztitas-kiskoros.html\">Kárpittisztítás Kiskőrös</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
     ],
     [
+     86331,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      87907,
      "\n                        <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                                <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                            </svg></a>",
      ""
@@ -34138,7 +34158,7 @@
   },
   "karpittisztitas-elotte-utana.html": {
    "beforeSha256": "5ad945ce251eca661efd810e6ce444d0841f9d8dbd4ff6988d5bb83b987df026",
-   "afterSha256": "eca3c7450c7d4682b92b77b6ed2fec470183f22eefb96f0ea80520c40a62d5ae",
+   "afterSha256": "bf88a64233edd4a8bff9f1eb82da8578fce1a7e4760f3568a1837001f975d57f",
    "edits": [
     [
      1299,
@@ -34189,6 +34209,11 @@
      139547,
      "<div class=\"footer-column\">\n                <h4>Privát + céges</h4>",
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
+    ],
+    [
+     140611,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
     ],
     [
      141025,
@@ -34845,7 +34870,7 @@
   },
   "karpittisztitas-gyor.html": {
    "beforeSha256": "01711e9219fc24976160f71c489fcdb4f6c418215ee0b672d410521b4261c2b1",
-   "afterSha256": "3ccfcf818940ced4c88199f31459da3b88ff6a5b8e21a52657f2166ef0ab0353",
+   "afterSha256": "59c49a4a39b3da7df17130da4790bc04bdd0ac1ed255f991c31cb098f3333d79",
    "edits": [
     [
      366,
@@ -35276,6 +35301,11 @@
      99837,
      "<div class=\"footer-column\">\n                <h4>Privát + céges</h4>",
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
+    ],
+    [
+     100803,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
     ],
     [
      101285,
@@ -35947,7 +35977,7 @@
   },
   "karpittisztitas-kalocsa.html": {
    "beforeSha256": "c38999abc61805ce74bdcdf347a4925d551d82156570dda9cda627ec043d8ab3",
-   "afterSha256": "fccd0ec35ea56f38be2cca172436a22d8cc4851af42c3140592a4c400c42c556",
+   "afterSha256": "1a12dc62bbcecb6ce4ae0310fcaa52b57a3c62c3e67f3acfc6d95ce3e14a38f9",
    "edits": [
     [
      378,
@@ -36093,6 +36123,11 @@
      75216,
      "<section class=\"med-section med-faq\"",
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-kalocsa\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Kalocsa és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-kalocsa\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Kalocsa központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával azonnal látod a díjat. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Kalocsa</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Foktő, Bátya, Uszód, Szakmár, Drágszél, Homokmégy, Dunaszentbenedek, Újtelek, Géderlak.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Miske, Öregcsertő, Ordas, Dunapataj, Fajsz, Dusnok, Hajós, Harta.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Borota, Császártöltés, Jánoshalma, Kunfehértó, Kéleshalom, Érsekhalma.</p><p class=\"eco-local-src\">Az árösszesítőben válaszd „A város 40 km-es körzetében” lehetőséget. Az időpontot az ajánlatkérés után egyeztetjük. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-paks.html\">Kárpittisztítás Paks</a><a href=\"karpittisztitas-kiskoros.html\">Kárpittisztítás Kiskőrös</a><a href=\"karpittisztitas-szekszard.html\">Kárpittisztítás Szekszárd</a><a href=\"karpittisztitas-solt.html\">Kárpittisztítás Solt</a><a href=\"karpittisztitas-dunafoldvar.html\">Kárpittisztítás Dunaföldvár</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
+    ],
+    [
+     86612,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
     ],
     [
      88184,
@@ -36759,7 +36794,7 @@
   },
   "karpittisztitas-kiskoros.html": {
    "beforeSha256": "f35fc12122163627724c2cf3ddb1dfb2f9a6d95d172cd1955f0494131a311741",
-   "afterSha256": "32e5578941a5309edf6b90b180279d5c353de038848e029bc05fb1adb5b32cf3",
+   "afterSha256": "4f1f2895b2cd22492a75cd1373a172286bd85058d0b1d9e3dced68964ebae070",
    "edits": [
     [
      379,
@@ -36912,6 +36947,11 @@
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-kiskoros\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Kiskőrös és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-kiskoros\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Kiskőrös központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával azonnal látod a díjat. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Kiskőrös</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Tabdi, Soltvadkert, Kaskantyú, Akasztó.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Csengőd, Kecel, Páhi, Bócsa, Imrehegy, Pirtó, Soltszentimre, Öregcsertő, Szakmár, Újtelek, Tázlár.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Ballószög, Balotaszállás, Borota, Bugac, Bugacpusztaháza, Császártöltés, Fülöpháza, Fülöpjakab, Harkakötöny, Helvécia, Izsák, Jakabszállás, Jánoshalma, Jászszentlászló, Kerekegyháza, Kiskunhalas, Kiskunmajsa, Kunadacs, Kunfehértó, Kunszállás, Kéleshalom, Móricgát, Orgovány, Szank, Zsana, Ágasegyháza, Érsekhalma.</p><p class=\"eco-local-src\">Az árösszesítőben válaszd „A város 40 km-es körzetében” lehetőséget. Az időpontot az ajánlatkérés után egyeztetjük. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-kalocsa.html\">Kárpittisztítás Kalocsa</a><a href=\"karpittisztitas-solt.html\">Kárpittisztítás Solt</a><a href=\"karpittisztitas-paks.html\">Kárpittisztítás Paks</a><a href=\"karpittisztitas-dunafoldvar.html\">Kárpittisztítás Dunaföldvár</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
     ],
     [
+     86233,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      87806,
      "\n                        <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                                <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                            </svg></a>",
      ""
@@ -36940,7 +36980,7 @@
   },
   "karpittisztitas-komarom.html": {
    "beforeSha256": "0a826055dc8815e4e3285fd7f2b4ecdbeccd758c17695897d545139a6114d694",
-   "afterSha256": "39f08381e4315cd8194b71b6a04ed6c43c5ed26257aa30ab7f35889d0b41b678",
+   "afterSha256": "54e3a7e2b7f11818317a72445e26b9836a5c8b4594958fea875687cc3b6cca14",
    "edits": [
     [
      396,
@@ -37323,6 +37363,11 @@
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
     ],
     [
+     98819,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      99301,
      "</footer>",
      "<div class=\"eco-legal\" style=\"max-width:1200px;margin:0 auto;padding:14px 16px 6px;font-size:.8rem;line-height:1.6;text-align:center;opacity:.85\">Chris Conen e.v. – ECO Clean kárpit- és matractisztítás · 9134 Bodonhely, Lepke utca 9. · Nyilvántartási szám: 54933347 · Adószám: 56302415-1-28 · <a href=\"adatvedelem.html\" style=\"color:inherit;text-decoration:underline\">Adatkezelési tájékoztató</a> · <a href=\"aszf.html\" style=\"color:inherit;text-decoration:underline\">ÁSZF</a></div></footer>"
@@ -37361,7 +37406,7 @@
   },
   "karpittisztitas-matractisztitas.html": {
    "beforeSha256": "4d270cfe257be027075deaccdca832be2e70ee635f34c7174ff2ad9a047b0933",
-   "afterSha256": "f6db9072b4f34a2907c96c14db2057461669346da4f8af23f9612def9817fd78",
+   "afterSha256": "97ae6305d37e60d3f9bf81c06550f2cf0798962f860af1fcabd7af3f7d2c24f7",
    "edits": [
     [
      6776,
@@ -37394,6 +37439,11 @@
      "219 vélemény"
     ],
     [
+     100687,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      102259,
      "\n                        <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                                <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                            </svg></a>",
      ""
@@ -37417,7 +37467,7 @@
   },
   "karpittisztitas-mosonmagyarovar.html": {
    "beforeSha256": "083d027a16cd38531e3dc84c9727fe9f8477bd8c575f2e0a647da48c6ae8410d",
-   "afterSha256": "8c4c8dad3fa6002c3b989bc5b072d1c5e0b75fed04367ea797c36d40d6ba6a22",
+   "afterSha256": "e87d79f92f9dedd2356a6709a015a613f872f2c7ef6d763e9102692ed99223e1",
    "edits": [
     [
      366,
@@ -37795,6 +37845,11 @@
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
     ],
     [
+     99586,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      100068,
      "</footer>",
      "<div class=\"eco-legal\" style=\"max-width:1200px;margin:0 auto;padding:14px 16px 6px;font-size:.8rem;line-height:1.6;text-align:center;opacity:.85\">Chris Conen e.v. – ECO Clean kárpit- és matractisztítás · 9134 Bodonhely, Lepke utca 9. · Nyilvántartási szám: 54933347 · Adószám: 56302415-1-28 · <a href=\"adatvedelem.html\" style=\"color:inherit;text-decoration:underline\">Adatkezelési tájékoztató</a> · <a href=\"aszf.html\" style=\"color:inherit;text-decoration:underline\">ÁSZF</a></div></footer>"
@@ -37833,7 +37888,7 @@
   },
   "karpittisztitas-paks.html": {
    "beforeSha256": "51bf03d317b14de0f4ef537a6901c8a1246b88359ec91df7654786d0916d1882",
-   "afterSha256": "efabc5d470519957e87fe335a8d59d3e3322631ef79af811f71b44c6e08cb054",
+   "afterSha256": "29c5996736a1b8c6ef32218b945c2b0b372aed1d5f9e28a09631a0c41619adfe",
    "edits": [
     [
      375,
@@ -37981,6 +38036,11 @@
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-paks\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Paks és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-paks\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Paks központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával azonnal látod a díjat. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Paks</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Ebben a sávban nincs külön település.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Madocsa, Dunaszentgyörgy, Pusztahencse, Györköny, Németkér, Gerjen, Tengelic, Nagydorog, Bikács, Bölcske, Fadd, Kajdacs, Sárszentlőrinc.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Belecska, Diósberény, Dúzs, Gyönk, Hőgyész, Kalaznó, Keszőhidegkút, Kisszékely, Kistormás, Miszla, Murga, Nagyszékely, Ozora, Pincehely, Pálfa, Regöly, Simontornya, Szakadát, Szakály, Szárazd, Tevel, Tolnanémedi, Udvari, Varsád.</p><p class=\"eco-local-src\">Az árösszesítőben válaszd „A város 40 km-es körzetében” lehetőséget. Az időpontot az ajánlatkérés után egyeztetjük. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-kalocsa.html\">Kárpittisztítás Kalocsa</a><a href=\"karpittisztitas-dunafoldvar.html\">Kárpittisztítás Dunaföldvár</a><a href=\"karpittisztitas-solt.html\">Kárpittisztítás Solt</a><a href=\"karpittisztitas-szekszard.html\">Kárpittisztítás Szekszárd</a><a href=\"karpittisztitas-kiskoros.html\">Kárpittisztítás Kiskőrös</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
     ],
     [
+     86114,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      87683,
      "\n                        <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                                <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                            </svg></a>",
      ""
@@ -38009,7 +38069,7 @@
   },
   "karpittisztitas-papa.html": {
    "beforeSha256": "0e5d06db45cc7f23c0be1ebeb2dd6853485ce670983934153ed346ddf88df42e",
-   "afterSha256": "ffd391f8213b37f7da231c0c67012c042604fb0d0ab14b7be1d6df3f0c62b905",
+   "afterSha256": "9afa396338124f1ef6e160f5c1760d19612cc35559c0368dd693636487d16ac7",
    "edits": [
     [
      366,
@@ -38375,6 +38435,11 @@
      97495,
      "<div class=\"footer-column\">\n                <h4>Privát + céges</h4>",
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
+    ],
+    [
+     98468,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
     ],
     [
      98950,
@@ -39642,7 +39707,7 @@
   },
   "karpittisztitas-solt.html": {
    "beforeSha256": "98dbaa458e82f429731d379d87b0b47c3090d723be81d302598abb5c341f5c41",
-   "afterSha256": "e2703d817f7a2c878ae3f7d2599fb901648324ef9dc4c306e953a56f217fe5ef",
+   "afterSha256": "d6f7cba703e932be3358cea7de0dc410219754bf74580b822e685746823f3381",
    "edits": [
     [
      375,
@@ -39795,6 +39860,11 @@
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-solt\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Solt és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-solt\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Solt központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával azonnal látod a díjat. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Solt</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Dunaegyháza, Dunatetétlen, Apostag.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Harta, Újsolt, Dunavecse, Dunapataj, Fülöpszállás, Ordas, Szabadszállás, Szalkszentmárton, Akasztó.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Fülöpháza, Izsák, Kerekegyháza, Kunadacs, Kunbaracs, Kunpeszér, Kunszentmiklós, Orgovány, Tass, Ágasegyháza.</p><p class=\"eco-local-src\">Az árösszesítőben válaszd „A város 40 km-es körzetében” lehetőséget. Az időpontot az ajánlatkérés után egyeztetjük. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-dunafoldvar.html\">Kárpittisztítás Dunaföldvár</a><a href=\"karpittisztitas-paks.html\">Kárpittisztítás Paks</a><a href=\"karpittisztitas-kiskoros.html\">Kárpittisztítás Kiskőrös</a><a href=\"karpittisztitas-kalocsa.html\">Kárpittisztítás Kalocsa</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
     ],
     [
+     86123,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      87692,
      "\n                        <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                                <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                            </svg></a>",
      ""
@@ -39823,7 +39893,7 @@
   },
   "karpittisztitas-sopron.html": {
    "beforeSha256": "5c0a907c91321644313084602d5b0c589134f58b3c01243db233e6eaeae97928",
-   "afterSha256": "4141561bb827a035f9a70aae5060166111f1af4032055cd46d749e0f5c2d0d53",
+   "afterSha256": "e953f4e5d73c1d18bf9211eec40727bf1aa349c38bcc4ecbf728f70d316fb321",
    "edits": [
     [
      366,
@@ -40216,6 +40286,11 @@
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
     ],
     [
+     98842,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      99324,
      "</footer>",
      "<div class=\"eco-legal\" style=\"max-width:1200px;margin:0 auto;padding:14px 16px 6px;font-size:.8rem;line-height:1.6;text-align:center;opacity:.85\">Chris Conen e.v. – ECO Clean kárpit- és matractisztítás · 9134 Bodonhely, Lepke utca 9. · Nyilvántartási szám: 54933347 · Adószám: 56302415-1-28 · <a href=\"adatvedelem.html\" style=\"color:inherit;text-decoration:underline\">Adatkezelési tájékoztató</a> · <a href=\"aszf.html\" style=\"color:inherit;text-decoration:underline\">ÁSZF</a></div></footer>"
@@ -40259,7 +40334,7 @@
   },
   "karpittisztitas-szekszard.html": {
    "beforeSha256": "e9f79eb035ead8f75c607c5dfcc7d97289bfb112b581d32e4349ea1c8a003809",
-   "afterSha256": "77a1eb28a1f4c2c7d83256148d5a7ce1c176a87bfd33deab917ea5594d684e32",
+   "afterSha256": "175498a03578998c4e0dd317850f2ef6a948cd97e1e2f56377ef7509c3f027d9",
    "edits": [
     [
      380,
@@ -40407,6 +40482,11 @@
      "<section class=\"eco-local\" id=\"kiszallasi-korzetek\" aria-labelledby=\"eco-local-title-szekszard\"><div class=\"gyor-shell\"><span class=\"gyor-eyebrow\">Szekszárd és környéke · kiszállási körzetek</span><h2 id=\"eco-local-title-szekszard\">Ide is kiszállunk.</h2><p class=\"eco-local-lead\">A kiszállási díjat a település és Szekszárd központja közötti légvonalbeli távolság adja. Fent, a kereső mezőben a településed nevével vagy irányítószámával azonnal látod a díjat. A végleges összeget a munka előtt egyeztetjük.</p><div class=\"eco-local-zones\"><div class=\"eco-local-zone\"><h3>Szekszárd</h3><strong>3 500 Ft / 4 000 Ft</strong><p>Belváros / külváros.</p></div><div class=\"eco-local-zone\"><h3>10 km-en belül</h3><strong>4 500 Ft</strong><p>Őcsény, Sióagárd, Decs, Kakasd, Harc, Szálka.</p></div><div class=\"eco-local-zone\"><h3>10–20 km</h3><strong>5 500 Ft</strong><p>Bogyiszló, Tolna, Grábóc, Fácánkert, Várdomb, Alsónána, Sárpilis, Zomba, Mőcsény, Szedres, Medina, Bonyhád, Cikó, Fadd, Mórágy, Bátaapáti, Alsónyék, Kisdorog, Bátaszék, Kéty, Bonyhádvarasd, Pörböly, Felsőnána, Tengelic, Kismányok, Kölesd.</p></div></div><details class=\"eco-local-far\"><summary>Távolabb, 20–40 km: 6 500 Ft kiszállás · települések listája</summary><p><strong>20–40 km · 6 500 Ft</strong><br>Aparhant, Belecska, Báta, Csibrák, Diósberény, Döbrököz, Dúzs, Gerényes, Gyulaj, Gyönk, Györe, Hőgyész, Izmény, Kalaznó, Kaposszekcső, Keszőhidegkút, Kisszékely, Kistormás, Kisvejke, Kurd, Lengyel, Miszla, Mucsfa, Mucsi, Murga, Nagymányok, Nagyszékely, Nagyvejke, Regöly, Szakadát, Szakály, Szárazd, Tarrós, Tevel, Udvari, Varsád, Váralja, Vásárosdombó, Závod.</p><p class=\"eco-local-src\">Az árösszesítőben válaszd „A város 40 km-es körzetében” lehetőséget. Az időpontot az ajánlatkérés után egyeztetjük. Ha egy település másik városunkhoz esik közelebb, annak az oldalán találod.</p></details><p class=\"eco-local-near\">Közeli városoldalaink: <a href=\"karpittisztitas-baja.html\">Kárpittisztítás Baja</a><a href=\"karpittisztitas-kalocsa.html\">Kárpittisztítás Kalocsa</a><a href=\"karpittisztitas-paks.html\">Kárpittisztítás Paks</a></p><p class=\"eco-local-src\">Településadatok: GeoNames (CC BY 4.0). 40 km-nél távolabbra egyedi kiszállást telefonon egyeztetünk: <a href=\"tel:+36702408141\" style=\"color:inherit\">06 70 240 8141</a>.</p></div></section><section class=\"med-section med-faq\""
     ],
     [
+     86322,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      87896,
      "\n                        <a href=\"https://blog.ecocleantisztito.hu/\" target=\"_blank\" rel=\"noopener noreferrer\" aria-label=\"Blog\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"currentColor\">\n                                <path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m2.25 0H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"></path>\n                            </svg></a>",
      ""
@@ -40435,7 +40515,7 @@
   },
   "karpittisztitas-szombathely.html": {
    "beforeSha256": "059e0991de2999a8ff51e93360c21ef523580f8a7785a7207ea333a62e4f688f",
-   "afterSha256": "535b9228a3888e7dde48857a2570aa0e6bfab69d46829301d3f96a04d769f1e5",
+   "afterSha256": "12ef3b8996d798685d8235ff6e653e4a0b703f1a7c46114e62674c69de388ed8",
    "edits": [
     [
      366,
@@ -40811,6 +40891,11 @@
      98116,
      "<div class=\"footer-column\">\n                <h4>Privát + céges</h4>",
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
+    ],
+    [
+     99145,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
     ],
     [
      99627,
@@ -41467,7 +41552,7 @@
   },
   "karpittisztitas-tata.html": {
    "beforeSha256": "58383af8a7d7de85b3e542de3b2e98785b102df1c8372ae44b4c83671637b0f0",
-   "afterSha256": "4f7c09ac0af820882f73da64cc8343f91cc030c89c3408566b085d71b1238f39",
+   "afterSha256": "f0a46e294426aec26257640b49c0750e18d5d87a2aabd696b69fac9e89480ad3",
    "edits": [
     [
      393,
@@ -41830,6 +41915,11 @@
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
     ],
     [
+     98483,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
+    ],
+    [
      98965,
      "</footer>",
      "<div class=\"eco-legal\" style=\"max-width:1200px;margin:0 auto;padding:14px 16px 6px;font-size:.8rem;line-height:1.6;text-align:center;opacity:.85\">Chris Conen e.v. – ECO Clean kárpit- és matractisztítás · 9134 Bodonhely, Lepke utca 9. · Nyilvántartási szám: 54933347 · Adószám: 56302415-1-28 · <a href=\"adatvedelem.html\" style=\"color:inherit;text-decoration:underline\">Adatkezelési tájékoztató</a> · <a href=\"aszf.html\" style=\"color:inherit;text-decoration:underline\">ÁSZF</a></div></footer>"
@@ -41868,7 +41958,7 @@
   },
   "karpittisztitas-tatabanya.html": {
    "beforeSha256": "f1f0520a994c99ca214788e63f66e5c0d250e27dbe02218ae154292e95b0a817",
-   "afterSha256": "003de7dec9ffeaf1a4c891e2124b2266c160674269e4581316854d2522693f0c",
+   "afterSha256": "08b0f5a6c2ab584956da382408f9d9699dc5274a9e7aa995d21f8a5b8f7c8145",
    "edits": [
     [
      398,
@@ -42244,6 +42334,11 @@
      97756,
      "<div class=\"footer-column\">\n                <h4>Privát + céges</h4>",
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
+    ],
+    [
+     98769,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
     ],
     [
      99251,
@@ -42895,7 +42990,7 @@
   },
   "karpittisztitas-veszprem.html": {
    "beforeSha256": "b0c6e296ae3af2c3ecd5925ba9d48e2e84db0cb02808ed61d5a5da5d3a80117c",
-   "afterSha256": "5e797f472eb354613b9d7733c012bfe840c23c78d103a2cbfc7e17298c33a7b6",
+   "afterSha256": "0d8835e9197a5e33a55985c37d285dd58c6720a8136936375af71ef950d303fa",
    "edits": [
     [
      397,
@@ -43266,6 +43361,11 @@
      97777,
      "<div class=\"footer-column\">\n                <h4>Privát + céges</h4>",
      "<div class=\"footer-column\">\n                <h3 class=\"footer-heading\">Privát + céges</h3>"
+    ],
+    [
+     98782,
+     "<li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>",
+     "<li><a href=\"folt-sos.html\">Folt a kanapén? Elsősegély</a></li>\n                    <li><a href=\"mailto:info@ecocleantisztito.hu\">info@ecocleantisztito.hu</a></li>"
     ],
     [
      99264,
@@ -55555,8 +55655,13 @@
   },
   "sitemap.xml": {
    "beforeSha256": "d99c01d52caba764cdaffec820157217f2906157995c99d1513c6f47bbcba5d2",
-   "afterSha256": "b9dfbcfdc22c647217a8a6e6d5ca84672a5a62dd398baf3d66332529176afe7a",
+   "afterSha256": "83d9968c788d5c7ccd3b889ff992b5679497759c64d000e9dfd7c249185ee4e2",
    "edits": [
+    [
+     39,
+     "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">",
+     "<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\">\n  <url><loc>https://ecocleantisztito.hu/folt-sos.html</loc><lastmod>2026-12-24</lastmod></url>"
+    ],
     [
      1895,
      "<loc>https://ecocleantisztito.hu/</loc>",
@@ -73615,6 +73720,11 @@
    "bytes": 288682,
    "source": "release-support/site-fixes"
   },
+  "assets/folt-sos.jpg": {
+   "sha256": "fa59b5f87982536fdff0353ad6a66ebf09f111978705378abfdaa699e43bf4b2",
+   "bytes": 37626,
+   "source": "release-support/site-fixes"
+  },
   "assets/living-room.jpg": {
    "sha256": "a55e778f612b506b431718c70eed408308b6cc413cd41d99a9f06998e65de24c",
    "bytes": 93214,
@@ -73643,6 +73753,16 @@
   "assets/window-storefront.jpg": {
    "sha256": "a2d9820ba22051970ccae60299d9f731587da91c7c426d1caae5e5f3f27bf893",
    "bytes": 278962,
+   "source": "release-support/site-fixes"
+  },
+  "eco-loft/7b10adb7623b/MESHOPT-LICENSE.txt": {
+   "sha256": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
+   "bytes": 1079,
+   "source": "release-support/site-fixes"
+  },
+  "eco-loft/7b10adb7623b/THREE-LICENSE.txt": {
+   "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+   "bytes": 1081,
    "source": "release-support/site-fixes"
   },
   "eco-loft/7b10adb7623b/activate.js": {
@@ -73715,11 +73835,6 @@
    "bytes": 50906,
    "source": "release-support/site-fixes"
   },
-  "eco-loft/7b10adb7623b/MESHOPT-LICENSE.txt": {
-   "sha256": "e4a26033e3551fb2722888949fbb41e77aee628e8e8f04dcffeee301aa7e5634",
-   "bytes": 1079,
-   "source": "release-support/site-fixes"
-  },
   "eco-loft/7b10adb7623b/oak_veneer_01.webp": {
    "sha256": "8cf385d415541b21e1019a422160043e207fc7762ef954492198a90f331fbfcd",
    "bytes": 71400,
@@ -73755,11 +73870,6 @@
    "bytes": 58882,
    "source": "release-support/site-fixes"
   },
-  "eco-loft/7b10adb7623b/THREE-LICENSE.txt": {
-   "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
-   "bytes": 1081,
-   "source": "release-support/site-fixes"
-  },
   "eco-loft/7b10adb7623b/tour.js": {
    "sha256": "6e5695daff05211957c569f680333f7b6d2e609a05740e2553547576429f4d0b",
    "bytes": 599534,
@@ -73773,6 +73883,11 @@
   "eco-loft/7b10adb7623b/wood_floor.webp": {
    "sha256": "9a4cb7c62d23f4faebc1068bb2bb9c9f539f9dfaa3a12970a5ded0b58366a399",
    "bytes": 436876,
+   "source": "release-support/site-fixes"
+  },
+  "folt-sos.html": {
+   "sha256": "58331bddfd35fe1782b6c17a826e1ef7215fd9399fd5965830c2941c1e1e3038",
+   "bytes": 40206,
    "source": "release-support/site-fixes"
   },
   "img/kanape-csuszka-elotte.webp": {
