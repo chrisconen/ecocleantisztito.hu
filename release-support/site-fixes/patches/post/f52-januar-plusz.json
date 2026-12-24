@@ -1,0 +1,14 @@
+[
+ {
+  "glob": "sitemap.xml",
+  "pattern": "(<url><loc>https://ecocleantisztito\\.hu/ablaktisztitas-fonyod\\.html</loc></url>)",
+  "new": "\\1\\n  <url><loc>https://ecocleantisztito.hu/januar.html</loc><lastmod>2026-12-28</lastmod></url>",
+  "why": "F52 · Januári Plusz: ajánlatoldal és ajándék előtöltése a megjegyzésbe"
+ },
+ {
+  "glob": "megrendeles.html",
+  "pattern": "(<textarea id=\"messageInput\"[^>]*></textarea>)",
+  "new": "\\1<script>(()=>{const t={fotel:'egy fotel',szek:'két ebédlőszék',puff:'egy puff',impregnalas:'impregnálás'},k=new URLSearchParams(location.search).get('plusz'),m=document.getElementById('messageInput');if(m&&!m.value&&Object.hasOwn(t,k)&&Date.now()<Date.parse('2027-01-29T16:00:00+01:00'))m.value='JANUÁR, ajándék: '+t[k]})()</script>",
+  "why": "F52 · Januári Plusz: ajánlatoldal és ajándék előtöltése a megjegyzésbe"
+ }
+]
