@@ -9,7 +9,7 @@
   const en = document.documentElement.lang.toLowerCase().startsWith('en');
   const t = (hu, eng) => en ? eng : hu;
   const PHONE = '06 70 240 8141';
-  const src = new URL('booking-telepulesek.json?v=7d4318e698f8', document.currentScript.src).href;
+  const src = new URL('booking-telepulesek.json?v=ef9ca6e3e8b9', document.currentScript.src).href;
   const norm = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
   const zoneOf = km => km <= 10 ? '20km' : km <= 20 ? '40km' : '80km';
 
@@ -52,8 +52,8 @@
 
   function choose(row, zip) {
     if (!row.region) {
-      say(t(row.name + ' 40 km-nél messzebb van a városainktól, ide egyedi kiszállást egyeztetünk. Hívj minket: ' + PHONE + '.',
-        row.name + ' is more than 40 km from our towns, so we arrange travel individually. Please call us: ' + PHONE + '.'));
+      say(t(row.name + ' túl messze van a városainktól, ide egyedi kiszállást egyeztetünk. Hívj minket: ' + PHONE + '.',
+        row.name + ' is too far from our towns, so we arrange travel individually. Please call us: ' + PHONE + '.'));
       return;
     }
     const code = zip && row.zips.includes(zip) ? zip : row.zips.length === 1 ? row.zips[0] : '';

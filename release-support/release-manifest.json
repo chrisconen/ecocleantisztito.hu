@@ -16301,7 +16301,7 @@
     "en/booking.html": {
       "source": "release-support/homepage-booking/booking-en.html",
       "bytes": 28479,
-      "sha256": "26519d7bcb072e975722149acec074511426ec32aaa3ea1e871d71ef0f0377d3"
+      "sha256": "14a2a91a3f147468853762054a5d88f1d0f730b422e24630f241414274f8271f"
     },
     "en/index.html": {
       "sha256": "d0c7c2aec299cb00aaf3afd3f7b09e9df29b271c1b86a13bb1dad4788899cef9",
@@ -17421,7 +17421,7 @@
     "megrendeles.html": {
       "source": "release-support/homepage-booking/booking-hu.html",
       "bytes": 30022,
-      "sha256": "f7b0f0a65a057449eb81d44580a46755aeb3446d01b7900c2524f9413d0a3fb1"
+      "sha256": "369513d1bafb409a42a88ce54fb7e7f644f9078c78dda16d59d1c23832cdd487"
     },
     "mobile-menu.js": {
       "sha256": "5d683e7cd1f00f95fafe243588d4ebe7d5036ed200e22511181b0f3b5b082a0f",
@@ -17884,13 +17884,13 @@
       "sha256": "ef9a00bf703e582c72723875919ca725d6ea24cba4f68ff8f3c0dfdefd7e6366"
     },
     "ui/booking-telepulesek.json": {
-      "sha256": "7d4318e698f846bbac726851bb09b19084c6ffd960cc8fd757c5b0e3d8f660ae",
-      "bytes": 87035,
+      "sha256": "ef9ca6e3e8b9a9f872b3b1ef1b5ca1f371f994251abd326b1005f5a891edf1e4",
+      "bytes": 86937,
       "source": "release-support/site-fixes"
     },
     "ui/booking-town.js": {
-      "sha256": "7f476eb8d9115ab47aed19c11f6ba779b4d46779f5d9628f8606b0548aeda10f",
-      "bytes": 7915,
+      "sha256": "05e1899bbc3cc2e3650c9d994f87a3f6cfa475234fa2cbb39825e03e06b39b26",
+      "bytes": 7899,
       "source": "release-support/site-fixes"
     },
     "ui/calendar-live.css": {
@@ -18643,6 +18643,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "458a14492fe7a23f1fb6cd44e6c94791fc1e55a497b2f70ec800eb6b2386bdb5"
+    "sha256": "3a9b1860121431810cfc2cbda6eb38b6139a7b3877bf9117fa30fab4cc526038"
   }
 }

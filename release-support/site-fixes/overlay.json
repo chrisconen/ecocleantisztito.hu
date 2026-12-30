@@ -43,7 +43,7 @@
   "assets/studio/assets/nappali-3d-1920.webp": "831ed39bac46b7a98fc6e2f7c372ff71e46638a1906ff2bb56d26b4d710d85ec",
   "assets/studio/assets/puff-vilagos-nappali.webp": "014bf12836783d0662feded855367dc95b053157083314ea063dc00a4eca84b3",
   "assets/studio/assets/szofa-agy-nyitott-vilagos-nappali.webp": "53787b47d4bd367d63cc0cda6365cfe84d3e436106f86130969f04f4f9f72774",
-  "assets/ui/booking-telepulesek.json": "7d4318e698f846bbac726851bb09b19084c6ffd960cc8fd757c5b0e3d8f660ae",
+  "assets/ui/booking-telepulesek.json": "ef9ca6e3e8b9a9f872b3b1ef1b5ca1f371f994251abd326b1005f5a891edf1e4",
   "assets/ui/eco-telepulesek.json": "7e9fbf383a58d286a5b6fdba0ce3e11af35b33bed15ca9915df9c8f0f59c8146",
   "build.py": "065a057e4b7a1dcc2c2b26375c83b392784d097d5571c16c3b0af8f43c16c4a7",
   "legal/adatvedelem.html": "c972ffe1058277ac785ea9a4c17a18e2aecae0879feffbed8ee1d5240a155e4f",
@@ -104,7 +104,7 @@
   "patches/post/f50-balaton-nyugat.json": "ac79501c8cc1603b06e6efcdc0a05bc3040f0755442a029566f69736ddcf58b3",
   "patches/post/f51-folt-sos.json": "025f221d60c8cad5e2e7cc79dd74a3b157591bb4c2d4b196ced82b85ed74e8ab",
   "patches/post/f52-januar-plusz.json": "6db103add4f152796fbc7995c88896c911a3bc3246d9759c4e4ab850e2c4e7a0",
-  "patches/post/f53-booking-town.json": "abeef6c849ac001284f282abf80d888f890b96b861eb4f44e3ef4f68cc54fb34"
+  "patches/post/f53-booking-town.json": "4e8ae89e50eed6317c9877151fda170380b688381f5f7160b0e4efddd33c8c34"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -10678,7 +10678,7 @@
   },
   "en/booking.html": {
    "beforeSha256": "66e828584aa4f839550a18fceb9efa6c2b2b9d51db64fae088dc732a8de0487b",
-   "afterSha256": "26519d7bcb072e975722149acec074511426ec32aaa3ea1e871d71ef0f0377d3",
+   "afterSha256": "14a2a91a3f147468853762054a5d88f1d0f730b422e24630f241414274f8271f",
    "edits": [
     [
      756,
@@ -10778,7 +10778,7 @@
     [
      22352,
      "<script src=\"../ui/booking-cart.js?v=123e3a362975\"></script>",
-     "<script src=\"../ui/booking-cart.js?v=77a0933123e1\"></script><script src=\"../ui/booking-town.js?v=7f476eb8d911\"></script>"
+     "<script src=\"../ui/booking-cart.js?v=77a0933123e1\"></script><script src=\"../ui/booking-town.js?v=05e1899bbc3c\"></script>"
     ]
    ]
   },
@@ -55606,7 +55606,7 @@
   },
   "megrendeles.html": {
    "beforeSha256": "e58d8fc281e056b14f6ffb30711bfa18f3d486c87e761146d01966cfdb045395",
-   "afterSha256": "f7b0f0a65a057449eb81d44580a46755aeb3446d01b7900c2524f9413d0a3fb1",
+   "afterSha256": "369513d1bafb409a42a88ce54fb7e7f644f9078c78dda16d59d1c23832cdd487",
    "edits": [
     [
      755,
@@ -55671,7 +55671,7 @@
     [
      22939,
      "<script src=\"ui/booking-cart.js?v=123e3a362975\"></script>",
-     "<script src=\"ui/booking-cart.js?v=77a0933123e1\"></script><script src=\"ui/booking-town.js?v=7f476eb8d911\"></script>"
+     "<script src=\"ui/booking-cart.js?v=77a0933123e1\"></script><script src=\"ui/booking-town.js?v=05e1899bbc3c\"></script>"
     ]
    ]
   },
@@ -74073,13 +74073,13 @@
    "source": "release-support/site-fixes"
   },
   "ui/booking-telepulesek.json": {
-   "sha256": "7d4318e698f846bbac726851bb09b19084c6ffd960cc8fd757c5b0e3d8f660ae",
-   "bytes": 87035,
+   "sha256": "ef9ca6e3e8b9a9f872b3b1ef1b5ca1f371f994251abd326b1005f5a891edf1e4",
+   "bytes": 86937,
    "source": "release-support/site-fixes"
   },
   "ui/booking-town.js": {
-   "sha256": "7f476eb8d9115ab47aed19c11f6ba779b4d46779f5d9628f8606b0548aeda10f",
-   "bytes": 7915,
+   "sha256": "05e1899bbc3cc2e3650c9d994f87a3f6cfa475234fa2cbb39825e03e06b39b26",
+   "bytes": 7899,
    "source": "release-support/site-fixes"
   },
   "ui/eco-local-movar.js": {
