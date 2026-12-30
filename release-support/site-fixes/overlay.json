@@ -107,7 +107,7 @@
   "patches/post/f52-januar-plusz.json": "6db103add4f152796fbc7995c88896c911a3bc3246d9759c4e4ab850e2c4e7a0",
   "patches/post/f53-booking-town.json": "4e8ae89e50eed6317c9877151fda170380b688381f5f7160b0e4efddd33c8c34",
   "patches/post/f54-asszisztens.json": "5183953741bfa3f0ac81015f6448e1e51afdd5b9c55ca21e4aa0e3c7e47ce402",
-  "patches/post/f55-apartman.json": "1a5b00430f5337ffa494c2f645f5e12dd4f7cb58857092bf50ed018490ec0193"
+  "patches/post/f55-apartman.json": "c6025eb837bb937822a1897b173ea108f7af793ed33920e6dd71fc372e437864"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -3913,7 +3913,8 @@
   "post/f53-booking-town.json#0": 1,
   "post/f53-booking-town.json#1": 1,
   "post/f54-asszisztens.json#0": 163,
-  "post/f55-apartman.json#0": 1
+  "post/f55-apartman.json#0": 1,
+  "post/f55-apartman.json#1": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -50120,7 +50121,7 @@
   },
   "matractisztitas-cegeknek.html": {
    "beforeSha256": "5a981ae1173b932151be9124ae390d7353f527400908824da400724cf7d73e20",
-   "afterSha256": "1b6f4b0ae1c2d34cb7a66c9eee8e970e05209b3e267a96831294c1d1ddffac22",
+   "afterSha256": "e94631224a312ab7a75315f7311bc09e319e7635547d0286aa7ecb4fb40b1876",
    "edits": [
     [
      281,
@@ -50161,6 +50162,11 @@
      13838,
      "class=\"hx-hero-cert\" data-open-cert aria-label=\"A tanúsítvány mintájának nagyítása\"",
      "class=\"hx-hero-cert\" data-open-cert aria-label=\"Tanúsítvánnyal – A tanúsítvány mintájának nagyítása\""
+    ],
+    [
+     22106,
+     "egy kiszállással tisztítjuk mindet. A vendég a foglalási oldalon a tisztaságot is értékeli – a matrac is ide tartozik.</p>",
+     "egy kiszállással tisztítjuk mindet. A vendég a foglalási oldalon a tisztaságot is értékeli – a matrac is ide tartozik. A kanapékat és a székeket is rendbe tesszük: <a href=\"apartman-karpittisztitas.html\">kárpittisztítás apartmanoknak</a>.</p>"
     ],
     [
      36145,

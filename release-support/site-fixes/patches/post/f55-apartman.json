@@ -4,5 +4,11 @@
   "pattern": "(<url><loc>https://ecocleantisztito\\.hu/ablaktisztitas-heviz\\.html</loc></url>)",
   "new": "\\1\n  <url><loc>https://ecocleantisztito.hu/apartman-karpittisztitas.html</loc><lastmod>2026-12-30</lastmod></url>",
   "why": "F55 · apartman kárpittisztítás oldal"
+ },
+ {
+  "glob": "matractisztitas-cegeknek.html",
+  "pattern": "(egy kiszállással tisztítjuk mindet\\. A vendég a foglalási oldalon a tisztaságot is értékeli – a matrac is ide tartozik\\.)(</p>)",
+  "new": "\\1 A kanapékat és a székeket is rendbe tesszük: <a href=\"apartman-karpittisztitas.html\">kárpittisztítás apartmanoknak</a>.\\2",
+  "why": "F55 · belső link az apartmanos oldalra"
  }
 ]

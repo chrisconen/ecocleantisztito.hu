@@ -17279,8 +17279,8 @@
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek.html": {
-      "sha256": "1b6f4b0ae1c2d34cb7a66c9eee8e970e05209b3e267a96831294c1d1ddffac22",
-      "bytes": 91341,
+      "sha256": "e94631224a312ab7a75315f7311bc09e319e7635547d0286aa7ecb4fb40b1876",
+      "bytes": 91468,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-dunafoldvar.html": {
@@ -18698,6 +18698,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "022336eeb487dca317e9a2c7b9b9b100c7b6160bf64ef1f1604de0db932b8a7a"
+    "sha256": "a8939284c9538f7168803ed400e3a7397da7c3c15dbb3f1c26bb61312572b87c"
   }
 }
