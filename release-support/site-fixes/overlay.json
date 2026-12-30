@@ -43,6 +43,7 @@
   "assets/studio/assets/nappali-3d-1920.webp": "831ed39bac46b7a98fc6e2f7c372ff71e46638a1906ff2bb56d26b4d710d85ec",
   "assets/studio/assets/puff-vilagos-nappali.webp": "014bf12836783d0662feded855367dc95b053157083314ea063dc00a4eca84b3",
   "assets/studio/assets/szofa-agy-nyitott-vilagos-nappali.webp": "53787b47d4bd367d63cc0cda6365cfe84d3e436106f86130969f04f4f9f72774",
+  "assets/ui/booking-telepulesek.json": "7d4318e698f846bbac726851bb09b19084c6ffd960cc8fd757c5b0e3d8f660ae",
   "assets/ui/eco-telepulesek.json": "7e9fbf383a58d286a5b6fdba0ce3e11af35b33bed15ca9915df9c8f0f59c8146",
   "build.py": "065a057e4b7a1dcc2c2b26375c83b392784d097d5571c16c3b0af8f43c16c4a7",
   "legal/adatvedelem.html": "c972ffe1058277ac785ea9a4c17a18e2aecae0879feffbed8ee1d5240a155e4f",
@@ -50,7 +51,7 @@
   "legal/en-privacy.html": "2e68a55435135f4e80a2fde74b1dcf3142cf4b9489cef6dcda2cf6ca7d4d9625",
   "legal/en-terms.html": "14f9cf353ec9ce6507bcb8ba22f4e5a32f4d988ec3ee015c6a7f2bb0ccd055cd",
   "patches/f1-legal.json": "9e00869dcb380b7bef1fd5701ea6a1f85a16e22151046f69ad108245f8c2b5d7",
-  "patches/f10-client.json": "bf3576269fa0e3c862b1b78638938168d967f82bb9d74a8a4c904397c54d6569",
+  "patches/f10-client.json": "9ee7b4dd59ea0a7ad2223756b32fc0998d2221a773ee2ff1a7cd1e54210bc76a",
   "patches/f11-a11y.json": "63bc0cff0e37ad35dbc4a9a86437899d461ae775cb899c7a6ac7ba16860df6b1",
   "patches/f14-guarantee.json": "9153eba59b9cb8a4dafe28ca9f2005ff2d189c6aeff874b652705be3d6cf147a",
   "patches/f16-prices.json": "c26fccbbcabe2d884d55c39fdd3ada727e354036b01d742e06ee910bb0d696c4",
@@ -70,8 +71,9 @@
   "patches/f37-vas.json": "c45a3d67bdbf8c6779b2d37580b058e22a33c94c16d3a6abe2827d30d9b890c9",
   "patches/f4-f5.json": "41e1566b03837d1f8977c540638200af25835ef667e8fe5da4d06c8576109099",
   "patches/f41-town.json": "bc1adc4ba9581e475ebd8b34f107ae77cd8c4440ceb48c09226f48b4b5a0f310",
+  "patches/f53-booking-town.json": "acbfacce8d5c004994664558b9bc49c10b4d91e229f191ee102db72dd7099044",
   "patches/f6-booking-live.json": "bbf5f4c791c6f4945795f052e1c97a00a635e4ea618dd5ac92702014873e31f0",
-  "patches/f8-cachebust.json": "c48eb018a129327b0d5c6c4e82347e1aae4c971228dbf919e31b7585f9423489",
+  "patches/f8-cachebust.json": "3cc367a2cd0c59b39a2f098d315ce1ea55b4f2e686ada61c4a207cff837e9b39",
   "patches/f9-schema.json": "0eb149c004618b176a62cfac011f4f9b6731e073b22f7c4ad8677fad5a4f615e",
   "patches/post/f20-no-guarantee-hours.json": "5313f81d3959929db73ab78f884692746185358306aea142935b8dc05e4a48ce",
   "patches/post/f21-szonyeg-gyor.json": "9346348fcb906b62e993458342d176027a1289b184a28f02b0ae3e9f2bf70309",
@@ -101,7 +103,8 @@
   "patches/post/f49-gyor.json": "aa0dda148de76fd57d12ec05898da319b45ce1ac0aa37a2753124d092fd5a54c",
   "patches/post/f50-balaton-nyugat.json": "ac79501c8cc1603b06e6efcdc0a05bc3040f0755442a029566f69736ddcf58b3",
   "patches/post/f51-folt-sos.json": "025f221d60c8cad5e2e7cc79dd74a3b157591bb4c2d4b196ced82b85ed74e8ab",
-  "patches/post/f52-januar-plusz.json": "6db103add4f152796fbc7995c88896c911a3bc3246d9759c4e4ab850e2c4e7a0"
+  "patches/post/f52-januar-plusz.json": "6db103add4f152796fbc7995c88896c911a3bc3246d9759c4e4ab850e2c4e7a0",
+  "patches/post/f53-booking-town.json": "abeef6c849ac001284f282abf80d888f890b96b861eb4f44e3ef4f68cc54fb34"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -974,6 +977,14 @@
   "f41-town.json#1": 1,
   "f41-town.json#2": 1,
   "f41-town.json#3": 1,
+  "f53-booking-town.json#0": 1,
+  "f53-booking-town.json#1": 1,
+  "f53-booking-town.json#2": 1,
+  "f53-booking-town.json#3": 1,
+  "f53-booking-town.json#4": 1,
+  "f53-booking-town.json#5": 1,
+  "f53-booking-town.json#6": 1,
+  "f53-booking-town.json#7": 1,
   "f6-booking-live.json#0": 111,
   "f6-booking-live.json#1": 1,
   "f6-booking-live.json#10": 25,
@@ -3895,7 +3906,9 @@
   "post/f51-folt-sos.json#1": 1,
   "post/f51-folt-sos.json#2": 18,
   "post/f52-januar-plusz.json#0": 1,
-  "post/f52-januar-plusz.json#1": 1
+  "post/f52-januar-plusz.json#1": 1,
+  "post/f53-booking-town.json#0": 1,
+  "post/f53-booking-town.json#1": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -10665,7 +10678,7 @@
   },
   "en/booking.html": {
    "beforeSha256": "66e828584aa4f839550a18fceb9efa6c2b2b9d51db64fae088dc732a8de0487b",
-   "afterSha256": "1d569840dea188c43214469af57a095a665627f315784ed9c28778af65b01e25",
+   "afterSha256": "26519d7bcb072e975722149acec074511426ec32aaa3ea1e871d71ef0f0377d3",
    "edits": [
     [
      756,
@@ -10740,12 +10753,12 @@
     [
      22053,
      "ui/booking-live-en.js?v=96214edee64c",
-     "ui/booking-live-en.js?v=025b91f0bd3e"
+     "ui/booking-live-en.js?v=54bac812a35b"
     ],
     [
      22116,
      "ui/calendar-live.js?v=8d83e03a36c5",
-     "ui/calendar-live.js?v=b8f425c84d41"
+     "ui/calendar-live.js?v=40634ebf8fc9"
     ],
     [
      22177,
@@ -10763,9 +10776,9 @@
      "studio/booking-handoff.js?v=3fac4ee0460d"
     ],
     [
-     22368,
-     "ui/booking-cart.js?v=123e3a362975",
-     "ui/booking-cart.js?v=77a0933123e1"
+     22352,
+     "<script src=\"../ui/booking-cart.js?v=123e3a362975\"></script>",
+     "<script src=\"../ui/booking-cart.js?v=77a0933123e1\"></script><script src=\"../ui/booking-town.js?v=7f476eb8d911\"></script>"
     ]
    ]
   },
@@ -55593,7 +55606,7 @@
   },
   "megrendeles.html": {
    "beforeSha256": "e58d8fc281e056b14f6ffb30711bfa18f3d486c87e761146d01966cfdb045395",
-   "afterSha256": "ffcbee7edf379e7781fa0645bd752a64405d3b2ba58ce89058c21e1b554664dd",
+   "afterSha256": "f7b0f0a65a057449eb81d44580a46755aeb3446d01b7900c2524f9413d0a3fb1",
    "edits": [
     [
      755,
@@ -55633,12 +55646,12 @@
     [
      22655,
      "ui/booking-live.js?v=008af1fdde24",
-     "ui/booking-live.js?v=d84d225411e6"
+     "ui/booking-live.js?v=7f4afdccdbb3"
     ],
     [
      22712,
      "ui/calendar-live.js?v=8d83e03a36c5",
-     "ui/calendar-live.js?v=b8f425c84d41"
+     "ui/calendar-live.js?v=40634ebf8fc9"
     ],
     [
      22770,
@@ -55656,9 +55669,9 @@
      "studio/booking-handoff.js?v=3fac4ee0460d"
     ],
     [
-     22952,
-     "ui/booking-cart.js?v=123e3a362975",
-     "ui/booking-cart.js?v=77a0933123e1"
+     22939,
+     "<script src=\"ui/booking-cart.js?v=123e3a362975\"></script>",
+     "<script src=\"ui/booking-cart.js?v=77a0933123e1\"></script><script src=\"ui/booking-town.js?v=7f476eb8d911\"></script>"
     ]
    ]
   },
@@ -72603,7 +72616,7 @@
   },
   "ui/booking-live-en.js": {
    "beforeSha256": "96214edee64c44c78e51ecf4e533423cc8eedf1af4311db949aeb83a4e908b32",
-   "afterSha256": "025b91f0bd3ec9556200df1c5cdcaedc5f72e7215ded23510e6a6bb7d745b0c4",
+   "afterSha256": "54bac812a35b3c5637d002704a48b15241eb6955705a07b51cc320e049df96ed",
    "edits": [
     [
      484,
@@ -72811,9 +72824,14 @@
      "<p class=\"form-legal\" style=\"font-size:.82rem;line-height:1.5;opacity:.85;margin:10px 0 14px\">We only use your data to prepare the quote, as described in our <a href=\"privacy.html\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline\">privacy notice</a>.</p> <button type=\"button\" class=\"large-order-submit\" onclick=\"submitLargeOrder()\">"
     ],
     [
+     37993,
+     "if (!/^(\\+36|06)?[0-9]{9,10}$/.test(phone.replace(/[\\s\\-]/g, ''))) {",
+     "if (!/^((\\+36|06)?[0-9]{9,10}|(\\+|00)[1-9][0-9]{7,14})$/.test(phone.replace(/[\\s\\-()\\/.]/g, ''))) {"
+    ],
+    [
      38076,
      "'Kérjük adj meg érvényes magyar telefonszámot!'",
-     "'Please enter a valid Hungarian phone number!'"
+     "'Please enter a valid phone number!'"
     ],
     [
      41116,
@@ -72861,9 +72879,19 @@
      "❌ Please enter your phone number!"
     ],
     [
+     43755,
+     "const phoneRegex = /^(\\+36|06)?[0-9]{9,10}$/;",
+     "const phoneRegex = /^((\\+36|06)?[0-9]{9,10}|(\\+|00)[1-9][0-9]{7,14})$/;"
+    ],
+    [
+     43805,
+     "const cleanPhone = phone.replace(/[\\s\\-]/g, '');",
+     "const cleanPhone = phone.replace(/[\\s\\-()\\/.]/g, '');"
+    ],
+    [
      43909,
      "❌ Kérjük adj meg érvényes magyar telefonszámot! (pl. +36 30 123 4567 vagy 06 30 123 4567)",
-     "❌ Please enter a valid Hungarian phone number! (e.g. +36 30 123 4567 or 06 30 123 4567)"
+     "❌ Please enter a valid phone number! (e.g. +36 30 123 4567 or 06 30 123 4567, other countries with country code: +43 664 123 4567)"
     ],
     [
      44171,
@@ -72999,7 +73027,7 @@
   },
   "ui/booking-live.js": {
    "beforeSha256": "008af1fdde24bf855de07b19437213369ef1921be556afef316aa0ba1938975d",
-   "afterSha256": "d84d225411e630695318c223326dd173d3e668c25c25a1e02abad0ce44b25022",
+   "afterSha256": "7f4afdccdbb3386ee684500b4459fc82fee2bd40da25612f66181ba36e17798a",
    "edits": [
     [
      484,
@@ -73192,6 +73220,26 @@
      "<p class=\"form-legal\" style=\"font-size:.82rem;line-height:1.5;opacity:.85;margin:10px 0 14px\">Az adataidat csak az árajánlat elkészítéséhez használjuk, az <a href=\"adatvedelem.html\" target=\"_blank\" rel=\"noopener\" style=\"color:inherit;text-decoration:underline\">adatkezelési tájékoztató</a> szerint.</p> <button type=\"button\" class=\"large-order-submit\" onclick=\"submitLargeOrder()\">"
     ],
     [
+     37913,
+     "if (!/^(\\+36|06)?[0-9]{9,10}$/.test(phone.replace(/[\\s\\-]/g, ''))) {",
+     "if (!/^((\\+36|06)?[0-9]{9,10}|(\\+|00)[1-9][0-9]{7,14})$/.test(phone.replace(/[\\s\\-()\\/.]/g, ''))) {"
+    ],
+    [
+     43655,
+     "const phoneRegex = /^(\\+36|06)?[0-9]{9,10}$/;",
+     "const phoneRegex = /^((\\+36|06)?[0-9]{9,10}|(\\+|00)[1-9][0-9]{7,14})$/;"
+    ],
+    [
+     43705,
+     "const cleanPhone = phone.replace(/[\\s\\-]/g, '');",
+     "const cleanPhone = phone.replace(/[\\s\\-()\\/.]/g, '');"
+    ],
+    [
+     43826,
+     "érvényes magyar telefonszámot! (pl. +36 30 123 4567 vagy 06 30 123 4567)",
+     "érvényes telefonszámot! (pl. +36 30 123 4567 vagy 06 30 123 4567, külföldi számnál országhívóval: +43 664 123 4567)"
+    ],
+    [
      44362,
      "    // Validation: PLZ format (4 digits)",
      "    const areaError=window.EcoStudioConfig?.townError(city,plz,State.city,State.travelZone,false)||ecoVasAreaError(city,plz,State.city,State.travelZone);\n    if(areaError){\n        alert(areaError);document.getElementById('citySelect').focus();return false;\n    }\n    // Validation: PLZ format (4 digits)"
@@ -73266,7 +73314,7 @@
   },
   "ui/calendar-live.js": {
    "beforeSha256": "8d83e03a36c5f3d1878a189960ecec107c0fe3a64452bf1039811ae7383091d3",
-   "afterSha256": "b8f425c84d419b1ad212c887f646ff808655f3f960d1005a87cc71129d1b63a8",
+   "afterSha256": "40634ebf8fc9568e97a385fb270050f6bb78929865d32848120764f8dc3f3836",
    "edits": [
     [
      914,
@@ -73286,7 +73334,12 @@
     [
      3957,
      "        const endDate = new Date();\n        endDate.setMonth(endDate.getMonth() + this.config.monthsToShow);",
-     "        const endDate = this.today();\n        endDate.setDate(1);\n        endDate.setMonth(endDate.getMonth() + this.config.monthsToShow);"
+     "        const endDate = this.today();\n        endDate.setDate(1);\n        endDate.setMonth(endDate.getMonth() + this.config.monthsToShow + 1, 0);"
+    ],
+    [
+     4427,
+     "body: JSON.stringify({ city, startDate:",
+     "body: JSON.stringify({ city, ...(window.ecoPlace?.() || {}), startDate:"
     ],
     [
      5043,
@@ -74017,6 +74070,16 @@
   "studio/assets/szofa-agy-nyitott-vilagos-nappali.webp": {
    "sha256": "53787b47d4bd367d63cc0cda6365cfe84d3e436106f86130969f04f4f9f72774",
    "bytes": 190342,
+   "source": "release-support/site-fixes"
+  },
+  "ui/booking-telepulesek.json": {
+   "sha256": "7d4318e698f846bbac726851bb09b19084c6ffd960cc8fd757c5b0e3d8f660ae",
+   "bytes": 87035,
+   "source": "release-support/site-fixes"
+  },
+  "ui/booking-town.js": {
+   "sha256": "7f476eb8d9115ab47aed19c11f6ba779b4d46779f5d9628f8606b0548aeda10f",
+   "bytes": 7915,
    "source": "release-support/site-fixes"
   },
   "ui/eco-local-movar.js": {

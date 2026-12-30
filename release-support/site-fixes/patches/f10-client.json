@@ -284,7 +284,7 @@
  {
   "glob": "ui/booking-live-en.js",
   "old": "'Kérjük adj meg érvényes magyar telefonszámot!'",
-  "new": "'Please enter a valid Hungarian phone number!'",
+  "new": "'Please enter a valid phone number!'",
   "why": "F10 (Codex): Translate the English quote form’s phone validation message."
  },
  {
@@ -344,7 +344,7 @@
  {
   "glob": "ui/booking-live-en.js",
   "old": "❌ Kérjük adj meg érvényes magyar telefonszámot! (pl. +36 30 123 4567 vagy 06 30 123 4567)",
-  "new": "❌ Please enter a valid Hungarian phone number! (e.g. +36 30 123 4567 or 06 30 123 4567)",
+  "new": "❌ Please enter a valid phone number! (e.g. +36 30 123 4567 or 06 30 123 4567, other countries with country code: +43 664 123 4567)",
   "why": "F10 (Codex): Translate the English phone format validation message."
  },
  {
@@ -524,7 +524,7 @@
  {
   "glob": "ui/calendar-live.js",
   "old": "        const endDate = new Date();\n        endDate.setMonth(endDate.getMonth() + this.config.monthsToShow);",
-  "new": "        const endDate = this.today();\n        endDate.setDate(1);\n        endDate.setMonth(endDate.getMonth() + this.config.monthsToShow);",
+  "new": "        const endDate = this.today();\n        endDate.setDate(1);\n        endDate.setMonth(endDate.getMonth() + this.config.monthsToShow + 1, 0);",
   "why": "F10 (Codex): Use Budapest for the availability horizon and prevent month-end overflow."
  },
  {

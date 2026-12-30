@@ -1076,7 +1076,7 @@ async function submitLargeOrder() {
     }
 
     // Apply the ordinary booking's Hungarian-phone validation to quote requests too.
-    if (!/^(\+36|06)?[0-9]{9,10}$/.test(phone.replace(/[\s\-]/g, ''))) {
+    if (!/^((\+36|06)?[0-9]{9,10}|(\+|00)[1-9][0-9]{7,14})$/.test(phone.replace(/[\s\-()\/.]/g, ''))) {
         alert('Kérjük adj meg érvényes magyar telefonszámot!');
         document.getElementById('largeOrderPhone').focus();
         return false;
@@ -1237,10 +1237,10 @@ async function submitBooking(event) {
     }
 
     // Validation: Phone format (Hungarian phone numbers)
-    const phoneRegex = /^(\+36|06)?[0-9]{9,10}$/;
-    const cleanPhone = phone.replace(/[\s\-]/g, '');
+    const phoneRegex = /^((\+36|06)?[0-9]{9,10}|(\+|00)[1-9][0-9]{7,14})$/;
+    const cleanPhone = phone.replace(/[\s\-()\/.]/g, '');
     if (!phoneRegex.test(cleanPhone)) {
-        alert('❌ Kérjük adj meg érvényes magyar telefonszámot! (pl. +36 30 123 4567 vagy 06 30 123 4567)');
+        alert('❌ Kérjük adj meg érvényes telefonszámot! (pl. +36 30 123 4567 vagy 06 30 123 4567, külföldi számnál országhívóval: +43 664 123 4567)');
         document.getElementById('phoneInput').focus();
         return false;
     }

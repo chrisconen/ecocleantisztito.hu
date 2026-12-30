@@ -92,7 +92,7 @@ const BookingCalendar = {
         startDate.setDate(startDate.getDate() + this.config.minAdvanceDays);
         const endDate = this.today();
         endDate.setDate(1);
-        endDate.setMonth(endDate.getMonth() + this.config.monthsToShow);
+        endDate.setMonth(endDate.getMonth() + this.config.monthsToShow + 1, 0);
         const controller = new AbortController();
         this.controller = controller;
         const timeout = setTimeout(() => controller.abort(), 15000);
@@ -100,7 +100,7 @@ const BookingCalendar = {
             const response = await fetch(this.config.availabilityEndpoint, {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
-                body: JSON.stringify({ city, startDate: this.key(startDate), endDate: this.key(endDate), requiredDuration: duration }),
+                body: JSON.stringify({ city, ...(window.ecoPlace?.() || {}), startDate: this.key(startDate), endDate: this.key(endDate), requiredDuration: duration }),
                 signal: controller.signal
             });
             if (!response.ok) throw new Error('Availability request failed');

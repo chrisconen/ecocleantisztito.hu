@@ -904,8 +904,8 @@ async function submitLargeOrder() {
     }
 
     // Apply the ordinary booking's Hungarian-phone validation to quote requests too.
-    if (!/^(\+36|06)?[0-9]{9,10}$/.test(phone.replace(/[\s\-]/g, ''))) {
-        alert('Please enter a valid Hungarian phone number!');
+    if (!/^((\+36|06)?[0-9]{9,10}|(\+|00)[1-9][0-9]{7,14})$/.test(phone.replace(/[\s\-()\/.]/g, ''))) {
+        alert('Please enter a valid phone number!');
         document.getElementById('largeOrderPhone').focus();
         return false;
     }
@@ -1066,10 +1066,10 @@ async function submitBooking(event) {
     }
 
     // Validation: Phone format (Hungarian phone numbers)
-    const phoneRegex = /^(\+36|06)?[0-9]{9,10}$/;
-    const cleanPhone = phone.replace(/[\s\-]/g, '');
+    const phoneRegex = /^((\+36|06)?[0-9]{9,10}|(\+|00)[1-9][0-9]{7,14})$/;
+    const cleanPhone = phone.replace(/[\s\-()\/.]/g, '');
     if (!phoneRegex.test(cleanPhone)) {
-        alert('❌ Please enter a valid Hungarian phone number! (e.g. +36 30 123 4567 or 06 30 123 4567)');
+        alert('❌ Please enter a valid phone number! (e.g. +36 30 123 4567 or 06 30 123 4567, other countries with country code: +43 664 123 4567)');
         document.getElementById('phoneInput').focus();
         return false;
     }

@@ -1,0 +1,14 @@
+[
+ {
+  "glob": "megrendeles.html",
+  "pattern": "(<script src=\"ui/booking-cart\\.js\\?v=[0-9a-f]{12}\"></script>)",
+  "new": "\\1<script src=\"ui/booking-town.js?v=7f476eb8d911\"></script>",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ },
+ {
+  "glob": "en/booking.html",
+  "pattern": "(<script src=\"\\.\\./ui/booking-cart\\.js\\?v=[0-9a-f]{12}\"></script>)",
+  "new": "\\1<script src=\"../ui/booking-town.js?v=7f476eb8d911\"></script>",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ }
+]

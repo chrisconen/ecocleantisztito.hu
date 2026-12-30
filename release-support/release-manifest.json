@@ -16300,8 +16300,8 @@
     },
     "en/booking.html": {
       "source": "release-support/homepage-booking/booking-en.html",
-      "bytes": 28419,
-      "sha256": "1d569840dea188c43214469af57a095a665627f315784ed9c28778af65b01e25"
+      "bytes": 28479,
+      "sha256": "26519d7bcb072e975722149acec074511426ec32aaa3ea1e871d71ef0f0377d3"
     },
     "en/index.html": {
       "sha256": "d0c7c2aec299cb00aaf3afd3f7b09e9df29b271c1b86a13bb1dad4788899cef9",
@@ -17420,8 +17420,8 @@
     },
     "megrendeles.html": {
       "source": "release-support/homepage-booking/booking-hu.html",
-      "bytes": 29965,
-      "sha256": "ffcbee7edf379e7781fa0645bd752a64405d3b2ba58ce89058c21e1b554664dd"
+      "bytes": 30022,
+      "sha256": "f7b0f0a65a057449eb81d44580a46755aeb3446d01b7900c2524f9413d0a3fb1"
     },
     "mobile-menu.js": {
       "sha256": "5d683e7cd1f00f95fafe243588d4ebe7d5036ed200e22511181b0f3b5b082a0f",
@@ -17859,13 +17859,13 @@
       "bytes": 1052
     },
     "ui/booking-live-en.js": {
-      "sha256": "025b91f0bd3ec9556200df1c5cdcaedc5f72e7215ded23510e6a6bb7d745b0c4",
-      "bytes": 61482,
+      "sha256": "54bac812a35b3c5637d002704a48b15241eb6955705a07b51cc320e049df96ed",
+      "bytes": 61577,
       "source": "release/ui/booking-live.js"
     },
     "ui/booking-live.js": {
-      "sha256": "d84d225411e630695318c223326dd173d3e668c25c25a1e02abad0ce44b25022",
-      "bytes": 74616,
+      "sha256": "7f4afdccdbb3386ee684500b4459fc82fee2bd40da25612f66181ba36e17798a",
+      "bytes": 74728,
       "source": "release-support/booking-live.js"
     },
     "ui/booking-page.css": {
@@ -17883,14 +17883,24 @@
       "bytes": 329,
       "sha256": "ef9a00bf703e582c72723875919ca725d6ea24cba4f68ff8f3c0dfdefd7e6366"
     },
+    "ui/booking-telepulesek.json": {
+      "sha256": "7d4318e698f846bbac726851bb09b19084c6ffd960cc8fd757c5b0e3d8f660ae",
+      "bytes": 87035,
+      "source": "release-support/site-fixes"
+    },
+    "ui/booking-town.js": {
+      "sha256": "7f476eb8d9115ab47aed19c11f6ba779b4d46779f5d9628f8606b0548aeda10f",
+      "bytes": 7915,
+      "source": "release-support/site-fixes"
+    },
     "ui/calendar-live.css": {
       "sha256": "8c750daa15cba032173845693283b2febeca17855fde0da9b13d357a1b55293d",
       "bytes": 1187,
       "source": "release-support/calendar-live.css"
     },
     "ui/calendar-live.js": {
-      "sha256": "b8f425c84d419b1ad212c887f646ff808655f3f960d1005a87cc71129d1b63a8",
-      "bytes": 20787,
+      "sha256": "40634ebf8fc9568e97a385fb270050f6bb78929865d32848120764f8dc3f3836",
+      "bytes": 20826,
       "source": "release-support/calendar-live.js"
     },
     "ui/calendar-status.css": {
@@ -18633,6 +18643,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "0566fa1e0fea230ecfdb1c7fe55d3c2dc464fabd9950644e35c4756af7b6e4b2"
+    "sha256": "458a14492fe7a23f1fb6cd44e6c94791fc1e55a497b2f70ec800eb6b2386bdb5"
   }
 }

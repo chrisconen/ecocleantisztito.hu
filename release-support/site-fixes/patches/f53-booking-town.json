@@ -1,0 +1,50 @@
+[
+ {
+  "glob": "ui/calendar-live.js",
+  "old": "body: JSON.stringify({ city, startDate:",
+  "new": "body: JSON.stringify({ city, ...(window.ecoPlace?.() || {}), startDate:",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "const phoneRegex = /^(\\+36|06)?[0-9]{9,10}$/;",
+  "new": "const phoneRegex = /^((\\+36|06)?[0-9]{9,10}|(\\+|00)[1-9][0-9]{7,14})$/;",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "const cleanPhone = phone.replace(/[\\s\\-]/g, '');",
+  "new": "const cleanPhone = phone.replace(/[\\s\\-()\\/.]/g, '');",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "const phoneRegex = /^(\\+36|06)?[0-9]{9,10}$/;",
+  "new": "const phoneRegex = /^((\\+36|06)?[0-9]{9,10}|(\\+|00)[1-9][0-9]{7,14})$/;",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "const cleanPhone = phone.replace(/[\\s\\-]/g, '');",
+  "new": "const cleanPhone = phone.replace(/[\\s\\-()\\/.]/g, '');",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "érvényes magyar telefonszámot! (pl. +36 30 123 4567 vagy 06 30 123 4567)",
+  "new": "érvényes telefonszámot! (pl. +36 30 123 4567 vagy 06 30 123 4567, külföldi számnál országhívóval: +43 664 123 4567)",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ },
+ {
+  "glob": "ui/booking-live.js",
+  "old": "if (!/^(\\+36|06)?[0-9]{9,10}$/.test(phone.replace(/[\\s\\-]/g, ''))) {",
+  "new": "if (!/^((\\+36|06)?[0-9]{9,10}|(\\+|00)[1-9][0-9]{7,14})$/.test(phone.replace(/[\\s\\-()\\/.]/g, ''))) {",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ },
+ {
+  "glob": "ui/booking-live-en.js",
+  "old": "if (!/^(\\+36|06)?[0-9]{9,10}$/.test(phone.replace(/[\\s\\-]/g, ''))) {",
+  "new": "if (!/^((\\+36|06)?[0-9]{9,10}|(\\+|00)[1-9][0-9]{7,14})$/.test(phone.replace(/[\\s\\-()\\/.]/g, ''))) {",
+  "why": "F53: település- és irányítószám-kereső a megrendelőben, pontos menetidő, külföldi telefonszám, teljes harmadik hónap"
+ }
+]
