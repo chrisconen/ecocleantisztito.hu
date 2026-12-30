@@ -121,6 +121,12 @@
       }
       const agy = Object.keys(t).filter(id => t[id].extrak.includes('agyazhato'));
       if (agy.length && !csomag) ki.mondd_el = `A végösszegben benne van a kihúzható fekvőfelület tisztítása is, ez külön ${szoval(agy.reduce((o, id) => o + PRICING.karpit[id.slice(7)].agyazhatoPrice * t[id].db, 0))}${State.discount ? ' kedvezmény előtt' : ''}. Ha a vendég erről még nem tud, mondd el neki az árral együtt, és hagyd ki, ha nem kéri.`;
+      // Kárpittisztításnál mindig felajánljuk (Chris kérése), ezért külön mezőben megy.
+      const atkas = csomag ? [] : Object.keys(t).filter(id => id.startsWith('karpit_') && PRICING.karpit[id.slice(7)].atkaPrice && !t[id].extrak.includes('atkairtas'));
+      if (atkas.length) {
+        const ar = extraAr(() => atkas.forEach(id => toggleItemUpsell(id, 'atkairtas')));
+        ki.atkakezeles = { felar_ft: ar, felar_kimondva: szoval(ar), kod: '+atka ezekhez: ' + atkas.map(id => id.slice(7)).join(', ') };
+      }
       ki.tovabbi_extrak = tovabbi.map(x => ({ ...x, felar_kimondva: szoval(x.felar_ft) }));
       ki.januar = !csomag && Date.now() < Date.parse('2027-01-29T16:00:00+01:00') && State.totalPrice - ki.ebbol_kiszallas_ft >= 15000 && await fetch('januar.html').then(r => r.ok ? r.text() : '').then(x => x.includes('Ezzel foglalok')).catch(() => false);
       return ki;
@@ -221,5 +227,5 @@ body>*:not(#ecoLap,#andanteModal){display:none!important}
   }
 
   const futtat = fn => async p => { try { return await fn(p); } catch (e) { if (e.valasz) return e.valasz; throw e; } };
-  window.ecoMotor = { csomag: /^#booking\?eco-package=([a-z-]+)$/.exec(location.hash)?.[1] || '', ajanlat: futtat(ajanlat), lap: futtat(lap) };
+  window.ecoMotor = { csomag: /^#booking\?eco-package=([a-z-]+)$/.exec(location.hash)?.[1] || '', szoval, ajanlat: futtat(ajanlat), lap: futtat(lap) };
 })();

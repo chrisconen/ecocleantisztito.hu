@@ -69,7 +69,7 @@
     const igeret = keret = (async () => {
       await new Promise((ok, nem) => { f.onload = ok; f.onerror = nem; setTimeout(nem, 20000, new Error('megrendelő')); });
       const w = f.contentWindow;
-      await new Promise((ok, nem) => w.document.head.append(Object.assign(w.document.createElement('script'), { src: cim('motor.js?v=3'), onload: ok, onerror: nem })));
+      await new Promise((ok, nem) => w.document.head.append(Object.assign(w.document.createElement('script'), { src: cim('motor.js?v=4'), onload: ok, onerror: nem })));
       // Kitöltés közben az asszisztens ne szóljon bele.
       w.ecoMotor.gepel = () => sitzung?.sendUserActivity?.();
       w.ecoMotor.vissza = zurueck;
@@ -90,7 +90,14 @@
   };
   // Amit az asszisztens a böngészőben elindíthat
   const clientTools = {
-    arak_idopontok: eszkoz(p => hivd('ajanlat', p)),
+    arak_idopontok: eszkoz(async p => {
+      const r = await hivd('ajanlat', p);
+      if (r.csomag) { // a csomagárhoz nincs extra: a megrendelő rendes áron számolja ki, mennyi lenne atkakezeléssel
+        const x = await hivd('ajanlat', { ...p, butorok: p.butorok.replace(/\bszofa(\s*:\s*1)?(?![_\w])/, 'szofa:1+atka') }), ar = x.vegosszeg_ft - r.vegosszeg_ft;
+        if (ar > 0) r.atkakezeles = { felar_ft: ar, felar_kimondva: (await motor()).szoval(ar), kod: '+atka ehhez: szofa', megjegyzes: 'Ezzel a csomagár helyett a rendes ár érvényes, a felár ezt már tartalmazza.' };
+      }
+      return r;
+    }),
     foglalas: eszkoz(async p => { const nr = lauf, r = await hivd('lap', p); if (r.kiirva && nr === lauf) zeige('zettel'); return r; }),
     kapcsolat({ uzenet }) { if (d.dataset.ansicht === 'zettel') zurueck(); kontaktKarte(String(uzenet || '').slice(0, 600)); return 'A hívás, az SMS és az e-mail gombja a képernyőn van. A vendégnek magának kell elküldenie.'; }
   };
