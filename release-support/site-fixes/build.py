@@ -233,6 +233,8 @@ def footer_strip(lang, prefix=''):
 
 CONSENT = json.loads((HERE / 'patches/f17-analytics.json').read_text(encoding='utf-8'))[0]['new'][:-len('</head>')]  # F17: a jogi oldalakon is legyen sütisáv
 
+INDITO = json.loads((HERE / 'patches/post/f54-asszisztens.json').read_text(encoding='utf-8'))[0]['new'][2:]  # F54: online hívás gombja
+
 
 def legal_page(src, out, lang, pair):
     raw = (HERE / 'legal' / src).read_text(encoding='utf-8')
@@ -256,7 +258,7 @@ def legal_page(src, out, lang, pair):
             f'{CONSENT}</head><body class="eco-site"><a href="#main-content" class="skip-link">{ui["skip"]}</a>\n'
             f'<header class="lg-top"><a href="{ui["home"]}" class="lg-logo">ECO Clean</a><span><a href="{other_href}" lang="{"en" if lang == "hu" else "hu"}">{ui["other"]}</a> · <a class="lg-book" href="{ui["book"]}">{ui["book_txt"]}</a></span></header>\n'
             f'<main id="main-content" class="lg">\n{body.strip()}\n</main>\n'
-            f'<footer class="footer" role="contentinfo">{footer_strip(lang)}</footer>\n</body></html>\n')
+            f'<footer class="footer" role="contentinfo">{footer_strip(lang)}</footer>\n{INDITO if lang == "hu" else ""}</body></html>\n')
 
 
 # --------------------------------------------------------------------------------------------
@@ -362,7 +364,7 @@ def check(parent, edited, added):
         found = sorted({m.group(0).lower() for m in BANNED.finditer(text)})
         if found:
             leftovers[n] = found
-        if '<footer' in doc:
+        if n.endswith('.html') and '<footer' in doc:
             assert doc.count('class="eco-legal"') == 1, ('jogi sáv', n)
         for data in re.findall(r'<script type="application/ld\+json">(.*?)</script>', doc, re.S):
             json.loads(data)

@@ -25,17 +25,17 @@
   "assets/eco-loft/7b10adb7623b/rough_linen.webp": "90aef84c961d7dd220c277f6fa80b3ba8052ec4944507357ab4a24c031f1e207",
   "assets/eco-loft/7b10adb7623b/suite.webp": "d4b7a5e46e8c1b239fbb99b3e775f7f441123397428d999f5182d6b709cc3e3e",
   "assets/eco-loft/7b10adb7623b/wood_floor.webp": "9a4cb7c62d23f4faebc1068bb2bb9c9f539f9dfaa3a12970a5ded0b58366a399",
-  "assets/folt-sos.html": "58331bddfd35fe1782b6c17a826e1ef7215fd9399fd5965830c2941c1e1e3038",
+  "assets/folt-sos.html": "062afe95ebacc83f1e55f5887ad198a42a2256c41d604ba0b0fbbbf6491310eb",
   "assets/img/kanape-csuszka-elotte.webp": "64b85374bb856967062318f1bf4e39e519fc9f62c27849010166bee8f61dbdc8",
   "assets/img/kanape-csuszka-utana.webp": "63a352ba4fb254b68ccf9e25100c2f3f2cca90e38edab2592edb7f20704e47bf",
-  "assets/januar.html": "c559d1405e95f47fb0c53ffdd7b93e1dadc6c023bc953893e490657467c27502",
-  "assets/karpittisztitas-ajka.html": "2781dbb1728dd9f2f82ec48333c765d0b782feeaaa6882be29625696fd18778d",
-  "assets/karpittisztitas-csorna.html": "9cc22ccb2d21875e4a3ac5373a5c9efe8e7abba7f1fab9083c378c305a41d82e",
-  "assets/karpittisztitas-fertod.html": "fa5b7471826c9a283e7abc75655c490dabae81ed093df6e058f89375c4c3ba54",
-  "assets/karpittisztitas-kapuvar.html": "aca0903912a7d0a98e9c0193510a6cdb8a908bc66d1f0c5768912051a4accfec",
-  "assets/karpittisztitas-koszeg.html": "c9522b662829d4b06fac4ba4848de5c3e23ce45fe8499de755e354e365a0108d",
-  "assets/karpittisztitas-sarvar.html": "34889e762d0daae5d7b2c56015692ac32721d319d1ca7ce256a2a6be973036c9",
-  "assets/karrier.html": "290ab68b8d4e4f5437899beaff0f599f09a0eddd44c7f84fb6195636aff4e0c6",
+  "assets/januar.html": "6b319bf7b6b9e54b4c90b9dff5fcac54e5003a649d1fcab5dfdaea77077c7f1c",
+  "assets/karpittisztitas-ajka.html": "ab235773e999ff0b06d59b70dcf3117c7dbf64c56176a02fe2e36b394502463a",
+  "assets/karpittisztitas-csorna.html": "df41f190bc9ac148de98cfa8c45eaa66f5ea07d1e201dd9d310bc883a20618fc",
+  "assets/karpittisztitas-fertod.html": "4e3a1f72ccd75cbdb993fed12d2992314ddabc7ca9ccf91c019a56c96eee2f82",
+  "assets/karpittisztitas-kapuvar.html": "3ac3ffd124a83cecbbeadedb5f8339d3149e1dfb637ac9dc7eb650db44debbd6",
+  "assets/karpittisztitas-koszeg.html": "471d9702d6d98cb4215e5a7f10cf007eba195b2be80792e1cce5c66de994239f",
+  "assets/karpittisztitas-sarvar.html": "af167126044f48cd1de8c646a47dede0485ef4723c5260e1b8a2d7e5dae73fe7",
+  "assets/karrier.html": "71dd2d2708ba2b0d51be541b74e15b163e20c5f6265bbb587367de256b8b74f5",
   "assets/studio/assets/diszparna-l-kanapen.webp": "2db7596f740d90702f8f2709106ace105414e8f386e6e75ca8de65cc37578ea0",
   "assets/studio/assets/garnitura-3-2-1-vilagos-nappali.webp": "d72fcc8513329126514878b9543d8c48d9c2ba1aa1b499c5ed27893cdaeea911",
   "assets/studio/assets/karpitozott-barszek-konyhapult.webp": "9750951767a26d56a9d8aca1f05c0bc16d204e30841beef3f700f75730919a41",
@@ -45,8 +45,8 @@
   "assets/studio/assets/szofa-agy-nyitott-vilagos-nappali.webp": "53787b47d4bd367d63cc0cda6365cfe84d3e436106f86130969f04f4f9f72774",
   "assets/ui/booking-telepulesek.json": "ef9ca6e3e8b9a9f872b3b1ef1b5ca1f371f994251abd326b1005f5a891edf1e4",
   "assets/ui/eco-telepulesek.json": "7e9fbf383a58d286a5b6fdba0ce3e11af35b33bed15ca9915df9c8f0f59c8146",
-  "build.py": "065a057e4b7a1dcc2c2b26375c83b392784d097d5571c16c3b0af8f43c16c4a7",
-  "legal/adatvedelem.html": "c972ffe1058277ac785ea9a4c17a18e2aecae0879feffbed8ee1d5240a155e4f",
+  "build.py": "fea2e2c6e31be454126335a73e673d332384eb00401508e989d7e035a00e74fc",
+  "legal/adatvedelem.html": "f8d56bd3e2e54e22946b4ad105fe106ed049dc1a89b64ab948efc34141c1e710",
   "legal/aszf.html": "da3d22fd1659ace33f90f683579ee03d8a2679353fa39505a0066e7cfddd6188",
   "legal/en-privacy.html": "2e68a55435135f4e80a2fde74b1dcf3142cf4b9489cef6dcda2cf6ca7d4d9625",
   "legal/en-terms.html": "14f9cf353ec9ce6507bcb8ba22f4e5a32f4d988ec3ee015c6a7f2bb0ccd055cd",
@@ -104,7 +104,8 @@
   "patches/post/f50-balaton-nyugat.json": "ac79501c8cc1603b06e6efcdc0a05bc3040f0755442a029566f69736ddcf58b3",
   "patches/post/f51-folt-sos.json": "025f221d60c8cad5e2e7cc79dd74a3b157591bb4c2d4b196ced82b85ed74e8ab",
   "patches/post/f52-januar-plusz.json": "6db103add4f152796fbc7995c88896c911a3bc3246d9759c4e4ab850e2c4e7a0",
-  "patches/post/f53-booking-town.json": "4e8ae89e50eed6317c9877151fda170380b688381f5f7160b0e4efddd33c8c34"
+  "patches/post/f53-booking-town.json": "4e8ae89e50eed6317c9877151fda170380b688381f5f7160b0e4efddd33c8c34",
+  "patches/post/f54-asszisztens.json": "5183953741bfa3f0ac81015f6448e1e51afdd5b9c55ca21e4aa0e3c7e47ce402"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -3908,13 +3909,19 @@
   "post/f52-januar-plusz.json#0": 1,
   "post/f52-januar-plusz.json#1": 1,
   "post/f53-booking-town.json#0": 1,
-  "post/f53-booking-town.json#1": 1
+  "post/f53-booking-town.json#1": 1,
+  "post/f54-asszisztens.json#0": 163
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
    "beforeSha256": "d6f8060d775259d3c281634ab0023645e0db18fd4c201ea26ea6c6c53e0a6a5e",
-   "afterSha256": "7c938d38ad48b5ad84f1ec2ca28a011d5eed1e0f6cd03526e43ad1bb1c19928e",
+   "afterSha256": "5ee556c7c60d86052388f14b7a1217fe7697520d5f24d4ae06a2020a0bbe1828",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Badacsony | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -4364,8 +4371,13 @@
   },
   "ablaktisztitas-balatonalmadi.html": {
    "beforeSha256": "709b2dda1ce66b436d005845aea8286369bbafaf2e4d6a5f65eef6f4009b9e9b",
-   "afterSha256": "1158f9ab9d3a754490638fbb17404ba42d0b5890b97e844a1b21f19b9e116f56",
+   "afterSha256": "6c8ee5406bd15ba9588cee6003b7a762fd8ee9d46e9a42794c212fdc69231629",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Balatonalmádi | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -4825,8 +4837,13 @@
   },
   "ablaktisztitas-balatonfoldvar.html": {
    "beforeSha256": "f86a2f6d525e0e95b00a6927d7c72ad0a37517e7ec749e55d19c4a27213b4a0b",
-   "afterSha256": "85dbfa1398c5bdeb250303652626f6cf316ffd6ce1655e1432a9fcb3d1f79c27",
+   "afterSha256": "c8b2b7b800290d193e32e2f9e518c78d6ed802095cd363f71a2fbd50a99f3fd8",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Balatonföldvár | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -5286,8 +5303,13 @@
   },
   "ablaktisztitas-balatonfured.html": {
    "beforeSha256": "8e62f8dfe85f244c3c9ed43cf4908279f28d314e84368a8856c8f8f527bb3fcd",
-   "afterSha256": "04a877db13e8bc202faa19d8fef5c5cc3aea4595f61855d936ea5c470301aaef",
+   "afterSha256": "f3eb078390b14f0735c0a3c5f8f3021351271c5057cf89a5b27de4a05797876e",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Balatonfüred | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -5747,8 +5769,13 @@
   },
   "ablaktisztitas-balatonlelle.html": {
    "beforeSha256": "0b9872951d3a202e47041f1b03aca7cd4b66fb7fe8c88a9d9d9443a3444bd85d",
-   "afterSha256": "0005565b4c02db975ce29f268e87b5ecb0b95760677b36da87c49cac25e16e36",
+   "afterSha256": "5942e045b8483061f92ae55233b3bb8a5029b7cf3515c12d7356044374fb57a2",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Balatonlelle | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -6208,8 +6235,13 @@
   },
   "ablaktisztitas-fonyod.html": {
    "beforeSha256": "a7aa6f52c9d980474fe9148027652fa485c3f39ce9cd11308699cd6d51981dcf",
-   "afterSha256": "31bab005d515bbb63599d349f2030da8c76a93543a8852dc94b8f9bb93b1445d",
+   "afterSha256": "1ac1674e139bfbe71036b4cdd4a70c1072c5778c5edb07587d491ca7aed7f53a",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Fonyód | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -6669,8 +6701,13 @@
   },
   "ablaktisztitas-gyor.html": {
    "beforeSha256": "cd08567f53fa693b13f06b6280fdc0c4fc53cd2a57ae4e040f409ea6f344883e",
-   "afterSha256": "7e186312acfc8fd22ef04d1dc90ef3ca9fbc29020a93689676c51bfd1a5733f6",
+   "afterSha256": "11e53fb98ab8b864478fa46cca610df2e5f8b7e27ba2d8b729a85cf61db51987",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1894,
      "\"reviewCount\": \"209\"",
@@ -6750,8 +6787,13 @@
   },
   "ablaktisztitas-heviz.html": {
    "beforeSha256": "96d1654a698cf2639749ff4890e495991f56224ed98631a4d9dce03d794bb32d",
-   "afterSha256": "2d8860f8a84c8d37513d36048d01a31ec6a4c875c02f6d7055b43f82aebfaea2",
+   "afterSha256": "ac532e29e5281e343db2cccdca4c80d264a61662efe2453c1486b4603ef34147",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Hévíz | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -7211,8 +7253,13 @@
   },
   "ablaktisztitas-keszthely.html": {
    "beforeSha256": "8e73aef48d2dbbf391f06018b084772f2b1a213d21871983bae9d13db10b40ea",
-   "afterSha256": "65951ed264ce68ac95de28850e602473df5667518e1c0175386636b318074bcf",
+   "afterSha256": "7d2f13ceac5302af46164e8c8978cf068a047e88fb17d995c907c748e685bd4d",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Keszthely | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -7567,8 +7614,13 @@
   },
   "ablaktisztitas-komarom.html": {
    "beforeSha256": "dd6842ce44c184fa4dfaeb623cd9ec2230e7a9f7768a993aca41863dae9dc4b5",
-   "afterSha256": "ac6255f2d6479f405acca8a9bc94db255da001c5a64ae9e144fe8a320aa5327d",
+   "afterSha256": "6844b5ea660199cfd314d05469a7321f36045c5320c4a4db803ffffd1f4d0682",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1927,
      "\"reviewCount\": \"209\"",
@@ -7648,8 +7700,13 @@
   },
   "ablaktisztitas-mosonmagyarovar.html": {
    "beforeSha256": "acb83bf4e2f69cf80fca8c54ab13f09b328100a442324bf570d618f6b8e3bf3a",
-   "afterSha256": "52d5c86ab076119758d1b67495fdc1eff25ec46c3cb30254bea7733fdd0c5c5b",
+   "afterSha256": "ca8c59486f7e3133ca567a4729717e32b9798745b458ed02eb2d5413479ce3dc",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      2014,
      "\"reviewCount\": \"209\"",
@@ -7729,8 +7786,13 @@
   },
   "ablaktisztitas-papa.html": {
    "beforeSha256": "de92bfc94d164745da1ac9d3d97dbe945722a963f2434c0192d2348daec65f4f",
-   "afterSha256": "fde992022b5df3ed7914b77026daf657adad68775bccedbc63130371a7b83beb",
+   "afterSha256": "a5f65e8efc23da007a75a33ef5433a5940abddfff7ba163b0d7403e0135a88bb",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ablak és kirakatmosás Pápa | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -7905,8 +7967,13 @@
   },
   "ablaktisztitas-revfulop.html": {
    "beforeSha256": "c2ed84b42ad0ab30fbe471020b67c7a2563ddb72e1541ad1c5c2638953207431",
-   "afterSha256": "2d10a40678f1c010977d358ad8239fe32a3581d87e9373a7234c21e02333808d",
+   "afterSha256": "cae8a23b8e9e0ed33c8e4d9bfa22dcbadbc9e10f49020032e2aa0d30805d41f6",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Révfülöp | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -8386,8 +8453,13 @@
   },
   "ablaktisztitas-siofok.html": {
    "beforeSha256": "05f698b7e8ae56eb04298948621750ce117b0dd677a3ae4f91ae6e6878c50107",
-   "afterSha256": "021f601e46b99a29fa5c1624b6998d66de1cc6fb29204666182ea0d7a7e731b1",
+   "afterSha256": "23c58665bd7bc2f5530379129fc4b3e7843279aacef28c58dfa2a12aa98807f7",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Siófok | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -8847,8 +8919,13 @@
   },
   "ablaktisztitas-sopron.html": {
    "beforeSha256": "2387bbec0f72adf3bf70f3c994de16def36d7dcfb03782f20fb5a01b6c50bfc6",
-   "afterSha256": "414ca25b6f9cc60e18b7d72d65fcdd20774a977c5e633a66dd46386ca853d44e",
+   "afterSha256": "4324cbbb1c37003f170688f8417fc5d1122149455257ef85348e0d22e5eaf5a7",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1916,
      "\"reviewCount\": \"209\"",
@@ -8928,8 +9005,13 @@
   },
   "ablaktisztitas-szombathely.html": {
    "beforeSha256": "39411efc6fd211d6dd55b4c014d1943aa3fdea1565b384b7862155c978ee3db4",
-   "afterSha256": "7c54630c92443284d22f944f893d70b84ce3d5cc7869bb5ab0fdf951f7eb5f6d",
+   "afterSha256": "022cb32c161e499a860938990ebfdfdf847ced15cdf7418db15e5a0819efb26c",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1970,
      "\"reviewCount\": \"209\"",
@@ -9009,8 +9091,13 @@
   },
   "ablaktisztitas-tapolca.html": {
    "beforeSha256": "6360a66537405e34f8f7702b7cb330c93db20b9efd04cbbc5c5e540974fe84f7",
-   "afterSha256": "e80595cfc5a581505682df1ff33b82f20df72e7c66f3864c294f7143992cb362",
+   "afterSha256": "f8f075faa97f40babd6659346d6053295680d84f69db70bf7b1c0867f3f6d3b8",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Tapolca | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -9470,8 +9557,13 @@
   },
   "ablaktisztitas-tata.html": {
    "beforeSha256": "f421309c3e6d016e50dd93f521ecc428615e808d733539f772ca4ae26931a362",
-   "afterSha256": "bad23625b2a035832e68dafdb012bc8cfe669d46c90da97505f587937769e43a",
+   "afterSha256": "1175194e83635e5ef3beed497c4b9956843c727d74cb7607b81a0ed5f17250d7",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1892,
      "\"reviewCount\": \"209\"",
@@ -9551,8 +9643,13 @@
   },
   "ablaktisztitas-tatabanya.html": {
    "beforeSha256": "2c6b345e8638a4895e30c99f6c898d50260233d6cde17aa31ecea747ba9bf67b",
-   "afterSha256": "be14deaa240483df6bd5c9db98e081cd4e82d9a722cdeb0e7bac4a8292d11b96",
+   "afterSha256": "f5fc87204c527d72b8b2e7cdd4b575460ea4bef2454fe0ef3eef13b06d65f9b7",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1947,
      "\"reviewCount\": \"209\"",
@@ -9632,8 +9729,13 @@
   },
   "ablaktisztitas-tihany.html": {
    "beforeSha256": "af27d4adc2c9ecbc174b3e6c9f43e495bd7d9b139f0dabe36cbb444deeacbc14",
-   "afterSha256": "2d8f9ebf70411816ed8b801deb94141985972590ea2f2c0f22ba27f488f344f0",
+   "afterSha256": "7ff5fa6ed6d9416fcb76828d90a1e210d79090e006a7f3275612c91623d758e6",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Tihany | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -10093,8 +10195,13 @@
   },
   "ablaktisztitas-veszprem.html": {
    "beforeSha256": "9f039b6513db6f2b0a53dc89febf938acba66e857c73362b01f28ac8196c94e9",
-   "afterSha256": "1d8fe494fcf563fcdfb05ffe3e7cc2ab892388ff625975a82c195f37ebdfee65",
+   "afterSha256": "9233b3576dd5abd89c32c3ad67a9e258985b6911895a5e619b1d9c9a90a83c0a",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1938,
      "\"reviewCount\": \"209\"",
@@ -10174,8 +10281,13 @@
   },
   "ablaktisztitas-zamardi.html": {
    "beforeSha256": "cf01d7a1fbf786a3dfdd7b3b5e2ef52249591f6bfda28fac1ce2991d095483b5",
-   "afterSha256": "aee772810bf59ef5b47473b0a9f753ec732024f144c204ff033db39ed732770f",
+   "afterSha256": "98da53c8f52601d177d25dc9f1baf25b78ac54c75be4c1ada13f82da0fda21b2",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Ablaktisztítás Zamárdi | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -28148,8 +28260,13 @@
   },
   "index.html": {
    "beforeSha256": "9a36198ff342d24e7ad41feff9af827ee0981a9275bb31f7aa26dff52f420570",
-   "afterSha256": "c8c8c7f5b1c8721e79b65cdb198da0c7c929ced9ec62b67d85aca5438b604b71",
+   "afterSha256": "0dc1ceb3e927e7e341fce50bb9d82d6ba971061057a545c961edcb51be8203be",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      856,
      "</title>",
@@ -28384,8 +28501,13 @@
   },
   "karpittisztitas-badacsony.html": {
    "beforeSha256": "b49774de4d469f1b56d3116561206e873206b74357812028fb4e78de952d3c18",
-   "afterSha256": "1bba74ae6d74bf81d0fbf87518e02937cfb8ffbfc0ce72a0f3fb6b82b97216c6",
+   "afterSha256": "8d9d8da402c09a92c43cba241a4e7367b492d63e8389cab5449d2e130d3af17d",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      398,
      " – 18 000 Ft-tól | ECO Clean",
@@ -28990,8 +29112,13 @@
   },
   "karpittisztitas-baja.html": {
    "beforeSha256": "58964f5af0460cac542f5d13d4f9addfd9944d5609aaed6972846183b20683d6",
-   "afterSha256": "fbe22b6cf445e5b02d3d3d91617b784f41684ad13379aa8d78eb24aab554ac8d",
+   "afterSha256": "836e8a704d19a810a9cf10ed4ce64836153a4f1aa25c7881dde5a2694c74fe93",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      375,
      " – 15 500 Ft-tól | ECO Clean",
@@ -29171,8 +29298,13 @@
   },
   "karpittisztitas-balatonalmadi.html": {
    "beforeSha256": "6e8c2b9065132e52778de0830adfc40a9bc0549b4c21c1751996d549b45f97b6",
-   "afterSha256": "ffa108a6b4c50c258bb458573770554d8ab074039304b92e3d39e4c7cca7d961",
+   "afterSha256": "4df40cb26fae98d9f861489a75904ce96f61f262d4c5f234ac8e7c4dbd93f412",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      402,
      " – 18 000 Ft-tól | ECO Clean",
@@ -29792,8 +29924,13 @@
   },
   "karpittisztitas-balatonboglar.html": {
    "beforeSha256": "aedc3c42170fbb58cc80577024425d866ffc2ae369db16224af79e24c1ddc882",
-   "afterSha256": "30e39569f2b8c4ee7b1c78ed6784b0cd3c70f0870bc2aebe0f59612e91afbfeb",
+   "afterSha256": "04cf0d4fe61e610adf0ca81927a42b8b8374076b999b38d91e185ca5ddff5ebc",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "",
@@ -30383,8 +30520,13 @@
   },
   "karpittisztitas-balatonfoldvar.html": {
    "beforeSha256": "675773059aea86f0328501189089fe93dbd531e1ac88886db6be815f7a260529",
-   "afterSha256": "5959903a0e7f5070b4b28a191e31accc8987592f885ae52c73b4e4a526e58c7f",
+   "afterSha256": "67db8a49fa22d7b96ddf06f2d3e463f9356729ed2350dd5bef75568a02a74fc8",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      403,
      " – 18 000 Ft-tól | ECO Clean",
@@ -31009,8 +31151,13 @@
   },
   "karpittisztitas-balatonfured.html": {
    "beforeSha256": "66fae771c5ef0e4f5fb753a7f6548a545e52dca5ae7999f74d353275b900ee5b",
-   "afterSha256": "355a6a89f02eb0284b3859ac8bea53ebd04e36ef8644a032dcd4b380b3ee933e",
+   "afterSha256": "95cea761a101e4268cab3c151e45b5f9f65835016bdb6cb1318655e479afcc7a",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      401,
      " – 18 000 Ft-tól | ECO Clean",
@@ -31630,8 +31777,13 @@
   },
   "karpittisztitas-balatonfuzfo.html": {
    "beforeSha256": "6ab81e52f00a011e35605d44576f3e8608b739b672c4b015b117bfd720af1b0c",
-   "afterSha256": "9ce056cbe6c460c918a243865505bfbffbc50b271c280742c68258fcb918d71c",
+   "afterSha256": "97394102e8bd4a1ded196b3cffdb00130211351645a7975f202b19a3bc0409d1",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "",
@@ -32201,8 +32353,13 @@
   },
   "karpittisztitas-balatonkenese.html": {
    "beforeSha256": "dd3517b788ee3a39a2d17ca777d691addc608796d8b366f9cc362356bdbdb1ef",
-   "afterSha256": "0050e1c56243d8f0a3d52f4d09c5f19e51b5b13c36db78c6a660573649bab956",
+   "afterSha256": "f9b4d03b9aad8b8e002499197f51fd3aac6611229db556b545aebf74eac158cc",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "",
@@ -32787,8 +32944,13 @@
   },
   "karpittisztitas-balatonlelle.html": {
    "beforeSha256": "a9ac9bf22fe78fe40558e768bcdeb56d31ec41edd14da3731bed2f7192207bd8",
-   "afterSha256": "17ba0fed38101e8e06affe627d963a823dfc31577c6c4b8ad886a910d1a6bc53",
+   "afterSha256": "3c232c6ab6d90c8eaa2d6a91812d95271c6879dab19334cb62d52009a3002382",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      401,
      " – 18 000 Ft-tól | ECO Clean",
@@ -33408,8 +33570,13 @@
   },
   "karpittisztitas-balatonszemes.html": {
    "beforeSha256": "baa18a5573acbfe8e3c5dbbd2158c770ea22495e8e1023674e91b5182f0e62a5",
-   "afterSha256": "c08ab18f62093febce5f2c3d1ff7c307ab5f6767b1efa9ffd4d1a3a83cb653c2",
+   "afterSha256": "1164a03bf60366de1f5ccf9dc3bcb6537a85486fcfc213288610737381ac8c52",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "",
@@ -33994,8 +34161,13 @@
   },
   "karpittisztitas-dunafoldvar.html": {
    "beforeSha256": "3f17a3b79d85dacf4ee17d2d03ded8265e5b5204c42d3efe62db6a790a73048c",
-   "afterSha256": "5de61e9823c70bd5c73565b7163eb2d199daf1cd9c2b4a58f1c4ae2e528eddc1",
+   "afterSha256": "70499083423862ee86f2e1613dfdc62366f77ec16f3228aa06aad795f4203442",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      382,
      " – 15 500 Ft-tól | ECO Clean",
@@ -34175,8 +34347,13 @@
   },
   "karpittisztitas-elotte-utana.html": {
    "beforeSha256": "5ad945ce251eca661efd810e6ce444d0841f9d8dbd4ff6988d5bb83b987df026",
-   "afterSha256": "bf88a64233edd4a8bff9f1eb82da8578fce1a7e4760f3568a1837001f975d57f",
+   "afterSha256": "7bda8b66d20cf61b4390723d3298a1725264b1743d84869b1c911a7561c58358",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1299,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/living-room.webp\"",
@@ -34256,8 +34433,13 @@
   },
   "karpittisztitas-fonyod.html": {
    "beforeSha256": "11c8ac50a4bfcb1200635094ee530447300f610039c33d1a5cd3a2fe0372e98e",
-   "afterSha256": "789f80180d3b04b07c8e76b186e877938107503595f433c188e0617f06a373e1",
+   "afterSha256": "f9f5122f91fcc32a0f1f5e17166d6ca32afb9b78178ec8cb0467f8ff01101028",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      395,
      " – 18 000 Ft-tól | ECO Clean",
@@ -34887,8 +35069,13 @@
   },
   "karpittisztitas-gyor.html": {
    "beforeSha256": "01711e9219fc24976160f71c489fcdb4f6c418215ee0b672d410521b4261c2b1",
-   "afterSha256": "59c49a4a39b3da7df17130da4790bc04bdd0ac1ed255f991c31cb098f3333d79",
+   "afterSha256": "1a640d1025ca9a23d79112702368e5d530ce641dc59a2607f36985f121f8b4b0",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "",
@@ -35368,8 +35555,13 @@
   },
   "karpittisztitas-heviz.html": {
    "beforeSha256": "4f48046bfe78c69b9a9b22f7a1f49d73f9670221aa1c1be4742340eca152f66b",
-   "afterSha256": "f945340d648d9f265c44292688e6c05cdd9fca3c1175bd1869b1abd651a04351",
+   "afterSha256": "d37e311ec77b0d0914d718269a7929eefa9d9143135e16bf3dbdfac0be19c042",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      394,
      " – 18 000 Ft-tól | ECO Clean",
@@ -35994,8 +36186,13 @@
   },
   "karpittisztitas-kalocsa.html": {
    "beforeSha256": "c38999abc61805ce74bdcdf347a4925d551d82156570dda9cda627ec043d8ab3",
-   "afterSha256": "1a12dc62bbcecb6ce4ae0310fcaa52b57a3c62c3e67f3acfc6d95ce3e14a38f9",
+   "afterSha256": "c963bcf79852968b80763c016e3a34d3e090028eaab659e3417a28c09b834310",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      378,
      " – 15 500 Ft-tól | ECO Clean",
@@ -36175,8 +36372,13 @@
   },
   "karpittisztitas-keszthely.html": {
    "beforeSha256": "29803240f410915e5e80d9ee4c240692e63150f49d1d42ecc966c2f493fc1a39",
-   "afterSha256": "ba9d5408ed9d96c417f93ff278552de7b6840293ad127f2a688c9d509fa453a1",
+   "afterSha256": "6e37b708d1a97d4f34f329b2770009e5d010d5404b0a98ad30501552c416ef68",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Kárpittisztítás Keszthely – 18 000 Ft-tól | ECO Clean</title>",
@@ -36811,8 +37013,13 @@
   },
   "karpittisztitas-kiskoros.html": {
    "beforeSha256": "f35fc12122163627724c2cf3ddb1dfb2f9a6d95d172cd1955f0494131a311741",
-   "afterSha256": "4f1f2895b2cd22492a75cd1373a172286bd85058d0b1d9e3dced68964ebae070",
+   "afterSha256": "a559363e8f9d4854c26234fbe798275a85ee7d2496240adf02320e0a5db29ed5",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      379,
      " – 15 500 Ft-tól | ECO Clean",
@@ -36997,8 +37204,13 @@
   },
   "karpittisztitas-komarom.html": {
    "beforeSha256": "0a826055dc8815e4e3285fd7f2b4ecdbeccd758c17695897d545139a6114d694",
-   "afterSha256": "54e3a7e2b7f11818317a72445e26b9836a5c8b4594958fea875687cc3b6cca14",
+   "afterSha256": "28ff4ab648a059fdee8ee886f859fcb5e357a5ac00840c3b4cc521fd52a896a6",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      396,
      " – 18 000 Ft-tól | ECO Clean",
@@ -37423,8 +37635,13 @@
   },
   "karpittisztitas-matractisztitas.html": {
    "beforeSha256": "4d270cfe257be027075deaccdca832be2e70ee635f34c7174ff2ad9a047b0933",
-   "afterSha256": "97ae6305d37e60d3f9bf81c06550f2cf0798962f860af1fcabd7af3f7d2c24f7",
+   "afterSha256": "0813ca967ddf1fcc80431cc94ea2f3cb6200a9b275f11a57a81a2cf3e71f2592",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      6776,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/mediterranean/assets/living.webp\"",
@@ -37484,8 +37701,13 @@
   },
   "karpittisztitas-mosonmagyarovar.html": {
    "beforeSha256": "083d027a16cd38531e3dc84c9727fe9f8477bd8c575f2e0a647da48c6ae8410d",
-   "afterSha256": "e87d79f92f9dedd2356a6709a015a613f872f2c7ef6d763e9102692ed99223e1",
+   "afterSha256": "8473b052e8aeef471c030532c33d93d9651f281876fdb34287b7401c364f94f9",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Kárpittisztítás Mosonmagyaróvár – 18 000 Ft-tól | ECO Clean</title>",
@@ -37905,8 +38127,13 @@
   },
   "karpittisztitas-paks.html": {
    "beforeSha256": "51bf03d317b14de0f4ef537a6901c8a1246b88359ec91df7654786d0916d1882",
-   "afterSha256": "29c5996736a1b8c6ef32218b945c2b0b372aed1d5f9e28a09631a0c41619adfe",
+   "afterSha256": "c7609a442192fde7512fa3e703265262dc3aa6bdf35621f5fabd40db27690c40",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      375,
      " – 15 500 Ft-tól | ECO Clean",
@@ -38086,8 +38313,13 @@
   },
   "karpittisztitas-papa.html": {
    "beforeSha256": "0e5d06db45cc7f23c0be1ebeb2dd6853485ce670983934153ed346ddf88df42e",
-   "afterSha256": "9afa396338124f1ef6e160f5c1760d19612cc35559c0368dd693636487d16ac7",
+   "afterSha256": "c21a544281df9965c081cb6e748604755649ef161500afdc218bf10803046672",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Kárpittisztítás Pápa – 18 000 Ft-tól | ECO Clean</title>",
@@ -38497,8 +38729,13 @@
   },
   "karpittisztitas-revfulop.html": {
    "beforeSha256": "48bc692b7d387515511188ebe323278fb7f01bffdddb44bd0f01be17721bcf01",
-   "afterSha256": "8f52be8c0d25b65649b94a0323d4434de009cc0b1836e131b3f16f8e495f2f6c",
+   "afterSha256": "60cceb99bc2fb5fb68940d18d0f68ace40dd465e0057f8f745aebf1d58ec6921",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      397,
      " – 18 000 Ft-tól | ECO Clean",
@@ -39103,8 +39340,13 @@
   },
   "karpittisztitas-siofok.html": {
    "beforeSha256": "e02aada0a7a3897430c23ba2d985dfa00f437198f86f94cdc54ab68b1bd7217e",
-   "afterSha256": "57c356ec36c6bfccb5b2fd2b3114f5aef7292b343e7379bdc9e27e78c6f02406",
+   "afterSha256": "7bd8db47fbdca2ab698d6c6e184b044ec8c1d89730d6f3dbfd86599771eae3de",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      395,
      " – 18 000 Ft-tól | ECO Clean",
@@ -39724,8 +39966,13 @@
   },
   "karpittisztitas-solt.html": {
    "beforeSha256": "98dbaa458e82f429731d379d87b0b47c3090d723be81d302598abb5c341f5c41",
-   "afterSha256": "d6f7cba703e932be3358cea7de0dc410219754bf74580b822e685746823f3381",
+   "afterSha256": "473004bbeda4a9e01121fef347613c921f9e4ea0009520557dabd1a6efa39cb4",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      375,
      " – 15 500 Ft-tól | ECO Clean",
@@ -39910,8 +40157,13 @@
   },
   "karpittisztitas-sopron.html": {
    "beforeSha256": "5c0a907c91321644313084602d5b0c589134f58b3c01243db233e6eaeae97928",
-   "afterSha256": "e953f4e5d73c1d18bf9211eec40727bf1aa349c38bcc4ecbf728f70d316fb321",
+   "afterSha256": "b84000ad4d9ddbd5283826d26bde8c69b773ff6061d598d3b05ea23326dabbc7",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "",
@@ -40351,8 +40603,13 @@
   },
   "karpittisztitas-szekszard.html": {
    "beforeSha256": "e9f79eb035ead8f75c607c5dfcc7d97289bfb112b581d32e4349ea1c8a003809",
-   "afterSha256": "175498a03578998c4e0dd317850f2ef6a948cd97e1e2f56377ef7509c3f027d9",
+   "afterSha256": "36a9d52071559ac078fb31683ac74c3427284a327676af5a7da6487f83f4b127",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      380,
      " – 15 500 Ft-tól | ECO Clean",
@@ -40532,8 +40789,13 @@
   },
   "karpittisztitas-szombathely.html": {
    "beforeSha256": "059e0991de2999a8ff51e93360c21ef523580f8a7785a7207ea333a62e4f688f",
-   "afterSha256": "12ef3b8996d798685d8235ff6e653e4a0b703f1a7c46114e62674c69de388ed8",
+   "afterSha256": "c0a0bc6a5ff3c6d1d26926ef57ef607430c10885445674a1d4a328477fcb1da7",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "",
@@ -40958,8 +41220,13 @@
   },
   "karpittisztitas-tapolca.html": {
    "beforeSha256": "8bbfec48a23eb5b302e313709e2023d93185babf4a8f9ca45d1f03886fc8e326",
-   "afterSha256": "ef43f042b5922fbd276c9b7568b8300139370892732a9bc8b12bb378a0ce356d",
+   "afterSha256": "a4ad9dfbadb5c993aa21efd6ab7501c8f0ab9da9b47618c00ea54cedbbde3043",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      396,
      " – 18 000 Ft-tól | ECO Clean",
@@ -41569,8 +41836,13 @@
   },
   "karpittisztitas-tata.html": {
    "beforeSha256": "58383af8a7d7de85b3e542de3b2e98785b102df1c8372ae44b4c83671637b0f0",
-   "afterSha256": "f0a46e294426aec26257640b49c0750e18d5d87a2aabd696b69fac9e89480ad3",
+   "afterSha256": "57114b18b54338339accfa1a8f8a75beb1b0807e221a297cbbd0dec1aa667d01",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      393,
      " – 18 000 Ft-tól | ECO Clean",
@@ -41975,8 +42247,13 @@
   },
   "karpittisztitas-tatabanya.html": {
    "beforeSha256": "f1f0520a994c99ca214788e63f66e5c0d250e27dbe02218ae154292e95b0a817",
-   "afterSha256": "08b0f5a6c2ab584956da382408f9d9699dc5274a9e7aa995d21f8a5b8f7c8145",
+   "afterSha256": "8080476a3377ecbeaa3786162698487c66422bb87d9a406cc81b06ad101aebe3",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      398,
      " – 18 000 Ft-tól | ECO Clean",
@@ -42396,8 +42673,13 @@
   },
   "karpittisztitas-tihany.html": {
    "beforeSha256": "a65cec64eda53956df68e2ce9491a4a2b471408cbce8491c8ab672641036e459",
-   "afterSha256": "b595b0a5160f6dc5ed30d19014f749dd6af602309e2dfc31bb7e8e0953e0dc2b",
+   "afterSha256": "2e7e3a91a9c0dc82b16ffe45e17ec39e89dbab20da41942ab0723b8b555f2b4b",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      395,
      " – 18 000 Ft-tól | ECO Clean",
@@ -43007,8 +43289,13 @@
   },
   "karpittisztitas-veszprem.html": {
    "beforeSha256": "b0c6e296ae3af2c3ecd5925ba9d48e2e84db0cb02808ed61d5a5da5d3a80117c",
-   "afterSha256": "0d8835e9197a5e33a55985c37d285dd58c6720a8136936375af71ef950d303fa",
+   "afterSha256": "69a03c178b5a36c8070330ab1879de72b07beeca174d3a932d4de033cbbe6d47",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      397,
      " – 18 000 Ft-tól | ECO Clean",
@@ -43423,8 +43710,13 @@
   },
   "karpittisztitas-zamardi.html": {
    "beforeSha256": "522841a40b7d07210cd964645028093870af2ec15af7753ff53707a2df9503f0",
-   "afterSha256": "348589ce6bbdb35e39ce966a1358950c215ede0cf4ada5a4ef5be030dbbeb54c",
+   "afterSha256": "f717c2836ab2070e246c8a27196355d7ff273fc8d42848134a5bbef01058c787",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      396,
      " – 18 000 Ft-tól | ECO Clean",
@@ -44040,8 +44332,13 @@
   },
   "karpittisztito-gep-berles.html": {
    "beforeSha256": "818227a86bc4dfc9e5341766a7819d134edfc75ed39c54d0b94c6343307fc50f",
-   "afterSha256": "1386012706011064edde4627833403e9bb25f9b0f2318d156853a8fd272ec9b7",
+   "afterSha256": "2cc8b39b61d03894f992d47026468d49c92a2012739bd4918fd3be5e63f75cac",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      959,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/living-room.webp\"",
@@ -44151,8 +44448,13 @@
   },
   "komarom.html": {
    "beforeSha256": "b24bbc6522aaee752f5ee6e14ffb7cb1a9baef6099f24cc997534a3157565fdd",
-   "afterSha256": "16d0fc3c7d4ec73de2bb035fdccfb5a1eb09b1a134c709a7560964a092076117",
+   "afterSha256": "859257697deb5436fcc81e369ae07e2ff5b65a5c95224d3ec1724160e8a3251d",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0, viewport-fit=cover\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1957,
      "<meta property=\"og:image\" content=\"https://ecocleantisztito.hu/assets/living-room.webp\"",
@@ -44405,8 +44707,13 @@
   },
   "matractisztitas-badacsony.html": {
    "beforeSha256": "1865d29f96472813f328819a117047f0d0f3c8ef8376b3a1c97dfa5989fa534b",
-   "afterSha256": "9bfc5d0cd170b5b1b6a98418e3bb36997b212aac8a82b2599e01cf6fba18afc1",
+   "afterSha256": "b974b2d50960d4417aa8124956fd2db24db4d23eb79c9bcc68fa8fdcd010e751",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      611,
      "allergénmentesítés tanúsítvánnyal",
@@ -44821,8 +45128,13 @@
   },
   "matractisztitas-baja.html": {
    "beforeSha256": "3673111df1a7ce5a1d52d9faa1f1d2255f0d2a2c42e03f40c5e4bca34c3d87be",
-   "afterSha256": "444d04e35e20ef77b846e6cd51cb7788ab2c71efa04cbc7fbd3f247f987758b6",
+   "afterSha256": "588da85840ac9481f7d45399a642dcc790596625c1f56dfd7911ff769c81c6c5",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      4577,
      "Teljes száradás után. Az időt a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja. Az ülőfelületet vagy matracot addig ne takard le, és kövesd a kapott szárítási útmutatást.",
@@ -44892,8 +45204,13 @@
   },
   "matractisztitas-balatonalmadi.html": {
    "beforeSha256": "ddcf22a291dbdd4027a456609adc526a36a8499463b2d1bd0c01061bfa41f48e",
-   "afterSha256": "a9545ed74b957ea61a3e09078213aae86ed4ec1b29093bce414a2d774d723a25",
+   "afterSha256": "7f2a277dbfaac992183342f934bce8b12a4537b1502c9b0f79c109a4eb478667",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      623,
      "allergénmentesítés tanúsítvánnyal",
@@ -45308,8 +45625,13 @@
   },
   "matractisztitas-balatonboglar.html": {
    "beforeSha256": "087e507fe8cd4822229be4501efd4c2836e9489655d7f7d1a1a5bbc65abdd48b",
-   "afterSha256": "9afb3c9c5f2b416c3a60164d5cfccac248b4623c89f691520a8f1f7d1df2c7a8",
+   "afterSha256": "015bbffcf0d6b1c01c931cd70d489a612980f355773b6a7077e2afaf2a5b5036",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      623,
      "allergénmentesítés tanúsítvánnyal",
@@ -45724,8 +46046,13 @@
   },
   "matractisztitas-balatonfoldvar.html": {
    "beforeSha256": "7c82420de21c43f4b8333ee4154e6197b9e33a4c0c5bb2f047e58c8c3702b9b9",
-   "afterSha256": "9f08032c46b2f2de671ecf6be9b0c58e3fb97e49a2538b1225e2761edfb35386",
+   "afterSha256": "73b91a03feab80f07fa86b0e2f48c595fbeee448eef4396e73e2331e62dac593",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      626,
      "allergénmentesítés tanúsítvánnyal",
@@ -46140,8 +46467,13 @@
   },
   "matractisztitas-balatonfured.html": {
    "beforeSha256": "e7adbb53901aaff519d655a36797fb7b4db4a9ef712df15c64f70a58f49db84a",
-   "afterSha256": "1eb64813e7a8b52e2d3d67c3e68774190a2eadf33fee2638dbaf626bc930934d",
+   "afterSha256": "82f4bd75232d1c6b122b94f14a3f9281dac41dc5b1f8c386ed5dbf57468b7f76",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      620,
      "allergénmentesítés tanúsítvánnyal",
@@ -46571,8 +46903,13 @@
   },
   "matractisztitas-balatonfuzfo.html": {
    "beforeSha256": "f5ee7482b06444a22eccf5d664fc89ac1e96a26d93fc4a56ba00387fec5dd1a5",
-   "afterSha256": "5b1bac1db19ee7db90b23edfc04311de1ffe55f1c3affa6e5374a064bc19f20e",
+   "afterSha256": "5daa14a548c95f52aeea937042fcf788c765dd6342652fe5da9eb616d47622a5",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      620,
      "allergénmentesítés tanúsítvánnyal",
@@ -46987,8 +47324,13 @@
   },
   "matractisztitas-balatonkenese.html": {
    "beforeSha256": "69dda40656e247abf08c99078b0874f9923004982ef09f76fa96b501afffc316",
-   "afterSha256": "47afebacbacba2a1e8d4b9bf2484845d63e01bd42ade45d95f90fcb896108174",
+   "afterSha256": "1ecb7914e27061c82cd9fbbe25bccaa2f6144d9abc16c8570682460c3e75f613",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      623,
      "allergénmentesítés tanúsítvánnyal",
@@ -47403,8 +47745,13 @@
   },
   "matractisztitas-balatonlelle.html": {
    "beforeSha256": "0969b962966472a989d0c4159c94ae9d252be63e67c574b8a9cec786fbe30249",
-   "afterSha256": "60d1bca3cd36a0dc04c34b2d0902845ef87a565d92a1d4ac2cb0e19a8c274dfc",
+   "afterSha256": "307ab41e5c0bfdf6a7b60654d25c2d50a94f9c3200440942ee825178a516a914",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      620,
      "allergénmentesítés tanúsítvánnyal",
@@ -47819,8 +48166,13 @@
   },
   "matractisztitas-balatonszemes.html": {
    "beforeSha256": "06ccbf3abcb1587edcdd84bd332b998a977b0f4248886144e2b498943e460726",
-   "afterSha256": "f5bf370dee1c1b099b9d607efebba718258e032dfba1a6c149cad484ef4fc04d",
+   "afterSha256": "0fe33c1e583abfa8f1eddbed99bcc8cd956de63f63978245398b3b81de62dc3d",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      623,
      "allergénmentesítés tanúsítvánnyal",
@@ -48235,8 +48587,13 @@
   },
   "matractisztitas-cegeknek-bacs-kiskun.html": {
    "beforeSha256": "91d5028e2f5953f9873b094259352abc6e723cf03001295899d64f782c920d58",
-   "afterSha256": "ba6e645b2bdc183cc0af5d1e94e0bb3c752ffde6c8eb113138e577af64dab8ed",
+   "afterSha256": "930328b661066b136a86e6a67e6c7b71c84f9c4bc2bb64196e9a021da1a06d0d",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1225,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48306,8 +48663,13 @@
   },
   "matractisztitas-cegeknek-baranya.html": {
    "beforeSha256": "943434653db50dc0e438798a73e111d6a1d57f51b5694af015d86259c6b5cf87",
-   "afterSha256": "6068c5bec1ff237ecfd5c515dd01c33034d038c4895d64000630f02ebce51a0a",
+   "afterSha256": "7be1130a032ee375a384d543ff4d25eb370fa01c04adc6794634d4c0b7553a3f",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1208,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48377,8 +48739,13 @@
   },
   "matractisztitas-cegeknek-bekes.html": {
    "beforeSha256": "392ccfea436fe4b6a24678ce94a21cc5d53992950f241530cbb2950696fc2f9b",
-   "afterSha256": "88f1584b6d9a239ed511dd575d1713f5d15f17fcc70f3587adddfb07711c7e81",
+   "afterSha256": "ee8a90ee3c9db90c80e96c89af5dd1f127b73d5407e442e576d96f361a8b0cdd",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1203,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48448,8 +48815,13 @@
   },
   "matractisztitas-cegeknek-borsod-abauj-zemplen.html": {
    "beforeSha256": "d2ce028871206fe0ee2c438b712808a577535d09ecbf27f63b69a05e98d89d53",
-   "afterSha256": "c5455c8c6ecc323d96e47dd5b04a5e8aa2860a67a2edb00dad11a9bab9627bc2",
+   "afterSha256": "3da980ffb1c54ce9673720f848a174d29cb4fe4f865ed2e38d3b25805939a2ef",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1225,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48519,8 +48891,13 @@
   },
   "matractisztitas-cegeknek-budapest.html": {
    "beforeSha256": "61f6dbe342da186fc803251c33c73924f309f6cd9c69b1e716bbd6182f866d95",
-   "afterSha256": "67d111d40c179b5a66186410f5d8c5b6e8b43b87d1cca5f9bad8bb019bbab8d3",
+   "afterSha256": "3f033727ca0c867120f0f75c6357ede5c5504a80531203c376157e7b81dae187",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1203,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48590,8 +48967,13 @@
   },
   "matractisztitas-cegeknek-csongrad-csanad.html": {
    "beforeSha256": "56da21cf7e89ac243d9f01ed1e722a891cf24466a65bdd3168b202236157c663",
-   "afterSha256": "0bfd89e76c1880bc75e794fe0abfb4e7e50175af031a57c5e0b3cc74353afe18",
+   "afterSha256": "a527cb629d2dbac6680e98651ad20d96efbf0d4cf5d6aff367071efe76bf27c9",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1225,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48661,8 +49043,13 @@
   },
   "matractisztitas-cegeknek-fejer.html": {
    "beforeSha256": "3fa2b74a81f4007c50128f3374bab6187114ecd367a77e0fc3adc1f2042214a9",
-   "afterSha256": "7d27a25848dca4868eb2c53d39bb2a2888b81523d331bc5d9c54616bf8b48e9b",
+   "afterSha256": "7945750211a75b99070a565ec715563dcbec6b3962e57f7cdcbb00936a23429f",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1212,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48742,8 +49129,13 @@
   },
   "matractisztitas-cegeknek-gyor-moson-sopron.html": {
    "beforeSha256": "561907cc0170cb51ecf8f5e0b298cb076687a188673738d7282c15cf7d211561",
-   "afterSha256": "c2afd4956449359095682cd0ce3b4d133ca0c9f2c0c61831955d1da90ae8dd74",
+   "afterSha256": "de4f8e9fecdd0159b8e5ecfd7873e25c2e5e3f44652867880c493f8a63a5b813",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1237,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48813,8 +49205,13 @@
   },
   "matractisztitas-cegeknek-hajdu-bihar.html": {
    "beforeSha256": "1b7892039780568f3c4085daa5766ee4379bb2e3be9e23b0bbfd4651c9487b91",
-   "afterSha256": "8e973188246b4ba7d65d93b8b7063987eceb20c34bdac08c8a9f85f730eabb72",
+   "afterSha256": "65d03da6ba5547fe190f59a0b0a48cdbefa624c953d53a0db058e78b09bde609",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1204,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48884,8 +49281,13 @@
   },
   "matractisztitas-cegeknek-heves.html": {
    "beforeSha256": "79ecc1613b6b2e51407ef1899e542221ce6363ba648dc082e78731cc39b6a185",
-   "afterSha256": "e7da52faa85067b13217db735f2449c7c9fa2b17be8009957e873f90715899e0",
+   "afterSha256": "9043c8822718807e7167594f7e40032a49810419f415aea541cf7af65ee49439",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1200,
      "ui/design.css?v=801f2f4ea2dd",
@@ -48955,8 +49357,13 @@
   },
   "matractisztitas-cegeknek-jasz-nagykun-szolnok.html": {
    "beforeSha256": "a8c9bf8e0fa129eae94a2c8b7e2d179e13cde7ae17945e764f8130bba34b6163",
-   "afterSha256": "233ec36092f300e7dea5e5a6c86068e6e3402aecd79904df8e53e8564d7dee65",
+   "afterSha256": "fb04d67b861bb93adf1fbf7d47aa716f0f6126e77d0bc425b5c664c2394666f9",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1226,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49026,8 +49433,13 @@
   },
   "matractisztitas-cegeknek-komarom-esztergom.html": {
    "beforeSha256": "8798f8433e801ca064202e5b2e8f3e0b8705990799d1b24cff053fcf4aede593",
-   "afterSha256": "808db33cf695f79985df029769e5fcafe311ecd19bbefe0b0dfa4b58f5113a51",
+   "afterSha256": "c7cc1490c8997255dba7886190d82b113e96ee7468179fcda754b06c9d41e4e4",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1222,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49097,8 +49509,13 @@
   },
   "matractisztitas-cegeknek-nograd.html": {
    "beforeSha256": "64f6fea98a6b689eb865acf645d220b911b82f6ca2f6f13f6183114281527dc4",
-   "afterSha256": "700f0718768fc66c31cc22eceef69c156d35770a0fabe3f4d508783654508d90",
+   "afterSha256": "92f445d9174d7e51c89a6640744390d1e86d5f5738bf09d6e754d12b04eb3753",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1212,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49168,8 +49585,13 @@
   },
   "matractisztitas-cegeknek-pest.html": {
    "beforeSha256": "18b0f88d6209ee3766dcb27986985eeceae2fd03b4c2c98a22ad7d10b7cfc30d",
-   "afterSha256": "f5408a1b203ecaf09a1b461148254b9395d9a31e8023b90c7a3b451f2624ee08",
+   "afterSha256": "ddc6d1a08491500c1819ca507f18fdf740a84f0ea60e88a5cb397bf8b4fb0643",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1205,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49239,8 +49661,13 @@
   },
   "matractisztitas-cegeknek-somogy.html": {
    "beforeSha256": "1042a3f86b48c7a682d951fce1761bb33cc30954c427bd0372871fdc26e6dcd8",
-   "afterSha256": "b7dfee0d881a9838def1e746e194c4c96974d762b67dc610c35c9c7e83bf2c42",
+   "afterSha256": "9a7e6ba1db7d3b03ad058d1ef3f39176dfc0ccbfcff264af2314f14d9d3224ea",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1207,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49310,8 +49737,13 @@
   },
   "matractisztitas-cegeknek-szabolcs-szatmar-bereg.html": {
    "beforeSha256": "d3b725bc9f9991f63991d896aade6ea1729c7ad87f5050051cc00a1ecb997939",
-   "afterSha256": "0dbf3489ce3abb25baa883509ed3d6454609a3e6c90069b646afda89e61c0fc8",
+   "afterSha256": "4f906d889c3cb8115842f660c36ad65fc2c5b3028f04b133584b6399eed6396f",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1221,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49381,8 +49813,13 @@
   },
   "matractisztitas-cegeknek-tolna.html": {
    "beforeSha256": "edec67be6cadcbcf273cafee13b7df53b66aa7f93590a7ea444de32c489b0195",
-   "afterSha256": "81aea91b1ecd2a89e9afd6a25154414fda64351565e24e7a91a82a3590301887",
+   "afterSha256": "e3bd7bfb7f521b1b3d960fdb6e018a82c7064e39e6d7c59e14c4c27bd5e630bd",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1204,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49452,8 +49889,13 @@
   },
   "matractisztitas-cegeknek-vas.html": {
    "beforeSha256": "125dc938f2b50c49f1343fa7ef3d99172a74b393a48d1e771880b42bbfbf98dc",
-   "afterSha256": "93df22093b02bf8991508c8f8fce7b2fc8ce5dd33d6db9d1f131ddfcf8fef130",
+   "afterSha256": "78f81701d89a8280354042b0cebd15801f376ec470c2d331ad1cfaf9a7dbf3b4",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1194,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49523,8 +49965,13 @@
   },
   "matractisztitas-cegeknek-veszprem.html": {
    "beforeSha256": "631765381693ba3c75f7bd3a1c6ed661d2a781e8176e9937f606985ffad18f45",
-   "afterSha256": "45aaa198f15fcb7d04d76efd27df37391cfa1d2dc4bc17362c347ec9cd0565c0",
+   "afterSha256": "ebcd9e0c8fef74d67c8d955f65ae4164ac1d065f7a6fea9a1c099facc3526880",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1218,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49594,8 +50041,13 @@
   },
   "matractisztitas-cegeknek-zala.html": {
    "beforeSha256": "13a85c8f78c8fd704190f5a1d6fc9f437813a71dee1607834fb35e27d1b7ef54",
-   "afterSha256": "0b265ead3ad5eb52f30f716a80131b9041abbf10593fae9ec9844d2053a3fc21",
+   "afterSha256": "7dc13e0d5827bb28e1dd0f727ab8bbfa4ef500c7bb64ea460a53cc7ae958577d",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1202,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49665,8 +50117,13 @@
   },
   "matractisztitas-cegeknek.html": {
    "beforeSha256": "5a981ae1173b932151be9124ae390d7353f527400908824da400724cf7d73e20",
-   "afterSha256": "b8849d119fe9ab40ac5ff3e61f74d3479f120976b2bb26c9931cad7a1afc4767",
+   "afterSha256": "1b6f4b0ae1c2d34cb7a66c9eee8e970e05209b3e267a96831294c1d1ddffac22",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1212,
      "ui/design.css?v=801f2f4ea2dd",
@@ -49746,8 +50203,13 @@
   },
   "matractisztitas-dunafoldvar.html": {
    "beforeSha256": "9050efeb34a6309a5fcce512cfc00dfabe416067846de9df9d5f2e27cacf4258",
-   "afterSha256": "e35c133861c876cd7b4f9e1dc18d6aecdff2e6d59c124c6dbc4ef331d0a214d5",
+   "afterSha256": "dbdbbde3e81a4ed439f5779541f47a8c8d82f1d0ac247da29530cde51a41105b",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      4642,
      "Teljes száradás után. Az időt a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja. Az ülőfelületet vagy matracot addig ne takard le, és kövesd a kapott szárítási útmutatást.",
@@ -49817,8 +50279,13 @@
   },
   "matractisztitas-fonyod.html": {
    "beforeSha256": "97e63a56e783e4e857eebb48cbc90073beada973c48c44ff941619faca4bf025",
-   "afterSha256": "2ab5e5b94594384ef4d6c0d397bd6d996fa9c8f25ced2e42efbeeb4b71c48157",
+   "afterSha256": "fb3938c53d85490be99956f4f3a1a8803b5097d424e0bd0f9da3652952c4f23f",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      602,
      "allergénmentesítés tanúsítvánnyal",
@@ -50233,8 +50700,13 @@
   },
   "matractisztitas-gyor.html": {
    "beforeSha256": "1219a952966e519ec5e0bdd880f7d07655e89a4bdaf22c53b391b0a0c46aa2c9",
-   "afterSha256": "8f4fb3c01464508b11d03fe1f1b3aee7fbb497611eec3889eb7b6b5ff35d8910",
+   "afterSha256": "018f295723a7968ccefdb39f29239cc43a05cbf1599e425e1bbae7794ffda652",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Matractisztítás Győr | ECO Clean - Vegyszermentes atkaírtás</title>",
@@ -50444,8 +50916,13 @@
   },
   "matractisztitas-heviz.html": {
    "beforeSha256": "ab2b5b648a4d891950133626d4b0c9be2842298316fea6cc3940ba61604d4312",
-   "afterSha256": "239f2571a437d732b3439f2be4585eeb54b6395c5562fb048b521e4c68e4034f",
+   "afterSha256": "83ba4e91f63b5e033113625a21195cb4985042291fcb9daf70f62c5dde20416e",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      599,
      "allergénmentesítés tanúsítvánnyal",
@@ -50860,8 +51337,13 @@
   },
   "matractisztitas-kalocsa.html": {
    "beforeSha256": "754b3c5ca9d5d087ff4902d6479d4e368142739f49dd3f2c14cfded576228157",
-   "afterSha256": "564319e5e4027ae658598e3c4741e3f4f123ec0f81187fd3c43f8b3216241bff",
+   "afterSha256": "77a38d7e1b66cc1ace93d7d740f68ee5e73b4d28d621bf861323409f801f88b7",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      4604,
      "Teljes száradás után. Az időt a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja. Az ülőfelületet vagy matracot addig ne takard le, és kövesd a kapott szárítási útmutatást.",
@@ -50936,8 +51418,13 @@
   },
   "matractisztitas-keszthely.html": {
    "beforeSha256": "3c1121bfdbe2fbf891fe297bb124a75175297a441ef5138e12d995b5a43cb800",
-   "afterSha256": "378c7d7d213f9f95c4d27e0fc2bdb182c853c61f406bbd9827afb6c8fcfc51c7",
+   "afterSha256": "e5e154775c03d607ccc329d60aca9c7a8fd2df4e214655a329eb3c18592e61c5",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      611,
      "allergénmentesítés tanúsítvánnyal",
@@ -51352,8 +51839,13 @@
   },
   "matractisztitas-kiskoros.html": {
    "beforeSha256": "dbd9a1a7aaed592b5c812b562bfeebec06f24fbc48090e1b3fe8e56a9ed1a0e3",
-   "afterSha256": "9880118808f0eb697ddc6a21ac6e676e852e19b122786910e412d7d64061303e",
+   "afterSha256": "e5668a043896405a86fcef6d91dae58c9dadeb23ba7da9bb75669374b5f934b4",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      4615,
      "Teljes száradás után. Az időt a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja. Az ülőfelületet vagy matracot addig ne takard le, és kövesd a kapott szárítási útmutatást.",
@@ -51418,8 +51910,13 @@
   },
   "matractisztitas-komarom.html": {
    "beforeSha256": "cf78d4bfc50aa5f2f3f7708be10cb43f10671238c682741eee3ee29f444fdc98",
-   "afterSha256": "347ad945dcd2405057e26c11a01ae81d8dda165f417e26fc1e72a8f04e8e9119",
+   "afterSha256": "6d168484be33d2d2556e2ea4c487a9281a8fe09dbbe1863cf83617094d1ac121",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      567,
      "matracok mélytisztítása, atkaírtás, fertőtlenítés.",
@@ -51624,8 +52121,13 @@
   },
   "matractisztitas-mosonmagyarovar.html": {
    "beforeSha256": "37105cb0f94759fba300b43610af144c2b3cc9d6d02d0d718e6a8d658bfc92c7",
-   "afterSha256": "af3ec1999a7274def0c15157e4c5249cc90c434bd1d106657a84c07b938853dd",
+   "afterSha256": "c28081287b86a2fedf62eef3e019b1ac9eac2326afd374e4813ed19c315c16f9",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      591,
      "matracok mélytisztítása, atkaírtás, fertőtlenítés.",
@@ -51845,8 +52347,13 @@
   },
   "matractisztitas-paks.html": {
    "beforeSha256": "7348b0e6af9522fbaeb1076353b86ce20c57b1cf8ee8d38ee6ec9fbc2c1f648c",
-   "afterSha256": "626c60e2dff4f031d9aa6b628b9082e0f12a1daa500c5e4a0bb6a5689d88fc86",
+   "afterSha256": "34e00128b9c7b509a10e7936f570fe5d793c44de2d107b0060ba73ca295268d4",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      4579,
      "Teljes száradás után. Az időt a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja. Az ülőfelületet vagy matracot addig ne takard le, és kövesd a kapott szárítási útmutatást.",
@@ -51926,8 +52433,13 @@
   },
   "matractisztitas-papa.html": {
    "beforeSha256": "e4fc2d3c8683036ec7daff8633cb9234df3c6bffd347160346600c6c059bc89f",
-   "afterSha256": "497a5217f7a5ee3162f0bd4e6b887f4480012b98b366d95ab81eeb610569e494",
+   "afterSha256": "4c3569cac15ac2dbff61c46187e738fc014f2134de09749fcd68a6a577b7c890",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      558,
      "matracok mélytisztítása, atkaírtás, fertőtlenítés.",
@@ -52132,8 +52644,13 @@
   },
   "matractisztitas-revfulop.html": {
    "beforeSha256": "9feb8f44f9d95cbdc4649b3c763369cf24332ee526eb20cf8b3aaf250d459b14",
-   "afterSha256": "eb49327609cd4e77eedad90bda423c4c9b0d39f86770e6f6c3b62b7af1fbf2a8",
+   "afterSha256": "0fd267b4d30de10c9198d8c747b18acfd30de102b689c19b2fd648f0a2a5d357",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      608,
      "allergénmentesítés tanúsítvánnyal",
@@ -52548,8 +53065,13 @@
   },
   "matractisztitas-siofok.html": {
    "beforeSha256": "eb2bbdcf6e28fd171ad3d979029eeb6e5cf770213119378c0ffc19aa31e05006",
-   "afterSha256": "1a26cfe0f61ccffcd74297bc8689221a50eff952a80a11ebfef479c27a70cb4f",
+   "afterSha256": "db9d480320961c5770d971309b65a7d5e554d4f82a00ea9c21ba1b34ef011132",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      602,
      "allergénmentesítés tanúsítvánnyal",
@@ -52969,8 +53491,13 @@
   },
   "matractisztitas-solt.html": {
    "beforeSha256": "355c25c9a5d5da2157c82b66dbfbfd3acf3f05e2c22ab1f7ec1b8e03e61a5ad3",
-   "afterSha256": "4387a7fa72a5aeee75f7d2d7740e3019bcbf44bb4c3fe0e56f2d4b71ef5587eb",
+   "afterSha256": "2dfc4a45fcd79067da2b302efa98e86befc21115935bf2c34690d267749ab5a6",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      4579,
      "Teljes száradás után. Az időt a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja. Az ülőfelületet vagy matracot addig ne takard le, és kövesd a kapott szárítási útmutatást.",
@@ -53035,8 +53562,13 @@
   },
   "matractisztitas-sopron.html": {
    "beforeSha256": "d35b3e6f5c69b63403eb2d73a29fae04facde391c8ce9f3dc5b9ff7583396331",
-   "afterSha256": "851132385e85f194376c9c38114c679e046391e3954cd8750c34be2d4a23cdf6",
+   "afterSha256": "04ae9f0e73ad5817c43d87a67928b890ea4c601b44fb9747d9d6a50024daa9f6",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      564,
      "matracok mélytisztítása, atkaírtás, fertőtlenítés.",
@@ -53246,8 +53778,13 @@
   },
   "matractisztitas-szekszard.html": {
    "beforeSha256": "c8e2603c1ec8bd27eae162ba3d3673f177a8f9e74f42d0fac8dc6edcec4d9ae1",
-   "afterSha256": "077d70d91feb2c89f54e87130a1fe12883e48c29422386fa1f9ca952771dd02a",
+   "afterSha256": "c6d9cb69ba3edb3916408f45b80d8ba5bbb93de2b88b472497c54d4fb5f56ab8",
    "edits": [
+    [
+     281,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      4624,
      "Teljes száradás után. Az időt a szövet, a töltet, a hőmérséklet és a légmozgás is befolyásolja. Az ülőfelületet vagy matracot addig ne takard le, és kövesd a kapott szárítási útmutatást.",
@@ -53312,8 +53849,13 @@
   },
   "matractisztitas-szombathely.html": {
    "beforeSha256": "01ea17b7dc3592605a3267d85b07b286249394f44a34a673d16aa8e885940229",
-   "afterSha256": "3de5dd7a86f2b97ac6a6cd7a8802edbdd415ab75734dc988f8f956df5e297f02",
+   "afterSha256": "420c9b574a3b09303fc4da1e0f0b43aa95892ecee733d4e85b6bac30ace4f4c4",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      579,
      "matracok mélytisztítása, atkaírtás, fertőtlenítés.",
@@ -53563,8 +54105,13 @@
   },
   "matractisztitas-tapolca.html": {
    "beforeSha256": "ca3f43d2982cbe1b65a42840b2dc2f6875a53de7d6f14cdb603fb321c45151c9",
-   "afterSha256": "5e39cfca88170b8232b68769cff02f2d2376cf6c9c0c904bdba23e813044b144",
+   "afterSha256": "622ef24e8fd599dd8e96c1d72f01c735b8fa383e6b5491319a080afdb52c54e2",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      605,
      "allergénmentesítés tanúsítvánnyal",
@@ -53979,8 +54526,13 @@
   },
   "matractisztitas-tata.html": {
    "beforeSha256": "26719adac5b6436eb6e70e163d6edbc2863a06e264a9fdefe9cb027dcd449234",
-   "afterSha256": "343313849664a2acc7675610d37cd0948749ad409a8c62cfcfbdfee469cdf00d",
+   "afterSha256": "e52e78d61dabf37119c77ee3d6839c5c0de6a5141ad8fed4e20ad35fc411f7d2",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      558,
      "matracok mélytisztítása, atkaírtás, fertőtlenítés.",
@@ -54205,8 +54757,13 @@
   },
   "matractisztitas-tatabanya.html": {
    "beforeSha256": "7833068ecf87b5ee8360302798890dcf32f23684462d2871063f8d84eb1e13dc",
-   "afterSha256": "8a8911c62ff8d35408dd895165a3247f30ce84c10272b088f98dfeb2dfbc323d",
+   "afterSha256": "6f3c4084d0f23ad22176e894f19efe6d9bfa054f7397135bbdc345184b3b44f5",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      573,
      "matracok mélytisztítása, atkaírtás, fertőtlenítés.",
@@ -54426,8 +54983,13 @@
   },
   "matractisztitas-tihany.html": {
    "beforeSha256": "c28f57fad68f421b4080b6444655d3126d90040169bee29394a885e879e6efc0",
-   "afterSha256": "1e08463e99774c5338efff2bfb5905a92f1690fd247fbd5760a4b99d09bb08a7",
+   "afterSha256": "a72e691bdf1fe65ba08aa71ca6738145b54e7fc91277de79fdbbd04d661943ac",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      602,
      "allergénmentesítés tanúsítvánnyal",
@@ -54842,8 +55404,13 @@
   },
   "matractisztitas-veszprem.html": {
    "beforeSha256": "9785ca5e79840c06f5f27b39838962afd6c1dd73be58e20609e9f9d667733258",
-   "afterSha256": "3ecabdbf897e65db61933f6563d447ea1b3c1d0237d6c3f01b47b7d9907a5e78",
+   "afterSha256": "538c3fba3ae648d542901dcb29cb213d2659b074d83689e66ad270bba4abc366",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      570,
      "matracok mélytisztítása, atkaírtás, fertőtlenítés.",
@@ -55058,8 +55625,13 @@
   },
   "matractisztitas-zamardi.html": {
    "beforeSha256": "bf7fb839596a9a2c180e71b6c20ce8511e6dad0aab9cdd835f85b208573ba659",
-   "afterSha256": "fea8afbfdd89febc1d9614a604b532841120f40a15ab52935d86723df41d16e4",
+   "afterSha256": "a4de88f94f5120f10c1702e1eb9504165ed100c7c01210f1e675d5bd9310a5b0",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      605,
      "allergénmentesítés tanúsítvánnyal",
@@ -55606,8 +56178,13 @@
   },
   "megrendeles.html": {
    "beforeSha256": "e58d8fc281e056b14f6ffb30711bfa18f3d486c87e761146d01966cfdb045395",
-   "afterSha256": "369513d1bafb409a42a88ce54fb7e7f644f9078c78dda16d59d1c23832cdd487",
+   "afterSha256": "9496ae57933b7e9ce62175e817413060262674fabbfc678f2b54f8278185fd66",
    "edits": [
+    [
+     78,
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\">",
+     "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1,viewport-fit=cover\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      755,
      "ui/design.css?v=801f2f4ea2dd",
@@ -56460,8 +57037,13 @@
   },
   "szonyegtisztitas-badacsony.html": {
    "beforeSha256": "7bdff17c9829e0e723d146712137f606143071806fe7bc54782f65a504693d5d",
-   "afterSha256": "dcdde620223858457a7504f360d7e7cd70d395ab48aca578b661c1e0c8d2dc89",
+   "afterSha256": "52fbd160115e9d0f5242af2c0374ce056838c41ea6732e1bfc2205c0319f547c",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Badacsony | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -56976,8 +57558,13 @@
   },
   "szonyegtisztitas-balatonalmadi.html": {
    "beforeSha256": "e1e3c1b438211454ad496c9f168b866c7079dacb2cc7da54a6be95d29830de71",
-   "afterSha256": "9581a618b47cadade75c3b394deb34cdb33b42f10ec5a45dcbf7b6577b1ce424",
+   "afterSha256": "1fa69faf3b1c00ece853c1dd73157028825c00a9593e102056462d247e2e74ae",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Balatonalmádi | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -57492,8 +58079,13 @@
   },
   "szonyegtisztitas-balatonboglar.html": {
    "beforeSha256": "42d87f995388395994a7dec27e97e77321318d86542d3cb997de9dffd220be10",
-   "afterSha256": "d8a1be70c8e98442e04432ad51ca7c254de5475f7c285f5cf1dd405a08515738",
+   "afterSha256": "2462f93c2ced25e8510b38fe18d8268159761d14016c5f56bd73ee5df123e7bb",
    "edits": [
+    [
+     285,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      358,
      "<title>Ipari szőnyegtisztítás Balatonboglár | ECO Clean</title>",
@@ -57648,8 +58240,13 @@
   },
   "szonyegtisztitas-balatonfoldvar.html": {
    "beforeSha256": "0c23f9becc506b639f6a001cb594227be4c00346cc24332397e5965f296a9efd",
-   "afterSha256": "1bd0e36ae07f139fba46b3a6ea765cffc24e29c6a3efca6fed142bcba4d4aa6e",
+   "afterSha256": "7b0554a3359fba150e0182e202fa71a7aa3063dc74b8220288b0ad4d243241ad",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Balatonföldvár | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -58164,8 +58761,13 @@
   },
   "szonyegtisztitas-balatonfured.html": {
    "beforeSha256": "391c551a7d63dfd7b54a499e147247cb8e4981313acada16afe8c51eb4ed26d5",
-   "afterSha256": "757fb5ee57413a6a362fbc03263e0b9f16a6b30dc26bf09e38db9aa867894c04",
+   "afterSha256": "fbd4f8b6315cf7549749c2279cc2348adab4d755ae4cd80d7c886c618b0bb3b8",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Balatonfüred | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -58680,8 +59282,13 @@
   },
   "szonyegtisztitas-balatonfuzfo.html": {
    "beforeSha256": "0779ae30fc98db44b259ac0dd6e52bde284ba35d347c6f523304f71eb0fd05d6",
-   "afterSha256": "a85d2d51b7192d015a0102fe93f360832c12f80c5fd163a9726f3c14a64c48fa",
+   "afterSha256": "2697fafe3575cee6990f94a8722249901df6f58995dca85d32c0144a06fe3575",
    "edits": [
+    [
+     285,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      358,
      "<title>Ipari szőnyegtisztítás Balatonfűzfő | ECO Clean</title>",
@@ -58836,8 +59443,13 @@
   },
   "szonyegtisztitas-balatonkenese.html": {
    "beforeSha256": "f3ccb86e96515056d349a879d955fb4c08a268ace61e8dae926685939b033444",
-   "afterSha256": "aa41f8cf6d13a05c6213d25d52326a3b65d6c7c95726cfa732cfee9d6c27a263",
+   "afterSha256": "5c0d0e06f405383e799dd860166ea6ed703a1cfd18bf2981e635fc4cf7866861",
    "edits": [
+    [
+     285,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      358,
      "<title>Ipari szőnyegtisztítás Balatonkenese | ECO Clean</title>",
@@ -58992,8 +59604,13 @@
   },
   "szonyegtisztitas-balatonlelle.html": {
    "beforeSha256": "eebdc9bb6a4ee4b94e481267faea1d15644270adeed717ae2d391876ebf8936a",
-   "afterSha256": "6e7d2d5521fe51ce45c229195ef2217cc5b75b40f8f67634f9165b8f64a15908",
+   "afterSha256": "f5464e1a31f113c3b6c4db5fa270e9e068e768b733bdc9242630ee1ce37bbd71",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Balatonlelle | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -59508,8 +60125,13 @@
   },
   "szonyegtisztitas-balatonszemes.html": {
    "beforeSha256": "65af3cccdf4ab5638a1d3591558ed85a4b3945bcb2e488108725e4c056e820c4",
-   "afterSha256": "adc14863905bb9de4120c3443e082837e355377ec1902cf69fb6582da0477f5c",
+   "afterSha256": "0b4331397a4a69f44700a9cd1cc27a1db590547bed921459a61f0fa6bfc4b1a3",
    "edits": [
+    [
+     285,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      358,
      "<title>Ipari szőnyegtisztítás Balatonszemes | ECO Clean</title>",
@@ -59664,8 +60286,13 @@
   },
   "szonyegtisztitas-fonyod.html": {
    "beforeSha256": "9b243ebbdd126a4f72e4775ad3bdf0567924428967509ec98fe54e6d6133114f",
-   "afterSha256": "01cadbf2ebb66a3c59c51121e62ef4eb00624a0544b95d2773db92325b513c19",
+   "afterSha256": "139bb3748c558dc37e64e3111149929a5c92969a73d904665fc38828ef614114",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Fonyód | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -60180,8 +60807,13 @@
   },
   "szonyegtisztitas-gyor.html": {
    "beforeSha256": "081877c8ac4ac736ca284323e4f746e56aae7a7780544fab1a77c82901dcf353",
-   "afterSha256": "7cb5d5326aa4ec71e008d8af5c2f516785ae4628a1aed500ad3b94b248b7764e",
+   "afterSha256": "f164bea95ece4d1cbe9ab21cf86d0690fbe14a12f00405dd17b75c9c1ca58ed5",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari szőnyegtisztítás Győr | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -60346,8 +60978,13 @@
   },
   "szonyegtisztitas-heviz.html": {
    "beforeSha256": "6ac76b2b14f82ddbcb57301faa358f1abeca7663e873c981880180f16f9950cc",
-   "afterSha256": "8e2a27f3e4bc4d721ca44d1cca86ecf349a9c05130a5c05ea0b6a5555101141c",
+   "afterSha256": "63f63b2db21e4f3313f2343f3918da76959e29b8c2e63fe66ebd375e52b70315",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Hévíz | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -60862,8 +61499,13 @@
   },
   "szonyegtisztitas-keszthely.html": {
    "beforeSha256": "02d5f2135994db9976b4958f400cb12da5307b2ae95547298ef5826ef143082c",
-   "afterSha256": "7951f638495ed41abe9047fc9dcb9013f6cd99cec01d14eff5013c9c4f8331c6",
+   "afterSha256": "7c7da5bf3b8c53024b264454edec8e72f53e75af236fe07e60cdadffe3043ec0",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Keszthely | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -61293,8 +61935,13 @@
   },
   "szonyegtisztitas-komarom.html": {
    "beforeSha256": "e09be29858be00f512e379348d2d6658dee81cb47a5e534d0d9a75e3e36cee3d",
-   "afterSha256": "ec6a5eb09ae1c66a21282eb5e1ef8e623d71d9bd73ce0979d3c16b64916889b5",
+   "afterSha256": "b4606e12a13d567f42c8c9001ee2dfe4809021dfdf703560707e84a54e8a082b",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari szőnyegtisztítás Komárom | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -61469,8 +62116,13 @@
   },
   "szonyegtisztitas-mosonmagyarovar.html": {
    "beforeSha256": "33ab42fa32ed11b179961a50f85487ecdec3ea0fab9dd8d4615e66a60b8caf23",
-   "afterSha256": "3d874f25f78d766978fc935cdfa67ab8f70a897e94bb3473149aa9c6bc83c1e6",
+   "afterSha256": "945418925bfc8c9ab536ada512119ea00edb32fab17b319fe6128771806c6f4a",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari szőnyegtisztítás Mosonmagyaróvár | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -61645,8 +62297,13 @@
   },
   "szonyegtisztitas-papa.html": {
    "beforeSha256": "a8fe6473efc1951fbbb11b5b10005ee4127f43e757c234937f8d19e3a32accc5",
-   "afterSha256": "14c5fe10a8f0b88f94a1c01b95e431fd0d3d0bdd5ab3edde09d364e9e5f7a330",
+   "afterSha256": "ed6eb53bc5599ad90d31c9b797c976da7c58d8ba3d5380879f144799433da713",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari szőnyegtisztítás Pápa | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -61836,8 +62493,13 @@
   },
   "szonyegtisztitas-revfulop.html": {
    "beforeSha256": "e4267f5ad73450403dd3af09382abb2d97970cf76f72d7c45907be849311d349",
-   "afterSha256": "52f5a3f55d9896201aec6c91b8d5bff5c39ba135b76d1811abab4ae2af4ead60",
+   "afterSha256": "3aa2b8e6c592f6f1b5bbb29119b115a8a6a571395f3859e4e0b39ea8b0473d14",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Révfülöp | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -62377,8 +63039,13 @@
   },
   "szonyegtisztitas-siofok.html": {
    "beforeSha256": "3c679eaca1abad43c6822e17946b71441ecf038e3cb2881fb6b77c88e320c250",
-   "afterSha256": "8b33d952288f9637054919b5dbb046565e99d5d86ed4aba10e7459d6388d4288",
+   "afterSha256": "8310ce27cb93b9bf7f4e32a2ba3dac1f201dde6a66c13817b5c1a1ebd3476985",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Siófok | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -62903,8 +63570,13 @@
   },
   "szonyegtisztitas-sopron.html": {
    "beforeSha256": "749268053d7390bf0673e2e334c9b7e5a1c40396b6202f24757dc83b5055a9d5",
-   "afterSha256": "13d21180a6a5e2b5a8812db108f9063605a908e99a5bdf3baf34a6031ed7bcf5",
+   "afterSha256": "d8e8002a3a4e9f415c24feacdff5d8e99ed4086d7288b6068212ef657d64c76a",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari szőnyegtisztítás Sopron | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -63054,8 +63726,13 @@
   },
   "szonyegtisztitas-szombathely.html": {
    "beforeSha256": "6a386121ede38d3adad911971865bae2135fe882ce160b4f7cc057a83af29c39",
-   "afterSha256": "1903f68fcbe36895ae67da9e98f6afcd9f767100f0636c7ee5a5f3face1caf37",
+   "afterSha256": "e139c6d01440e4e80746e335f21365b630e750438a73636990fb14699dd1be48",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari szőnyegtisztítás Szombathely | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -63235,8 +63912,13 @@
   },
   "szonyegtisztitas-tapolca.html": {
    "beforeSha256": "2df568c03bca2edd8e2b8237bed3c748f76662e8ccde7bcc7a7cfa504415d7d0",
-   "afterSha256": "a52fd0db8dddbc1244f424fa99f6ada706d0002176ae6ea5f9aa41ac1b4b852f",
+   "afterSha256": "d190559f04be377843200fac73d5cd1e8d691e7ddb88c7734a8b19a435576d87",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Tapolca | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -63751,8 +64433,13 @@
   },
   "szonyegtisztitas-tata.html": {
    "beforeSha256": "e2f4c8875f9c40533502e6a048adfaf1c6c878350450809117d4e5d1c00b4fb9",
-   "afterSha256": "c6ec5ab96617ed72161893a18ee8aa0d7197e524704f28580570823f76ee3015",
+   "afterSha256": "ed021988e7b290a0ca3d5af260f17681b383f18efeb9118ee9684b9503bcd5a8",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari szőnyegtisztítás Tata | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -63927,8 +64614,13 @@
   },
   "szonyegtisztitas-tatabanya.html": {
    "beforeSha256": "3f6eeb8ef541479ee2b4394e3f9fd3de6490b6997471386ee8bd29bd524fc0d7",
-   "afterSha256": "1db23f0f14f3a3cfc930727a8f007f7b4a541f6671cc0f6d83a5b446a6241c39",
+   "afterSha256": "36848f3ed00abc2857bf18e9120de89c4ca6733791ec2352ecfd21a15f1a4e4c",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari szőnyegtisztítás Tatabánya | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -64103,8 +64795,13 @@
   },
   "szonyegtisztitas-tihany.html": {
    "beforeSha256": "a4e010f28948f9d890feed73b6dd3a067b6226bd63ab7452ec0106842ba8ab79",
-   "afterSha256": "32ac923ad75c591fc14f377fbe15dd87b3caffd687705879bb994c3bbc4f7e57",
+   "afterSha256": "b499e2c556dfe3f42ad079ca3d3d09e453fba57b3bece4b6548d5b239f40e5b6",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Tihany | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -64619,8 +65316,13 @@
   },
   "szonyegtisztitas-veszprem.html": {
    "beforeSha256": "57ef49f8913333fbebfe43c0c13f2b1d3c0b2b6a6431522c7f4057a16b4a9290",
-   "afterSha256": "393bc39902ca7a2d07a1b33fca235b0a39f466b8d6b6aa0b658a182db08265dc",
+   "afterSha256": "b240f7f8d777107aeec68bb70a76cea0c75c29727e2ada6a6ad9a30981ba1187",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari szőnyegtisztítás Veszprém | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -64800,8 +65502,13 @@
   },
   "szonyegtisztitas-zamardi.html": {
    "beforeSha256": "612909d7be44ff5660b13761be044ad9fcc0d1f2379c327247e770bae14107db",
-   "afterSha256": "f47745ef6763bc3730444ee31729f5a2b3cc564722a99e529aeedab33448cc5a",
+   "afterSha256": "4e7436605e703982e1bcc107f7fe722d073f899b784057fd1f3f1cd8224006ab",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Ipari Szőnyegtisztítás Zamárdi | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -65316,8 +66023,13 @@
   },
   "takaritas-badacsony.html": {
    "beforeSha256": "d2982a9165883c6adfae82c2ecdb46fc9750c7e61970e683f12bc573647f8adc",
-   "afterSha256": "c00b37e5d7a0710f92aabbd6044e1c695a04fbaa1d9eadff37b423d82e1b629d",
+   "afterSha256": "63d5cd54e02a475aedacff34145f2442035b6cb6f84d7297f3b19bd4a732048c",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Badacsony | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -65812,8 +66524,13 @@
   },
   "takaritas-balatonalmadi.html": {
    "beforeSha256": "6b71ac0599b23831a5b86d43d699e603bf75a31d2d8b5a74a8276337bab6c99a",
-   "afterSha256": "35082850efe36f524a5b85c475d2ada8c565c0c88eb45112df5a6f21bba2073a",
+   "afterSha256": "abb83250f5ae4885488c04002802e33c89e2f16cc7a5ec4fae7af7247999a0d9",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Balatonalmádi | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -66308,8 +67025,13 @@
   },
   "takaritas-balatonfoldvar.html": {
    "beforeSha256": "2eb7094625391a6885cbfc0dea5d3c311624915cbce0dff3436428bf6f1d0e15",
-   "afterSha256": "837d4588f22db6bcf59a05974ef19be24c4bdb469ed85b26713f9b6183087d96",
+   "afterSha256": "d797f452313b107ccbadff836a9fef3c2827cadc9df0f5dcbb5afdad202ff1fd",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Balatonföldvár | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -66804,8 +67526,13 @@
   },
   "takaritas-balatonfured.html": {
    "beforeSha256": "dda69f41b070efa5cae43fa5f4e75ec31d6a84d2134933e8eadf77985b38d343",
-   "afterSha256": "23856ee1cf2af48043ee8cf06d7129bf3a43eb0fa92aff66fa2def1d6f33ff65",
+   "afterSha256": "72f021a3d1b4d9f215b3b8e3ca7e4199ed5addbaab2e10d376fca92ef7d5055f",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Balatonfüred | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -67300,8 +68027,13 @@
   },
   "takaritas-balatonlelle.html": {
    "beforeSha256": "977560ff75ad988ca4e56efa25caa8f9c307ee6712b904088733bb029c03470d",
-   "afterSha256": "059351b1160d08631a124ea49fa083bfb187b97d3db889f79a5dea56a63be140",
+   "afterSha256": "f72e9667fcaf2e33c98b1444f6be880f01b0563fedeee236b4a61232a65d1998",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Balatonlelle | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -67796,8 +68528,13 @@
   },
   "takaritas-fonyod.html": {
    "beforeSha256": "40b33fbeffa011076c4961d6d9ec5d521897aa14b0ef8afd6480122d1325729d",
-   "afterSha256": "95a26312f60505c72ed7d505809500ab9c7828589b71be3df7a8dada358c00b8",
+   "afterSha256": "efc8bad972bca11d769543d56e274cf29052c63e4dcdad34e7f8ce7784e514ea",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Fonyód | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -68292,8 +69029,13 @@
   },
   "takaritas-gyor.html": {
    "beforeSha256": "60f945ca26d0862187ad59400011c25728ce3027eb6f7ea7df221d8ade22c865",
-   "afterSha256": "5190c3ef860a70548e6f36ddc0d586e92a37ba61654bedcd2d3bceaff2dd913d",
+   "afterSha256": "12026ef9c4014055ed16a4396f2f3aa6d1aeea11308386f92d882b068fe37a01",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari takarítás Győr | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -68393,8 +69135,13 @@
   },
   "takaritas-heviz.html": {
    "beforeSha256": "f75747f25046e662a9aa0e2e95aaaf50b0d7392c3f9b86d7153eb5cf164f74c8",
-   "afterSha256": "90aae5098a182765e494667bf5b49468ab9cfb69211a64ad5a1a3d8d45865234",
+   "afterSha256": "4df4dc38c20ee0af91d58321da75904913c4b8d2e0202812c66950ad82409b44",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Hévíz | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -68889,8 +69636,13 @@
   },
   "takaritas-keszthely.html": {
    "beforeSha256": "f4dc7ab09e45847ca25380d63ccf2135a5a3930756e4fab94ba59a4644bade46",
-   "afterSha256": "11b67dea948913b64e19421c51ab69119e61b5d6e094d8ba0b67bcc848bbaf28",
+   "afterSha256": "c0da7c194862e380bac2dde9f6a94570ad84dd5ac5f71dcbd43a54274e7bc4fd",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Keszthely | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -69305,8 +70057,13 @@
   },
   "takaritas-komarom.html": {
    "beforeSha256": "31323fdb705c4afc1a79687401a2b00bcc21a6f8351ab7b580f7ad01508a0325",
-   "afterSha256": "654f49a6acfc59a62d31fe4c4f4274328d896a988f058db37759e151aa159f86",
+   "afterSha256": "e8b187ef54b955768d83613d1e1f0576c80d01db681b0b1572762dc393defd80",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1885,
      "\"reviewCount\": \"209\"",
@@ -69386,8 +70143,13 @@
   },
   "takaritas-mosonmagyarovar.html": {
    "beforeSha256": "33f84c283366c07d04890d825fd98ac79d3b75f63534d7c2774f6727c4e23adc",
-   "afterSha256": "cb3fa8eac1f7fb8e36c64bb1f518c90c490c1d31bcfe9db21acd3f88e9094369",
+   "afterSha256": "7b2175986b184e69b0dde17493be9d035cce00ffebd9e2ba54547274b8327995",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1972,
      "\"reviewCount\": \"209\"",
@@ -69467,8 +70229,13 @@
   },
   "takaritas-papa.html": {
    "beforeSha256": "b0e4177113337db59d0eecb1db2dd5af094a5600f8a42cbe3cfc5a24af0a8169",
-   "afterSha256": "7bf7a5c59677286ee6bf6dcfdbe180e402d2c3d4f83ebe03b1aa7876bf2a3483",
+   "afterSha256": "29cdef692f29813c729c3376dc2aa9bb5a6314aefc56e3a28c475a2c6cc1ac3b",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Ipari takarítás Pápa | ECO Clean - Vegyszermentes tisztítás</title>",
@@ -69633,8 +70400,13 @@
   },
   "takaritas-revfulop.html": {
    "beforeSha256": "42abf1039e47b2af9517bd7b4fee9cdc7c35b3d7d36a3dba70463825688eb3cf",
-   "afterSha256": "855fd695f9c3f15d5e81c449aa9afc1d42ac6eb913061524f6d96043c3dcc9c9",
+   "afterSha256": "63593b569ef807124f21dac28d7d9c12f273a2a0137fe2db419d8a531eff7e04",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Révfülöp | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -70149,8 +70921,13 @@
   },
   "takaritas-siofok.html": {
    "beforeSha256": "fb1f211abda362f3a967e5160d808ac235a0f5d4af18e036bcbfed95f4b83e77",
-   "afterSha256": "4c913243ed1b49af76bc095ff8c21155a7f81f4da00783bc9bdfe34640151cc6",
+   "afterSha256": "a813bee25ed2a5b824a0fa76b1075be6de7ea85cbcd747164b95a58247a549b2",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Siófok | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -70650,8 +71427,13 @@
   },
   "takaritas-sopron.html": {
    "beforeSha256": "70f61bfc36a58de87eb01b398b0bbbb695cfa1ef06453ddc61236d78a59621c0",
-   "afterSha256": "deea8ccd376221308e8b1b26ea432f6d486aaeefb164fd8b02a6f372f2c03e16",
+   "afterSha256": "afced1bcfc48b63d74b1a72a736f54780d471006ed185ff029837018094fe638",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1874,
      "\"reviewCount\": \"209\"",
@@ -70731,8 +71513,13 @@
   },
   "takaritas-szombathely.html": {
    "beforeSha256": "fae84f341f7d41c79a9ddf9266e577b7f4dbfb7800d08a4826a6bb57756b2bef",
-   "afterSha256": "3a3684741e17e9c1bcc5fee015a7f55ee6cdfaab9858a6709c79bde162f6c073",
+   "afterSha256": "d1b1ced5d398bfe542e2c7ea79e3043c2c8c8a7990fff48aeb365ebbc8bde188",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1928,
      "\"reviewCount\": \"209\"",
@@ -70812,8 +71599,13 @@
   },
   "takaritas-tapolca.html": {
    "beforeSha256": "61a86485c50dcc394dd87567e669efe8ebe1e4dc359f9da304d60c5af080f388",
-   "afterSha256": "4e4d710ba97ce2b3b5abca94f6aa5a9dd3e1366f74b731a8fea2cd35f9661fb4",
+   "afterSha256": "ac353d1ed6fbc7bb4368ddf6eed17e84d9f10ab4e20ab79a8c92fc55ef510d5a",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Tapolca | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -71308,8 +72100,13 @@
   },
   "takaritas-tata.html": {
    "beforeSha256": "2591b96bc1634d68e7e8200f4fcf64feb39ab484fcf56580be53ee52ba33de76",
-   "afterSha256": "c7b225751ec7d0bce28ce7cf5478c9c7994af26ec73b2813945b414abd3db018",
+   "afterSha256": "3afc55ef0db578f4e5c1fc896e3b35409b27e12d1d08f0fcabab8b0a4883ca0e",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1850,
      "\"reviewCount\": \"209\"",
@@ -71389,8 +72186,13 @@
   },
   "takaritas-tatabanya.html": {
    "beforeSha256": "ca39d335605a788bb7d36babc5e4745e7091eff210a38db9fe927af06d0428d9",
-   "afterSha256": "c360a9c2985060d3abfe0154d11462c1f2cc537d60b1323d4cdac4a33827857a",
+   "afterSha256": "f82382fa6b4696481dd2416589de1cc1d6675559a0b0cc2b3b4645f2250fbd88",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1905,
      "\"reviewCount\": \"209\"",
@@ -71470,8 +72272,13 @@
   },
   "takaritas-tihany.html": {
    "beforeSha256": "a44225458709a983f2abe6200688873f24464daf08232807f22393892985e816",
-   "afterSha256": "8262ec1719eab07345ab40b0e2eee899a49b77e420cf745a57ce59062ae3fbaf",
+   "afterSha256": "de63fe031ae1f6492ba513a9b71cf583140949dd6bb83603d806fce73609edf6",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Tihany | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -71966,8 +72773,13 @@
   },
   "takaritas-veszprem.html": {
    "beforeSha256": "63e043f5d0893fc6c6f7e5a676a22c4a7ddc04ea3ab79b82ed5aa62b81da9687",
-   "afterSha256": "7cfabaf097baa52276a4967489b3ba625b32e0a47650be7dbdd34f2871902abb",
+   "afterSha256": "2e0c768d986bda2b280880015f8cbc6fca3f3f5692cde29c0cbd3eac3910e67a",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      1896,
      "\"reviewCount\": \"209\"",
@@ -72047,8 +72859,13 @@
   },
   "takaritas-zamardi.html": {
    "beforeSha256": "98ed1671072a5743d9725ea0bcf73635a2a6312719339aa9d693a8eae44ccf53",
-   "afterSha256": "57760634dc838decbc7737b8f64022c269d01cc4b5fb532aacda3ff31f9261e0",
+   "afterSha256": "1574000c781aa256dc4112b24b35e4cef97d7934cb3cb90e68fec9571ca791b5",
    "edits": [
+    [
+     291,
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">",
+     "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>"
+    ],
     [
      366,
      "<title>Prémium Professzionális Takarítás Zamárdi | ECO Clean - Vegyszermentes Mélytisztítás ⭐ 5.0</title>",
@@ -73748,13 +74565,13 @@
  },
  "added": {
   "adatvedelem.html": {
-   "sha256": "224364394cb559e23aaec9160861219a077fbe911719e24eca503099f6691277",
-   "bytes": 20757,
+   "sha256": "2b1fbe08003b5f93a60033d277b363d4947cac1c0fd2d76fed8811f616ba608f",
+   "bytes": 22619,
    "source": "release-support/site-fixes"
   },
   "aszf.html": {
-   "sha256": "aa5b285a3a38a7c9035da8869cba19ed9eded0684012cf28a6278135076214fa",
-   "bytes": 18320,
+   "sha256": "a1929514adccd873745e701d4fed11d00869cd010e6fe8118c0c65c23a388302",
+   "bytes": 18386,
    "source": "release-support/site-fixes"
   },
   "en/privacy.html": {
@@ -73825,6 +74642,56 @@
   "assets/window-storefront.jpg": {
    "sha256": "a2d9820ba22051970ccae60299d9f731587da91c7c426d1caae5e5f3f27bf893",
    "bytes": 278962,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/LICENC-elevenlabs-client.txt": {
+   "sha256": "0bfed2a2aa8d106bdb144f55416e193450fbc1e1b3257e3852bc64418069de5a",
+   "bytes": 1067,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/LICENC-libsamplerate-js.txt": {
+   "sha256": "69f1609423518937e0c70baade7a15e4eaaaee7109a8b0e793733b0f89ec6f72",
+   "bytes": 2497,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/asszisztens.css": {
+   "sha256": "94fc4b5deb4a5fba6c2acd65aaee20d9eeab4c12fa78a09dbad95a35b485558a",
+   "bytes": 8283,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/asszisztens.js": {
+   "sha256": "c9cdc3c37487d9990fd575af852f4d921241e2753992c907d390ecd9ec76eb8e",
+   "bytes": 16451,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/audioConcatProcessor.js": {
+   "sha256": "08b6ef29d021e1147e2abf11b25f797710c66780b740b83db2d8876986c3ef70",
+   "bytes": 3660,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/gespraech.js": {
+   "sha256": "fec50ae73775bec5103a18fdbb9e0c396f22edac6391153faf7a43f811ff9665",
+   "bytes": 687503,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/indito.js": {
+   "sha256": "3db06d13a532ae0ccb8d666b8c5f0fa6a35bb5bbd3b8869f538e64f212b25522",
+   "bytes": 4998,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/libsamplerate.worklet.js": {
+   "sha256": "ca6e162f194d3ee5a2d2cd3c3b49641d31e56845aeae507feca1cdf8aa8116cb",
+   "bytes": 2016428,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/motor.js": {
+   "sha256": "ac673c7de1083360557371c6aa2298eda77547e5bcb7a5650c2fc3efb263656f",
+   "bytes": 20213,
+   "source": "release-support/site-fixes"
+  },
+  "asszisztens/rawAudioProcessor.js": {
+   "sha256": "f882535462a5239d65b80dfe9dfb9ba2c67bedc4b087f42ee9433f487cec0326",
+   "bytes": 4692,
    "source": "release-support/site-fixes"
   },
   "eco-loft/7b10adb7623b/MESHOPT-LICENSE.txt": {
@@ -73958,8 +74825,8 @@
    "source": "release-support/site-fixes"
   },
   "folt-sos.html": {
-   "sha256": "58331bddfd35fe1782b6c17a826e1ef7215fd9399fd5965830c2941c1e1e3038",
-   "bytes": 40206,
+   "sha256": "062afe95ebacc83f1e55f5887ad198a42a2256c41d604ba0b0fbbbf6491310eb",
+   "bytes": 40272,
    "source": "release-support/site-fixes"
   },
   "img/kanape-csuszka-elotte.webp": {
@@ -73978,43 +74845,43 @@
    "source": "release-support/site-fixes"
   },
   "januar.html": {
-   "sha256": "c559d1405e95f47fb0c53ffdd7b93e1dadc6c023bc953893e490657467c27502",
-   "bytes": 19719,
+   "sha256": "6b319bf7b6b9e54b4c90b9dff5fcac54e5003a649d1fcab5dfdaea77077c7f1c",
+   "bytes": 19785,
    "source": "release-support/site-fixes"
   },
   "karpittisztitas-ajka.html": {
-   "sha256": "2781dbb1728dd9f2f82ec48333c765d0b782feeaaa6882be29625696fd18778d",
-   "bytes": 10233,
+   "sha256": "ab235773e999ff0b06d59b70dcf3117c7dbf64c56176a02fe2e36b394502463a",
+   "bytes": 10299,
    "source": "release-support/site-fixes"
   },
   "karpittisztitas-csorna.html": {
-   "sha256": "9cc22ccb2d21875e4a3ac5373a5c9efe8e7abba7f1fab9083c378c305a41d82e",
-   "bytes": 10444,
+   "sha256": "df41f190bc9ac148de98cfa8c45eaa66f5ea07d1e201dd9d310bc883a20618fc",
+   "bytes": 10510,
    "source": "release-support/site-fixes"
   },
   "karpittisztitas-fertod.html": {
-   "sha256": "fa5b7471826c9a283e7abc75655c490dabae81ed093df6e058f89375c4c3ba54",
-   "bytes": 10377,
+   "sha256": "4e3a1f72ccd75cbdb993fed12d2992314ddabc7ca9ccf91c019a56c96eee2f82",
+   "bytes": 10443,
    "source": "release-support/site-fixes"
   },
   "karpittisztitas-kapuvar.html": {
-   "sha256": "aca0903912a7d0a98e9c0193510a6cdb8a908bc66d1f0c5768912051a4accfec",
-   "bytes": 10385,
+   "sha256": "3ac3ffd124a83cecbbeadedb5f8339d3149e1dfb637ac9dc7eb650db44debbd6",
+   "bytes": 10451,
    "source": "release-support/site-fixes"
   },
   "karpittisztitas-koszeg.html": {
-   "sha256": "c9522b662829d4b06fac4ba4848de5c3e23ce45fe8499de755e354e365a0108d",
-   "bytes": 10469,
+   "sha256": "471d9702d6d98cb4215e5a7f10cf007eba195b2be80792e1cce5c66de994239f",
+   "bytes": 10535,
    "source": "release-support/site-fixes"
   },
   "karpittisztitas-sarvar.html": {
-   "sha256": "34889e762d0daae5d7b2c56015692ac32721d319d1ca7ce256a2a6be973036c9",
-   "bytes": 10473,
+   "sha256": "af167126044f48cd1de8c646a47dede0485ef4723c5260e1b8a2d7e5dae73fe7",
+   "bytes": 10539,
    "source": "release-support/site-fixes"
   },
   "karrier.html": {
-   "sha256": "290ab68b8d4e4f5437899beaff0f599f09a0eddd44c7f84fb6195636aff4e0c6",
-   "bytes": 11533,
+   "sha256": "71dd2d2708ba2b0d51be541b74e15b163e20c5f6265bbb587367de256b8b74f5",
+   "bytes": 11599,
    "source": "release-support/site-fixes"
   },
   "korzet.css": {
