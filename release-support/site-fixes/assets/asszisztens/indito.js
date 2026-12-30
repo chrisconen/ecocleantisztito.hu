@@ -25,7 +25,7 @@
   }
   document.querySelector('.hero .hero-subtitle')?.after(gomb('eco-hivas-hero', '<span><b>Inkább beszélnél? Hívj online</b><small>Ingyen, a böngésződből. A digitális asszisztensünk azonnal felveszi.</small></span>'));
   let kesz;
-  const tolt = () => kesz ||= Promise.all([['link', { rel: 'stylesheet', href: cim('asszisztens.css?v=2') }], ['script', { src: cim('asszisztens.js?v=3') }]]
+  const tolt = () => kesz ||= Promise.all([['link', { rel: 'stylesheet', href: cim('asszisztens.css?v=2') }], ['script', { src: cim('asszisztens.js?v=4') }]]
     .map(([tag, p]) => new Promise((ok, nem) => document.head.append(Object.assign(document.createElement(tag), p, { onload: ok, onerror: nem })))));
   document.addEventListener('click', e => {
     if (e.target.closest('[data-eco-hivas]')) tolt().then(() => window.ecoHivas()).catch(() => { kesz = null; location.href = 'tel:+36702408141'; });

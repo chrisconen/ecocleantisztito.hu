@@ -50,7 +50,7 @@
   const zeige = name => { d.dataset.ansicht = name; d.classList.toggle('eca-spricht', sprechen); $('karte').hidden ||= name === 'vor' || name === 'zettel'; };
   const zurueck = () => { zeige(sitzung ? (sprechen ? 'anruf' : 'text') : 'ende'); ganzNachUnten(); };
   const neu = (tag, props = {}, ...kinder) => { const el = Object.assign(document.createElement(tag), props); el.append(...kinder); return el; };
-  function blase(text, wer) { verlauf.append(neu('p', { className: 'eca-' + wer, textContent: text })); ganzNachUnten(); }
+  function blase(text, wer) { text = text.replace(/Ek[óo][ -]?Kl[íi]n/gi, 'ECO Clean'); verlauf.append(neu('p', { className: 'eca-' + wer, textContent: text })); ganzNachUnten(); }
   const kontaktLinks = text => {
     const t = encodeURIComponent('Szia ECO Clean! ' + text);
     return [neu('a', { href: 'tel:+' + TEL, textContent: '06 70 240 8141 hívása' }), neu('a', { href: `sms:+${TEL}?body=${t}`, textContent: 'SMS küldése' }), neu('a', { href: `mailto:${MAIL}?subject=${encodeURIComponent('Érdeklődés')}&body=${t}`, textContent: 'E-mail küldése' })];
