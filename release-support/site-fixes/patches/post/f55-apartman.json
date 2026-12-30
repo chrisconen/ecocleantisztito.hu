@@ -1,0 +1,8 @@
+[
+ {
+  "glob": "sitemap.xml",
+  "pattern": "(<url><loc>https://ecocleantisztito\\.hu/ablaktisztitas-heviz\\.html</loc></url>)",
+  "new": "\\1\n  <url><loc>https://ecocleantisztito.hu/apartman-karpittisztitas.html</loc><lastmod>2026-12-30</lastmod></url>",
+  "why": "F55 · apartman kárpittisztítás oldal"
+ }
+]

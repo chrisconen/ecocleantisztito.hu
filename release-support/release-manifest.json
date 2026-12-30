@@ -15578,6 +15578,11 @@
       "bytes": 156027,
       "source": "android-chrome-512x512.png"
     },
+    "apartman-karpittisztitas.html": {
+      "sha256": "51bfc0571daeee8287fbf0462d930f0fd9de9f30b2ee7458f01deef00388268e",
+      "bytes": 20662,
+      "source": "release-support/site-fixes"
+    },
     "apple-touch-icon.png": {
       "sha256": "78a3c0a06ff7eb117484c62b4523e6e036acbd44b7243bf138817fb9908525a3",
       "bytes": 27108,
@@ -17504,8 +17509,8 @@
       "source": "site.webmanifest (existing icons and approved palette)"
     },
     "sitemap.xml": {
-      "sha256": "b475517aa9ad10d2a4e9f70e3d2bbb5b2311783f28ef744ff67849824617e68c",
-      "bytes": 24595,
+      "sha256": "670579147cb938f2a56c2cbea8d0470a8c4438fda7535fb42d3c6c9c5b38e2e3",
+      "bytes": 24706,
       "source": "generated from active inventory"
     },
     "studio/assets/diszparna-l-kanapen.webp": {
@@ -18693,6 +18698,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "53a4fe30b294a92d894cbcd57268019c75075bb06e029b0896ff29e8a0a689b9"
+    "sha256": "022336eeb487dca317e9a2c7b9b9b100c7b6160bf64ef1f1604de0db932b8a7a"
   }
 }
