@@ -3,6 +3,7 @@
  "parentSha256": "2b43c7a23104c61ae0fd2f4f02e0da80aae430dceb069a79415bb29092911450",
  "reportSha256": "bc3a9c785a85165533f765dd42279f7158731f55283939cf3d7f158b6f48d79e",
  "inputs": {
+  "assets/apartman-karpittisztitas.html": "51bfc0571daeee8287fbf0462d930f0fd9de9f30b2ee7458f01deef00388268e",
   "assets/assets/barstool-card.webp": "2d946305740802976f7e70f34c557c22dbac1191a3b62f19343179f630004e99",
   "assets/assets/pillow-card.webp": "4eeae0507a69af8f39d66e4be3870e9b74e0518da1bdad0965a3160f53116354",
   "assets/assets/pouf-card.webp": "f08ef8970cd2de537c86d115360c16fdd25d43dac801874c1c0f2fa0dfe2dee2",
@@ -105,7 +106,8 @@
   "patches/post/f51-folt-sos.json": "025f221d60c8cad5e2e7cc79dd74a3b157591bb4c2d4b196ced82b85ed74e8ab",
   "patches/post/f52-januar-plusz.json": "6db103add4f152796fbc7995c88896c911a3bc3246d9759c4e4ab850e2c4e7a0",
   "patches/post/f53-booking-town.json": "4e8ae89e50eed6317c9877151fda170380b688381f5f7160b0e4efddd33c8c34",
-  "patches/post/f54-asszisztens.json": "5183953741bfa3f0ac81015f6448e1e51afdd5b9c55ca21e4aa0e3c7e47ce402"
+  "patches/post/f54-asszisztens.json": "5183953741bfa3f0ac81015f6448e1e51afdd5b9c55ca21e4aa0e3c7e47ce402",
+  "patches/post/f55-apartman.json": "c6025eb837bb937822a1897b173ea108f7af793ed33920e6dd71fc372e437864"
  },
  "hits": {
   "f1-legal.json#0": 162,
@@ -3910,7 +3912,9 @@
   "post/f52-januar-plusz.json#1": 1,
   "post/f53-booking-town.json#0": 1,
   "post/f53-booking-town.json#1": 1,
-  "post/f54-asszisztens.json#0": 163
+  "post/f54-asszisztens.json#0": 163,
+  "post/f55-apartman.json#0": 1,
+  "post/f55-apartman.json#1": 1
  },
  "files": {
   "ablaktisztitas-badacsony.html": {
@@ -50117,7 +50121,7 @@
   },
   "matractisztitas-cegeknek.html": {
    "beforeSha256": "5a981ae1173b932151be9124ae390d7353f527400908824da400724cf7d73e20",
-   "afterSha256": "1b6f4b0ae1c2d34cb7a66c9eee8e970e05209b3e267a96831294c1d1ddffac22",
+   "afterSha256": "e94631224a312ab7a75315f7311bc09e319e7635547d0286aa7ecb4fb40b1876",
    "edits": [
     [
      281,
@@ -50158,6 +50162,11 @@
      13838,
      "class=\"hx-hero-cert\" data-open-cert aria-label=\"A tanúsítvány mintájának nagyítása\"",
      "class=\"hx-hero-cert\" data-open-cert aria-label=\"Tanúsítvánnyal – A tanúsítvány mintájának nagyítása\""
+    ],
+    [
+     22106,
+     "egy kiszállással tisztítjuk mindet. A vendég a foglalási oldalon a tisztaságot is értékeli – a matrac is ide tartozik.</p>",
+     "egy kiszállással tisztítjuk mindet. A vendég a foglalási oldalon a tisztaságot is értékeli – a matrac is ide tartozik. A kanapékat és a székeket is rendbe tesszük: <a href=\"apartman-karpittisztitas.html\">kárpittisztítás apartmanoknak</a>.</p>"
     ],
     [
      36145,
@@ -56254,7 +56263,7 @@
   },
   "sitemap.xml": {
    "beforeSha256": "d99c01d52caba764cdaffec820157217f2906157995c99d1513c6f47bbcba5d2",
-   "afterSha256": "b475517aa9ad10d2a4e9f70e3d2bbb5b2311783f28ef744ff67849824617e68c",
+   "afterSha256": "670579147cb938f2a56c2cbea8d0470a8c4438fda7535fb42d3c6c9c5b38e2e3",
    "edits": [
     [
      39,
@@ -56265,6 +56274,11 @@
      527,
      "<url><loc>https://ecocleantisztito.hu/ablaktisztitas-fonyod.html</loc></url>",
      "<url><loc>https://ecocleantisztito.hu/ablaktisztitas-fonyod.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/januar.html</loc><lastmod>2026-12-28</lastmod></url>"
+    ],
+    [
+     683,
+     "<url><loc>https://ecocleantisztito.hu/ablaktisztitas-heviz.html</loc></url>",
+     "<url><loc>https://ecocleantisztito.hu/ablaktisztitas-heviz.html</loc></url>\n  <url><loc>https://ecocleantisztito.hu/apartman-karpittisztitas.html</loc><lastmod>2026-12-30</lastmod></url>"
     ],
     [
      1895,
@@ -74582,6 +74596,11 @@
   "en/terms.html": {
    "sha256": "2ae1291335a3e5e800831367040c57abbc611928c7014e8d2fc9b8132edac987",
    "bytes": 18165,
+   "source": "release-support/site-fixes"
+  },
+  "apartman-karpittisztitas.html": {
+   "sha256": "51bfc0571daeee8287fbf0462d930f0fd9de9f30b2ee7458f01deef00388268e",
+   "bytes": 20662,
    "source": "release-support/site-fixes"
   },
   "assets/barstool-card.webp": {

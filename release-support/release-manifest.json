@@ -15578,6 +15578,11 @@
       "bytes": 156027,
       "source": "android-chrome-512x512.png"
     },
+    "apartman-karpittisztitas.html": {
+      "sha256": "51bfc0571daeee8287fbf0462d930f0fd9de9f30b2ee7458f01deef00388268e",
+      "bytes": 20662,
+      "source": "release-support/site-fixes"
+    },
     "apple-touch-icon.png": {
       "sha256": "78a3c0a06ff7eb117484c62b4523e6e036acbd44b7243bf138817fb9908525a3",
       "bytes": 27108,
@@ -17274,8 +17279,8 @@
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-cegeknek.html": {
-      "sha256": "1b6f4b0ae1c2d34cb7a66c9eee8e970e05209b3e267a96831294c1d1ddffac22",
-      "bytes": 91341,
+      "sha256": "e94631224a312ab7a75315f7311bc09e319e7635547d0286aa7ecb4fb40b1876",
+      "bytes": 91468,
       "source": "release-support/b2b-hygiene"
     },
     "matractisztitas-dunafoldvar.html": {
@@ -17504,8 +17509,8 @@
       "source": "site.webmanifest (existing icons and approved palette)"
     },
     "sitemap.xml": {
-      "sha256": "b475517aa9ad10d2a4e9f70e3d2bbb5b2311783f28ef744ff67849824617e68c",
-      "bytes": 24595,
+      "sha256": "670579147cb938f2a56c2cbea8d0470a8c4438fda7535fb42d3c6c9c5b38e2e3",
+      "bytes": 24706,
       "source": "generated from active inventory"
     },
     "studio/assets/diszparna-l-kanapen.webp": {
@@ -18693,6 +18698,6 @@
   },
   "siteFixesOverlay": {
     "path": "release-support/site-fixes/overlay.json",
-    "sha256": "53a4fe30b294a92d894cbcd57268019c75075bb06e029b0896ff29e8a0a689b9"
+    "sha256": "a8939284c9538f7168803ed400e3a7397da7c3c15dbb3f1c26bb61312572b87c"
   }
 }
