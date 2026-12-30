@@ -115,10 +115,12 @@
         for (const id of Object.keys(t)) {
           const ar = PRICING[id.split('_')[0]][id.slice(7)], db = t[id].db;
           const van = id.startsWith('matrac_') ? ['nedves', 'agykeret'] : [ar.atkaPrice && 'atka', ar.agyazhatoPrice && 'agyazhato'].filter(Boolean);
-          for (const e of van) if (!t[id].extrak.includes(EGYEB[e])) tovabbi.push({ kod: `${id.slice(7)}:${db}+${e}`, nev: { atka: 'Atka- és allergénkezelés', agyazhato: 'Ágyazható felület tisztítása', nedves: 'Nedves folteltávolítás, mosás', agykeret: 'Ágykeret és fejtámla tisztítása' }[e], butor: ar.name, felar_ft: extraAr(() => toggleItemUpsell(id, EGYEB[e])) });
+          for (const e of van) if (e !== 'atka' && !t[id].extrak.includes(EGYEB[e])) tovabbi.push({ kod: `${id.slice(7)}:${db}+${e}`, nev: { atka: 'Atka- és allergénkezelés', agyazhato: 'Ágyazható felület tisztítása', nedves: 'Nedves folteltávolítás, mosás', agykeret: 'Ágykeret és fejtámla tisztítása' }[e], butor: ar.name, felar_ft: extraAr(() => toggleItemUpsell(id, EGYEB[e])) });
         }
         if (karpit) for (const [e, u] of Object.entries(UPSELLS.karpit)) if (e !== 'atkairtas' && !kozos.includes(e)) tovabbi.push({ kod: 'extrak: ' + e, nev: u.name, butor: 'minden kárpitozott bútor', felar_ft: extraAr(() => toggleGlobalUpsell('karpit_' + e, 'karpit', e)) });
       }
+      const agy = Object.keys(t).filter(id => t[id].extrak.includes('agyazhato'));
+      if (agy.length && !csomag) ki.mondd_el = `A végösszegben benne van a kihúzható fekvőfelület tisztítása is, ez külön ${szoval(agy.reduce((o, id) => o + PRICING.karpit[id.slice(7)].agyazhatoPrice * t[id].db, 0))}${State.discount ? ' kedvezmény előtt' : ''}. Ha a vendég erről még nem tud, mondd el neki az árral együtt, és hagyd ki, ha nem kéri.`;
       ki.tovabbi_extrak = tovabbi.map(x => ({ ...x, felar_kimondva: szoval(x.felar_ft) }));
       ki.januar = !csomag && Date.now() < Date.parse('2027-01-29T16:00:00+01:00') && State.totalPrice - ki.ebbol_kiszallas_ft >= 15000 && await fetch('januar.html').then(r => r.ok ? r.text() : '').then(x => x.includes('Ezzel foglalok')).catch(() => false);
       return ki;

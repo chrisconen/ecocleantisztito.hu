@@ -69,7 +69,7 @@
     const igeret = keret = (async () => {
       await new Promise((ok, nem) => { f.onload = ok; f.onerror = nem; setTimeout(nem, 20000, new Error('megrendelő')); });
       const w = f.contentWindow;
-      await new Promise((ok, nem) => w.document.head.append(Object.assign(w.document.createElement('script'), { src: cim('motor.js?v=2'), onload: ok, onerror: nem })));
+      await new Promise((ok, nem) => w.document.head.append(Object.assign(w.document.createElement('script'), { src: cim('motor.js?v=3'), onload: ok, onerror: nem })));
       // Kitöltés közben az asszisztens ne szóljon bele.
       w.ecoMotor.gepel = () => sitzung?.sendUserActivity?.();
       w.ecoMotor.vissza = zurueck;
