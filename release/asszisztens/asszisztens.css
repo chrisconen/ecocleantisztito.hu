@@ -1,0 +1,82 @@
+.eca, .eca * { box-sizing: border-box; }
+.eca [hidden] { display: none !important; }
+.eca { --laut: 0; position: fixed; inset: 0; width: 400px; max-width: 100vw; height: min(780px, calc(100dvh - 32px)); max-height: none; margin: auto; padding: 0; overflow: hidden;
+    border: 0; border-radius: 36px; background: linear-gradient(170deg, #075244, #032b24 75%); color: #fff; font: 16px/1.5 Manrope, system-ui, sans-serif; box-shadow: 0 30px 80px #0008; }
+.eca[open] { display: flex; flex-direction: column; }
+.eca::backdrop { background: #0a2c23b8; }
+.eca button, .eca input, .eca select { font: inherit; }
+.eca button { cursor: pointer; }
+.eca svg { width: 26px; height: 26px; flex-shrink: 0; }
+.eca :focus-visible { outline: 3px solid #7be0b6; outline-offset: 3px; }
+.eca h2:focus-visible, .eca-verlauf:focus-visible { outline: none; }
+
+/* Kopf: im Anruf groß in der Mitte, beim Schreiben und am Terminzettel klein oben */
+.eca header { position: relative; display: flex; flex-direction: column; align-items: center; gap: 18px; padding: 56px 24px 8px; text-align: center; }
+.eca-bild { display: grid; place-items: center; flex-shrink: 0; width: 116px; height: 116px; border-radius: 50%; background: #aff1c3; color: #053c32; font: 700 30px/1 Manrope, sans-serif; letter-spacing: -.04em;
+    box-shadow: 0 0 0 calc(4px + var(--laut) * 22px) #aff1c338, 0 0 0 calc(8px + var(--laut) * 44px) #aff1c31c; transition: box-shadow .12s; }
+.eca header b, .eca header small, .eca header div > span { display: block; }
+.eca header b { font-size: 25px; line-height: 1.25; }
+.eca header small { font-size: 15px; color: #b9ddcc; }
+.eca header div > span { min-height: 27px; margin-top: 4px; font-size: 18px; font-variant-numeric: tabular-nums; }
+.eca [data-zu] { position: absolute; top: 14px; right: 14px; display: grid; place-items: center; width: 44px; height: 44px; border: 0; border-radius: 50%; background: #ffffff1c; color: #fff; }
+.eca-tippt header, .eca[data-ansicht=text] header, .eca[data-ansicht=zettel] header { flex-direction: row; gap: 12px; padding: 14px 68px 12px 18px; text-align: left; }
+:is(.eca-tippt, .eca[data-ansicht=text], .eca[data-ansicht=zettel]) :is(.eca-bild) { width: 46px; height: 46px; font-size: 13px; box-shadow: 0 0 0 calc(var(--laut) * 7px) #aff1c350; }
+:is(.eca-tippt, .eca[data-ansicht=text], .eca[data-ansicht=zettel]) header b { font-size: 16px; }
+:is(.eca-tippt, .eca[data-ansicht=text], .eca[data-ansicht=zettel]) header :is(small, div > span) { display: inline; margin: 0; font-size: 14px; }
+:is(.eca-tippt, .eca[data-ansicht=text], .eca[data-ansicht=zettel]) header small::after { content: ' · '; }
+
+.eca main { display: flex; flex: 1; flex-direction: column; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #8fa197 transparent; }
+.eca [data-vor], .eca [data-ende], .eca-verlauf, .eca-eingabe, .eca footer { display: none; }
+.eca[data-ansicht=vor] [data-vor] { display: flex; flex: 1; flex-direction: column; align-items: center; padding: 0 28px 24px; text-align: center; }
+.eca [data-vor] p { margin: 8px 0 auto; font-size: 17px; }
+.eca [data-vor] .eca-klein { margin: auto 0 0; font-size: 13px; color: #b9ddcc; }
+.eca [data-vor] a { color: #fff; }
+.eca-rund { display: flex; flex-direction: column; align-items: center; gap: 8px; min-width: 72px; padding: 0; border: 0; background: none; color: #fff; font-size: 14px !important; }
+.eca-rund svg { box-sizing: border-box; width: 64px; height: 64px; padding: 19px; border-radius: 50%; background: #ffffff24; }
+.eca-rund:hover svg { background: #ffffff3d; }
+.eca-rund[aria-pressed=true] svg { background: #fff; color: #053c32; }
+.eca-gruen svg, .eca-gruen:hover svg { width: 80px; height: 80px; padding: 24px; background: #1fa971; }
+.eca-gruen { margin: 22px 0 0; font-size: 16px !important; font-weight: 600; }
+.eca-rot svg, .eca-rot:hover svg { background: #d6322a; transform: rotate(135deg); }
+.eca-link { min-height: 48px; margin-top: 10px; padding: 8px 16px; border: 0; background: none; color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+
+/* Im Anruf nur die letzten Worte als Untertitel, mit „Schreiben“ der ganze Verlauf */
+.eca[data-ansicht=anruf] .eca-verlauf, .eca[data-ansicht=ende] .eca-verlauf { display: flex; flex: 1; flex-direction: column; justify-content: center; gap: 12px; padding: 12px 28px; text-align: center; }
+.eca[data-ansicht=ende] .eca-verlauf { flex: 0 1 auto; max-height: 40%; }
+.eca-verlauf p { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.eca-verlauf .eca-ki { font-size: 18px; }
+.eca-verlauf .eca-kunde { color: #b9ddcc; }
+.eca:not(.eca-tippt, [data-ansicht=text]) .eca-verlauf p:nth-last-child(n+3), .eca:not(.eca-tippt, [data-ansicht=text]) .eca-verlauf .eca-ki:nth-last-child(n+2) { display: none; }
+.eca.eca-tippt[data-ansicht=anruf] .eca-verlauf, .eca[data-ansicht=text] .eca-verlauf { display: flex; flex: 1 0 auto; flex-direction: column; justify-content: flex-end; gap: 10px; padding: 18px; text-align: left; }
+:is(.eca-tippt, .eca[data-ansicht=text]) .eca-verlauf p { max-width: 86%; padding: 10px 14px; border-radius: 16px; font-size: 16px; }
+:is(.eca-tippt, .eca[data-ansicht=text]) .eca-verlauf .eca-ki { align-self: flex-start; background: #ffffff1f; border-bottom-left-radius: 4px; }
+:is(.eca-tippt, .eca[data-ansicht=text]) .eca-verlauf .eca-kunde { align-self: flex-end; background: #aff1c3; color: #053c32; border-bottom-right-radius: 4px; }
+.eca-tippt[data-ansicht=anruf] .eca-eingabe, .eca[data-ansicht=text] .eca-eingabe { display: flex; gap: 8px; margin: 0; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); }
+.eca-eingabe input { flex: 1; min-width: 0; min-height: 48px; padding: 8px 18px; border: 1px solid #ffffff59; border-radius: 24px; background: #ffffff14; color: #fff; }
+.eca-eingabe input::placeholder { color: #b9ddcc; }
+.eca-eingabe button { display: grid; place-items: center; width: 48px; height: 48px; border: 0; border-radius: 50%; background: #aff1c3; color: #053c32; }
+.eca-karte { display: grid; flex-shrink: 0; gap: 8px; margin: 0 20px 12px; padding: 16px; border-radius: 18px; background: #fff; color: #182c28; }
+.eca-karte a, .eca-fehler a { display: grid; place-items: center; min-height: 46px; border: 1px solid #00775c; border-radius: 10px; color: #00664f; font-weight: 600; text-decoration: none; }
+.eca[data-ansicht=anruf] footer { display: flex; justify-content: space-evenly; padding: 14px 12px calc(26px + env(safe-area-inset-bottom)); }
+.eca-tippt[data-ansicht=anruf] footer { padding-block: 4px calc(14px + env(safe-area-inset-bottom)); }
+.eca [data-ton] { position: relative; cursor: pointer; }
+.eca [data-ton] select { position: absolute; inset: 0; width: 100%; opacity: 0; cursor: pointer; color: #182c28; }
+.eca [data-ton]:focus-within svg { outline: 3px solid #7be0b6; outline-offset: 3px; }
+.eca[data-ansicht=ende] [data-ende] { display: grid; flex: 1; place-items: center; padding: 12px 24px 40px; }
+
+/* Foglalási lap: a megrendelő saját űrlapja keretben. Addig is mérete van, csak nem látszik. */
+.eca main { position: relative; }
+.eca-lap { position: absolute; inset: 0; visibility: hidden; pointer-events: none; }
+.eca-lap iframe { display: block; width: 100%; height: 100%; border: 0; }
+.eca[data-ansicht=zettel] main { background: #fafbf8; }
+.eca[data-ansicht=zettel] .eca-lap { visibility: visible; pointer-events: auto; }
+/* Am Zettel läuft der Anruf weiter: Stumm und Auflegen bleiben als schmale Leiste */
+.eca-spricht[data-ansicht=zettel]:not(.eca-aus) footer { display: flex; justify-content: center; gap: 28px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); }
+.eca[data-ansicht=zettel] .eca-rund { flex-direction: row; }
+.eca[data-ansicht=zettel] .eca-rund svg { width: 44px; height: 44px; padding: 12px; }
+.eca[data-ansicht=zettel] :is([data-tippen], [data-ton]) { display: none; }
+
+@media (max-width: 620px) { .eca { width: 100vw; height: 100dvh; border-radius: 0; } }
+@media (max-height: 640px) { .eca header { padding-top: 24px; gap: 10px; } .eca-bild { width: 72px; height: 72px; font-size: 19px; } }
+@media (prefers-reduced-motion: reduce) { .eca-bild { box-shadow: 0 0 0 6px #aff1c338; transition: none; } }
+@media print { .eca { display: none !important; } }

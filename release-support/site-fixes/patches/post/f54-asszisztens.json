@@ -1,0 +1,15 @@
+[
+ {
+  "glob": "*.html",
+  "pattern": "(<meta\\s+name=\"viewport\"[^>]*>)",
+  "new": "\\1<script src=\"asszisztens/indito.js?v=3db06d13a532\" defer></script>",
+  "exclude": [
+   "karpittisztitas.html",
+   "ablaktisztitas.html",
+   "matractisztitas.html",
+   "matracisztitas.html",
+   "elotte-utana.html"
+  ],
+  "why": "F54 · Online hívás a digitális asszisztenssel (Chris, 2026-12-30)"
+ }
+]
